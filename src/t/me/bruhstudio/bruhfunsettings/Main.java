@@ -78,7 +78,7 @@ public final class Main extends JavaPlugin {
    }
 
    public void onEnable() {
-      t.me.bruhstudio.bruhfunsettings.config.KeyNumberGate.register(this);
+      t.me.bruhstudio.bruhfunsettings.config.ResourceBootstrap.init(this);
       this._native_api_24();
    }
 
