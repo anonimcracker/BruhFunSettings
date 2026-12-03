@@ -1,0 +1,49 @@
+name: Ступор
+item_types:
+- trident
+sound:
+  enabled: true
+  sounds:
+  - BLOCK_BEACON_DEACTIVATE:1.0:1.0
+block-regions:
+- spawn:spawn
+- spawn:mine
+effects:
+  '1':
+    '1':
+    - SLOW:1:4
+    - WEAKNESS:1:4
+    '5':
+    - SLOW:2:5
+    - WEAKNESS:2:5
+  '2':
+    '1':
+    - SLOW:2:4
+    - WEAKNESS:2:4
+    '5':
+    - SLOW:3:5
+    - WEAKNESS:3:5
+  '3':
+    '1':
+    - SLOW:4:4
+    - WEAKNESS:4:4
+    '5':
+    - SLOW:5:5
+    - WEAKNESS:5:5
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+
+require-crit: true
+block-world: []
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

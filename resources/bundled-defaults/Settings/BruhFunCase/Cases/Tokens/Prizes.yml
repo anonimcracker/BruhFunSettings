@@ -1,0 +1,309 @@
+prizes:
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#AB47DD>1 токен'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%1 токен%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 1'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#AB47DD>600 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%600 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 600'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#AB47DD>700 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%700 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 700'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#AB47DD>800 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%800 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 800'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#AB47DD>900 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%900 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 900'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#288DFF>1000 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%1000 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 1000'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#288DFF>1100 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%1100 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 1100'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#288DFF>1200 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%1200 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 1200'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#288DFF>1300 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%1300 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 1300'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#288DFF>1400 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%1400 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 1400'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#288DFF>1500 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%1500 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 1500'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#288DFF>1600 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%1600 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 1600'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#288DFF>1700 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%1700 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 1700'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#288DFF>1800 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%1800 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 1800'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<#288DFF>1900 токенов'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%1900 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 1900'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<b><#2CFF00>2000 токенов</b>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%2000 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 2000'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<b><#2CFF00>2100 токенов</b>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%2100 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 2100'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<b><#2CFF00>2200 токенов</b>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%2200 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 2200'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<b><#2CFF00>2400 токенов</b>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%2400 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 2400'
+- chance: 4.5455
+  material: emerald
+  amount: 1
+  enchanted: false
+  display_name: '<b><#2CFF00>2600 токенов</b>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%2600 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 2600'
+- chance: 4.5455
+  material: emerald_block
+  amount: 1
+  enchanted: false
+  display_name: '<b><#75FF00>2800 токенов</b>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%2800 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 2800'
+- chance: 4.5455
+  material: emerald_block
+  amount: 1
+  enchanted: false
+  display_name: '<b><#75FF00>3000 токенов</b>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Токенами%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%3000 токенов%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] p give %player_name% 3000'

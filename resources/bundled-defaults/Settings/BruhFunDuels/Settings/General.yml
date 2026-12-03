@@ -1,0 +1,113 @@
+Role: standalone
+Server:
+  Name: main
+  Duel: duels-1
+  DisplayName: 'Дуэли #1'
+Return:
+  World: spawn
+  X: 0.5091384857762546
+  Y: 90
+  Z: 0.3788688805420889
+  Yaw: 0.4806860685348511
+  Pitch: -0.9062646627426147
+  Command: ''
+Tab:
+  Main:
+  - accept
+  - cancel
+  - deny
+  - help
+  - ignore
+  - leaderboard
+  - rating
+  - search
+  - statistics
+  - stats
+  - team
+  Team:
+  - create
+  - invite
+  - kick
+  - leave
+  - disband
+  - info
+  - code
+  - join
+  - search
+  - accept
+  - deny
+  - help
+  - cancel
+  - war
+  TeamTarget:
+  - invite
+  - kick
+  - cancel
+  - war
+  War:
+  - accept
+  - deny
+  - cancel
+  Players:
+  - accept
+  - deny
+  - cancel
+  - statistics
+  - stats
+  InDuel:
+  - draw
+  - early
+  - leave
+  - surrender
+Sounds:
+  Click: ui.button.click 1.0 1.0
+  Deny: entity.villager.no 1.0 1.0
+  Notify: block.note_block.pling 1.0 1.0
+  Buy: entity.player.levelup 1.0 1.0
+Bossbars:
+  Waiting:
+    Color: YELLOW
+    Style: SEGMENTED_20
+    Seconds: 5
+  Starting:
+    Color: BLUE
+    Style: SEGMENTED_12
+    Seconds: 5
+  Finished:
+    Color: GREEN
+    Style: SEGMENTED_6
+    Seconds: 60
+  Search:
+    DEFAULT:
+      Color: BLUE
+      Style: SEGMENTED_20
+      Seconds: 60
+    RANKING:
+      Color: YELLOW
+      Style: SEGMENTED_20
+      Seconds: 60
+    TEAM:
+      Color: BLUE
+      Style: SEGMENTED_20
+      Seconds: 60
+  Started:
+    PERSONAL:
+      Color: PURPLE
+      Style: SEGMENTED_20
+      Seconds: 0
+    DEFAULT:
+      Color: BLUE
+      Style: SEGMENTED_20
+      Seconds: 0
+    RANKING:
+      Color: YELLOW
+      Style: SEGMENTED_20
+      Seconds: 0
+    TEAM:
+      Color: BLUE
+      Style: SEGMENTED_20
+      Seconds: 0
+    BLOOD:
+      Color: RED
+      Style: SEGMENTED_20
+      Seconds: 0

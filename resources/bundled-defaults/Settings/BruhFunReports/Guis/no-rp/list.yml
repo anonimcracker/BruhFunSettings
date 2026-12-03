@@ -1,0 +1,76 @@
+id: 'ftreports:list'
+provider: 'ftreports:list'
+type: chest
+size: 54
+title: "%bruhfunsettings_theme_primary_or_aa0000%Список репортов"
+
+items:
+  outer:
+    slot: 0,1,2,3,5,6,7,8,9,17,27,35,36,44,45,46,47,48,50,51,52,53
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+
+  stats:
+    slot: 4
+    material: totem_of_undying
+    name: '%bruhfunsettings_theme_accent_or_ffaa00%Ваша Статистика'
+    lore:
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Всего жалоб: %bruhfunsettings_theme_accent_or_ffaa00%{total}'
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Из них принятые: %bruhfunsettings_theme_accent_or_ffaa00%{accepted}'
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Из них отклонённые: %bruhfunsettings_theme_accent_or_ffaa00%{declined}'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Репутация: %bruhfunsettings_theme_muted_or_555555%{reputation}'
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Доверие: %bruhfunsettings_theme_muted_or_555555%{trust}'
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Влияние: %bruhfunsettings_theme_muted_or_555555%{influence}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] info'
+
+  detect:
+    slot: 49
+    material: sugar
+    name: '%bruhfunsettings_theme_primary_or_ff5555%[Обнаружение]'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffff%При нажатии этой %bruhfunsettings_theme_accent_or_ffaa00%кнопки%bruhfunsettings_theme_text_or_ffffff%, мы покажем'
+      - '%bruhfunsettings_theme_text_or_ffffff%ники %bruhfunsettings_theme_highlight_or_ffff55%всех игроков %bruhfunsettings_theme_text_or_ffffff%в броне на %bruhfunsettings_theme_accent_or_ffaa00%15 сек%bruhfunsettings_theme_text_or_ffffff%,'
+      - '%bruhfunsettings_theme_text_or_ffffff%чтобы вы смогли отправить %bruhfunsettings_theme_primary_or_ff5555%жалобу'
+      - '%bruhfunsettings_theme_text_or_ffffff%на игрока с эффектом %bruhfunsettings_theme_accent_or_5555ff%невидимости%bruhfunsettings_theme_text_or_ffffff%.'
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff5555%Важно! %bruhfunsettings_theme_accent_or_ffaa00%Используйте эту кнопку с'
+      - '%bruhfunsettings_theme_accent_or_ffaa00%необходимостью, иначе мы ограничим'
+      - '%bruhfunsettings_theme_accent_or_ffaa00%вам возможностью ею пользоваться.'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] detect'
+
+  prev:
+    slot: 18
+    material: arrow
+    name: '%bruhfunsettings_theme_accent_or_ffaa00%Предыдущая страница'
+    lore: []
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{has_prev} == true'
+    on_click:
+      commands:
+        - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+        - '[PLUGIN] page prev'
+
+  next:
+    slot: 26
+    material: arrow
+    name: '%bruhfunsettings_theme_accent_or_ffaa00%Следующая страница'
+    lore: []
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{has_next} == true'
+    on_click:
+      commands:
+        - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+        - '[PLUGIN] page next'

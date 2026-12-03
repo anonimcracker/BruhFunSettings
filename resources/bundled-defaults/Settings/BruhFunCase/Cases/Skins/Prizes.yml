@@ -1,0 +1,113 @@
+prizes:
+  - chance: 12.5
+    material: paper
+    amount: 50
+    enchanted: true
+    display_name: '%bruhfunsettings_theme_accent_or_ff6600%Пламенный скин'
+    give_commands:
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Скинами%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Пламенный скин%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+      - '[CONSOLE] bruhfunitems give SkinItem Flame %player_name% 50'
+  - chance: 12.5
+    material: paper
+    amount: 50
+    enchanted: true
+    display_name: '%bruhfunsettings_theme_accent_or_ff6600%Ледяной скин'
+    give_commands:
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Скинами%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Ледяной скин%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+      - '[CONSOLE] bruhfunitems give SkinItem Frozen %player_name% 50'
+  - chance: 12.5
+    material: paper
+    amount: 50
+    enchanted: true
+    display_name: '%bruhfunsettings_theme_accent_or_ff6600%Коварный скин'
+    give_commands:
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Скинами%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Коварный скин%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+      - '[CONSOLE] bruhfunitems give SkinItem Insidious %player_name% 50'
+  - chance: 12.5
+    material: paper
+    amount: 50
+    enchanted: true
+    display_name: '%bruhfunsettings_theme_accent_or_ff6600%Проклятый скин'
+    give_commands:
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Скинами%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Проклятый скин%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+      - '[CONSOLE] bruhfunitems give SkinItem Cursed %player_name% 50'
+  - chance: 12.5
+    material: paper
+    amount: 50
+    enchanted: true
+    display_name: '%bruhfunsettings_theme_accent_or_ff6600%Мучительный скин'
+    give_commands:
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Скинами%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Мучительный скин%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+      - '[CONSOLE] bruhfunitems give SkinItem Painful %player_name% 50'
+  - chance: 12.5
+    material: paper
+    amount: 50
+    enchanted: true
+    display_name: '%bruhfunsettings_theme_accent_or_ff6600%Сингулярный скин'
+    give_commands:
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Скинами%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Сингулярный скин%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+      - '[CONSOLE] bruhfunitems give SkinItem Singular %player_name% 50'
+  - chance: 12.5
+    material: paper
+    amount: 50
+    enchanted: true
+    display_name: '%bruhfunsettings_theme_accent_or_ff6600%Неизбежный скин'
+    give_commands:
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Скинами%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Неизбежный скин%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+      - '[CONSOLE] bruhfunitems give SkinItem Inevitable %player_name% 50'
+  - chance: 12.5
+    material: paper
+    amount: 50
+    enchanted: true
+    display_name: '%bruhfunsettings_theme_accent_or_ff6600%Драконий скин'
+    give_commands:
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Скинами%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Драконий скин%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+      - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+      - '[CONSOLE] bruhfunitems give SkinItem Dragon %player_name% 50'

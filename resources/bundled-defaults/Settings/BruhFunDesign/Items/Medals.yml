@@ -1,0 +1,136 @@
+items:
+  executioner_copper:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Палач (медь)»"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    material: sunflower
+    model_data: 29
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Убить игрока: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: kills
+    target: 10000
+    plain: Палач (медь)
+  executioner_silver:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Палач (серебро)»"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    material: sunflower
+    model_data: 29
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Убить игрока: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: kills
+    target: 25000
+    plain: Палач (серебро)
+  executioner_gold:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Палач (золото)»"
+    rarity: "<gradient:#FF007B:#FF00FF>Эпический</gradient>"
+    material: sunflower
+    model_data: 29
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Убить игрока: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: kills
+    target: 250000
+    plain: Палач (золото)
+  duelist:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Дуэлянт»"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    material: sunflower
+    model_data: 25
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Победить в дуэлях: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: ""
+    target: 10
+    plain: Дуэлянт
+  robinhood:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Робингуд»"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    material: sunflower
+    model_data: 53
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Убить игрока с привилегией Герцог: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: kills_duke
+    target: 100
+    plain: Робингуд
+  buyer:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Скупщик»"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    material: sunflower
+    model_data: 13
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Совершить покупку в аукционе: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: "%bruhfunauction_bought%"
+    target: 100
+    plain: Скупщик
+  looter:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Лутатель»"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    material: sunflower
+    model_data: 39
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Открыть лутбоксы: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: lootboxes
+    target: 10
+    plain: Лутатель
+  gambler:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Лудоман»"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    material: sunflower
+    model_data: 33
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Открыть кейсы: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: "%bruhfuncase_opened%"
+    target: 10
+    plain: Лудоман
+  great_copper:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Великий (медь)»"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    material: sunflower
+    model_data: 35
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Занять первое место в конкурсе винтопе: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: ""
+    target: 10
+    plain: Великий (медь)
+  great_silver:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Великий (серебро)»"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    material: sunflower
+    model_data: 35
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Занять первое место в конкурсе винтопе: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: ""
+    target: 50
+    plain: Великий (серебро)
+  great_gold:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Великий (золото)»"
+    rarity: "<gradient:#FF007B:#FF00FF>Эпический</gradient>"
+    material: sunflower
+    model_data: 35
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Занять первое место в конкурсе винтопе: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: ""
+    target: 100
+    plain: Великий (золото)
+  magnate:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Магнат»"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    material: sunflower
+    model_data: 41
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Попасть в топ-3 конкурса винтопа: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: ""
+    target: 10
+    plain: Магнат
+  miner:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Шахтёр»"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    material: sunflower
+    model_data: 49
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Добыть алмазную руду: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: diamonds
+    target: 100
+    plain: Шахтёр
+  conqueror:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«Покоритель»"
+    rarity: "<gradient:#FF007B:#FF00FF>Эпический</gradient>"
+    material: sunflower
+    model_data: 17
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Убить дракона Края: %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: dragons
+    target: 1
+    plain: Покоритель
+  zhmurik_apprentice:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Ученик Жмурика"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    material: sunflower
+    model_data: 0
+    progress: "%bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Пройти 5 направлений с<br>   Жмуриком (/help): %bruhfunsettings_theme_highlight_or_ffff00%{progress}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_highlight_or_ffff00%{target}"
+    counter: "%bruhfunwinter_tutorials_completed%"
+    target: 5
+    plain: Ученик Жмурика

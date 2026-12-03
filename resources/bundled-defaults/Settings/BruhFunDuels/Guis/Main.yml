@@ -1,0 +1,137 @@
+size: 45
+title: <b>%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+  Дуэль
+items:
+  a:
+    slot: 0,1,2,3,4,5,6,7,8,9,17,18,26,27,35,36,37,38,39,40,41,42,43,44
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+    material: red_stained_glass_pane
+    color: ''
+    action: ''
+  b:
+    slot: 13
+    action: profile
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Ваш профиль'
+    lore: '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы открыть'
+    all_flags: true
+    material: player_head
+    color: ''
+  c:
+    slot: 20
+    action: search_default
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Поиск обычной дуэли'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы начать поиск'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Начать поиск'
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ШИФТ+ЛКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Отменить поиск'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_cc0000%●%bruhfunsettings_theme_text_or_ffffff%
+      Параметры'
+    - '%bruhfunsettings_theme_accent_or_ff6600%  ⏵%bruhfunsettings_theme_text_or_ffffff%
+      Случайный соперник'
+    - '%bruhfunsettings_theme_accent_or_ff6600%  ⏵%bruhfunsettings_theme_text_or_ffffff%
+      Инвентарь выпадает'
+    - '%bruhfunsettings_theme_accent_or_ff6600%  ⏵%bruhfunsettings_theme_text_or_ffffff%
+      Награды нет'
+    all_flags: true
+    material: compass
+    color: ''
+  d:
+    slot: 21
+    action: search_ranking
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Поиск рейтинговой дуэли'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы начать поиск'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Начать поиск'
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ШИФТ+ЛКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Отменить поиск'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_cc0000%●%bruhfunsettings_theme_text_or_ffffff%
+      Параметры'
+    - '%bruhfunsettings_theme_accent_or_ff6600%  ⏵%bruhfunsettings_theme_text_or_ffffff%
+      Равный соперник'
+    - '%bruhfunsettings_theme_accent_or_ff6600%  ⏵%bruhfunsettings_theme_text_or_ffffff%
+      Инвентарь не выпадает'
+    - '%bruhfunsettings_theme_accent_or_ff6600%  ⏵%bruhfunsettings_theme_text_or_ffffff%
+      Влияет на рейтинг'
+    all_flags: true
+    material: clock
+    color: ''
+  e:
+    slot: 23
+    action: team_menu
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Поиск командной дуэли'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы начать поиск'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffff%Соберите группу из 2-3'
+    - '%bruhfunsettings_theme_text_or_ffffff%союзников и сражайтесь'
+    - '%bruhfunsettings_theme_text_or_ffffff%против других команд!'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Начать поиск'
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ШИФТ+ЛКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Отменить поиск'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_cc0000%●%bruhfunsettings_theme_accent_or_ff6600%
+      Команды:'
+    - '%bruhfunsettings_theme_text_or_ffffff% Добавить тиммейта:'
+    - '%bruhfunsettings_theme_highlight_or_ffff00%  /duel team invite <ник>'
+    - '%bruhfunsettings_theme_text_or_ffffff% Удалить тиммейта:'
+    - '%bruhfunsettings_theme_highlight_or_ffff00%  /duel team kick <ник>'
+    all_flags: true
+    material: netherite_scrap
+    color: ''
+  f:
+    slot: 24
+    action: blood
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Кровавое сражение'
+    lore:
+    - '%bruhfunsettings_theme_text_or_ffffff%Устраивайте кровавые'
+    - '%bruhfunsettings_theme_text_or_ffffff%войны на специальных'
+    - '%bruhfunsettings_theme_text_or_ffffff%аренах для 100 игроков!'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_cc0000%●%bruhfunsettings_theme_accent_or_ff6600%
+      Команда:'
+    - '%bruhfunsettings_theme_text_or_ffffff% Вызвать команду на сражение:'
+    - '%bruhfunsettings_theme_highlight_or_ffff00%  /duel team war <Ник>'
+    all_flags: true
+    material: totem_of_undying
+    color: ''
+  g:
+    slot: 31
+    action: personal
+    damage: 0
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Личная дуэль'
+    lore:
+    - '%bruhfunsettings_theme_text_or_ffffff%Сразитесь с выбранным игроком'
+    - '%bruhfunsettings_theme_text_or_ffffff%на равных условиях с ограничениями,'
+    - '%bruhfunsettings_theme_text_or_ffffff%которые Вы выберете сами.'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffff%Введите%bruhfunsettings_theme_highlight_or_ffff00%
+      /duel <Ник> [Ставка]%bruhfunsettings_theme_text_or_ffffff%,'
+    - '%bruhfunsettings_theme_text_or_ffffff%чтобы настроить личную дуэль.'
+    - ''
+    - '%bruhfunsettings_theme_highlight_or_ffff00%[Сумма]%bruhfunsettings_theme_text_or_ffffff%
+      - сумма ставки на этот бой.'
+    - '%bruhfunsettings_theme_text_or_ffffff%Параметр %bruhfunsettings_theme_accent_or_ff6600%необязательный%bruhfunsettings_theme_text_or_ffffff%.'
+    all_flags: true
+    material: netherite_sword
+    color: ''

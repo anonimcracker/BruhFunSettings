@@ -1,0 +1,34 @@
+name: Штопор
+item_types:
+- mace
+maxLevel: 3
+
+enabled: true
+period: 20
+off-hand: true
+
+effects:
+  '1':
+  - LEVITATION:1:2
+  '2':
+  - LEVITATION:2:2
+  '3':
+  - LEVITATION:3:2
+
+block-world: []
+block-regions: []
+block-world-message:
+- '&cЭто зачарование отключено в этом мире!'
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

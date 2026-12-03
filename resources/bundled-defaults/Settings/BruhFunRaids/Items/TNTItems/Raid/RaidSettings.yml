@@ -1,0 +1,127 @@
+Other:
+  ActionBar: "&#FF4500Рейд-блок &#FFFF00[{time} сек.]"
+  RaidTime: 120
+
+BossBar:
+  Text: "&lРежим &c&lPVP &l- &aАКТИВЕН"
+  Color: RED
+  Type: SOLID
+
+Restrictions:
+  ShulkerLimit: 1
+  ShulkerMessage: "<#FF0000>[✘] <white>Вы не можете подбирать больше <#FFFF00>{limit}<white> заполненного шалкера во время рейд-блока!"
+  FlyMultiplier: 0.5
+  FlyMessage: "&cВаш полёт замедлен в данном регионе!"
+
+StartRaid:
+  - "&#FFFF00[⚠] &fВы получили режим &#FFFF00рейд-блока&f!"
+  - "&#FFFF00[⚠] &fНе выходите с сервера!"
+
+AllowCommands:
+  - "tptoggle"
+  - "tpa"
+  - "home"
+  - "warp"
+  - "clan withdraw"
+  - "clan invest"
+  - "spawn"
+
+Placing:
+  Whitelist:
+    - "SAND"
+    - "TNT"
+
+Breaking:
+  DenyBlocks:
+    - "SPAWNER"
+
+StartRaidBlocks:
+  - "OBSIDIAN"
+  - "CRYING_OBSIDIAN"
+  - "REINFORCED_DEEPSLATE"
+  - "CHAIN_COMMAND_BLOCK"
+
+TimeCycle:
+  Zone: Europe/Moscow
+  Periods:
+    - From: 23:00
+      To: 01:00
+      DamageMultiplier: 2
+      Message:
+        - "<gradient:#690000:#131313>╔══«</gradient><gradient:#3F0000:#C50000>⚠ Режим а</gradient><#D60000>нт<gradient:#C50000:#3F0000>ирейдов ⚠</gradient><gradient:#131313:#690000>»══╗</gradient>"
+        - "<#690000>║<#FFFFE6>   Включен режим ночных рейдов!"
+        - "<#690000>║<#FFFFE6>   Урон от динамита<#FF3333> снижается"
+        - "<#690000>║<#00FF00>               <hover:show_text:'<#FFFF00>➥ Нажмите<white>, чтобы узнать подробнее'><click:run_command:'/raids'>[Подробнее]</click></hover>"
+        - "<gradient:#690000:#131313>╚═══════</gradient><#00FF00><#131313>═══<b>═<#00FF00><#131313>══<#00FF00><gradient:#131313:#690000>═══════╝</gradient>"
+    - From: 01:00
+      To: 05:00
+      DamageMultiplier: 4
+      Message:
+        - "<gradient:#690000:#131313>╔══«</gradient><gradient:#3F0000:#C50000>⚠ Режим а</gradient><#D60000>нт<gradient:#C50000:#3F0000>ирейдов ⚠</gradient><gradient:#131313:#690000>»══╗</gradient>"
+        - "<#690000>║<#FFFFE6>   Изменён режим ночных рейдов!"
+        - "<#690000>║<#FFFFE6>   Урон от динамита<#FF3333> снижается"
+        - "<#690000>║<#00FF00>               <hover:show_text:'<#FFFF00>➥ Нажмите<white>, чтобы узнать подробнее'><click:run_command:'/raids'>[Подробнее]</click></hover>"
+        - "<gradient:#690000:#131313>╚═══════</gradient><#00FF00><#131313>═══<b>═<#00FF00><#131313>══<#00FF00><gradient:#131313:#690000>═══════╝</gradient>"
+    - From: 05:00
+      To: 07:00
+      DamageMultiplier: 3
+      Message:
+        - "<gradient:#690000:#131313>╔══«</gradient><gradient:#3F0000:#C50000>⚠ Режим а</gradient><#D60000>нт<gradient:#C50000:#3F0000>ирейдов ⚠</gradient><gradient:#131313:#690000>»══╗</gradient>"
+        - "<#690000>║<#FFFFE6>   Включен режим утренних рейдов!"
+        - "<#690000>║<#FFFFE6>   Урон от динамита<#FF3333> увеличен"
+        - "<#690000>║<#00FF00>               <hover:show_text:'<#FFFF00>➥ Нажмите<white>, чтобы узнать подробнее'><click:run_command:'/raids'>[Подробнее]</click></hover>"
+        - "<gradient:#690000:#131313>╚═══════</gradient><#00FF00><#131313>═══<b>═<#00FF00><#131313>══<#00FF00><gradient:#131313:#690000>═══════╝</gradient>"
+    - From: 07:00
+      To: 09:00
+      DamageMultiplier: 2
+      Message:
+        - "<gradient:#690000:#131313>╔══«</gradient><gradient:#3F0000:#C50000>⚠ Режим а</gradient><#D60000>нт<gradient:#C50000:#3F0000>ирейдов ⚠</gradient><gradient:#131313:#690000>»══╗</gradient>"
+        - "<#690000>║<#FFFFE6>   Изменён режим утренних рейдов!"
+        - "<#690000>║<#FFFFE6>   Урон от динамита<#FF3333> увеличен"
+        - "<#690000>║<#00FF00>               <hover:show_text:'<#FFFF00>➥ Нажмите<white>, чтобы узнать подробнее'><click:run_command:'/raids'>[Подробнее]</click></hover>"
+        - "<gradient:#690000:#131313>╚═══════</gradient><#00FF00><#131313>═══<b>═<#00FF00><#131313>══<#00FF00><gradient:#131313:#690000>═══════╝</gradient>"
+    - From: 09:00
+      To: 23:00
+      DamageMultiplier: 1
+      Message:
+        - "<#FFFF00>[⚠] Внимание!<#FFFFE6> Система ночных рейдов больше <#FFFF00>не активна<#FFFFE6>."
+
+BookInfo:
+  1:
+    - "Ночной блок -"
+    - "система, при помощи"
+    - "которой крепкие"
+    - "блоки в чужих регионах взрываются"
+    - "сложнее и имеют"
+    - "прочность."
+    - ""
+    - ""
+    - ""
+    - "Перейдите на след."
+    - "страницу!"
+  2:
+    - "К примеру обсидиан"
+    - "будет ломаться не"
+    - "за 1 таер блэк, а за"
+    - "2 и более в"
+    - "зависимости от"
+    - "текущего времени."
+    - ""
+    - ""
+    - ""
+    - ""
+    - "Перейдите на след."
+    - "страницу!"
+  3:
+    - "Диапазоны:"
+    - "- С 23:00 до 01:00"
+    - "  прочность в"
+    - "  2 раза больше;"
+    - "- С 01:00 до 05:00"
+    - "  в 4 раза больше;"
+    - "- С 07:00 до 09:00"
+    - "  в 2 раза больше;"
+    - "- С 09:00 до 23:00"
+    - "  ограничений нет."
+    - ""
+    - "Время по Москве."

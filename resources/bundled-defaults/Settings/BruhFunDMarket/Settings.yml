@@ -1,0 +1,50 @@
+MaxOrders: 5
+OrderLifetime: 24h
+OrderGrace: 7d
+EnterTime: 1m
+DefaultSort: PROFIT
+Database:
+  managed-by: sql-settings.yml
+Sounds:
+  MenuOpen:
+  - minecraft:ui.button.click 1 1
+  Refresh:
+  - minecraft:entity.ender_eye.launch 1 1
+  PageTurn:
+  - minecraft:entity.ender_eye.launch 1 1
+  PageDeny:
+  - minecraft:entity.villager.no 1 1
+  Switch:
+  - minecraft:ui.button.click 1 1
+  OrderCreate:
+  - minecraft:ui.button.click 1 1
+  OrderRemove:
+  - minecraft:block.respawn_anchor.deplete 1 0.7
+  - minecraft:block.respawn_anchor.deplete 1 0.7
+  OrderSold:
+  - minecraft:entity.player.levelup 1 0.8
+  OrderDelivered:
+  - minecraft:entity.player.levelup 1 0.8
+  - minecraft:block.note_block.pling 1 1.2
+  Error:
+  - minecraft:entity.villager.no 1 1
+TargetLine: '%bruhfunsettings_theme_primary_or_aa0000% ● %bruhfunsettings_theme_text_or_ffffff%Цель:%bruhfunsettings_theme_accent_or_ffaa00%
+  {Игрок}'
+Sorting:
+  Selected: '%bruhfunsettings_theme_primary_or_ff5555%❱❱❱ %bruhfunsettings_theme_text_or_ffffff%'
+  Default: '%bruhfunsettings_theme_muted_or_aaaaaa%❱❱❱ %bruhfunsettings_theme_text_or_ffffff%'
+  List:
+    PROFIT: Выгодное по соотношению
+    MONEY_DESC: Самые дорогие (по монетам)
+    MONEY_ASC: Самые дешёвые (по монетам)
+    EXCHANGE_DESC: Самые дорогие (по биржам)
+    EXCHANGE_ASC: Самые дешёвые (по биржам)
+Categories:
+  Selected: '%bruhfunsettings_theme_primary_or_ff5555%❱❱❱ %bruhfunsettings_theme_text_or_ffffff%'
+  Default: '%bruhfunsettings_theme_muted_or_aaaaaa%❱❱❱ %bruhfunsettings_theme_text_or_ffffff%'
+  All: Все
+Rank:
+  Selected: '%bruhfunsettings_theme_highlight_or_ffff00%❱❱❱ %bruhfunsettings_theme_text_or_ffffe6%{Длительность}
+    %bruhfunsettings_theme_accent_or_ff6600%(Мин. сумма: %bruhfunsettings_theme_highlight_or_ffff00%${МинСумма}%bruhfunsettings_theme_accent_or_ff6600%)'
+  Default: '%bruhfunsettings_theme_accent_or_ff6600%❱❱❱ %bruhfunsettings_theme_text_or_ffffe6%{Длительность}
+    %bruhfunsettings_theme_accent_or_ff6600%(Мин. сумма: %bruhfunsettings_theme_highlight_or_ffff00%${МинСумма}%bruhfunsettings_theme_accent_or_ff6600%)'

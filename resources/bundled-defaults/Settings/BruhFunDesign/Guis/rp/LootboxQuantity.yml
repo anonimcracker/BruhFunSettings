@@ -1,0 +1,104 @@
+id: bruhfundesign:lootbox_quantity
+provider: bruhfundesign:design_menu
+type: chest
+size: 54
+title: "<font:minecraft:design>%bruhfunsettings_theme_title%0A<white>1V2z2O</white></font>"
+items:
+  one:
+    slot: 21
+    name: "%bruhfunsettings_theme_primary_or_6600ff%[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс «<#FF00FF>{lootboxPlainName}%bruhfunsettings_theme_text_or_ffffe6%» x1"
+    lore:
+      - ""
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+      - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_accent_or_ff6600%⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во: %bruhfunsettings_theme_accent_or_ff6600%1"
+      - ""
+      - "%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Купить лутбокс"
+      - "%bruhfunsettings_theme_accent_or_ff6600%[Shift+ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Купить без подтверждения"
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: name_tag
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] ConfirmCase {lootboxId} 1"
+    on_shift_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] BuyCase {lootboxId} 1"
+  two:
+    slot: 22
+    name: "%bruhfunsettings_theme_primary_or_6600ff%[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс «<#FF00FF>{lootboxPlainName}%bruhfunsettings_theme_text_or_ffffe6%» x2"
+    lore:
+      - ""
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_ff0000%<st>9,800 ТК</st>%bruhfunsettings_theme_primary_or_00ff00%7,900 ТК"
+      - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_accent_or_ff6600%⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во: %bruhfunsettings_theme_accent_or_ff6600%2"
+      - ""
+      - "%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Купить лутбокс"
+      - "%bruhfunsettings_theme_accent_or_ff6600%[Shift+ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Купить без подтверждения"
+    amount: 2
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: name_tag
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] ConfirmCase {lootboxId} 2"
+    on_shift_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] BuyCase {lootboxId} 2"
+  three:
+    slot: 23
+    name: "%bruhfunsettings_theme_primary_or_6600ff%[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс «<#FF00FF>{lootboxPlainName}%bruhfunsettings_theme_text_or_ffffe6%» x3"
+    lore:
+      - ""
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_ff0000%<st>14,700 ТК</st>%bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+      - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_accent_or_ff6600%⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во: %bruhfunsettings_theme_accent_or_ff6600%3"
+      - ""
+      - "%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Купить лутбокс"
+      - "%bruhfunsettings_theme_accent_or_ff6600%[Shift+ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Купить без подтверждения"
+    amount: 3
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: name_tag
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] ConfirmCase {lootboxId} 3"
+    on_shift_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] BuyCase {lootboxId} 3"
+  back:
+    slot: 45
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться"
+    lore: " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы вернуться"
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] OpenBackMenu previous"

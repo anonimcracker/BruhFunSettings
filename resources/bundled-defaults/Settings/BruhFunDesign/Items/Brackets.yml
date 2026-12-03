@@ -1,0 +1,628 @@
+items:
+  ancient_signs_ac:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⸉<#5CFF62>Игрок<#FFFFE6>⸊"
+    plain: ⸉ ⸊
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⸉
+    right: ⸊
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_ancient_signs
+    button: ac
+  ancient_signs_e:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ｢<#5CFF62>Игрок<#FFFFE6>｣"
+    plain: ｢ ｣
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ｢
+    right: ｣
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_ancient_signs
+    button: e
+  ancient_signs_g:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ₍<#5CFF62>Игрок<#FFFFE6>₎"
+    plain: ₍ ₎
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ₍
+    right: ₎
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_ancient_signs
+    button: g
+  ancient_signs_h:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⹕<#5CFF62>Игрок<#FFFFE6>⹖"
+    plain: ⹕ ⹖
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⹕
+    right: ⹖
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_ancient_signs
+    button: h
+  ancient_signs_i:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⧙<#5CFF62>Игрок<#FFFFE6>⧘"
+    plain: ⧙ ⧘
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⧙
+    right: ⧘
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_ancient_signs
+    button: i
+  ancient_signs_k:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ❰<#5CFF62>Игрок<#FFFFE6>❱"
+    plain: ❰ ❱
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ❰
+    right: ❱
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_ancient_signs
+    button: k
+  ancient_signs_l:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⹗<#5CFF62>Игрок<#FFFFE6>⹘"
+    plain: ⹗ ⹘
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⹗
+    right: ⹘
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_ancient_signs
+    button: l
+  ancient_signs_m:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⸠<#5CFF62>Игрок<#FFFFE6>⸡"
+    plain: ⸠ ⸡
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⸠
+    right: ⸡
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_ancient_signs
+    button: m
+  ancient_signs_n:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⦏<#5CFF62>Игрок<#FFFFE6>⦐"
+    plain: ⦏ ⦐
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⦏
+    right: ⦐
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_ancient_signs
+    button: n
+  ancient_signs_o:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⟮<#5CFF62>Игрок<#FFFFE6>⟯"
+    plain: ⟮ ⟯
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⟮
+    right: ⟯
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_ancient_signs
+    button: o
+  ancient_signs_p:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: （<#5CFF62>Игрок<#FFFFE6>）"
+    plain: （ ）
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: （
+    right: ）
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_ancient_signs
+    button: p
+  ancient_signs_q:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⁅<#5CFF62>Игрок<#FFFFE6>⁆"
+    plain: ⁅ ⁆
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⁅
+    right: ⁆
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_ancient_signs
+    button: q
+  ancient_signs_r:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⎡<#5CFF62>Игрок<#FFFFE6>⎤"
+    plain: ⎡ ⎤
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⎡
+    right: ⎤
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_ancient_signs
+    button: r
+  ancient_signs_s:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ｛<#5CFF62>Игрок<#FFFFE6>｝"
+    plain: ｛ ｝
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ｛
+    right: ｝
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_ancient_signs
+    button: s
+  ancient_signs_t:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Скобки: 【<#5CFF62>Игрок<#FFFFE6>】"
+    plain: 【 】
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    left: 【
+    right: 】
+    material: shulker_shell
+    price: 43900
+    menu: lootbox_ancient_signs
+    button: t
+  ancient_signs_u:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⎣<#5CFF62>Игрок<#FFFFE6>⎦"
+    plain: ⎣ ⎦
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⎣
+    right: ⎦
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_ancient_signs
+    button: u
+  ancient_signs_v:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ╭<#5CFF62>Игрок<#FFFFE6>╮"
+    plain: ╭ ╮
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ╭
+    right: ╮
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_ancient_signs
+    button: v
+  ancient_signs_w:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Скобки: ❴<#5CFF62>Игрок<#FFFFE6>❵"
+    plain: ❴ ❵
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    left: ❴
+    right: ❵
+    material: shulker_shell
+    price: 43900
+    menu: lootbox_ancient_signs
+    button: w
+  ancient_signs_x:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ﹛<#5CFF62>Игрок<#FFFFE6>﹜"
+    plain: ﹛ ﹜
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ﹛
+    right: ﹜
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_ancient_signs
+    button: x
+  ancient_signs_y:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Скобки: ⸦<#5CFF62>Игрок<#FFFFE6>⸧"
+    plain: ⸦ ⸧
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    left: ⸦
+    right: ⸧
+    material: shulker_shell
+    price: 43900
+    menu: lootbox_ancient_signs
+    button: y
+  luxury_ac:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⟪<#5CFF62>Игрок<#FFFFE6>⟫"
+    plain: ⟪ ⟫
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⟪
+    right: ⟫
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_luxury
+    button: ac
+  luxury_e:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: | <#5CFF62>Игрок<#FFFFE6> |"
+    plain: "| |"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: "|"
+    right: "|"
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_luxury
+    button: e
+  luxury_g:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: (<#5CFF62>Игрок<#FFFFE6>)"
+    plain: ( )
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: (
+    right: )
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_luxury
+    button: g
+  luxury_h:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ❬<#5CFF62>Игрок<#FFFFE6>❭"
+    plain: ❬ ❭
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ❬
+    right: ❭
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_luxury
+    button: h
+  luxury_i:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⎰<#5CFF62>Игрок<#FFFFE6>⎱"
+    plain: ⎰ ⎱
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⎰
+    right: ⎱
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_luxury
+    button: i
+  luxury_k:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: «<#5CFF62>Игрок<#FFFFE6>»"
+    plain: « »
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: «
+    right: »
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_luxury
+    button: k
+  luxury_l:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⧼<#5CFF62>Игрок<#FFFFE6>⧽"
+    plain: ⧼ ⧽
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⧼
+    right: ⧽
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_luxury
+    button: l
+  luxury_m:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⟦<#5CFF62>Игрок<#FFFFE6>⟧"
+    plain: ⟦ ⟧
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⟦
+    right: ⟧
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_luxury
+    button: m
+  luxury_n:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ‹<#5CFF62>Игрок<#FFFFE6>›"
+    plain: ‹ ›
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ‹
+    right: ›
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_luxury
+    button: n
+  luxury_o:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: 〈<#5CFF62>Игрок<#FFFFE6>〉"
+    plain: 〈 〉
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: 〈
+    right: 〉
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_luxury
+    button: o
+  luxury_p:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⦍<#5CFF62>Игрок<#FFFFE6>⦎"
+    plain: ⦍ ⦎
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⦍
+    right: ⦎
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_luxury
+    button: p
+  luxury_q:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ❮<#5CFF62>Игрок<#FFFFE6>❯"
+    plain: ❮ ❯
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ❮
+    right: ❯
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_luxury
+    button: q
+  luxury_r:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ❲<#5CFF62>Игрок<#FFFFE6>❳"
+    plain: ❲ ❳
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ❲
+    right: ❳
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_luxury
+    button: r
+  luxury_s:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: {<#5CFF62>Игрок<#FFFFE6>}"
+    plain: "{ }"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: "{"
+    right: "}"
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_luxury
+    button: s
+  luxury_t:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Скобки: ⦅<#5CFF62>Игрок<#FFFFE6>⦆"
+    plain: ⦅ ⦆
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    left: ⦅
+    right: ⦆
+    material: shulker_shell
+    price: 43900
+    menu: lootbox_luxury
+    button: t
+  luxury_u:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ❪<#5CFF62>Игрок<#FFFFE6>❫"
+    plain: ❪ ❫
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ❪
+    right: ❫
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_luxury
+    button: u
+  luxury_v:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⦑<#5CFF62>Игрок<#FFFFE6>⦒"
+    plain: ⦑ ⦒
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⦑
+    right: ⦒
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_luxury
+    button: v
+  luxury_w:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Скобки: ⊰<#5CFF62>Игрок<#FFFFE6>⊱"
+    plain: ⊰ ⊱
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    left: ⊰
+    right: ⊱
+    material: shulker_shell
+    price: 43900
+    menu: lootbox_luxury
+    button: w
+  luxury_x:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ≺<#5CFF62>Игрок<#FFFFE6>≻"
+    plain: ≺ ≻
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ≺
+    right: ≻
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_luxury
+    button: x
+  luxury_y:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Скобки: ﴾<#5CFF62>Игрок<#FFFFE6>﴿"
+    plain: ﴾ ﴿
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    left: ﴾
+    right: ﴿
+    material: shulker_shell
+    price: 43900
+    menu: lootbox_luxury
+    button: y
+  mystic_ac:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ༼<#5CFF62>Игрок<#FFFFE6>༽"
+    plain: ༼ ༽
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ༼
+    right: ༽
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_mystic
+    button: ac
+  mystic_e:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⟨<#5CFF62>Игрок<#FFFFE6>⟩"
+    plain: ⟨ ⟩
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⟨
+    right: ⟩
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_mystic
+    button: e
+  mystic_g:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⎧<#5CFF62>Игрок<#FFFFE6>⎫"
+    plain: ⎧ ⎫
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⎧
+    right: ⎫
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_mystic
+    button: g
+  mystic_h:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⹙<#5CFF62>Игрок<#FFFFE6>⹚"
+    plain: ⹙ ⹚
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⹙
+    right: ⹚
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_mystic
+    button: h
+  mystic_i:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ❨<#5CFF62>Игрок<#FFFFE6>❩"
+    plain: ❨ ❩
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ❨
+    right: ❩
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_mystic
+    button: i
+  mystic_k:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⎩<#5CFF62>Игрок<#FFFFE6>⎭"
+    plain: ⎩ ⎭
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⎩
+    right: ⎭
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_mystic
+    button: k
+  mystic_l:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⹛<#5CFF62>Игрок<#FFFFE6>⹜"
+    plain: ⹛ ⹜
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⹛
+    right: ⹜
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_mystic
+    button: l
+  mystic_m:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⸢<#5CFF62>Игрок<#FFFFE6>⸥"
+    plain: ⸢ ⸥
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⸢
+    right: ⸥
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_mystic
+    button: m
+  mystic_n:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: 「<#5CFF62>Игрок<#FFFFE6>」"
+    plain: 「 」
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: 「
+    right: 」
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_mystic
+    button: n
+  mystic_o:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⦃<#5CFF62>Игрок<#FFFFE6>⦄"
+    plain: ⦃ ⦄
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⦃
+    right: ⦄
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_mystic
+    button: o
+  mystic_p:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ｟<#5CFF62>Игрок<#FFFFE6>｠"
+    plain: ｟ ｠
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ｟
+    right: ｠
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_mystic
+    button: p
+  mystic_q:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⦋<#5CFF62>Игрок<#FFFFE6>⦌"
+    plain: ⦋ ⦌
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⦋
+    right: ⦌
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_mystic
+    button: q
+  mystic_r:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⟬<#5CFF62>Игрок<#FFFFE6>⟭"
+    plain: ⟬ ⟭
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⟬
+    right: ⟭
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_mystic
+    button: r
+  mystic_s:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⸨<#5CFF62>Игрок<#FFFFE6>⸩"
+    plain: ⸨ ⸩
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⸨
+    right: ⸩
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_mystic
+    button: s
+  mystic_t:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Скобки: 〘<#5CFF62>Игрок<#FFFFE6>〙"
+    plain: 〘 〙
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    left: 〘
+    right: 〙
+    material: shulker_shell
+    price: 43900
+    menu: lootbox_mystic
+    button: t
+  mystic_u:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Скобки: ⦗<#5CFF62>Игрок<#FFFFE6>⦘"
+    plain: ⦗ ⦘
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    left: ⦗
+    right: ⦘
+    material: shulker_shell
+    price: 12900
+    menu: lootbox_mystic
+    button: u
+  mystic_v:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⦇<#5CFF62>Игрок<#FFFFE6>⦈"
+    plain: ⦇ ⦈
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⦇
+    right: ⦈
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_mystic
+    button: v
+  mystic_w:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Скобки: ⋐<#5CFF62>Игрок<#FFFFE6>⋑"
+    plain: ⋐ ⋑
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    left: ⋐
+    right: ⋑
+    material: shulker_shell
+    price: 43900
+    menu: lootbox_mystic
+    button: w
+  mystic_x:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Скобки: ⦉<#5CFF62>Игрок<#FFFFE6>⦊"
+    plain: ⦉ ⦊
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    left: ⦉
+    right: ⦊
+    material: shulker_shell
+    price: 27900
+    menu: lootbox_mystic
+    button: x
+  mystic_y:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Скобки: ⟅<#5CFF62>Игрок<#FFFFE6>⟆"
+    plain: ⟅ ⟆
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    left: ⟅
+    right: ⟆
+    material: shulker_shell
+    price: 43900
+    menu: lootbox_mystic
+    button: y
+  mystic_1:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient><#FFFFE6>Скобки: ༺<#5CFF62>Игрок<#FFFFE6>༻"
+    plain: ༺ ༻
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    left: ༺
+    right: ༻
+    material: shulker_shell
+    menu: lootbox_mystic
+    button: z
+  ancient_1:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient><#FFFFE6>Скобки: ◀<#5CFF62>Игрок<#FFFFE6>▶"
+    plain: ◀ ▶
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    left: ◀
+    right: ▶
+    material: shulker_shell
+    menu: lootbox_ancient_signs
+    button: z
+  legendary_bracket:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient><#FFFFE6>Скобки: ⫷ <#5CFF62>Игрок<#FFFFE6> ⫸"
+    plain: ⫷ ⫸
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    left: ⫷
+    right: ⫸
+    material: shulker_shell
+    menu: lootbox_luxury
+    button: z

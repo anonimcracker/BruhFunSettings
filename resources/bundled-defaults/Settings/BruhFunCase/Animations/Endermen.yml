@@ -1,0 +1,147 @@
+
+id: endermen
+type: endermen
+name: 'Эндермены'
+
+auto-open: default
+
+settings:
+  title:
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Ударь глаз Эндера!'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+    delay: 0
+
+  hide-block: false
+  hide-hologram: true
+  bar-lead: 0
+  hit-sound: NONE
+
+  positions:
+    - { x: 1, y: 0, z: 3 }
+    - { x: -1, y: 0, z: 3 }
+    - { x: -3, y: 0, z: 1 }
+    - { x: -3, y: 0, z: -1 }
+    - { x: -1, y: 0, z: -3 }
+    - { x: 1, y: 0, z: -3 }
+    - { x: 3, y: 0, z: -1 }
+    - { x: 3, y: 0, z: 1 }
+
+  summoner:
+    type: ENDERMAN
+    health: 40.0
+    no-gravity: true
+    position: { x: 0, y: 0.8125, z: 0 }
+    lead: 1200
+    sound: 'ENTITY_ENDERMAN_TELEPORT MASTER 0.7 0.5'
+    sound-y: 2.0
+    ambient-sound: 'ENTITY_ENDERMAN_AMBIENT HOSTILE 1 1'
+    ambient-y: 0.75
+    leave-sound: 'ENTITY_ENDERMAN_TELEPORT MASTER 0.7 0.5'
+    leave-sound-y: 2.0
+    move-delay: 150
+    spin-delay: 50
+    spin-pitch: 41.0
+    spin-step: 6.3
+    cloud-ticks: 18
+    cloud-count: 5
+    cloud-color: '#FF0EFF'
+    cloud-size: 2.5
+    cloud-spread: 0.2
+    cloud-low: 0.2
+    cloud-high: 4.1
+    step-sound: 'ENTITY_ENDERMAN_TELEPORT MASTER 0.5 1'
+    step-sound-y: 2.8
+    step-lead: 3
+    stand-scale: 0.5
+    stand-shift: -0.25
+    stand-y: 0.25
+    return-delay: 800
+    return-sound-y: 3.3
+    leave-delay: 550
+
+  frame:
+    filled: 'minecraft:end_portal_frame[eye=true,facing=north]'
+    empty: 'minecraft:end_portal_frame[eye=false,facing=north]'
+    break-delay: 950
+    break-sound: 'ENTITY_ITEM_FRAME_BREAK MASTER 0.7 0.5'
+
+  mite:
+    type: ENDERMITE
+    health: 8.0
+    invisible: true
+    silent: true
+    delay: 300
+    sound: 'ENTITY_ITEM_FRAME_PLACE MASTER 0.7 0.5'
+
+  eye:
+    type: EYE_OF_ENDER
+    delay: 200
+    period: 300
+    start-y: 0.95
+    sound: 'ENTITY_ITEM_PICKUP MASTER 0.7 0.5'
+    sound-y: 0.75
+    hover:
+      low: 1.64
+      high: 2.10
+      rise: 44
+      cycle: 50
+      period: 2
+      sound: 'BLOCK_ENCHANTMENT_TABLE_USE MASTER 0.05 1'
+      sound-chance: 0.95
+    trail:
+      spread: 0.12
+      drop: 0.1
+      dark-until: 10
+      dark-color: '#050808'
+      dark-size: 0.5
+      dark-count: 4
+      from: 20
+      color: '#0B5748'
+      color-jitter: 14
+      size: 0.3
+      min: 8
+      max: 12
+
+  select:
+    timeout: 30000
+    fall: 1050
+    rest: 150
+    drop: 0.36
+    floor: 1.32
+    charge: 3750
+    charge-period: 2
+    charge-sound: 'ITEM_HONEY_BOTTLE_DRINK MASTER 0.7 0.5'
+    shake-y: 1.7
+    shake-growth: 0.012
+    burst-count: 60
+    burst-spread: 0.15
+
+  reveal:
+    spread: 1000
+    freeze: 4
+    sound: 'ENTITY_ENDER_EYE_DEATH NEUTRAL 1 1'
+    effect: ENDER_SIGNAL
+    effect-y: 1
+
+  prize:
+    offset: { x: 0, y: 1.66, z: 0 }
+    name-visible: true
+
+  outline:
+    enabled: true
+    only-chosen: true
+    particle: FLAME
+    mode: RANDOM_EDGES
+    points-per-tick: 4
+    period: 1
+    y: 0
+    delay: 4950
+    until-end: true
+
+  finish:
+    driven-by-subclass: false
+    idle: 6900
+    before-end: 6900

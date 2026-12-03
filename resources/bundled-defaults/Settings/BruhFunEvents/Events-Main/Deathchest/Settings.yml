@@ -1,0 +1,205 @@
+Settings:
+  toggle: true
+  name: Сундук смерти
+  nameGui: <dark_purple>Мистический сундук
+  radius: 50
+  EventGpsWork: true
+  EventRtpWork: false
+CloseOnDestroy: true
+NearEffect:
+  toggle: true
+  radius: 10
+  type: GLOWING
+  amplifier: 0
+  duration: 10
+Bossbar:
+  toggle: true
+  stroke:
+    started: '%bruhfunsettings_theme_highlight%Сундук смерти откроется через %bruhfunsettings_theme_danger%{timer} сек'
+    activated: '%bruhfunsettings_theme_highlight%Сундук смерти открыт. До удаления: %bruhfunsettings_theme_danger%{timer} сек'
+    destroy: '%bruhfunsettings_theme_danger%Сундук смерти %bruhfunsettings_theme_highlight%- До удаления: %bruhfunsettings_theme_danger%{timer}
+      сек'
+  style: SEGMENTED_20
+  color: RED
+Spawn-Sound:
+  toggle: true
+  sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+Hologram:
+  toggle: true
+  line-height: 0.25
+  offset:
+    x: 0.5
+    y: 2.0
+    bottom: 2.0
+    z: 0.5
+  lines:
+    started:
+    - '%bruhfunsettings_theme_primary%[Сундук Смерти]'
+    - '%bruhfunsettings_theme_primary%<obf>|||</obf> %bruhfunsettings_theme_primary%Идёт активация. %bruhfunsettings_theme_primary%<obf>|||</obf>'
+    - '%bruhfunsettings_theme_primary%До открытия: %bruhfunsettings_theme_primary%{timer} сек'
+    activated:
+    - '%bruhfunsettings_theme_primary%[Сундук Смерти]'
+    - '%bruhfunsettings_theme_primary%<obf>|||</obf> %bruhfunsettings_theme_primary%Открыт! %bruhfunsettings_theme_primary%<obf>|||</obf>'
+    destroy:
+    - '%bruhfunsettings_theme_primary%[Сундук Смерти]'
+    - '%bruhfunsettings_theme_primary%<obf>|||</obf> %bruhfunsettings_theme_primary%Удаление. %bruhfunsettings_theme_primary%<obf>|||</obf>'
+Message:
+  prestart:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_border_or_900000% ╔%bruhfunsettings_theme_border_or_990000%═%bruhfunsettings_theme_border_or_a30000%═%bruhfunsettings_theme_border_or_ac0000%╦%bruhfunsettings_theme_border_or_b50000%═%bruhfunsettings_theme_border_or_be0000%═%bruhfunsettings_theme_border_or_c80000%╦%bruhfunsettings_theme_border_or_d10000%═%bruhfunsettings_theme_border_or_da0000%═%bruhfunsettings_theme_border_or_e30000%╦%bruhfunsettings_theme_border_or_ed0000%═%bruhfunsettings_theme_border_or_f60000%═%bruhfunsettings_theme_border_or_ff0000%╦%bruhfunsettings_theme_border_or_f60000%═%bruhfunsettings_theme_border_or_ed0000%═%bruhfunsettings_theme_border_or_e30000%╦%bruhfunsettings_theme_border_or_da0000%═%bruhfunsettings_theme_border_or_d10000%═%bruhfunsettings_theme_border_or_c80000%╦%bruhfunsettings_theme_border_or_be0000%═%bruhfunsettings_theme_border_or_b50000%═%bruhfunsettings_theme_border_or_ac0000%╦%bruhfunsettings_theme_border_or_a30000%═%bruhfunsettings_theme_border_or_990000%═%bruhfunsettings_theme_border_or_900000%╗'
+    - '%bruhfunsettings_theme_border_or_900000% ║'
+    - '%bruhfunsettings_theme_border_or_900000% ║%bruhfunsettings_theme_text_or_ffffe6%     %bruhfunsettings_theme_primary_or_770000%<obf>|||</obf>%bruhfunsettings_theme_primary_or_fb0808%  [Сундук
+      Смерти]   %bruhfunsettings_theme_primary_or_770000%<obf>|||</obf>'
+    - '%bruhfunsettings_theme_border_or_900000% ║%bruhfunsettings_theme_text_or_ffffe6%   Появится уже через %bruhfunsettings_theme_highlight_or_ff0000%3
+      минуты!'
+    - '%bruhfunsettings_theme_border_or_900000% ║'
+    - '%bruhfunsettings_theme_border_or_900000% ╚%bruhfunsettings_theme_border_or_990000%═%bruhfunsettings_theme_border_or_a30000%═%bruhfunsettings_theme_border_or_ac0000%╩%bruhfunsettings_theme_border_or_b50000%═%bruhfunsettings_theme_border_or_be0000%═%bruhfunsettings_theme_border_or_c80000%╩%bruhfunsettings_theme_border_or_d10000%═%bruhfunsettings_theme_border_or_da0000%═%bruhfunsettings_theme_border_or_e30000%╩%bruhfunsettings_theme_border_or_ed0000%═%bruhfunsettings_theme_border_or_f60000%═%bruhfunsettings_theme_border_or_ff0000%╩%bruhfunsettings_theme_border_or_f60000%═%bruhfunsettings_theme_border_or_ed0000%═%bruhfunsettings_theme_border_or_e30000%╩%bruhfunsettings_theme_border_or_da0000%═%bruhfunsettings_theme_border_or_d10000%═%bruhfunsettings_theme_border_or_c80000%╩%bruhfunsettings_theme_border_or_be0000%═%bruhfunsettings_theme_border_or_b50000%═%bruhfunsettings_theme_border_or_ac0000%╩%bruhfunsettings_theme_border_or_a30000%═%bruhfunsettings_theme_border_or_990000%═%bruhfunsettings_theme_border_or_900000%╝'
+  spawn:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_event_gradient_border_430d00_a70000%╔══╦══╦══╦══╦</gradient>%bruhfunsettings_theme_border_or_9f0100%═%bruhfunsettings_theme_event_gradient_border_960200_430d00%═╦══╦══╦══╗</gradient>'
+    - '%bruhfunsettings_theme_border_or_430d00%║'
+    - '%bruhfunsettings_theme_border_or_430d00%║%bruhfunsettings_theme_text_or_ffffe6%     <obf>%bruhfunsettings_theme_border_or_430d00%|||</obf>%bruhfunsettings_theme_primary_or_a70000%   [Сундук
+      Смерти]   <obf>%bruhfunsettings_theme_border_or_430d00%|||</obf>'
+    - '%bruhfunsettings_theme_border_or_430d00%║%bruhfunsettings_theme_text_or_ffffe6%     Уровень лута:%bruhfunsettings_theme_highlight_or_f5e23d%
+      %loot%'
+    - '%bruhfunsettings_theme_border_or_430d00%║%bruhfunsettings_theme_text%     Появился на <hover:show_text:''%bruhfunsettings_theme_primary_or_ff0000%➥
+      Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть %bruhfunsettings_theme_primary_or_ff0000%Меню''><click:run_command:''/darena''>%bruhfunsettings_theme_accent%Арене
+      Смерти %bruhfunsettings_theme_primary%(/darena)</click></hover>'
+    - '%bruhfunsettings_theme_border_or_430d00%║'
+    - '%bruhfunsettings_theme_text%%bruhfunsettings_theme_event_gradient_border_430d00_a70000%╚══╩══╩══╩══╩</gradient>%bruhfunsettings_theme_border_or_9f0100%═%bruhfunsettings_theme_event_gradient_border_960200_430d00%═╩══╩══╩══╝</gradient>'
+Time:
+  prestart: 180
+  start: 300
+  activated: 60
+  destroy-toggle: false
+  destroy: 60
+Command:
+  enabled: true
+  start:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[Ивенты]'
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}]%bruhfunsettings_theme_accent_or_ffaa00% {name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Уровень лута:%bruhfunsettings_theme_highlight_or_ffff55%
+    %loot%'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус:%bruhfunsettings_theme_highlight_or_ffff55% » Открытие
+    через: {timer} сек'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Место:%bruhfunsettings_theme_highlight_or_ffff55% <hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы открыть %bruhfunsettings_theme_accent_or_ffaa00%Меню''><click:run_command:''/darena''>/darena</click></hover>'
+  duration:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[Ивенты]'
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}]%bruhfunsettings_theme_accent_or_ffaa00% {name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Уровень лута:%bruhfunsettings_theme_highlight_or_ffff55%
+    %loot%'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус:%bruhfunsettings_theme_highlight_or_ffff55% » Сундук
+    открыт (осталось {timer_pretty})'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Место:%bruhfunsettings_theme_highlight_or_ffff55% <hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы открыть %bruhfunsettings_theme_accent_or_ffaa00%Меню''><click:run_command:''/darena''>/darena</click></hover>'
+  end:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[Ивенты]'
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}]%bruhfunsettings_theme_accent_or_ffaa00% {name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус:%bruhfunsettings_theme_highlight_or_ffff55% » Удаление
+    через {timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Место:%bruhfunsettings_theme_highlight_or_ffff55% <hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы открыть %bruhfunsettings_theme_accent_or_ffaa00%Меню''><click:run_command:''/darena''>/darena</click></hover>'
+  prestart:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[Ивенты]'
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}]%bruhfunsettings_theme_accent_or_ffaa00% {name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус:%bruhfunsettings_theme_highlight_or_ffff55% » Появится
+    через {timer_pretty}'
+  remove:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: Удаление'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+settings:
+  particles:
+    underchest:
+      offset:
+        x: 0.5
+        y: 0.0
+        z: 0.5
+      radius: 1.0
+      points: 26
+      circle-speed: 4
+      started:
+        first:
+          particle: FLAME
+          points: 4
+          rotate: 4.5
+          amount: 0
+          v1: 0
+          v2: 0
+          v3: 0
+          speed: 0
+        second:
+          particle: SMOKE_NORMAL
+          points: 26
+          rotate: 0
+          amount: 0
+          v1: 0
+          v2: 0
+          v3: 0
+          speed: 0
+    aroundchest:
+      period: 1
+      smoke:
+        particle: SMOKE_LARGE
+        amount: 12
+        v1: 4
+        v2: 2
+        v3: 4
+        speed: 0
+        offset:
+          x: 0.5
+          y: 1.0
+          z: 0.5
+      soul:
+        particle: SOUL
+        amount: 10
+        v1: 4
+        v2: 0
+        v3: 4
+        speed: 0.05
+        offset:
+          x: 0.5
+          y: -0.7
+          z: 0.5
+  sound:
+    before-open:
+      countdown-time: 5
+      sound: BLOCK_NOTE_BLOCK_PLING 1 0.9
+Generator:
+  size: 5
+  flags:
+    build: deny
+    block-break: deny
+    block-place: deny
+    bruhfunitems-use-breakingitems: deny
+    bruhfunitems-use-schematics: deny
+    bruhfunitems-use-tntitems: deny
+    tnt: deny
+    creeper-explosion: deny
+    other-explosion: deny
+    ghast-fireball: deny
+    lighter: deny
+    fire-spread: deny
+    lava-fire: deny
+    water-flow: deny
+    lava-flow: deny
+    bruhfunweapons-use-schematics: deny
+  '1':
+    x: -269
+    y: 56
+    z: -25
+  '2':
+    x: -181
+    y: 77
+    z: 71
+  removeBlock: true
+  saveData: true
+  world: spawn
+  region: arena
+  BlockMaterial:
+  - ender_chest

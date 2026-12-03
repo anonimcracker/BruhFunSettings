@@ -1,0 +1,98 @@
+
+h24_submit_slime_ball:
+  type: SUBMIT_ITEM
+  target: SLIME_BALL
+  display: 'Сгусток слизи'
+  amount: [32, 64]
+  weight: 10
+
+h24_submit_tnt:
+  type: SUBMIT_ITEM
+  target: TNT
+  display: 'Динамит'
+  amount: [4, 8]
+  weight: 10
+
+h24_kill_endermite:
+  type: KILL_MOB
+  target: ENDERMITE
+  display: 'Эндермита'
+  amount: [1, 3]
+  weight: 10
+
+h24_craft_end_stone_bricks:
+  type: CRAFT
+  target: END_STONE_BRICKS
+  display: 'Эндерняковые кирпичи'
+  amount: [64, 128]
+  weight: 10
+
+h24_break_bow:
+  type: BREAK_ITEM
+  target: BOW
+  display: 'Лук'
+  amount: [1, 1]
+  weight: 10
+
+h24_craft_netherite_ingot:
+  type: CRAFT
+  target: NETHERITE_INGOT
+  display: 'Незеритовый слиток'
+  amount: [1, 1]
+  weight: 10
+
+h24_break_deepslate:
+  type: BREAK_BLOCK
+  target: DEEPSLATE
+  display: 'Глубинный сланец'
+  amount: [400, 800]
+  weight: 10
+
+h24_submit_gold_ingot:
+  type: SUBMIT_ITEM
+  target: GOLD_INGOT
+  display: 'Золотой слиток'
+  amount: [48, 96]
+  weight: 10
+
+h24_kill_enderman:
+  type: KILL_MOB
+  target: ENDERMAN
+  display: 'Эндермена'
+  amount: [8, 16]
+  weight: 10
+
+h24_kill_blaze:
+  type: KILL_MOB
+  target: BLAZE
+  display: 'Ифрита'
+  amount: [16, 32]
+  weight: 10
+
+h24_craft_golden_apple:
+  type: CRAFT
+  target: GOLDEN_APPLE
+  display: 'Золотое яблоко'
+  amount: [3, 6]
+  weight: 10
+
+h24_submit_redstone:
+  type: SUBMIT_ITEM
+  target: REDSTONE
+  display: 'Красная пыль'
+  amount: [96, 192]
+  weight: 10
+
+h24_break_iron_ore:
+  type: BREAK_BLOCK
+  target: [IRON_ORE, DEEPSLATE_IRON_ORE]
+  display: 'Железная руда'
+  amount: [48, 96]
+  weight: 10
+
+h24_craft_piston:
+  type: CRAFT
+  target: PISTON
+  display: 'Поршень'
+  amount: [12, 24]
+  weight: 10

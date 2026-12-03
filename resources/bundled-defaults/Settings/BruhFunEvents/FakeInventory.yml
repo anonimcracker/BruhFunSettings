@@ -1,0 +1,12 @@
+Secret: true
+Secret-Settings:
+  Types:
+    - NAUTILUS_SHELL
+    - PHANTOM_MEMBRANE
+    - GUNPOWDER
+    - GRAY_DYE
+  Names:
+    - "%bruhfunsettings_theme_danger_or_ff5555%Богатое сокровище"
+    - "%bruhfunsettings_theme_accent_or_ffaa00%Рога мамонта"
+    - "%bruhfunsettings_theme_accent_or_ffaa00%Битая ваза"
+    - "%bruhfunsettings_theme_highlight_or_ffff55%Кость пирата"

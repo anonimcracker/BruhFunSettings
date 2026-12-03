@@ -1,0 +1,66 @@
+Name: 'Токены'
+Title: 'Токены'
+Type: SIMPLE
+Order: 2
+Icon:
+  Slot: 23
+  Material: emerald
+  Name: '%bruhfunsettings_theme_primary_or_ff0000%[$]%bruhfunsettings_theme_accent_or_ff6600% Токены'
+Slots: 13,21,22,23,31
+Empty: 12,14,20,24,30,32
+
+Items:
+  Токены x1500:
+    Display: 'Токены%bruhfunsettings_theme_highlight_or_ffff00% x1500'
+    Material: emerald
+    Amount: 1
+    Price: 15
+    Money: 225000
+    Target: false
+    Description: []
+    Commands:
+      - 'points give {player} 1500'
+
+  Токены x5000:
+    Display: 'Токены%bruhfunsettings_theme_highlight_or_ffff00% x5000'
+    Material: emerald
+    Amount: 5
+    Price: 50
+    Money: 750000
+    Target: false
+    Description: []
+    Commands:
+      - 'points give {player} 5000'
+
+  Токены x15000:
+    Display: 'Токены%bruhfunsettings_theme_highlight_or_ffff00% x15000'
+    Material: emerald
+    Amount: 15
+    Price: 150
+    Money: 2250000
+    Target: false
+    Description: []
+    Commands:
+      - 'points give {player} 15000'
+
+  Токены x45000:
+    Display: 'Токены%bruhfunsettings_theme_highlight_or_ffff00% x45000'
+    Material: emerald
+    Amount: 45
+    Price: 450
+    Money: 6750000
+    Target: false
+    Description: []
+    Commands:
+      - 'points give {player} 45000'
+
+  Токены x100000:
+    Display: 'Токены%bruhfunsettings_theme_highlight_or_ffff00% x100000'
+    Material: emerald_block
+    Amount: 10
+    Price: 1000
+    Money: 15000000
+    Target: false
+    Description: []
+    Commands:
+      - 'points give {player} 100000'

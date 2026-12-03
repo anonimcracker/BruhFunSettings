@@ -1,0 +1,120 @@
+id: 'bruhfundmarket:products'
+provider: 'bruhfundmarket:products'
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%❖%bruhfunsettings_theme_accent_or_ff6600% ДонМаркет: %bruhfunsettings_theme_primary_or_ff0000%{Раздел}"
+items:
+  outer:
+    slot: 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    static: true
+
+  inner:
+    material: '%bruhfunsettings_theme_inner_material%'
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    static: true
+
+  back:
+    slot: 4
+    material: spectral_arrow
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться...'
+    lore: []
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] OpenCreate'
+
+  product:
+    material: '{Материал}'
+    amount: '{Количество}'
+    name: '%bruhfunsettings_theme_primary_or_ff0000%❖ %bruhfunsettings_theme_accent_or_ff6600%{Название}'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы создать Заказ'
+      - '{Описание}'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Минимальная цена:%bruhfunsettings_theme_highlight_or_ffff00% {МинСумма}'
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{Доступен} == true'
+    on_click:
+      commands:
+        - '[PLUGIN] CreateOrder {Товар}'
+
+  product_locked:
+    priority: 1
+    material: '{Материал}'
+    amount: '{Количество}'
+    name: '%bruhfunsettings_theme_primary_or_ff0000%❖ %bruhfunsettings_theme_accent_or_ff6600%{Название}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ff6600%➥%bruhfunsettings_theme_text_or_ffffe6% Недоступно! Минимальная цена'
+      - '%bruhfunsettings_theme_text_or_ffffe6%на этот товар:%bruhfunsettings_theme_highlight_or_ffff00% {МинСумма}'
+      - '{Описание}'
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{Доступен} == false'
+
+  rank:
+    material: '{Материал}'
+    name: '%bruhfunsettings_theme_text_or_ffffe6%[{Цвет}{Название}%bruhfunsettings_theme_text_or_ffffe6%] {Игрок}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ff6600%[ПКМ]%bruhfunsettings_theme_text_or_ffffe6% сменить длительность'
+      - '%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ]%bruhfunsettings_theme_text_or_ffffe6% создать заказ'
+      - ''
+      - '{Длительности}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚠ %bruhfunsettings_theme_text_or_ffffe6%Мин. сумма: %bruhfunsettings_theme_highlight_or_ffff00%{МинСумма}'
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{Куплена} == false'
+    on_left_click:
+      commands:
+        - '[PLUGIN] CreateOrder {Товар}'
+    on_right_click:
+      commands:
+        - '[PLUGIN] NextDuration {Товар}'
+
+  rank_owned:
+    priority: 1
+    material: '{Материал}'
+    name: '%bruhfunsettings_theme_text_or_ffffe6%[{Цвет}{Название}%bruhfunsettings_theme_text_or_ffffe6%] {Игрок}'
+    lore:
+      - '%bruhfunsettings_theme_primary_or_ff0000%⚠ Вы уже имеете привилегию!'
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{Куплена} == true'
+
+animation:
+  - tick: 0
+    opcodes:
+      - sound: 'minecraft:ui.button.click 1.0 1.0'
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+      - set: outer 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+      - set: inner 2,3,4,5,6,10,11,12,13,14,15,16,19,20,21,22,23,24,25,28,29,30,31,32,33,34,38,39,40,41,42
+  - tick: 2
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+  - tick: 4
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+  - tick: 6
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+      - remove: 28,29,30,31,32,33,34
+  - tick: 7
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+      - remove: 19,20,21,22,23,24,25
+  - tick: 8
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+      - remove: 10,11,12,13,14,15,16
+  - tick: 9
+    opcodes:
+      - remove: 4

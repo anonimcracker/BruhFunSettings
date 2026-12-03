@@ -1,0 +1,455 @@
+forge:
+  active: true
+  blend-cost: 6
+  repeat-cost: 3
+  bench-world: spawn
+  raised:
+    fire-ward: true
+    hidden-veil: true
+brew:
+  absorption:
+    label: Поглощение
+    ceiling: 4
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '3': 15
+      '4': 20
+      '1': 0
+    seconds:
+      '1': 120
+      '2': 180
+      '3': 180
+      '4': 180
+  bad_omen:
+    label: Дурное знамение
+    ceiling: 5
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '3': 15
+      '4': 20
+      '5': 25
+      '1': 0
+    seconds:
+      '1': 6000
+      '2': 180
+      '3': 180
+      '4': 180
+      '5': 180
+  blindness:
+    label: Слепота
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  breath_of_the_nautilus:
+    label: Дыхание наутилуса
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  conduit_power:
+    label: Сила источника
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  darkness:
+    label: Тьма
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  dolphins_grace:
+    label: Грация дельфина
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 10
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  fire_resistance:
+    label: Огнестойкость
+    ceiling: 2
+    extra-seconds: 0
+    level-cost:
+      '2': 15
+      '1': 0
+    seconds:
+      '1': 180
+      '2': 180
+  glowing:
+    label: Свечение
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  haste:
+    label: Спешка
+    ceiling: 2
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '1': 0
+    seconds:
+      '1': 300
+      '2': 150
+  health_boost:
+    label: Прилив здоровья
+    ceiling: 5
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '3': 15
+      '4': 20
+      '5': 25
+      '1': 0
+    seconds:
+      '1': 180
+      '2': 180
+      '3': 180
+      '4': 180
+      '5': 180
+  hero_of_the_village:
+    label: Герой деревни
+    ceiling: 5
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '3': 15
+      '4': 20
+      '5': 25
+      '1': 0
+    seconds:
+      '1': 2400
+      '2': 180
+      '3': 180
+      '4': 180
+      '5': 180
+  hunger:
+    label: Голод
+    ceiling: 5
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '3': 15
+      '4': 20
+      '5': 25
+      '1': 0
+    seconds:
+      '1': 45
+      '2': 180
+      '3': 180
+      '4': 180
+      '5': 180
+  instant_health:
+    label: Исцеление
+    ceiling: 2
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '1': 0
+    seconds:
+      '1': 1
+      '2': 1
+  instant_damage:
+    label: Моментальный урон
+    ceiling: 2
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '1': 0
+    seconds:
+      '1': 1
+      '2': 1
+  invisibility:
+    label: Невидимость
+    ceiling: 2
+    extra-seconds: 480
+    level-cost:
+      '2': 15
+      '1': 0
+    seconds:
+      '1': 180
+      '2': 180
+  jump_boost:
+    label: Прыгучесть
+    ceiling: 2
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '1': 0
+    seconds:
+      '1': 180
+      '2': 90
+  levitation:
+    label: Левитация
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 30
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  luck:
+    label: Везение
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  mining_fatigue:
+    label: Утомление
+    ceiling: 5
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '3': 15
+      '4': 20
+      '5': 25
+      '1': 0
+    seconds:
+      '1': 300
+      '2': 180
+      '3': 180
+      '4': 180
+      '5': 180
+  nausea:
+    label: Тошнота
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 15
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  night_vision:
+    label: Ночное зрение
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  poison:
+    label: Отравление
+    ceiling: 2
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '1': 0
+    seconds:
+      '1': 45
+      '2': 22
+  raid_omen:
+    label: Знак рейда
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 30
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  regeneration:
+    label: Регенерация
+    ceiling: 2
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '1': 0
+    seconds:
+      '1': 45
+      '2': 22
+  resistance:
+    label: Сопротивление
+    ceiling: 4
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '3': 15
+      '4': 20
+      '1': 0
+    seconds:
+      '1': 300
+      '2': 180
+      '3': 180
+      '4': 180
+  saturation:
+    label: Насыщенность
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 1
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  slowness:
+    label: Замедление
+    ceiling: 4
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '3': 15
+      '4': 20
+      '1': 0
+    seconds:
+      '1': 90
+      '2': 40
+      '3': 20
+      '4': 20
+  speed:
+    label: Скорость
+    ceiling: 3
+    extra-seconds: 180
+    level-cost:
+      '2': 3
+      '3': 6
+      '1': 0
+    seconds:
+      '3': 180
+      '1': 180
+      '2': 90
+  strength:
+    label: Сила
+    ceiling: 3
+    extra-seconds: 20
+    level-cost:
+      '2': 3
+      '3': 6
+      '1': 0
+    seconds:
+      '3': 180
+      '1': 180
+      '2': 90
+  trial_omen:
+    label: Знак испытаний
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 900
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  unluck:
+    label: Невезение
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  water_breathing:
+    label: Водное дыхание
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  weakness:
+    label: Слабость
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 90
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  wither:
+    label: Иссушение
+    ceiling: 2
+    extra-seconds: 0
+    level-cost:
+      '2': 10
+      '1': 0
+    seconds:
+      '1': 40
+      '2': 20
+  weaving:
+    label: Плетение
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  wind_charged:
+    label: Ветровой заряд
+    ceiling: 1
+    extra-seconds: 0
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  slow_falling:
+    ceiling: 2
+    extra-seconds: 20
+    label: slow_falling
+    seconds:
+      '1': 90
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  infested:
+    ceiling: 2
+    extra-seconds: 20
+    label: infested
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0
+  oozing:
+    ceiling: 2
+    extra-seconds: 20
+    label: oozing
+    seconds:
+      '1': 180
+      '2': 180
+    level-cost:
+      '1': 0
+      '2': 0

@@ -1,0 +1,65 @@
+Name: 'Сингулярный'
+Price: 370
+Radius: 5
+MenuMaterial: BLACK_CONCRETE
+MenuActiveMaterial: LIME_DYE
+MenuGlow: false
+MenuActiveGlow: true
+MenuCustomModel: 187
+MenuActiveCustomModel: 276
+SpecialEffect: SINGULAR
+
+MenuLore:
+  - '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Эффекты:'
+  - '%bruhfunsettings_theme_text%  Притягивает врагов в радиусе%bruhfunsettings_theme_highlight% 2.5 блока%bruhfunsettings_theme_text% к центру.'
+  - ''
+  - '%bruhfunsettings_theme_accent%  Для врагов в радиусе%bruhfunsettings_theme_highlight% 2.5 блока%bruhfunsettings_theme_accent%:'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%КД%bruhfunsettings_theme_text% на %bruhfunsettings_theme_highlight%Эндер-жемчуг%bruhfunsettings_theme_accent% (5 сек.)'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%КД%bruhfunsettings_theme_text% на %bruhfunsettings_theme_highlight%Хорус%bruhfunsettings_theme_accent% (2 сек.)'
+
+Effects: []
+
+Pull:
+  Radius: 2.5
+
+Cooldown:
+  - item: ENDER_PEARL
+    Duration: 5s
+    Add: ENEMY
+    Radius: 2.5
+  - item: CHORUS_FRUIT
+    Duration: 2s
+    Add: ENEMY
+    Radius: 2.5
+
+ActionOnStartTrap: []
+ActionOnStopTrap:
+  - '[SOUND] BLOCK_PISTON_EXTEND 1.0 1.0'
+
+Schematic:
+  Trap: ''
+  Plast:
+    DOWN: 'singular_down'
+    UP: 'singular_up'
+    NORTH: 'singular_north'
+    SOUTH: 'singular_south'
+    EAST: 'singular_east'
+    WEST: 'singular_west'
+    NORTH_EAST: 'singular_northeast'
+    NORTH_WEST: 'singular_northwest'
+    SOUTH_EAST: 'singular_southeast'
+    SOUTH_WEST: 'singular_southwest'
+
+Timer:
+  TimeTrap: 15s
+  Schem:
+    DOWN: 1m
+    UP: 1m
+    NORTH: 30s
+    SOUTH: 30s
+    EAST: 30s
+    WEST: 30s
+    NORTH_EAST: 30s
+    NORTH_WEST: 30s
+    SOUTH_EAST: 30s
+    SOUTH_WEST: 30s

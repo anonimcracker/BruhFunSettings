@@ -1,0 +1,59 @@
+extends:
+  - './_KitBaseGui.yml'
+
+id: 'bruhfunstashfortune:kit_guardian'
+provider: 'bruhfunstashfortune:kit'
+type: chest
+size: 54
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%❖ %bruhfunsettings_theme_accent_or_ff6600%Набор Стража: Драгоценности"
+
+items:
+  i1:
+    slot: 0,1,2
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Пузырёк опыта</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x64"
+    lore: []
+    all_flags: true
+    amount: 64
+    material: experience_bottle
+  i2:
+    slot: 3
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Порох</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x8"
+    lore: []
+    all_flags: true
+    amount: 8
+    material: gunpowder
+  i3:
+    slot: 4
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Алмаз</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x16"
+    lore: []
+    all_flags: true
+    amount: 16
+    material: diamond
+  i4:
+    slot: 5
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Золотой слиток</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x16"
+    lore: []
+    all_flags: true
+    amount: 16
+    material: gold_ingot
+  i5:
+    slot: 6
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Изумруд</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x8"
+    lore: []
+    all_flags: true
+    amount: 8
+    material: emerald
+  i6:
+    slot: 7
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Огненный стержень</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x16"
+    lore: []
+    all_flags: true
+    amount: 16
+    material: blaze_rod
+  i7:
+    slot: 8
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Лазурит</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x48"
+    lore: []
+    all_flags: true
+    amount: 48
+    material: lapis_lazuli

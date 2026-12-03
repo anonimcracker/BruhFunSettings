@@ -1,0 +1,483 @@
+Groups:
+  potions:
+    Title: Зелья
+    Icon: POTION
+  arrows:
+    Title: Стрелы
+    Icon: TIPPED_ARROW
+  talismans:
+    Title: Талисманы
+    Icon: TOTEM_OF_UNDYING
+  spheres:
+    Title: Сферы
+    Icon: PLAYER_HEAD
+Items:
+  ench_golden_apple:
+    Group: MAIN
+    Title: Чар. золотое яблоко
+    Icon: ENCHANTED_GOLDEN_APPLE
+    Match: MATERIAL
+    Materials:
+    - ENCHANTED_GOLDEN_APPLE
+  golden_apple:
+    Group: MAIN
+    Title: Золотое яблоко
+    Icon: GOLDEN_APPLE
+    Match: MATERIAL
+    Materials:
+    - GOLDEN_APPLE
+  golden_carrot:
+    Group: MAIN
+    Title: Золотая морковь
+    Icon: GOLDEN_CARROT
+    Match: MATERIAL
+    Materials:
+    - GOLDEN_CARROT
+  chorus:
+    Group: MAIN
+    Title: Хорусы
+    Icon: CHORUS_FRUIT
+    Match: MATERIAL
+    Materials:
+    - CHORUS_FRUIT
+  exp_bottle:
+    Group: MAIN
+    Title: Бутылочки опыта
+    Icon: EXPERIENCE_BOTTLE
+    Match: MATERIAL
+    Materials:
+    - EXPERIENCE_BOTTLE
+  wind_charge:
+    Group: MAIN
+    Title: Заряд ветра
+    Icon: WIND_CHARGE
+    Match: MATERIAL
+    Materials:
+    - WIND_CHARGE
+  mace:
+    Group: MAIN
+    Title: Булава
+    Icon: MACE
+    Match: MATERIAL
+    Materials:
+    - MACE
+  desorientation:
+    Group: MAIN
+    Title: Дезориентация
+    Icon: ENDER_EYE
+    Match: PDC
+    Key: chizyitems-ft:chizyitemsft_item_id
+    Ids:
+    - effect:Diz
+  sheerdust:
+    Group: MAIN
+    Title: Явная пыль
+    Icon: SUGAR
+    Match: PDC
+    Key: chizyitems-ft:chizyitemsft_item_id
+    Ids:
+    - effect:Dust
+  stratum:
+    Group: MAIN
+    Title: Пласт
+    Icon: DRIED_KELP
+    Match: PDC
+    Key: chizyitems-ft:chizyitemsft_item_id
+    Ids:
+    - schematic:Plast
+  fireball:
+    Group: MAIN
+    Title: Огненный шар
+    Icon: FIRE_CHARGE
+    Match: PDC
+    Key: chizyitems-ft:chizyitemsft_item_id
+    Ids:
+    - effect:Fireball
+    - effect:smerch
+  freezeball:
+    Group: MAIN
+    Title: Снежок заморозка
+    Icon: SNOWBALL
+    Match: PDC
+    Key: chizyitems-ft:chizyitemsft_item_id
+    Ids:
+    - effect:Snowball
+  trap:
+    Group: MAIN
+    Title: Трапка
+    Icon: NETHERITE_SCRAP
+    Match: PDC
+    Key: chizyitems-ft:chizyitemsft_item_id
+    Ids:
+    - schematic:Trap
+  godsaura:
+    Group: MAIN
+    Title: Божья аура
+    Icon: PHANTOM_MEMBRANE
+    Match: PDC
+    Key: chizyitems-ft:chizyitemsft_item_id
+    Ids:
+    - effect:God
+  totem:
+    Group: talismans
+    Title: Тотем бессмертия
+    Icon: TOTEM_OF_UNDYING
+    Match: NBT
+    Materials:
+    - TOTEM_OF_UNDYING
+    Key: bruhfuntalismans-talisman
+    Absent: true
+  talisman_vortex:
+    Group: talismans
+    Title: Талисман Вихря
+    Icon: TOTEM_OF_UNDYING
+    Match: NBT
+    Materials:
+    - TOTEM_OF_UNDYING
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - vihrya
+  talisman_niche:
+    Group: talismans
+    Title: Нишевый Талисман
+    Icon: TOTEM_OF_UNDYING
+    Match: NBT
+    Materials:
+    - TOTEM_OF_UNDYING
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - nishevi
+  talisman_discord:
+    Group: talismans
+    Title: Талисман Раздора
+    Icon: TOTEM_OF_UNDYING
+    Match: NBT
+    Materials:
+    - TOTEM_OF_UNDYING
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - razdora
+  talisman_fury:
+    Group: talismans
+    Title: Талисман Ярости
+    Icon: TOTEM_OF_UNDYING
+    Match: NBT
+    Materials:
+    - TOTEM_OF_UNDYING
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - yarosti
+  talisman_tyrant:
+    Group: talismans
+    Title: Талисман Тирана
+    Icon: TOTEM_OF_UNDYING
+    Match: NBT
+    Materials:
+    - TOTEM_OF_UNDYING
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - tirana
+  talisman_demon:
+    Group: talismans
+    Title: Талисман Демона
+    Icon: TOTEM_OF_UNDYING
+    Match: NBT
+    Materials:
+    - TOTEM_OF_UNDYING
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - demona
+  talisman_mraka:
+    Group: talismans
+    Title: Талисман Мрака
+    Icon: TOTEM_OF_UNDYING
+    Match: NBT
+    Materials:
+    - TOTEM_OF_UNDYING
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - mraka
+  talisman_punisher:
+    Group: talismans
+    Title: Талисман Карателя
+    Icon: TOTEM_OF_UNDYING
+    Match: NBT
+    Materials:
+    - TOTEM_OF_UNDYING
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - karatelya
+  talisman_crusher:
+    Group: talismans
+    Title: Талисман Крушителя
+    Icon: TOTEM_OF_UNDYING
+    Match: NBT
+    Materials:
+    - TOTEM_OF_UNDYING
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - krushitelya
+  sphere_ares:
+    Group: spheres
+    Title: Сфера Ареса
+    Icon: PLAYER_HEAD
+    Match: NBT
+    Materials:
+    - PLAYER_HEAD
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - aresa
+  sphere_ikara:
+    Group: spheres
+    Title: Сфера Икара
+    Icon: PLAYER_HEAD
+    Match: NBT
+    Materials:
+    - PLAYER_HEAD
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - ikara
+  sphere_titan:
+    Group: spheres
+    Title: Сфера Титана
+    Icon: PLAYER_HEAD
+    Match: NBT
+    Materials:
+    - PLAYER_HEAD
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - titan
+  sphere_chaos:
+    Group: spheres
+    Title: Сфера Хаоса
+    Icon: PLAYER_HEAD
+    Match: NBT
+    Materials:
+    - PLAYER_HEAD
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - haosa
+  sphere_erid:
+    Group: spheres
+    Title: Сфера Эрида
+    Icon: PLAYER_HEAD
+    Match: NBT
+    Materials:
+    - PLAYER_HEAD
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - erida
+  sphere_hydra:
+    Group: spheres
+    Title: Сфера Гидры
+    Icon: PLAYER_HEAD
+    Match: NBT
+    Materials:
+    - PLAYER_HEAD
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - gidry
+  sphere_satyr:
+    Group: spheres
+    Title: Сфера Сатира
+    Icon: PLAYER_HEAD
+    Match: NBT
+    Materials:
+    - PLAYER_HEAD
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - satira
+  sphere_beast:
+    Group: spheres
+    Title: Сфера Бестии
+    Icon: PLAYER_HEAD
+    Match: NBT
+    Materials:
+    - PLAYER_HEAD
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - bestii
+  sphere_athena:
+    Group: spheres
+    Title: Сфера Афины
+    Icon: PLAYER_HEAD
+    Match: NBT
+    Materials:
+    - PLAYER_HEAD
+    Key: bruhfuntalismans-talisman
+    Ids:
+    - afiny
+  arrow_therapy:
+    Group: arrows
+    Title: Стрела терапии
+    Icon: TIPPED_ARROW
+    Match: PDC
+    Materials:
+    - TIPPED_ARROW
+    - ARROW
+    - SPECTRAL_ARROW
+    Key: executableitems:ei-id
+    Ids:
+    - strela-terapii
+  arrow_light:
+    Group: arrows
+    Title: Световая стрела
+    Icon: TIPPED_ARROW
+    Match: PDC
+    Materials:
+    - TIPPED_ARROW
+    - ARROW
+    - SPECTRAL_ARROW
+    Key: executableitems:ei-id
+    Ids:
+    - strela-svet
+  arrow_blood:
+    Group: arrows
+    Title: Кровавая стрела
+    Icon: TIPPED_ARROW
+    Match: PDC
+    Materials:
+    - TIPPED_ARROW
+    - ARROW
+    - SPECTRAL_ARROW
+    Key: executableitems:ei-id
+    Ids:
+    - strela-krov
+  arrow_ice:
+    Group: arrows
+    Title: Стрела обледенения
+    Icon: TIPPED_ARROW
+    Match: PDC
+    Materials:
+    - TIPPED_ARROW
+    - ARROW
+    - SPECTRAL_ARROW
+    Key: executableitems:ei-id
+    Ids:
+    - strela-obleden
+  arrow_torment:
+    Group: arrows
+    Title: Мучительная стрела
+    Icon: TIPPED_ARROW
+    Match: PDC
+    Materials:
+    - TIPPED_ARROW
+    - ARROW
+    - SPECTRAL_ARROW
+    Key: executableitems:ei-id
+    Ids:
+    - strela-muchitel
+  arrow_zeus:
+    Group: arrows
+    Title: Стрела Зевса
+    Icon: TIPPED_ARROW
+    Match: PDC
+    Materials:
+    - TIPPED_ARROW
+    - ARROW
+    - SPECTRAL_ARROW
+    Key: executableitems:ei-id
+    Ids:
+    - strela-zeus
+  potion_heal:
+    Group: potions
+    Title: Зелье Исцеления
+    Icon: POTION
+    Match: EFFECT
+    Materials:
+    - POTION
+    - SPLASH_POTION
+    - LINGERING_POTION
+    Effects:
+    - INSTANT_HEALTH
+  potion_regen:
+    Group: potions
+    Title: Зелье Регенерации
+    Icon: POTION
+    Match: EFFECT
+    Materials:
+    - POTION
+    - SPLASH_POTION
+    - LINGERING_POTION
+    Effects:
+    - REGENERATION
+  potion_speed:
+    Group: potions
+    Title: Зелье Скорости
+    Icon: POTION
+    Match: EFFECT
+    Materials:
+    - POTION
+    - SPLASH_POTION
+    - LINGERING_POTION
+    Effects:
+    - SPEED
+  potion_strength:
+    Group: potions
+    Title: Зелье Силы
+    Icon: POTION
+    Match: EFFECT
+    Materials:
+    - POTION
+    - SPLASH_POTION
+    - LINGERING_POTION
+    Effects:
+    - STRENGTH
+  potion_rage:
+    Group: potions
+    Title: Зелье Гнева
+    Icon: SPLASH_POTION
+    Match: PDC
+    Key: executableitems:ei-id
+    Ids:
+    - zelie-gneva
+  potion_holy:
+    Group: potions
+    Title: Святая вода
+    Icon: SPLASH_POTION
+    Match: PDC
+    Key: executableitems:ei-id
+    Ids:
+    - svyataya-voda
+  potion_popper:
+    Group: potions
+    Title: Хлопушка
+    Icon: SPLASH_POTION
+    Match: PDC
+    Key: executableitems:ei-id
+    Ids:
+    - hlopushka
+  potion_assassin:
+    Group: potions
+    Title: Зелье Ассасина
+    Icon: SPLASH_POTION
+    Match: PDC
+    Key: executableitems:ei-id
+    Ids:
+    - zelie-assasina
+  potion_drowsiness:
+    Group: potions
+    Title: Снотворное
+    Icon: SPLASH_POTION
+    Match: PDC
+    Key: executableitems:ei-id
+    Ids:
+    - snotvornoe
+  potion_paladin:
+    Group: potions
+    Title: Зелье Палладина
+    Icon: SPLASH_POTION
+    Match: PDC
+    Key: executableitems:ei-id
+    Ids:
+    - zelie-palladina
+  potion_radiation:
+    Group: potions
+    Title: Зелье Радиации
+    Icon: SPLASH_POTION
+    Match: PDC
+    Key: executableitems:ei-id
+    Ids:
+    - zelie-radiacii
+AlwaysRemovedMaterials:
+- ENDER_PEARL

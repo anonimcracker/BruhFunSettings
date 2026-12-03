@@ -1,0 +1,77 @@
+prefix: ""
+
+plugin:
+  reloaded: '%bruhfunsettings_theme_primary_or_00ff00%[✔] %bruhfunsettings_theme_text_or_ffffe6%Конфиги %bruhfunsettings_theme_highlight_or_ffaa00%BruhFunDesign %bruhfunsettings_theme_text_or_ffffe6%перезагружены!'
+  no-permission: '%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%Недостаточно прав!'
+  only-player: '%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%Команда доступна только игроку!'
+
+admin:
+  usage: |
+    %bruhfunsettings_theme_accent_or_ff6600%/design keys give %bruhfunsettings_theme_text_or_ffffe6%[игрок] [лутбокс] [кол-во] [item|virtual]
+    %bruhfunsettings_theme_accent_or_ff6600%/design keys take %bruhfunsettings_theme_text_or_ffffe6%[игрок] [лутбокс] [кол-во]
+    %bruhfunsettings_theme_accent_or_ff6600%/design play %bruhfunsettings_theme_text_or_ffffe6%[анимация]
+
+lootbox:
+  busy: '%bruhfunsettings_theme_primary_or_ff0000%Кто-то уже открывает лутбокс!'
+  wait: '%bruhfunsettings_theme_primary_or_ff0000%Подожди, предыдущее действие ещё не завершилось!'
+  no-key: '%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%У Вас нет ключа от этого лутбокса!'
+  no-money:
+    text:
+      - '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% У Вас не хватает %bruhfunsettings_theme_primary_or_00ff00%Токенов%bruhfunsettings_theme_text_or_ffffe6%!'
+      - '%bruhfunsettings_theme_text_or_ffffe6% Не беда, их можно купить на %bruhfunsettings_theme_highlight_or_ffff00%%triton_site.domain%'
+    sound: 'minecraft:entity.villager.no 1 0.7'
+  bought: '%bruhfunsettings_theme_primary_or_00ff00%[Лутбокс] %bruhfunsettings_theme_text_or_ffffe6%Куплено %bruhfunsettings_theme_highlight_or_ffff00%{amount}x %bruhfunsettings_theme_text_or_ffffe6%лутбокс {lootbox}%bruhfunsettings_theme_text_or_ffffe6% за %bruhfunsettings_theme_primary_or_00ff00%{price} ТК%bruhfunsettings_theme_text_or_ffffe6%.'
+  error: '%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%Ошибка операции, попробуйте ещё раз!'
+
+design:
+  reward: ''
+  duplicate: '%bruhfunsettings_theme_primary_or_00ff00%[Лутбокс] %bruhfunsettings_theme_text_or_ffffe6%{item} %bruhfunsettings_theme_text_or_ffffe6%уже получено, кешбэк %bruhfunsettings_theme_highlight_or_ffff00%{points} ТК'
+  not-owned: ''
+  not-opened: '%bruhfunsettings_theme_highlight_or_ffff00%[⚠] %bruhfunsettings_theme_highlight_or_ffff00%Упс! %bruhfunsettings_theme_text_or_ffffe6%Раздел ещё не открыт. Откроется позже'
+  page-last: '%bruhfunsettings_theme_highlight_or_ffff00%[⚠] %bruhfunsettings_theme_text_or_ffffe6%Вы уже на %bruhfunsettings_theme_highlight_or_ffff00%последней%bruhfunsettings_theme_text_or_ffffe6% странице.'
+  page-first: '%bruhfunsettings_theme_highlight_or_ffff00%[⚠] %bruhfunsettings_theme_text_or_ffffe6%Вы уже на %bruhfunsettings_theme_highlight_or_ffff00%первой%bruhfunsettings_theme_text_or_ffffe6% странице.'
+  selected:
+    titles: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Титул %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% установлен.'
+    brackets: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Скобки %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% установлены.'
+    prefix_colors: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Цвет префикса %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% установлен.'
+    title_colors: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Цвет титула %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% установлен.'
+    prefixes:
+      text: "%bruhfunsettings_theme_success_or_00ff00%[✔] %bruhfunsettings_theme_text_or_ffffe6%Префикс %bruhfunsettings_theme_highlight_or_ffff00%{item}%bruhfunsettings_theme_text_or_ffffe6% установлен."
+      sound: 'minecraft:block.note_block.chime 0.45 1.6'
+    elytras: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Текстура элитр %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% установлена.'
+  already:
+    prefixes: '%bruhfunsettings_theme_highlight_or_ffff00%[⚠] %bruhfunsettings_theme_text_or_ffffe6%Префикс уже выбран.'
+  removed:
+    titles: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Титул %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% убран.'
+    brackets: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Скобки %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% убраны.'
+    prefix_colors: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Цвет префикса %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% убран.'
+    title_colors: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Цвет титула %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% убран.'
+    prefixes: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Префикс %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% убран.'
+    elytras: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Текстура элитр %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% убрана.'
+  none-active:
+    titles: '%bruhfunsettings_theme_accent_or_ff6600%[⚠] %bruhfunsettings_theme_text_or_ffffe6%Титул не установлен.'
+    brackets: '%bruhfunsettings_theme_accent_or_ff6600%[⚠] %bruhfunsettings_theme_text_or_ffffe6%Скобки не установлены.'
+    prefix_colors: '%bruhfunsettings_theme_accent_or_ff6600%[⚠] %bruhfunsettings_theme_text_or_ffffe6%Цвет префикса не установлен.'
+    title_colors: '%bruhfunsettings_theme_accent_or_ff6600%[⚠] %bruhfunsettings_theme_text_or_ffffe6%Цвет титула не установлен.'
+    prefixes: '%bruhfunsettings_theme_accent_or_ff6600%[⚠] %bruhfunsettings_theme_text_or_ffffe6%Префикс не установлен.'
+    elytras: '%bruhfunsettings_theme_accent_or_ff6600%[⚠] %bruhfunsettings_theme_text_or_ffffe6%Текстура элитр не установлена.'
+
+medal:
+  earned: ''
+  shown: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% показана в профиле.'
+  hidden: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Медаль %bruhfunsettings_theme_highlight_or_ffff00%«{item}»%bruhfunsettings_theme_text_or_ffffe6% убрана из профиля.'
+  cleared: '%bruhfunsettings_theme_accent_or_ff6600%[✔] %bruhfunsettings_theme_text_or_ffffe6%Медали убраны из профиля.'
+  planned: '%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Прогресс: %bruhfunsettings_theme_primary_or_ff0000%В разработке'
+  not-owned:
+    text: ''
+    sound: 'minecraft:entity.creeper.hurt 1 1'
+  none-shown:
+    text: '%bruhfunsettings_theme_accent_or_ff6600%[⚠] %bruhfunsettings_theme_text_or_ffffe6%В профиле нет показанных медалей.'
+    sound: 'minecraft:entity.creeper.hurt 1 1'
+
+key:
+  received: '%bruhfunsettings_theme_primary_or_00ff00%[✔] %bruhfunsettings_theme_text_or_ffffe6%Ключ от {lootbox}'
+  given: '%bruhfunsettings_theme_primary_or_00ff00%[✔] %bruhfunsettings_theme_text_or_ffffe6%Игроку %bruhfunsettings_theme_highlight_or_ffaa00%{player} %bruhfunsettings_theme_text_or_ffffe6%выдано ключей от {lootbox}%bruhfunsettings_theme_text_or_ffffe6%: %bruhfunsettings_theme_highlight_or_ffaa00%{amount}'
+  taken: '%bruhfunsettings_theme_primary_or_00ff00%[Лутбокс] %bruhfunsettings_theme_text_or_ffffe6%Ключ от лутбокса «{lootbox}%bruhfunsettings_theme_text_or_ffffe6%»'
+  no-item: '%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%У лутбокса {lootbox} %bruhfunsettings_theme_text_or_ffffe6%нет предмета-билета!'
+  not-loaded: '%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%Данные игрока ещё не загружены!'

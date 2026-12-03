@@ -1,0 +1,83 @@
+Name: 'Неизбежный'
+Price: 370
+Radius: 5
+MenuMaterial: STRUCTURE_VOID
+MenuActiveMaterial: LIME_DYE
+MenuGlow: false
+MenuActiveGlow: true
+MenuCustomModel: 193
+MenuActiveCustomModel: 282
+SpecialEffect: INEVITABLE
+
+MenuLore:
+  - '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Эффекты:'
+  - '%bruhfunsettings_theme_accent%  Для врагов в радиусе%bruhfunsettings_theme_highlight% 5 блоков%bruhfunsettings_theme_accent%:'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%КД%bruhfunsettings_theme_text% на %bruhfunsettings_theme_highlight%Пёрку%bruhfunsettings_theme_accent% (7 сек.)'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%КД%bruhfunsettings_theme_text% на %bruhfunsettings_theme_highlight%Хорус%bruhfunsettings_theme_accent% (3 сек.)'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%Слепота%bruhfunsettings_theme_accent% (3 сек.)'
+  - ''
+  - '%bruhfunsettings_theme_accent%  Для тиммейтов в радиусе%bruhfunsettings_theme_highlight% 5 блоков%bruhfunsettings_theme_accent%:'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%КД%bruhfunsettings_theme_text% на %bruhfunsettings_theme_highlight%Пёрку/Хорус%bruhfunsettings_theme_accent% (3 сек.)'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%Слепота%bruhfunsettings_theme_accent% (3 сек.)'
+
+Effects:
+  - type: BLINDNESS
+    Add: ENEMY
+    Duration: 3s
+    Amplifier: 0
+    Radius: 5
+  - type: BLINDNESS
+    Add: ALLY
+    Duration: 3s
+    Amplifier: 0
+    Radius: 5
+
+Cooldown:
+  - item: ENDER_PEARL
+    Duration: 7s
+    Add: ENEMY
+    Radius: 5
+  - item: CHORUS_FRUIT
+    Duration: 3s
+    Add: ENEMY
+    Radius: 5
+  - item: ENDER_PEARL
+    Duration: 3s
+    Add: ALLY
+    Radius: 5
+  - item: CHORUS_FRUIT
+    Duration: 3s
+    Add: ALLY
+    Radius: 5
+
+ActionOnStartTrap: []
+ActionOnStopTrap:
+  - '[SOUND] BLOCK_PISTON_EXTEND 1.0 1.0'
+
+Schematic:
+  Trap: ''
+  Plast:
+    DOWN: 'inevitable_down'
+    UP: 'inevitable_up'
+    NORTH: 'inevitable_north'
+    SOUTH: 'inevitable_south'
+    EAST: 'inevitable_east'
+    WEST: 'inevitable_west'
+    NORTH_EAST: 'inevitable_northeast'
+    NORTH_WEST: 'inevitable_northwest'
+    SOUTH_EAST: 'inevitable_southeast'
+    SOUTH_WEST: 'inevitable_southwest'
+
+Timer:
+  TimeTrap: 15s
+  Schem:
+    DOWN: 1m
+    UP: 1m
+    NORTH: 30s
+    SOUTH: 30s
+    EAST: 30s
+    WEST: 30s
+    NORTH_EAST: 30s
+    NORTH_WEST: 30s
+    SOUTH_EAST: 30s
+    SOUTH_WEST: 30s

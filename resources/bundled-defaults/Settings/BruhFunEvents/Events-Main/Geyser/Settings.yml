@@ -1,0 +1,304 @@
+Settings:
+  toggle: true
+  name: Гейзер
+  radius: 50
+  EventGpsWork: true
+  EventRtpWork: true
+  MarkerSearchRadius: 20
+  MinReward: 1
+  MaxReward: 3
+  EjectVelocityMinY: 0.28
+  EjectVelocityMaxY: 0.3
+  EjectVelocityXZ: 0.1
+Blocks:
+  With: bedrock
+  Active: magma_block
+  Idle:
+  - red_terracotta
+  - netherrack
+  - andesite
+  - cobblestone
+  - stone
+Bossbar:
+  toggle: true
+  stroke:
+    started: '%bruhfunsettings_theme_accent%Гейзер %bruhfunsettings_theme_highlight%- Извержение через: %bruhfunsettings_theme_danger%{time} сек'
+    activated: '%bruhfunsettings_theme_accent%Гейзер %bruhfunsettings_theme_highlight%- До взрыва: %bruhfunsettings_theme_danger%{time} сек'
+    destroy: '%bruhfunsettings_theme_accent%Гейзер %bruhfunsettings_theme_highlight%- До исчезновения: %bruhfunsettings_theme_danger%{time} сек'
+  style: SEGMENTED_20
+  color: RED
+Spawn-Sound:
+  toggle: true
+  sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+Generation:
+  Type: Random
+  Random:
+    World: world
+    Radius: 2500
+    MinY: 30
+    MaxY: 120
+  Static:
+    World: world
+    X: 0
+    Y: 80
+    Z: 0
+  Schematic: geyser.schem
+  Offset:
+    X: 0
+    Y: 0
+    Z: 0
+  ignore-air-blocks: true
+  clear-above: true
+  fill-below: 2
+  clear-above-height: 6
+  clear-interior: true
+Message:
+  prestart:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_event_gradient_border_d44b14_282828% ╔═══╦═╦══</gradient>%bruhfunsettings_theme_border_or_282828%╦%bruhfunsettings_theme_event_gradient_border_282828_282828%═╦══</gradient>%bruhfunsettings_theme_border_or_3e2c26%╦%bruhfunsettings_theme_event_gradient_border_533123_ff540f%══╦══╦══╗</gradient>'
+    - '%bruhfunsettings_theme_border_or_d44b14% ║'
+    - '%bruhfunsettings_theme_border_or_ea5012% ║%bruhfunsettings_theme_text_or_ffffe6%           %bruhfunsettings_theme_text_or_282828%<obf>|||</obf>%bruhfunsettings_theme_primary_or_ff540f%   [Гейзер]   %bruhfunsettings_theme_text_or_282828%<obf>|||</obf>'
+    - '%bruhfunsettings_theme_border_or_ff540f% ║%bruhfunsettings_theme_text_or_ffffe6%   Появится уже через%bruhfunsettings_theme_highlight_or_fac800%
+      3 минуты'
+    - '%bruhfunsettings_theme_border_or_d44b14% ║'
+    - '%bruhfunsettings_theme_event_gradient_border_d44b14_282828% ╚═══╩═╩══</gradient>%bruhfunsettings_theme_border_or_282828%╩%bruhfunsettings_theme_event_gradient_border_282828_282828%═╩══</gradient>%bruhfunsettings_theme_border_or_3e2c26%╩%bruhfunsettings_theme_event_gradient_border_533123_ff540f%══╩══╩══╝</gradient>'
+  spawn:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_event_gradient_border_d44b14_282828% ╔═══╦═╦══</gradient>%bruhfunsettings_theme_border_or_282828%╦%bruhfunsettings_theme_event_gradient_border_282828_282828%═╦══</gradient>%bruhfunsettings_theme_border_or_3e2c26%╦%bruhfunsettings_theme_event_gradient_border_533123_ff540f%══╦══╦══╗</gradient>'
+    - '%bruhfunsettings_theme_border_or_d44b14% ║'
+    - '%bruhfunsettings_theme_border_or_ea5012% ║%bruhfunsettings_theme_text_or_ffffe6%           %bruhfunsettings_theme_text_or_282828%<obf>|||</obf>%bruhfunsettings_theme_primary_or_ff540f%   [Гейзер]   %bruhfunsettings_theme_text_or_282828%<obf>|||</obf>'
+    - '%bruhfunsettings_theme_border_or_ff540f% ║%bruhfunsettings_theme_text_or_ffffe6%   Уровень лута: %loot%'
+    - '%bruhfunsettings_theme_border_or_ff540f% ║%bruhfunsettings_theme_text_or_ffffe6%   Появился на координатах%bruhfunsettings_theme_highlight_or_ffff00%
+      <hover:show_text:''%bruhfunsettings_theme_highlight_or_ffff00%➥ Нажмите%bruhfunsettings_theme_text_or_white%, чтобы установить %bruhfunsettings_theme_highlight_or_ffff00%GPS<newline>%bruhfunsettings_theme_text_or_white%Стрелка
+      компаса будет<newline>%bruhfunsettings_theme_text_or_white%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>%bruhfunsettings_theme_highlight_or_ffff00%{cords}</click></hover>'
+    - '%bruhfunsettings_theme_border_or_d44b14% ║'
+    - '%bruhfunsettings_theme_event_gradient_border_d44b14_282828% ╚═══╩═╩══</gradient>%bruhfunsettings_theme_border_or_282828%╩%bruhfunsettings_theme_event_gradient_border_282828_282828%═╩══</gradient>%bruhfunsettings_theme_border_or_3e2c26%╩%bruhfunsettings_theme_event_gradient_border_533123_ff540f%══╩══╩══╝</gradient>'
+Time:
+  prestart: 180
+  start: 300
+  activated: 120
+  destroy-toggle: false
+  destroy: 60
+  Item: 1.9
+  Cooldown: 2
+Command:
+  enabled: true
+  start:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}: '
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    появился, до начала %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  duration:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    начался, до окончания %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  end:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    закончился, удаление через %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  prestart:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}: '
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Еще
+    не появился, появится через %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  remove:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: Удаление'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+settings:
+  particles:
+    build:
+      smoke:
+        particle: CAMPFIRE_COSY_SMOKE
+        amount: 0
+        v1: 0
+        v2: 0.5
+        v3: 0
+        speed: 1
+        offset:
+          x: 0
+          y: 0.5
+          z: 0
+        spread:
+          x: 0.5
+          y: 1.0
+          z: 0.5
+      lava:
+        particle: LAVA
+        amount: 5
+        v1: 0.1
+        v2: 0.3
+        v3: 0.1
+        speed: 0
+    eject:
+      burst:
+        particle: SMOKE_LARGE
+        amount: 40
+        v1: 0.1
+        v2: 0.1
+        v3: 0.1
+        speed: 0.2
+    item:
+      toggle: true
+      period: 0.05
+      time: 60
+      stop-on-ground: true
+      particle: FLAME
+      amount: 1
+      v1: 0.1
+      v2: 0.1
+      v3: 0.1
+      speed: 0
+      fire: true
+  finale:
+    toggle: true
+    sounds:
+    - ENTITY_GENERIC_EXPLODE 20 0.6
+    - BLOCK_LAVA_EXTINGUISH 10 0.5
+    - ENTITY_LIGHTNING_BOLT_THUNDER 8 0.7
+    - BLOCK_STONE_BREAK 8 0.8
+    particles:
+      blast:
+        particle: EXPLOSION_HUGE
+        amount: 5
+        v1: 1.5
+        v2: 1.5
+        v3: 1.5
+        speed: 0
+      smoke:
+        particle: SMOKE_LARGE
+        amount: 100
+        v1: 0
+        v2: 0
+        v3: 0
+        speed: 0.3
+      lava:
+        particle: LAVA
+        amount: 80
+        v1: 2
+        v2: 1
+        v3: 2
+        speed: 0
+      flame:
+        particle: FLAME
+        amount: 60
+        v1: 1.5
+        v2: 1.0
+        v3: 1.5
+        speed: 0.1
+  geyser:
+    stop-when-drained: true
+    finale-delay: 0.15
+    steam-time: 3
+    spout-delay: 3.2
+    spout-gap-min: 3
+    spout-gap-max: 16
+    items-min: 14
+    items-max: 19
+    vent-gap-jitter: 0.8
+    cool-time: 6.5
+    lock-until-done: true
+  sound:
+    eject:
+      sound: ENTITY_GENERIC_EXTINGUISH_FIRE 1 1
+    bubble:
+      chance: 25
+      sound: BLOCK_LAVA_POP 1 1
+    spout:
+      sound: ENTITY_ITEM_PICKUP 1 1
+Generator:
+  world: world
+  radius: 2500
+  schem: geyser.schem
+  maxY: 120
+  minY: 30
+  ignore-air-blocks: false
+  clear-above: true
+  flags:
+    pvp: allow
+    bruhfunitems-use-schematics: deny
+    bruhfunitems-use-tntitems: deny
+    build: deny
+    block-break: deny
+    block-place: deny
+    tnt: deny
+    lighter: deny
+    creeper-explosion: deny
+    ghast-fireball: deny
+    other-explosion: deny
+    enderman-grief: deny
+    fire-spread: deny
+    snowman-trails: deny
+    ravager-grief: deny
+    lava-fire: deny
+    water-flow: deny
+    lava-flow: deny
+    ice-melt: deny
+    chest-access: deny
+    bruhfunweapons-use-schematics: deny
+  check-floor:
+    toggle: false
+    radius: 4
+    step: 3
+  check-air:
+    toggle: false
+    radius: 5
+    high: 4
+    step: 2
+  banned-biomes:
+  - OCEAN
+  - RIVER
+  - MOUNTAINS
+  - LUKEWARM_OCEAN
+  - FOREST
+  - SWAMP
+  - BEACH
+  banned-blocks:
+  - WATER
+  - LAVA
+  - SNOW
+  - OAK_LEAVES
+  - SPRUCE_LEAVES
+  - BIRCH_LEAVES
+  - JUNGLE_LEAVES
+  - ACACIA_LEAVES
+  - DARK_OAK_LEAVES
+  - AZURE_BLUET
+  - ALLIUM
+  - BLUE_ORCHID
+  - POPPY
+  - DANDELION
+  - SEAGRASS
+  - DEAD_BUSH
+  - FERN
+  - SHORT_GRASS
+  - RED_MUSHROOM
+  - BROWN_MUSHROOM
+  - LILY_OF_THE_VALLEY
+  - CORNFLOWER
+  - OXEYE_DAISY
+  - PINK_TULIP
+  - WHITE_TULIP
+  - ORANGE_TULIP
+  - RED_TULIP
+  - LARGE_FERN
+  - TALL_GRASS
+  - PEONY
+  - ROSE_BUSH
+  - SUNFLOWER
+  - LILAC
+  - CACTUS
+  - SUGAR_CANE
+  - KELP
+  - LILY_PAD

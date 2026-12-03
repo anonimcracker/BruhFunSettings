@@ -1,0 +1,28 @@
+name: Подрывник
+item_types:
+- bow
+- trident
+sound-enable: true
+sounds:
+- ENTITY_GENERIC_EXPLODE:2.0:0.3
+power: 6.0
+chance: 30
+onlyEntity: false
+cooldown: 2
+cooldown_message: ''
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+block-regions: []
+block-world: []
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

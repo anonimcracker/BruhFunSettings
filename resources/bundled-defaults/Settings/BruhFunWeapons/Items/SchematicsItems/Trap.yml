@@ -1,0 +1,33 @@
+Enabled: true
+Type: Trap
+SpawnType: Generation
+Generation: TrapGeneration
+
+CooldownPlayerUsed: 10s
+CooldownOther: 0s
+AllowOverlap: true
+
+IgnoreBlocks:
+- END_PORTAL_FRAME
+- END_PORTAL
+- NETHER_PORTAL
+- BEDROCK
+- BARRIER
+- SPAWNER
+- TRIAL_SPAWNER
+- VAULT
+- CHEST
+- ENDER_CHEST
+
+Item:
+  Material: NETHERITE_SCRAP
+  Name: <gradient:#5b0000:#ff0000>[★] Трапка</gradient>
+  Lore:
+  - <#555555>●<#ffffff> <#aaaaaa>Каст:<#ffffff> <#5555ff>Нерушимая клетка
+  - <#555555>●<#ffffff> <#aaaaaa>Длительность:<#ffffff> <#5555ff>15 секунд
+  - ''
+  - <#555555>●<#ffffff> <#aaaaaa>Используйте скины:<#ffffff> <#5555ff>/tskins
+  glow: false
+  custom_model_data: 0
+  enchantments: {}
+  flags: []

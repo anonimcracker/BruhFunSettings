@@ -1,0 +1,68 @@
+Buy:
+  BuySuccessfully:
+    - "%bruhfunsettings_theme_primary_or_00ff00%[✔] Успешная покупка!"
+  NoEnoughMoney:
+    - "%bruhfunsettings_theme_action_danger%[✘] Ошибка!%bruhfunsettings_theme_text% У Вас не хватает %bruhfunsettings_theme_success%Токенов%bruhfunsettings_theme_text%!"
+    - "%bruhfunsettings_theme_text% Не беда, их можно купить на %bruhfunsettings_theme_highlight%%triton_site.domain%"
+
+Enter:
+  CountEnter:
+    - "%bruhfunsettings_theme_accent%[●] %bruhfunsettings_theme_text%Введите количество скинов:"
+  CountEnterZero:
+    - "%bruhfunsettings_theme_action_danger%[✘] Ошибка! %bruhfunsettings_theme_text%Количество должно быть больше нуля!"
+  CountEnterHigh:
+    - "%bruhfunsettings_theme_action_danger%[✘] Ошибка! %bruhfunsettings_theme_text%Слишком большое количество скинов!"
+  CountEnterError:
+    - "%bruhfunsettings_theme_action_danger%[✘] Ошибка! %bruhfunsettings_theme_text%Введено некорректное число!"
+
+Damager:
+  OnlySword: "%bruhfunsettings_theme_action_danger%[✗]%bruhfunsettings_theme_text% Можно положить как оружие только меч."
+  VaultCollected: "&6&l⚡ &r&fВы получили &#FF6600{VaultCount} &fмонет."
+
+ChunksLoader:
+  BorderVisible: "%bruhfunsettings_theme_accent%[⚝]%bruhfunsettings_theme_text% Границы%bruhfunsettings_theme_text% прогрузчика<b>%bruhfunsettings_theme_highlight% {Size}</b>%bruhfunsettings_theme_text% отображены на%bruhfunsettings_theme_text% {TimeClickOnTheBlock}%bruhfunsettings_theme_text% сек."
+  BorderVisible-1x1: "%bruhfunsettings_theme_accent%[⚝]%bruhfunsettings_theme_text% Границы%bruhfunsettings_theme_text% прогрузчика<b>%bruhfunsettings_theme_success% 1x1</b>%bruhfunsettings_theme_text% отображены на%bruhfunsettings_theme_text% {TimeClickOnTheBlock}%bruhfunsettings_theme_text% сек."
+  BorderVisible-3x3: "%bruhfunsettings_theme_accent%[⚝]%bruhfunsettings_theme_text% Границы%bruhfunsettings_theme_text% прогрузчика<b>%bruhfunsettings_theme_highlight% 3x3</b>%bruhfunsettings_theme_text% отображены на%bruhfunsettings_theme_text% {TimeClickOnTheBlock}%bruhfunsettings_theme_text% сек."
+  BorderVisible-5x5: "%bruhfunsettings_theme_accent%[⚝]%bruhfunsettings_theme_text% Границы%bruhfunsettings_theme_text% прогрузчика<b>%bruhfunsettings_theme_action_danger% 5x5</b>%bruhfunsettings_theme_text% отображены на%bruhfunsettings_theme_text% {TimeClickOnTheBlock}%bruhfunsettings_theme_text% сек."
+
+Exchange:
+  ExchangeSkinNoEnough:
+    - "%bruhfunsettings_theme_action_danger%[✘] Ошибка!%bruhfunsettings_theme_text% У Вас нет скинов в инвентаре!"
+  ExchangeSuccessfully:
+    - "%bruhfunsettings_theme_primary_or_00ff00%[✔] Успешная конвертация!"
+
+Raid:
+  commandBlocked:
+    - "%bruhfunsettings_theme_action_danger%[✘] %bruhfunsettings_theme_text%Эта команда заблокирована во время %bruhfunsettings_theme_highlight%Рейд-блока"
+
+Other:
+  TakeNoEnough:
+    - "%bruhfunsettings_theme_action_danger%[✘] Ошибка!%bruhfunsettings_theme_text% Недостаточно скинов для конвертации!"
+    - "%bruhfunsettings_theme_accent%[#]%bruhfunsettings_theme_text% Доступное количество скинов: %bruhfunsettings_theme_highlight%{SkinEnough} шт."
+  SkinUsed:
+    - "%bruhfunsettings_theme_success%[✔] Успешно!%bruhfunsettings_theme_text% Баланс пополнен на%bruhfunsettings_theme_skin_item% x{SkinUsedCount} {SkinUsedName}%bruhfunsettings_theme_text%!"
+    - " %bruhfunsettings_theme_skin_success%➥%bruhfunsettings_theme_text% На балансе:%bruhfunsettings_theme_skin_item% x{SkinBalance} {SkinUsedName}"
+    - "%bruhfunsettings_theme_skin_info%[i] %bruhfunsettings_theme_text%Настроить скины:%bruhfunsettings_theme_skin_item% /ts"
+  OffCustomItems: '%bruhfunsettings_theme_action_danger%[✘] Ошибка!%bruhfunsettings_theme_text% Здесь этот предмет не работает.'
+  MegaBulldozerWorld: '%bruhfunsettings_theme_primary_or_ff5555%[❌]%bruhfunsettings_theme_accent_or_ffaa00% Мега-Бульдозер работает только в обычном мире.'
+  OffCustomItemsOther: '%bruhfunsettings_theme_action_danger%[✘] Ошибка!%bruhfunsettings_theme_text% Здесь этот предмет не работает.'
+  HasCooldown: '%bruhfunsettings_theme_modifier_warning%[⚠] Упс!%bruhfunsettings_theme_text% Время до использования:%bruhfunsettings_theme_modifier_warning% {timeToUse} сек.'
+  HasCooldownOther: '%bruhfunsettings_theme_modifier_warning%[⚠] Упс!%bruhfunsettings_theme_text% Время до использования:%bruhfunsettings_theme_modifier_warning% {timeToUse} сек.'
+  AlreadySchem: '%bruhfunsettings_theme_action_danger%[✖] %bruhfunsettings_theme_modifier_warning%Здесь уже стоит трапка'
+  SchematicMissing: '%bruhfunsettings_theme_action_danger%[✖] %bruhfunsettings_theme_modifier_warning%Схематика не найдена. Сообщите администратору.'
+
+Command:
+  NoPermission: '%bruhfunsettings_theme_action_danger%[✖] %bruhfunsettings_theme_text%нет прав'
+  ItemNotFound: '%bruhfunsettings_theme_action_danger%[✖] %bruhfunsettings_theme_text%предмет не найден: {item}'
+  PlayerNotFound: '%bruhfunsettings_theme_action_danger%[✖] %bruhfunsettings_theme_text%игрок не найден: {player}'
+  GiveItemSuccess: '%bruhfunsettings_theme_success%[✔] %bruhfunsettings_theme_text%выдано {count} x {item} игроку {player}'
+  GiveSkinSuccess: '%bruhfunsettings_theme_success%[✔] %bruhfunsettings_theme_text%выдано {count} скинов "{skin}" игроку {player}'
+  Reloaded: '%bruhfunsettings_theme_success%[✔] %bruhfunsettings_theme_text%конфиги перезагружены'
+  UnknownSubCommand: '%bruhfunsettings_theme_action_danger%[✖] %bruhfunsettings_theme_text%неизвестная подкоманда: {input}'
+
+Skin:
+  CannotBuy: '%bruhfunsettings_theme_action_danger%Этот скин нельзя купить'
+  CannotTake: '%bruhfunsettings_theme_action_danger%Этот скин нельзя взять предметом'
+  CannotGiveDefault: '%bruhfunsettings_theme_action_danger%Скин {skin} нельзя выдать предметом'
+  QueueFull:
+    - "%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text% Максимум 3 запасных скина!"

@@ -1,0 +1,654 @@
+enabled: true
+restock-seconds: 1200
+check-ticks: 100
+allow-natural-trader: false
+trader-despawn: false
+professions:
+  cleric:
+    count:
+    - 5
+    - 6
+    offers:
+      '1':
+        item: ROTTEN_FLESH
+        amount:
+        - 2
+        - 11
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: SLIME_BALL
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: NETHER_WART
+        amount:
+        - 32
+        - 64
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '4':
+        item: BREWING_STAND
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '6':
+        item: GOLD_INGOT
+        amount:
+        - 12
+        - 24
+        emeralds: 3
+        uses: 4
+        direction: sell
+        book-cost: false
+      '7':
+        item: RABBIT_FOOT
+        amount:
+        - 1
+        - 5
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '8':
+        item: GHAST_TEAR
+        amount:
+        - 1
+        - 4
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '9':
+        item: CAULDRON
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+  farmer:
+    count:
+    - 3
+    - 5
+    offers:
+      '1':
+        item: CARROT
+        amount:
+        - 12
+        - 24
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: CAKE
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: GOLDEN_CARROT
+        amount:
+        - 2
+        - 4
+        emeralds: 3
+        uses: 4
+        direction: sell
+        book-cost: false
+      '4':
+        item: GLISTERING_MELON_SLICE
+        amount:
+        - 2
+        - 4
+        emeralds: 2
+        uses: 4
+        direction: sell
+        book-cost: false
+      '5':
+        item: PUMPKIN
+        amount:
+        - 4
+        - 8
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '6':
+        item: MELON_SLICE
+        amount:
+        - 16
+        - 32
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+  butcher:
+    count:
+    - 3
+    - 5
+    offers:
+      '1':
+        item: CHICKEN
+        amount:
+        - 8
+        - 16
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: MUTTON
+        amount:
+        - 8
+        - 16
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: PORKCHOP
+        amount:
+        - 8
+        - 16
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '4':
+        item: BEEF
+        amount:
+        - 8
+        - 16
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '5':
+        item: COOKED_BEEF
+        amount:
+        - 4
+        - 8
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+  fisherman:
+    count: 3
+    offers:
+      '1':
+        item: PUFFERFISH
+        amount:
+        - 1
+        - 4
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: COD
+        amount:
+        - 8
+        - 16
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: SALMON
+        amount:
+        - 4
+        - 8
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '4':
+        item: FISHING_ROD
+        amount: 1
+        emeralds: 3
+        uses: 4
+        direction: sell
+        book-cost: false
+  fletcher:
+    count: 3
+    offers:
+      '1':
+        item: FLINT
+        amount:
+        - 8
+        - 16
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: ARROW
+        amount:
+        - 16
+        - 32
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: BOW
+        amount: 1
+        emeralds: 3
+        uses: 4
+        direction: sell
+        book-cost: false
+      '4':
+        item: CROSSBOW
+        amount: 1
+        emeralds: 5
+        uses: 4
+        direction: sell
+        book-cost: false
+  leatherworker:
+    count: 3
+    offers:
+      '1':
+        item: LEATHER
+        amount:
+        - 8
+        - 16
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: LEATHER_HELMET
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: LEATHER_CHESTPLATE
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '4':
+        item: SADDLE
+        amount: 1
+        emeralds: 8
+        uses: 4
+        direction: sell
+        book-cost: false
+  armorer:
+    count: 4
+    offers:
+      '1':
+        item: DIAMOND_HELMET
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: DIAMOND_CHESTPLATE
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: DIAMOND_LEGGINGS
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '4':
+        item: DIAMOND_BOOTS
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+  weaponsmith:
+    count: 3
+    offers:
+      '1':
+        item: DIAMOND_SWORD
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: DIAMOND_AXE
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: IRON_SWORD
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+  toolsmith:
+    count: 4
+    offers:
+      '1':
+        item: DIAMOND_PICKAXE
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: DIAMOND_AXE
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: DIAMOND_SHOVEL
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '4':
+        item: DIAMOND_HOE
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+  librarian:
+    count: 4
+    offers:
+      '2':
+        item: ENCHANTED_BOOK
+        amount: 1
+        emeralds:
+        - 10
+        - 40
+        uses: 2
+        direction: sell
+        book-cost: true
+        enchants:
+          efficiency: 5
+      '3':
+        item: ENCHANTED_BOOK
+        amount: 1
+        emeralds:
+        - 10
+        - 40
+        uses: 2
+        direction: sell
+        book-cost: true
+        enchants:
+          unbreaking: 3
+      '4':
+        item: ENCHANTED_BOOK
+        amount: 1
+        emeralds:
+        - 10
+        - 40
+        uses: 2
+        direction: sell
+        book-cost: true
+        enchants:
+          silk_touch: 1
+      '5':
+        item: ENCHANTED_BOOK
+        amount: 1
+        emeralds:
+        - 10
+        - 40
+        uses: 2
+        direction: sell
+        book-cost: true
+        enchants:
+          protection: 4
+      '6':
+        item: ENCHANTED_BOOK
+        amount: 1
+        emeralds:
+        - 10
+        - 40
+        uses: 2
+        direction: sell
+        book-cost: true
+        enchants:
+          sharpness: 5
+      '7':
+        item: BOOK
+        amount: 4
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '8':
+        item: BOOKSHELF
+        amount: 1
+        emeralds: 3
+        uses: 4
+        direction: sell
+        book-cost: false
+  cartographer:
+    count: 3
+    offers:
+      '1':
+        item: MAP
+        amount: 1
+        emeralds: 3
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: COMPASS
+        amount: 1
+        emeralds: 4
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: ITEM_FRAME
+        amount:
+        - 1
+        - 2
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '4':
+        item: OAK_FENCE
+        amount:
+        - 8
+        - 16
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+  mason:
+    count: 3
+    offers:
+      '1':
+        item: BRICKS
+        amount:
+        - 8
+        - 16
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: QUARTZ_BLOCK
+        amount:
+        - 4
+        - 8
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: TERRACOTTA
+        amount:
+        - 8
+        - 16
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '4':
+        item: STONE
+        amount:
+        - 16
+        - 32
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+  shepherd:
+    count: 3
+    offers:
+      '1':
+        item: WHITE_WOOL
+        amount:
+        - 8
+        - 16
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '2':
+        item: SHEARS
+        amount: 1
+        emeralds: 1
+        uses: 4
+        direction: sell
+        book-cost: false
+      '3':
+        item: WHITE_BED
+        amount: 1
+        emeralds: 3
+        uses: 4
+        direction: sell
+        book-cost: false
+      '4':
+        item: PAINTING
+        amount: 1
+        emeralds: 2
+        uses: 4
+        direction: sell
+        book-cost: false
+  wandering_trader:
+    count:
+    - 3
+    - 5
+    offers:
+      '1':
+        item: ELYTRA
+        amount: 1
+        emeralds:
+        - 48
+        - 64
+        uses:
+        - 1
+        - 2
+        direction: sell
+        book-cost: false
+      '2':
+        item: TOTEM_OF_UNDYING
+        amount: 1
+        emeralds:
+        - 20
+        - 30
+        uses:
+        - 1
+        - 2
+        direction: sell
+        book-cost: false
+      '3':
+        item: NETHERITE_INGOT
+        amount: 1
+        emeralds:
+        - 32
+        - 48
+        uses:
+        - 1
+        - 2
+        direction: sell
+        book-cost: false
+      '4':
+        item: ENCHANTED_BOOK
+        amount: 1
+        emeralds:
+        - 24
+        - 40
+        uses:
+        - 1
+        - 2
+        direction: sell
+        enchants:
+          mending: 1
+        book-cost: false
+      '5':
+        item: PACKED_ICE
+        amount:
+        - 8
+        - 16
+        emeralds: 2
+        uses:
+        - 1
+        - 2
+        direction: sell
+        book-cost: false
+      '6':
+        item: BRAIN_CORAL_BLOCK
+        amount:
+        - 2
+        - 4
+        emeralds: 2
+        uses:
+        - 1
+        - 2
+        direction: sell
+        book-cost: false
+      '7':
+        item: ENCHANTED_GOLDEN_APPLE
+        amount: 1
+        emeralds:
+        - 24
+        - 40
+        uses:
+        - 1
+        - 2
+        direction: sell
+        book-cost: false
+      '8':
+        item: BLUE_ICE
+        amount:
+        - 2
+        - 4
+        emeralds: 3
+        uses:
+        - 1
+        - 2
+        direction: sell
+        book-cost: false
+removed-offers:
+  cleric:
+  - EXPERIENCE_BOTTLE
+  librarian:
+  - ENCHANTED_BOOK:mending

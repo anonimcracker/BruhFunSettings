@@ -1,0 +1,14 @@
+Title: Ферма
+File: Maps/farm.duelmap
+Slots: 2
+Y: 52
+Spread: 10.0
+Spawns:
+- X: 73.5
+  Y: 14.0
+  Z: 59.5
+  Yaw: 0.0
+- X: 77.5
+  Y: 14.0
+  Z: 121.5
+  Yaw: 180.0

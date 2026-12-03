@@ -1,0 +1,131 @@
+
+id: vases
+type: vases
+name: 'Вазы'
+
+auto-open: default
+
+settings:
+  title:
+    delay: 0
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Выбери вазу'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+
+  hide-block: false
+  hide-hologram: true
+  bar-lead: 0
+  hit-sound: NONE
+
+  positions:
+    - { x: 1, y: 0, z: 3 }
+    - { x: -1, y: 0, z: 3 }
+    - { x: -3, y: 0, z: 1 }
+    - { x: -3, y: 0, z: -1 }
+    - { x: -1, y: 0, z: -3 }
+    - { x: 1, y: 0, z: -3 }
+    - { x: 3, y: 0, z: -1 }
+    - { x: 3, y: 0, z: 1 }
+
+  block: 'minecraft:decorated_pot[cracked=false,facing=north,waterlogged=false]'
+
+  sherds:
+    random: true
+    pool:
+      - ANGLER_POTTERY_SHERD
+      - ARCHER_POTTERY_SHERD
+      - BLADE_POTTERY_SHERD
+      - BREWER_POTTERY_SHERD
+      - DANGER_POTTERY_SHERD
+      - FLOW_POTTERY_SHERD
+      - FRIEND_POTTERY_SHERD
+      - GUSTER_POTTERY_SHERD
+      - HEART_POTTERY_SHERD
+      - MINER_POTTERY_SHERD
+      - MOURNER_POTTERY_SHERD
+      - PRIZE_POTTERY_SHERD
+      - SCRAPE_POTTERY_SHERD
+      - SHEAF_POTTERY_SHERD
+      - SHELTER_POTTERY_SHERD
+      - SKULL_POTTERY_SHERD
+      - SNORT_POTTERY_SHERD
+
+  wobble:
+    type: 1
+    data: 1
+
+  spawn:
+    delay: 200
+    sound: 'BLOCK_DECORATED_POT_PLACE MASTER 1 1 at=0,0.5,0'
+    wobble: true
+
+  select:
+    timeout: 30000
+    target: BLOCK
+
+  teaser:
+    enabled: true
+    period: 500
+    chance: 0.2
+    show-time: 500
+    item: GRAY_DYE
+    name: '&%color%???'
+    name-colors: ['1', '2', '3', '4', '5', '9', 'c', 'd', 'e']
+    offset-y: 1.1
+    motion: { x: 0.0, y: 0.2, z: 0.0 }
+    wobble: true
+    sounds:
+      show:
+        - 'BLOCK_DECORATED_POT_PLACE MASTER 1 1 at=0,0.5,0'
+        - 'ENTITY_ITEM_PICKUP MASTER 0.7 0.5 at=0,1.5,0'
+      hide:
+        - 'ENTITY_ITEM_PICKUP MASTER 1 0.7 at=0,1.5,0'
+
+  dust:
+    particle: DUST
+    size: 1.2
+    color: '7F2B1B'
+    color-jitter: 30
+    count: [8, 12]
+    spread-xz: 0.24
+    y: [1.1, 2.0]
+
+  debris:
+    particle: BLOCK
+    block: DECORATED_POT
+    count: 64
+    offset: 0.3
+    speed: 0.0
+    y: 0.5
+
+  crack:
+    start-delay: 1450
+    count: 9
+    delay: [100, 700]
+    wobble: true
+    dust: true
+    sounds:
+      - 'BLOCK_DECORATED_POT_BREAK MASTER 1 1 at=0,0.5,0'
+      - 'ENTITY_TURTLE_EGG_CRACK MASTER 0.1 0.5 at=0,1.5,0'
+
+  prize:
+    winner-offset: { x: 0, y: 1.0, z: 0 }
+    fake-offset: { x: 0, y: 0.5, z: 0 }
+
+  outline:
+    enabled: false
+    particle: FLAME
+    points-per-tick: 4
+    period: 1
+    y: 0
+
+  finish:
+    driven-by-subclass: false
+    idle: 3150
+    reveal-delay: [0, 950]
+    reveal-sound: 'BLOCK_DECORATED_POT_BREAK MASTER 1 1 at=0,0.5,0'
+    reveal-wobble: false
+    reveal-dust: false
+    before-end: 4800

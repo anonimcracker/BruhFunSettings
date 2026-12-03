@@ -1,0 +1,98 @@
+Database:
+  managed-by: sql-settings.yml
+Card:
+  Display: <white>%bruhfundesign_bracket_left%%bruhfundesign_colored_prefix%<white>%bruhfundesign_bracket_right%
+    {player}%bruhfundesign_active_title%
+  Texture: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWE0YWY3MTg0NTVkNGFhYjUyOGU3YTYxZjg2ZmEyNWU2YTM2OWQxNzY4ZGNiMTNmN2RmMzE5YTcxM2ViODEwYiJ9fX0=
+Statistics:
+  Наиграно:
+    Require: ''
+    Value: '%statistic_hours_played%ч'
+  ОбщееВремя:
+    Require: ''
+    Value: '%statistic_hours_played%ч'
+  Смерти:
+    Require: ''
+    Value: '%statistic_deaths%'
+  Убийства:
+    Require: ''
+    Value: '%statistic_player_kills%'
+  Опыт:
+    Value: '%player_level% ур.'
+    Require: Титан
+  Монеты:
+    Value: $%vault_eco_balance_commas%
+    Require: Князь
+  Токены:
+    Value: '%playerpoints_points_formatted% ТК'
+    Require: Герцог
+  Снежинки:
+    Require: ''
+    Value: '%bruhfunwinter_snowflakes% шт.'
+Locked: '%bruhfunsettings_theme_muted_or_8c8c8c%[Доступно от {rank_genitive}]'
+Privacy:
+  Require: Князь
+Actions:
+  BruhFunAuction:
+    Command: ah {player}
+    Permission: ''
+    Require: ''
+  Teleport:
+    Command: tpa {player}
+    Permission: ''
+    Require: ''
+  Feed:
+    Command: feed {player}
+    Permission: essentials.feed.others
+    Require: Глава
+  Heal:
+    Command: heal {player}
+    Permission: essentials.heal.others
+    Require: Глава
+  Ignore:
+    Command: ignore {player}
+    Permission: ''
+    Require: ''
+Confirm:
+  Experience:
+    Action: ''
+    Material: experience_bottle
+    Model: 0
+    Name: '%bruhfunsettings_theme_primary_or_ff0000%●%bruhfunsettings_theme_text_or_ffffe6%
+      Передача%bruhfunsettings_theme_highlight_or_ffff00% {amount} ур.'
+    Lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600%➥%bruhfunsettings_theme_text_or_ffffe6%
+      Вы уверены, что хотите'
+    - '%bruhfunsettings_theme_text_or_ffffe6%перевести свои уровни опыта?'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6%
+      Получатель: %bruhfunsettings_theme_highlight_or_ffff00%{player}'
+    - '%bruhfunsettings_theme_accent_or_ff6600%🧪%bruhfunsettings_theme_text_or_ffffe6%
+      Количество уровней:%bruhfunsettings_theme_highlight_or_ffff00% {amount} ур.'
+    - '%bruhfunsettings_theme_success_or_00ff00%⭐%bruhfunsettings_theme_text_or_ffffe6%
+      Ваш опыт:%bruhfunsettings_theme_success_or_00ff00% {balance} ур.'
+  Cover:
+    Action: ''
+    Material: paper
+    Model: '{ОбложкаМодель}'
+    Name: '%bruhfunsettings_theme_primary_or_ff0000%[✦]%bruhfunsettings_theme_accent_or_ff6600%
+      {cover}'
+    Lore:
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_success_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_success_or_00ff00%{price} ТК'
+    - '%bruhfunsettings_theme_success_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_success_or_009900%{balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '{ОбложкаПревью}'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+Cases:
+  Enabled: true

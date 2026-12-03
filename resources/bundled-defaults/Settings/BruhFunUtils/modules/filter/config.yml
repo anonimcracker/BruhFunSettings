@@ -1,0 +1,64 @@
+﻿enabled: true
+filters:
+  commands:
+    - "/me"
+    - "/eme"
+    - "/action"
+    - "/eaction"
+    - "/describe"
+    - "/edescribe"
+    - "/w"
+    - "/m"
+    - "/t"
+    - "/pm"
+    - "/msg"
+    - "/emsg"
+    - "/epm"
+    - "/tell"
+    - "/etell"
+    - "/whisper"
+    - "/ewhisper"
+    - "/bc"
+    - "/ebc"
+    - "/bcast"
+    - "/ebcast"
+    - "/broadcast"
+    - "/ebroadcast"
+    - "/ad"
+    - "/advertisement"
+    - "/buy"
+    - "/buying"
+    - "/sell"
+    - "/mail"
+    - "/email"
+    - "/dc"
+    - "/dchat"
+    - "/donchat"
+    - "/donatchat"
+    - "/donatechat"
+  regex:
+    - "(?:[a-z]{2,}\\.[a-z]{2,})"
+  whitelist: []
+  regex-swears: []
+
+messages:
+  player-check: "&cВаше сообщение отправлено на проверку."
+  player-swears-replaced: "&cВ сообщении были запиканы маты."
+
+newbie:
+  enabled: true
+  need-play-time-minutes: 5
+  message-command: "&cКоманды можно использовать только после 5 минут игры."
+  message-chat: "&cВы ещё недостаточно наиграли."
+  commands:
+    - "/me"
+    - "/msg"
+    - "/tell"
+    - "/whisper"
+    - "/bc"
+    - "/broadcast"
+    - "/ad"
+    - "/advertisement"
+    - "/buy"
+    - "/sell"
+    - "/mail"

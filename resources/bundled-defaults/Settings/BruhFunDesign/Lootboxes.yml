@@ -1,0 +1,923 @@
+
+lootboxes:
+  circus_left:
+    name: "<#FF00FF>Цирк уехал"
+    prices:
+      1: 4900
+      2: 7900
+      3: 12900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 2
+      display: "<gradient:#FF00FF:#FF9CFF>Цирк уехал</gradient>"
+      glow: false
+      name: "<gradient:#FF00FF:#FF9CFF>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+    rewards:
+      - type: titles
+        id: chudak
+        chance: 289
+      - type: titles
+        id: shut
+        chance: 619
+      - type: titles
+        id: smehun
+        chance: 619
+      - type: titles
+        id: shoumen
+        chance: 619
+      - type: titles
+        id: optimist
+        chance: 289
+      - type: titles
+        id: hohmach
+        chance: 619
+      - type: titles
+        id: glumec
+        chance: 619
+      - type: titles
+        id: smeshilo
+        chance: 289
+      - type: titles
+        id: stebok
+        chance: 619
+      - type: titles
+        id: buffon
+        chance: 619
+      - type: titles
+        id: hohotun
+        chance: 289
+      - type: titles
+        id: animator
+        chance: 289
+      - type: titles
+        id: joker
+        chance: 93
+      - type: titles
+        id: artist
+        chance: 619
+      - type: titles
+        id: dzanni
+        chance: 619
+      - type: titles
+        id: arlekin
+        chance: 619
+      - type: titles
+        id: cirkach
+        chance: 289
+      - type: titles
+        id: comedian
+        chance: 93
+      - type: titles
+        id: balabol
+        chance: 289
+      - type: titles
+        id: yumorist
+        chance: 93
+  honest_business:
+    name: "<#34D6FE>Честный бизнес"
+    prices:
+      1: 4900
+      2: 7900
+      3: 12900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 2
+      display: "<gradient:#00B894:#55EFC4>Честный бизнес</gradient>"
+      glow: false
+      name: "<gradient:#00B894:#55EFC4>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+    rewards:
+      - type: titles
+        id: sponsor
+        chance: 289
+      - type: titles
+        id: zhulik
+        chance: 619
+      - type: titles
+        id: baryga
+        chance: 619
+      - type: titles
+        id: fisher
+        chance: 619
+      - type: titles
+        id: kidala
+        chance: 289
+      - type: titles
+        id: brigadir
+        chance: 619
+      - type: titles
+        id: torgovec
+        chance: 619
+      - type: titles
+        id: spekulyant
+        chance: 289
+      - type: titles
+        id: shuler
+        chance: 619
+      - type: titles
+        id: chastnik
+        chance: 619
+      - type: titles
+        id: aferyuga
+        chance: 619
+      - type: titles
+        id: poganec
+        chance: 619
+      - type: titles
+        id: treyder
+        chance: 289
+      - type: titles
+        id: investor
+        chance: 93
+      - type: titles
+        id: moshennik
+        chance: 619
+      - type: titles
+        id: biznesmen
+        chance: 289
+      - type: titles
+        id: swindler
+        chance: 93
+      - type: titles
+        id: skamer
+        chance: 289
+      - type: titles
+        id: kriptan
+        chance: 93
+  hell_estate:
+    name: "<#FF6600>Адское поместье"
+    prices:
+      1: 4900
+      2: 7900
+      3: 12900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 2
+      display: "<gradient:#FF6600:#FFC155>Адское поместье</gradient>"
+      glow: false
+      name: "<gradient:#FF6600:#FFC155>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+    rewards:
+      - type: titles
+        id: bandit
+        chance: 289
+      - type: titles
+        id: bes
+        chance: 619
+      - type: titles
+        id: chert
+        chance: 619
+      - type: titles
+        id: gryaznyy
+        chance: 619
+      - type: titles
+        id: chudische
+        chance: 289
+      - type: titles
+        id: shaytan
+        chance: 619
+      - type: titles
+        id: mutnyy
+        chance: 619
+      - type: titles
+        id: upyr
+        chance: 289
+      - type: titles
+        id: nechist
+        chance: 619
+      - type: titles
+        id: lyudoed
+        chance: 619
+      - type: titles
+        id: monstr
+        chance: 289
+      - type: titles
+        id: tma
+        chance: 619
+      - type: titles
+        id: chuchelo
+        chance: 619
+      - type: titles
+        id: nezhit
+        chance: 289
+      - type: titles
+        id: satan
+        chance: 93
+      - type: titles
+        id: zver
+        chance: 619
+      - type: titles
+        id: hitrec
+        chance: 289
+      - type: titles
+        id: demon
+        chance: 93
+      - type: titles
+        id: zlodey
+        chance: 289
+      - type: titles
+        id: dyavol
+        chance: 93
+  band_offnikov:
+    name: "<#FF00FF>Банда оффников"
+    prices:
+      1: 4900
+      2: 7900
+      3: 12900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 2
+      display: "<gradient:#FF00FF:#B14CFF>Банда оффников</gradient>"
+      glow: false
+      name: "<gradient:#FF00FF:#B14CFF>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+    rewards:
+      - type: titles
+        id: shpana
+        chance: 619
+      - type: titles
+        id: naletchik
+        chance: 619
+      - type: titles
+        id: zadira
+        chance: 289
+      - type: titles
+        id: vinovnik
+        chance: 619
+      - type: titles
+        id: diversant
+        chance: 619
+      - type: titles
+        id: vandal
+        chance: 289
+      - type: titles
+        id: voitel
+        chance: 619
+      - type: titles
+        id: merzavec
+        chance: 289
+      - type: titles
+        id: zabiyaka
+        chance: 619
+      - type: titles
+        id: voyaka
+        chance: 619
+      - type: titles
+        id: naglec
+        chance: 289
+      - type: titles
+        id: gopnik
+        chance: 93
+      - type: titles
+        id: karatel
+        chance: 619
+      - type: titles
+        id: buntar
+        chance: 289
+      - type: titles
+        id: fighter
+        chance: 93
+      - type: titles
+        id: negodyay
+        chance: 289
+      - type: titles
+        id: bydlo
+        chance: 93
+  mother_called:
+    name: "<#FF00FF>Мать называла"
+    prices:
+      1: 4900
+      2: 7900
+      3: 12900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 2
+      display: "<gradient:#A55EEA:#FD79A8>Мать называла</gradient>"
+      glow: false
+      name: "<gradient:#A55EEA:#FD79A8>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+    rewards:
+      - type: titles
+        id: durak
+        chance: 289
+      - type: titles
+        id: tupoy
+        chance: 619
+      - type: titles
+        id: grubiyan
+        chance: 619
+      - type: titles
+        id: zaraza
+        chance: 619
+      - type: titles
+        id: idiot
+        chance: 289
+      - type: titles
+        id: shkura
+        chance: 619
+      - type: titles
+        id: gnida
+        chance: 289
+      - type: titles
+        id: skotina
+        chance: 619
+      - type: titles
+        id: tryapka
+        chance: 619
+      - type: titles
+        id: dryan
+        chance: 289
+      - type: titles
+        id: sterva
+        chance: 619
+      - type: titles
+        id: gadina
+        chance: 619
+      - type: titles
+        id: debil
+        chance: 289
+      - type: titles
+        id: scum
+        chance: 93
+      - type: titles
+        id: svinota
+        chance: 619
+      - type: titles
+        id: tvar
+        chance: 289
+      - type: titles
+        id: degenerate
+        chance: 93
+      - type: titles
+        id: hamlo
+        chance: 289
+      - type: titles
+        id: paskuda
+        chance: 93
+  mystic:
+    name: "<#FF00FF>Мистика"
+    prices:
+      1: 4900
+      2: 7900
+      3: 12900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 3
+      display: "<gradient:#FF00FF:#7B56BE>Мистика</gradient>"
+      glow: false
+      name: "<gradient:#FF00FF:#7B56BE>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+    rewards:
+      - type: brackets
+        id: mystic_ac
+        chance: 289
+      - type: brackets
+        id: mystic_e
+        chance: 619
+      - type: brackets
+        id: mystic_g
+        chance: 619
+      - type: brackets
+        id: mystic_h
+        chance: 619
+      - type: brackets
+        id: mystic_i
+        chance: 289
+      - type: brackets
+        id: mystic_k
+        chance: 619
+      - type: brackets
+        id: mystic_l
+        chance: 619
+      - type: brackets
+        id: mystic_m
+        chance: 289
+      - type: brackets
+        id: mystic_n
+        chance: 619
+      - type: brackets
+        id: mystic_o
+        chance: 619
+      - type: brackets
+        id: mystic_p
+        chance: 289
+      - type: brackets
+        id: mystic_q
+        chance: 619
+      - type: brackets
+        id: mystic_r
+        chance: 619
+      - type: brackets
+        id: mystic_s
+        chance: 289
+      - type: brackets
+        id: mystic_t
+        chance: 93
+      - type: brackets
+        id: mystic_u
+        chance: 619
+      - type: brackets
+        id: mystic_v
+        chance: 289
+      - type: brackets
+        id: mystic_w
+        chance: 93
+      - type: brackets
+        id: mystic_x
+        chance: 289
+      - type: brackets
+        id: mystic_y
+        chance: 93
+  luxury:
+    name: "<#FF00FF>Роскошь"
+    prices:
+      1: 4900
+      2: 7900
+      3: 12900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 3
+      display: "<gradient:#FF00FF:#FFD86B>Роскошь</gradient>"
+      glow: false
+      name: "<gradient:#FF00FF:#FFD86B>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+    rewards:
+      - type: brackets
+        id: luxury_ac
+        chance: 289
+      - type: brackets
+        id: luxury_e
+        chance: 619
+      - type: brackets
+        id: luxury_g
+        chance: 619
+      - type: brackets
+        id: luxury_h
+        chance: 619
+      - type: brackets
+        id: luxury_i
+        chance: 289
+      - type: brackets
+        id: luxury_k
+        chance: 619
+      - type: brackets
+        id: luxury_l
+        chance: 619
+      - type: brackets
+        id: luxury_m
+        chance: 289
+      - type: brackets
+        id: luxury_n
+        chance: 619
+      - type: brackets
+        id: luxury_o
+        chance: 619
+      - type: brackets
+        id: luxury_p
+        chance: 289
+      - type: brackets
+        id: luxury_q
+        chance: 619
+      - type: brackets
+        id: luxury_r
+        chance: 619
+      - type: brackets
+        id: luxury_s
+        chance: 289
+      - type: brackets
+        id: luxury_t
+        chance: 93
+      - type: brackets
+        id: luxury_u
+        chance: 619
+      - type: brackets
+        id: luxury_v
+        chance: 289
+      - type: brackets
+        id: luxury_w
+        chance: 93
+      - type: brackets
+        id: luxury_x
+        chance: 289
+      - type: brackets
+        id: luxury_y
+        chance: 93
+  ancient_signs:
+    name: "<#FF00FF>Древние знаки"
+    prices:
+      1: 4900
+      2: 7900
+      3: 12900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 3
+      display: "<gradient:#FF00FF:#C0C2D3>Древние знаки</gradient>"
+      glow: false
+      name: "<gradient:#FF00FF:#C0C2D3>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+    rewards:
+      - type: brackets
+        id: ancient_signs_ac
+        chance: 289
+      - type: brackets
+        id: ancient_signs_e
+        chance: 619
+      - type: brackets
+        id: ancient_signs_g
+        chance: 619
+      - type: brackets
+        id: ancient_signs_h
+        chance: 619
+      - type: brackets
+        id: ancient_signs_i
+        chance: 289
+      - type: brackets
+        id: ancient_signs_k
+        chance: 619
+      - type: brackets
+        id: ancient_signs_l
+        chance: 619
+      - type: brackets
+        id: ancient_signs_m
+        chance: 289
+      - type: brackets
+        id: ancient_signs_n
+        chance: 619
+      - type: brackets
+        id: ancient_signs_o
+        chance: 619
+      - type: brackets
+        id: ancient_signs_p
+        chance: 289
+      - type: brackets
+        id: ancient_signs_q
+        chance: 619
+      - type: brackets
+        id: ancient_signs_r
+        chance: 619
+      - type: brackets
+        id: ancient_signs_s
+        chance: 289
+      - type: brackets
+        id: ancient_signs_t
+        chance: 93
+      - type: brackets
+        id: ancient_signs_u
+        chance: 619
+      - type: brackets
+        id: ancient_signs_v
+        chance: 289
+      - type: brackets
+        id: ancient_signs_w
+        chance: 93
+      - type: brackets
+        id: ancient_signs_x
+        chance: 289
+      - type: brackets
+        id: ancient_signs_y
+        chance: 93
+  space:
+    name: "<#9E9E9E>Космические просторы"
+    prices:
+      1: 4900
+      2: 7900
+      3: 12900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 4
+      display: "<gradient:#C0C2D3:#7B56BE>Космические</gradient><#7251AF> <gradient:#684CA1:#25273C>просторы</gradient>"
+      glow: false
+      name: "<gradient:#C0C2D3:#7B56BE>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+    rewards:
+      - type: title_colors
+        id: pustota
+        chance: 289
+      - type: title_colors
+        id: lunnyy_svet
+        chance: 619
+      - type: title_colors
+        id: sirenevyy
+        chance: 619
+      - type: title_colors
+        id: charoit
+        chance: 289
+      - type: title_colors
+        id: stalnoy
+        chance: 619
+      - type: title_colors
+        id: platina
+        chance: 619
+      - type: title_colors
+        id: indigo
+        chance: 619
+      - type: title_colors
+        id: vasilkovyy
+        chance: 619
+      - type: title_colors
+        id: purpur
+        chance: 619
+      - type: title_colors
+        id: belaya_zvezda
+        chance: 289
+      - type: title_colors
+        id: dymka
+        chance: 619
+      - type: title_colors
+        id: orhideya
+        chance: 619
+      - type: title_colors
+        id: sverhnovaya
+        chance: 289
+      - type: title_colors
+        id: silver
+        chance: 93
+      - type: title_colors
+        id: vinograd
+        chance: 619
+      - type: title_colors
+        id: tumannost
+        chance: 289
+      - type: title_colors
+        id: ash
+        chance: 93
+      - type: title_colors
+        id: magnetar
+        chance: 289
+      - type: title_colors
+        id: uzhasy
+        chance: 93
+  tropical_jungle:
+    name: "<#90FF2C>Тропические джунгли"
+    prices:
+      1: 4900
+      2: 7900
+      3: 12900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 4
+      display: "<gradient:#90FF2C:#22C55E>Тропические джунгли</gradient>"
+      glow: false
+      name: "<gradient:#90FF2C:#22C55E>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+    rewards:
+      - type: prefix_colors
+        id: lazurit
+        chance: 289
+      - type: prefix_colors
+        id: rostok
+        chance: 619
+      - type: prefix_colors
+        id: klever
+        chance: 619
+      - type: prefix_colors
+        id: neon
+        chance: 289
+      - type: prefix_colors
+        id: myata
+        chance: 619
+      - type: prefix_colors
+        id: briz
+        chance: 619
+      - type: prefix_colors
+        id: zhadeit
+        chance: 289
+      - type: prefix_colors
+        id: laguna
+        chance: 619
+      - type: prefix_colors
+        id: akvamarin
+        chance: 619
+      - type: prefix_colors
+        id: salatovyy
+        chance: 289
+      - type: prefix_colors
+        id: fistashka
+        chance: 619
+      - type: prefix_colors
+        id: tiffani
+        chance: 619
+      - type: prefix_colors
+        id: malahit
+        chance: 289
+      - type: prefix_colors
+        id: mojito
+        chance: 93
+      - type: prefix_colors
+        id: cian
+        chance: 289
+      - type: prefix_colors
+        id: sorrel
+        chance: 93
+      - type: prefix_colors
+        id: morskaya_volna
+        chance: 289
+      - type: prefix_colors
+        id: lazurnyy
+        chance: 93
+  flame_sunset:
+    name: "<#FFC800>Пламенный закат"
+    prices:
+      1: 4900
+      2: 7900
+      3: 12900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 4
+      display: "<gradient:#FFC800:#FF6600>Пламенный закат</gradient>"
+      glow: false
+      name: "<gradient:#FFC800:#FF6600>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+    rewards:
+      - type: title_colors
+        id: roza
+        chance: 289
+      - type: title_colors
+        id: limonad
+        chance: 619
+      - type: title_colors
+        id: solnce
+        chance: 619
+      - type: title_colors
+        id: dyuna
+        chance: 619
+      - type: title_colors
+        id: abrikos
+        chance: 619
+      - type: title_colors
+        id: cedra
+        chance: 289
+      - type: title_colors
+        id: med
+        chance: 289
+      - type: title_colors
+        id: karamel
+        chance: 619
+      - type: title_colors
+        id: granat
+        chance: 619
+      - type: title_colors
+        id: mandarin
+        chance: 289
+      - type: title_colors
+        id: plamya
+        chance: 619
+      - type: title_colors
+        id: vishnya
+        chance: 619
+      - type: title_colors
+        id: apelsin
+        chance: 289
+      - type: title_colors
+        id: peach
+        chance: 93
+      - type: title_colors
+        id: flamingo
+        chance: 619
+      - type: title_colors
+        id: zhar
+        chance: 289
+      - type: title_colors
+        id: mango
+        chance: 93
+      - type: title_colors
+        id: fuksiya
+        chance: 289
+      - type: title_colors
+        id: sakura
+        chance: 93
+  oasis:
+    name: "<#FF00FF>Оазис"
+    prices:
+      1: 9700
+      2: 15900
+      3: 21900
+    animation: random
+    key:
+      material: name_tag
+      model_data: 5
+      display: "<gradient:#FF00FF:#7B56BE>Оазис</gradient>"
+      glow: false
+      name: "<gradient:#FF00FF:#7B56BE>[★] Билет к лутбоксу</gradient>"
+      lore:
+        - "<dark_gray>●<white> <gray>Открывает:<white> {lootbox}"
+        - "<dark_gray>●<white> <gray>Применение:<white> <blue>ПКМ по блоку лутбокса"
+        - ""
+        - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальный предмет</gradient>"
+    rewards:
+      - type: elytras
+        id: oasis_slime
+        chance: 619
+      - type: elytras
+        id: oasis_red_sandstone
+        chance: 619
+      - type: elytras
+        id: oasis_swamp
+        chance: 619
+      - type: elytras
+        id: oasis_sandstone
+        chance: 619
+      - type: elytras
+        id: oasis_sea
+        chance: 619
+      - type: elytras
+        id: oasis_soil
+        chance: 619
+      - type: elytras
+        id: oasis_crimson_leaf
+        chance: 619
+      - type: elytras
+        id: oasis_lime
+        chance: 619
+      - type: elytras
+        id: oasis_azure
+        chance: 619
+      - type: elytras
+        id: oasis_sun
+        chance: 619
+      - type: elytras
+        id: oasis_cockroach
+        chance: 289
+      - type: elytras
+        id: oasis_leaves
+        chance: 289
+      - type: elytras
+        id: oasis_netherite
+        chance: 289
+      - type: elytras
+        id: oasis_gilded_blackstone
+        chance: 289
+      - type: elytras
+        id: oasis_fly
+        chance: 289
+      - type: elytras
+        id: oasis_stone
+        chance: 289
+      - type: elytras
+        id: oasis_sandy
+        chance: 289
+      - type: elytras
+        id: oasis_pikmi
+        chance: 93
+      - type: elytras
+        id: oasis_dragonfly
+        chance: 93
+      - type: elytras
+        id: oasis_jellyfish
+        chance: 93

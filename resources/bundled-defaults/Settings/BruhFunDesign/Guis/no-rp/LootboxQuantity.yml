@@ -1,0 +1,142 @@
+id: bruhfundesign:no_rp_lootbox_quantity
+provider: bruhfundesign:design_menu
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_accent_or_ff6600%Лутбокс: <#FF00FF>{lootboxPlainName}"
+items:
+  orange:
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  red:
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  back:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться..."
+    lore: []
+    all_flags: true
+    material: tipped_arrow
+    color: "#00FF0000"
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] OpenBackMenu previous"
+  two:
+    name: "%bruhfunsettings_theme_primary_or_6600ff%[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс «<#FF00FF>{lootboxPlainName}%bruhfunsettings_theme_text_or_ffffe6%» x2"
+    lore:
+      - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+      - ""
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_ff0000%<st>9,800 ТК</st>%bruhfunsettings_theme_primary_or_00ff00%7,900 ТК"
+      - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_accent_or_ff6600%⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во: %bruhfunsettings_theme_accent_or_ff6600%2"
+    amount: 2
+    material: vault
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] ConfirmCase {lootboxId} 2"
+    on_shift_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] BuyCase {lootboxId} 2"
+  one:
+    name: "%bruhfunsettings_theme_primary_or_6600ff%[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс «<#FF00FF>{lootboxPlainName}%bruhfunsettings_theme_text_or_ffffe6%» x1"
+    lore:
+      - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+      - ""
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+      - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_accent_or_ff6600%⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во: %bruhfunsettings_theme_accent_or_ff6600%1"
+    material: vault
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] ConfirmCase {lootboxId} 1"
+    on_shift_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] BuyCase {lootboxId} 1"
+  three:
+    name: "%bruhfunsettings_theme_primary_or_6600ff%[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс «<#FF00FF>{lootboxPlainName}%bruhfunsettings_theme_text_or_ffffe6%» x3"
+    lore:
+      - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+      - ""
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_ff0000%<st>14,700 ТК</st>%bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+      - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_accent_or_ff6600%⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во: %bruhfunsettings_theme_accent_or_ff6600%3"
+    amount: 3
+    material: vault
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] ConfirmCase {lootboxId} 3"
+    on_shift_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] BuyCase {lootboxId} 3"
+animation:
+- tick: 0
+  opcodes:
+  - set: orange 0,1,9
+  - sound: minecraft:block.glass.place 0.8 1.1
+- tick: 1
+  opcodes:
+  - sound: minecraft:ui.toast.in 0.5 1.3
+  - sound: minecraft:block.glass.place 0.8 1.1
+- tick: 2
+  opcodes:
+  - set: red 2,10,18
+  - set: back 4
+  - set: two 22
+  - sound: minecraft:block.glass.place 0.8 1.1
+  - sound: minecraft:ui.toast.in 0.5 1.3
+- tick: 3
+  opcodes:
+  - set: orange 27
+  - set: one 21
+  - set: three 23
+  - sound: minecraft:block.glass.place 0.8 1.1
+- tick: 4
+  opcodes:
+  - set: orange 36
+  - set: red 28
+  - sound: minecraft:block.glass.place 0.8 1.1
+- tick: 5
+  opcodes:
+  - set: orange 37
+  - sound: minecraft:block.glass.place 0.8 1.1
+- tick: 6
+  opcodes:
+  - set: red 6,38
+  - set: orange 7
+  - sound: minecraft:block.glass.place 0.8 1.1
+- tick: 7
+  opcodes:
+  - sound: minecraft:block.glass.place 0.8 1.1
+- tick: 8
+  opcodes:
+  - set: orange 8
+  - set: red 16
+  - sound: minecraft:block.glass.place 0.8 1.1
+- tick: 9
+  opcodes:
+  - set: orange 17
+  - sound: minecraft:block.glass.place 0.8 1.1
+- tick: 10
+  opcodes:
+  - set: red 26,34,42
+  - set: orange 35,43
+  - sound: minecraft:block.glass.place 0.8 1.1
+- tick: 11
+  opcodes:
+  - sound: minecraft:block.glass.place 0.8 1.1
+- tick: 12
+  opcodes:
+  - set: orange 44

@@ -1,0 +1,18 @@
+enabled: true
+
+player-not-found: Игрок не найден
+bottle-successfully-given-player: Вы успешно выдали бутылку с опытом
+number-format-exception: Вы ввели некорректное число
+
+auto-fill:
+  levels: 15
+  permission: bruhfun.loot.bottles
+  rank-permission: group.titan
+
+item:
+  name: '&c[★] &eПузырёк опыта &6[{level} ур.]'
+  lore:
+  - '&7Содержит {level} ур. опыта'
+  points-lore:
+  - '&7Содержит {points} ед. опыта'
+command-usage: ''

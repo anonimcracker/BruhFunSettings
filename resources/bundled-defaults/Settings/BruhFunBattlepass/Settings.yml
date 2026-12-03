@@ -1,0 +1,64 @@
+Database:
+  managed-by: sql-settings.yml
+Debug: false
+Translation: https://raw.githubusercontent.com/InventivetalentDev/minecraft-assets/1.21.4/assets/minecraft/lang/ru_ru.json
+Levels:
+  StartExp: 500
+  StepExp: 50
+Quests:
+  Timezone: Europe/Moscow
+  MaxPerType: 3
+  Pools:
+    H12:
+      File: Quests/Pool12h.yml
+      Exp: 225
+      Size: 8
+      Period: 12h
+      Anchor: 2026-10-25 04:00
+    H24:
+      File: Quests/Pool24h.yml
+      Exp: 425
+      Size: 8
+      Period: 24h
+      Anchor: 2026-10-25 04:00
+    D3:
+      File: Quests/Pool3d.yml
+      Exp: 950
+      Size: 8
+      Period: 3d
+      Anchor: 2026-10-26 04:00
+  Actions:
+    KILL_MOB: Убить
+    BREED_MOB: Развести
+    HARVEST: Собрать урожай
+    BREAK_BLOCK: Сломать
+    BREAK_ITEM: Сломать
+    SUBMIT_ITEM: Сдать
+    CRAFT: Скрафтить
+TimeFormat:
+  Minutes: '{value}м'
+  Hours: '{value}ч {minutes}м'
+  Days: '{value}д {hours}ч {minutes}м'
+ProgressBar:
+  Segments: 10
+  Filled: <#00FF00>█
+  Empty: <#4D4D4D>█
+Rewards:
+  start: '%bruhfunsettings_theme_primary_or_ff0000%╔%bruhfunsettings_theme_text_or_ffffe6%
+    С {Статус}%bruhfunsettings_theme_text_or_ffffe6% статусом:'
+  entry: '%bruhfunsettings_theme_primary_or_ff0000%╠%bruhfunsettings_theme_text_or_ffffe6%
+    %bruhfunsettings_theme_primary_or_ff0000%-%bruhfunsettings_theme_text_or_ffffe6%
+    {Награда}'
+  claimable: '%bruhfunsettings_theme_primary_or_ff0000%╚%bruhfunsettings_theme_text_or_ffffe6%
+    %bruhfunsettings_theme_success_or_00ff00%(➥ нажмите, чтобы забрать)'
+  claimed: '%bruhfunsettings_theme_primary_or_ff0000%╚%bruhfunsettings_theme_text_or_ffffe6%
+    %bruhfunsettings_theme_success_or_00ff00%(✔ награда получена)'
+  locked: '%bruhfunsettings_theme_primary_or_ff0000%╚%bruhfunsettings_theme_text_or_ffffe6%
+    %bruhfunsettings_theme_primary_or_ff0000%(✘ награда недоступна)'
+  POINTS: Боевой баланс <#FF00FF>{Количество} ✇
+  EXP: Опыт пропуска %bruhfunsettings_theme_highlight_or_ffff00%{Количество}
+  CHARGES: Монеты чарджей <#CD00FF>{Количество} ⚡
+  CASE: '{Название}'
+  COMMAND: '{Название}'
+  active: '%bruhfunsettings_theme_text_or_ffffe6%Это ваш статус.'
+  activeUntil: '%bruhfunsettings_theme_text_or_ffffe6%Это ваш статус. Осталось: {Срок}'

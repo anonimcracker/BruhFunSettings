@@ -1,0 +1,93 @@
+menu: chat
+
+permissionCommand: lp user {player} permission set {node} {value}
+permissionWindow: 3s
+
+bindings:
+  clanScope:
+    msg: bruhfun.social.msg.clan
+    tp: bruhfun.social.tp.clan
+    pay: bruhfun.social.pay.clan
+  chatty:
+    colors: chatty.view.colors
+    decorations: chatty.view.decorations
+
+themedChat:
+  cooldown:
+    public: 25s
+    donate: 10s
+  permissions:
+    publish: admess.all
+    donate: group.strazh
+    donateRead: chat.donate.read
+  commands:
+    ad:
+    - ad
+    - advertisement
+    buy:
+    - buy
+    - buying
+    sell:
+    - sell
+    announce:
+    - bc
+    - announce
+    donate:
+    - dc
+    - dchat
+    - donchat
+    - donatchat
+    - donatechat
+    action:
+    - me
+    - action
+    - describe
+
+warmup:
+  enabled: true
+  delay: 3s
+  protocolLib:
+  - com.comphenix.protocol.wrappers.EnumWrappers#getDirectionClass
+  - com.comphenix.protocol.wrappers.EnumWrappers#getEntityPoseClass
+  - com.comphenix.protocol.wrappers.EnumWrappers#getPlayerActionClass
+  - com.comphenix.protocol.wrappers.EnumWrappers#getEntityUseActionClass
+  - com.comphenix.protocol.wrappers.EnumWrappers#getChatVisibilityClass
+  - com.comphenix.protocol.injector.packet.PacketRegistry#getServerPacketTypes
+  - com.comphenix.protocol.injector.packet.PacketRegistry#getClientPacketTypes
+  classes:
+  - WorldGuard:com.sk89q.worldguard.bukkit.util.Materials
+  - WorldGuard:com.sk89q.worldguard.bukkit.util.InteropUtils
+  - WorldGuard:com.sk89q.worldguard.protection.flags.Flags
+  - NBTAPI:de.tr7zw.nbtapi.NBTCompound
+  - NBTAPI:de.tr7zw.nbtapi.NBTItem
+  - NBTAPI:de.tr7zw.nbtapi.utils.nmsmappings.ReflectionMethod
+  - NBTAPI:de.tr7zw.nbtapi.utils.nmsmappings.ObjectCreator
+  - VirtualEntityApi:dev.by1337.virtualentity.core.syncher.EntityDataSerializers
+  - VirtualEntityApi:dev.by1337.virtualentity.core.nms.NmsUtil
+  - VirtualEntityApi:dev.by1337.virtualentity.core.virtual.VirtualEntityImpl
+  - VirtualEntityApi:dev.by1337.virtualentity.core.mappings.Mappings
+  - BruhFunMenu:t.me.bruhstudio.bruhfunmenu.menu.AbstractMenu
+  - BruhFunMenu:t.me.bruhstudio.bruhfunmenu.slot.impl.SlotContentImpl
+  - BruhFunMenu:t.me.bruhstudio.bruhfunmenu.menu.command.MenuCommands
+  - BruhFunMenu:t.me.bruhstudio.bruhfunmenu.command.CommandRunner
+  - BruhFunMenu:t.me.bruhstudio.bruhfunmenu.loader.MenuConfig
+  - BruhFunMenu:t.me.bruhstudio.bruhfunmenu.inventory.BukkitInventory
+  - BLib:dev.by1337.core.command.bcmd.argument.ArgumentSound
+  - BLib:dev.by1337.core.command.bcmd.argument.ArgumentDouble
+  - BLib:dev.by1337.core.command.bcmd.argument.util.NamespacedKeyTrie
+  - BLib:dev.by1337.core.util.math.FastExpressionParser
+  - WorldEdit:com.sk89q.worldedit.regions.selector.CuboidRegionSelector
+  - WorldEdit:com.sk89q.worldedit.extension.platform.PlatformManager
+  - WorldEdit:com.sk89q.worldedit.bukkit.BukkitPlayer
+  - NBTAPI:de.tr7zw.nbtapi.utils.nmsmappings.MojangToMapping
+  - ExecutableItems:com.ssomar.executableitems.listeners.player.custom.PlayerAllClickListener
+  - Chatty:reactor.core.scheduler.Schedulers
+  - Chatty:reactor.core.scheduler.BoundedElasticScheduler
+  - Chatty:reactor.core.publisher.Flux
+  - Chatty:reactor.core.publisher.Mono
+  - Chatty:reactor.core.publisher.FluxSubscribeOn
+  - BLib:dev.by1337.particle.ParticlePipelineManager
+  - WorldGuard:com.sk89q.worldguard.bukkit.listener.WorldGuardPlayerListener
+  - SCore:com.ssomar.score.events.PlayerJoinListener
+  - DecentHolograms:eu.decentsoftware.holograms.api.DHAPI
+  profile-version: 2

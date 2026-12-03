@@ -1,0 +1,61 @@
+id: 'bruhfunbattlepass:level_rewards'
+provider: 'bruhfunbattlepass:level_rewards'
+type: chest
+size: 54
+title: "<b><#ff0000>★ <#ff6600>Уровень #{Уровень} — Награды"
+
+items:
+  close:
+    slot: 17
+    material: tipped_arrow
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[✘]%bruhfunsettings_theme_accent_or_ff6600% Закрыть'
+    lore: []
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[BACK]'
+
+  Common:
+    slot: 30
+    material: lime_shulker_box
+    name: '<gray>Обычный статус'
+    lore:
+      - '{Блок}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelClaim {Уровень} {status}'
+
+  Premium:
+    slot: 31
+    material: light_blue_shulker_box
+    name: '<aqua>Премиум статус'
+    lore:
+      - '{Блок}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelClaim {Уровень} {status}'
+
+  Supreme:
+    slot: 32
+    material: purple_shulker_box
+    name: '<light_purple>Суприм статус'
+    lore:
+      - '{Блок}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelClaim {Уровень} {status}'
+
+  fill:
+    slot: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,18,19,20,21,22,23,24,25,26,27,28,29,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53
+    material: gray_stained_glass_pane
+    name: ' '
+    lore: []
+    all_flags: true
+    static: true

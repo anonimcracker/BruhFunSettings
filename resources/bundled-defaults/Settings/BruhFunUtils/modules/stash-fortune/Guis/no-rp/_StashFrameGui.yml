@@ -1,0 +1,34 @@
+id: 'bruhfunstashfortune:stash_frame'
+provider: 'bruhfunstashfortune:stash_frame'
+type: chest
+size: 45
+
+items:
+  b:
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+  c:
+    material: '%bruhfunsettings_theme_inner_material%'
+    name: '%bruhfunsettings_theme_inner_name%'
+  rewards:
+    material: written_book
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⭐]%bruhfunsettings_theme_accent_or_ff6600% Награды тайника"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы посмотреть"
+      - ""
+      - "%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Полный список того, что"
+      - "%bruhfunsettings_theme_text_or_ffffe6%можно вытянуть из тайника."
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+        - '[OPEN] bruhfunstashfortune:stash_rewards'
+  back:
+    material: tipped_arrow
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться..."
+    color: '#00FF0000'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+        - '[BACK]'

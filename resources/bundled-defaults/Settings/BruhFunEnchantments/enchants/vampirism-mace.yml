@@ -1,0 +1,40 @@
+name: Вампиризм
+item_types:
+- mace
+maxLevel: 2
+
+cooldown: 0
+players-only: true
+ignore-armor: true
+heal-percent: 100.0
+effects:
+  '1':
+    chance: 25
+    health: 2.0
+  '2':
+    chance: 40
+    health: 4.0
+
+sound:
+  enabled: false
+  sounds: []
+
+require-crit: false
+
+block-world: []
+block-regions: []
+block-world-message:
+- '&cЭто зачарование отключено в этом мире!'
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

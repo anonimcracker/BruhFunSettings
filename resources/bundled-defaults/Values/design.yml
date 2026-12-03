@@ -1,0 +1,76 @@
+item:
+  prefix:
+    name: '{primary|ff0000}[❖] {accent|ff6600}{prefix}'
+    active: '{text|ffffe6}Префикс уже установлен'
+    select: ' {accent|ff6600}➥ Нажмите{text|ffffe6}, чтобы установить'
+  action:
+    medal_hide: 'убрать'
+    medal_show: 'показать'
+    install: 'установить'
+    remove: 'снять'
+    buy: 'купить'
+  badge:
+    not_owned: '{primary|ff0000}[Не получено]'
+    shown: '{primary|00ff00}[Показывается]'
+    owned: '{highlight|ffff00}[Получено]'
+  status: '{accent|ff6600}⚑ {text|ffffe6}Статус: {state}'
+  rarity: '{tier}★ {text|ffffe6}Редкость: {rarity}'
+  guarantee: '{accent|ff007b}⚕ {text|ffffe6}Гарант: {highlight|ffff00}{current}{text|ffffe6}/{highlight|ffff00}{target} {text|ffffe6}открытий'
+  medal:
+    status: '{accent|ff6600}⚡ {text|ffffe6}Статус: {state}'
+    goal: '{primary|ff0000}★ {accent|ff6600}Достижение:'
+    required: ' {accent|ff6600}● {text|ffffe6}Требуется: {highlight|ffff00}{target} раз'
+    progress: ' {accent|ff6600}● {text|ffffe6}Прогресс: {highlight|ffff00}{current}{text|ffffe6}/{highlight|ffff00}{target}'
+  purchase:
+    label_item: 'Стоимость'
+    label_lootbox: 'Цена'
+    lootbox_name: '{primary|ff0000}[❖] {text|ffffe6}Лутбокс «{accent|ff6600}{lootbox}{text|ffffe6}» x{amount}'
+    amount: '{accent|ff6600}⚕ {text|ffffe6}Кол-во: {accent|ff6600}{amount}'
+    confirm: '{primary|00ff00}❰❰❰ [Зелёное стекло]{text|ffffe6} Купить'
+    cancel: '   {primary|ff0000}[Красное стекло]{text|ffffe6} Отменить {primary|ff0000}❱❱❱'
+menu:
+  filter:
+    selected: 'Выбранные'
+    available: 'Доступные'
+    all: 'Все'
+    active: "{success|00ff00}● {highlight|ffff00}{label}"
+    idle: "{accent|ff6600}● {text|ffffe6}{label}"
+  buy_lootbox: "{text|ffffe6}Лутбокс «{lootbox}{text|ffffe6}» x{count}"
+resolver:
+  price_line: "{success|00ff00}$ {text|ffffe6}Стоимость: {success|00ff00}{price} ТК"
+  balance_line: "<#009900>⛁ {text|ffffe6}Баланс: <#009900>{balance} ТК"
+  status_line: "{accent|ff6600}⚑ {text|ffffe6}Статус: {state}"
+  medal_selected: "{success|00ff00}[В профиле]"
+  medal_idle: "{highlight|ffff00}[Не выбрана]"
+  action:
+    medal_hide: "{accent|ff6600}➥ {text|ffffe6}Нажмите, чтобы убрать из профиля"
+    medal_show: "{accent|ff6600}➥ {text|ffffe6}Нажмите, чтобы показать в профиле"
+    prefix_active: "{text|ffffe6}Префикс уже установлен"
+    install: "{accent|ff6600}➥ {text|ffffe6}Нажмите, чтобы установить"
+    buy: "{accent|ff6600}➥ {text|ffffe6}Нажмите, чтобы купить"
+  preview:
+    prefix: '%bruhfunsettings_theme_primary_or_ff0000%⚡ {itemName} %player_name%'
+    elytra: '%bruhfunsettings_theme_text_or_ffffe6%{itemName}'
+    bracket_left: '«'
+    bracket_right: '»'
+holo:
+  colorful-theme: '1'
+  title: '<bold><gradient:#FC1F74:#FC81B3:#FC1F74>✦ <color:#FC468D>Л</color><color:#FC5999>у</color><color:#FC6DA6>т</color><color:#FC81B3>бо</color><color:#FC6DA6>к</color><color:#FC5999>с</color><color:#FC468D>ы</color> ✦</gradient></bold>'
+  hint: '<color:#FC6FA6>Нажмите</color><color:#FCFCE3>, чтобы открыть!</color>'
+  title-themed: '<bold><gradient:{palette_primary}:{palette_accent}:{palette_highlight}:{palette_accent}:{palette_primary}>✦ Лутбоксы ✦</gradient></bold>'
+  hint-themed: '<color:{palette_accent}>Нажмите</color>{text|fcfce3}, чтобы открыть!'
+  tickets: 'Билетов: {count}'
+  case_title: '<bold><gradient:#FC982E:#FCE16A:#FC982E>★ <color:#FCBD4D>К</color><color:#FCCF5B>е</color><color:#FCE16A>й</color><color:#FCCF5B>с</color><color:#FCBD4D>ы</color> ★</gradient></bold>'
+  case_hint: '<color:#FCC34D>Нажмите</color><color:#FCFCE3>, чтобы открыть!</color>'
+  case_title-themed: '<bold><gradient:{palette_primary}:{palette_accent}:{palette_highlight}:{palette_accent}:{palette_primary}>★ Кейсы ★</gradient></bold>'
+  case_hint-themed: '<color:{palette_accent}>Нажмите</color>{text|fcfce3}, чтобы открыть!'
+  case_keys: 'Ключей: {count}'
+  stash_title: '<gradient:#5D48B8:#977FEA:#5D48B8>🔒<color:#6B56C4> </color><color:#7A64D1>Т</color><color:#8871DD>а</color><color:#977FEA>йн</color><color:#8871DD>и</color><color:#7A64D1>к</color><color:#6B56C4> </color>🔒</gradient>'
+  stash_title-themed: '<gradient:{palette_primary}:{palette_accent}:{palette_highlight}:{palette_accent}:{palette_primary}>🔒 Тайник 🔒</gradient>'
+prefix:
+  tab_mark: '⚡'
+  default_word: 'игрок'
+  default_name: 'Игрок'
+  tab_bold: '%javascript_pbold%'
+  theme_color: '%bruhfunsettings_theme_prefix_color%'
+  theme_tab_color: '%bruhfunsettings_theme_tab_default_color%'

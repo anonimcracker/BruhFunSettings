@@ -1,0 +1,6 @@
+enabled: true
+delay-seconds: 60
+message: "<red>Данная команда недоступна в режиме AFK"
+bypass-permissions:
+  - group.titan
+allowed-commands: []

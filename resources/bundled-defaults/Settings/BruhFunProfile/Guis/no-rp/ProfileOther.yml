@@ -1,0 +1,233 @@
+id: 'bruhfunprofile:profile_other'
+provider: 'bruhfunprofile:profile_other'
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%❖ %bruhfunsettings_theme_accent_or_ff6600%Профиль %bruhfunsettings_theme_primary_or_ff0000%{player}"
+
+items:
+  outer:
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    static: true
+
+  inner:
+    material: '%bruhfunsettings_theme_inner_material%'
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    static: true
+
+  card:
+    material: 'player-{player}'
+    name: '{Ник}'
+    lore:
+      - '%bruhfunsettings_theme_primary_or_ff0000%✥%bruhfunsettings_theme_text_or_ffffe6% Наиграно: %bruhfunsettings_theme_primary_or_ff0000%{Наиграно}'
+      - '<#FF6A00>৩%bruhfunsettings_theme_text_or_ffffe6% Общее время: <#FF6A00>{ОбщееВремя}'
+      - '<#FFBF00>☠%bruhfunsettings_theme_text_or_ffffe6% Смертей: <#FFBF00>{Смерти}'
+      - '<#E9FF00>🗡%bruhfunsettings_theme_text_or_ffffe6% Убийств: <#E9FF00>{Убийства}'
+      - '<#00FF2A>⭐%bruhfunsettings_theme_text_or_ffffe6% Опыт: <#00FF2A>{Опыт}'
+      - '<#00FF94>$%bruhfunsettings_theme_text_or_ffffe6% Монет: <#00FF94>{Монеты}'
+      - '<#AA00FF>⛁%bruhfunsettings_theme_text_or_ffffe6% Токенов: <#AA00FF>{Токены}'
+      - '<#FF00AA>❄%bruhfunsettings_theme_text_or_ffffe6% Снежинки: <#FF00AA>{Снежинки}'
+    all_flags: true
+
+  medals:
+    material: sunflower
+    model_data: {floats: 1.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Медали'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%Тут обычно находятся'
+      - '%bruhfunsettings_theme_highlight_or_ffff00%медали%bruhfunsettings_theme_text_or_ffffe6% игрока'
+    all_flags: true
+
+  medal_1:
+    material: sunflower
+    name: '{Медаль1}'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Достижение:'
+      - '{Достижение1}'
+    all_flags: true
+
+  medal_2:
+    material: sunflower
+    name: '{Медаль2}'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Достижение:'
+      - '{Достижение2}'
+    all_flags: true
+
+  medal_3:
+    material: sunflower
+    name: '{Медаль3}'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Достижение:'
+      - '{Достижение3}'
+    all_flags: true
+
+  medal_4:
+    material: sunflower
+    name: '{Медаль4}'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Достижение:'
+      - '{Достижение4}'
+    all_flags: true
+
+  medal_5:
+    material: sunflower
+    name: '{Медаль5}'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Достижение:'
+      - '{Достижение5}'
+    all_flags: true
+
+  experience:
+    material: experience_bottle
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[🧪]%bruhfunsettings_theme_accent_or_ff6600% Отправить опыт'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы выбрать'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+        - '[PLUGIN] Experience'
+
+  auction:
+    material: gold_ingot
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⛁]%bruhfunsettings_theme_accent_or_ff6600% Аукцион игрока'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Action BruhFunAuction'
+
+  feed:
+    material: cooked_chicken
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚘]%bruhfunsettings_theme_accent_or_ff6600% Покормить игрока'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы выполнить'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Доступно от: %bruhfunsettings_theme_primary%Глава'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Action Feed'
+
+  teleport:
+    material: ender_pearl
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⇨]%bruhfunsettings_theme_accent_or_ff6600% Запрос на телепорт'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отправить'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Action Teleport'
+
+  report:
+    material: redstone
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% Пожаловаться'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы подать жалобу'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+        - '[PLAYER] report {player}'
+
+  heal:
+    material: apple
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[❤]%bruhfunsettings_theme_accent_or_ff6600% Исцелить игрока'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы выполнить'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Доступно от: %bruhfunsettings_theme_primary%Глава'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Action Heal'
+
+  ignore_add:
+    slot: 40
+    material: gray_dye
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[✘]%bruhfunsettings_theme_accent_or_ff6600% Игнорировать игрока'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы игнорировать'
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{ИгнорВключён} == false'
+    on_click:
+      commands:
+        - '[PLUGIN] Action Ignore'
+
+  ignore_remove:
+    slot: 40
+    material: lime_dye
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[✔]%bruhfunsettings_theme_accent_or_ff6600% Убрать игрока из игнора'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы убрать из игнора'
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{ИгнорВключён} == true'
+    on_click:
+      commands:
+        - '[PLUGIN] Action Ignore'
+
+animation:
+  - tick: 0
+    opcodes:
+      - sound: 'minecraft:block.ender_chest.open 0.5 0.9'
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - set: outer 36,37,43,44
+      - set: inner 38,39,40,41,42
+  - tick: 1
+    opcodes:
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - set: outer 27,35
+      - set: inner 28,29,30,31,32,33,34
+  - tick: 3
+    opcodes:
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - set: outer 18,26
+      - set: inner 19,20,21,22,23,24,25
+  - tick: 4
+    opcodes:
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - set: outer 9,17
+      - set: inner 10,11,12,13,14,15,16
+  - tick: 6
+    opcodes:
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - set: outer 0,1,7,8
+      - set: inner 2,3,4,5,6
+  - tick: 7
+    opcodes:
+      - remove: 40
+  - tick: 8
+    opcodes:
+      - set: teleport 30
+      - set: report 31
+      - set: heal 32
+  - tick: 10
+    opcodes:
+      - set: experience 21
+      - set: auction 22
+      - set: feed 23
+  - tick: 11
+    opcodes:
+      - set: medals 11,12,13,14,15
+      - set: medal_1 11
+      - set: medal_2 12
+      - set: medal_3 13
+      - set: medal_4 14
+      - set: medal_5 15
+  - tick: 13
+    opcodes:
+      - set: card 4

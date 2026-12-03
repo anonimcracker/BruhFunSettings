@@ -1,0 +1,329 @@
+Settings:
+  toggle: true
+  name: Мистический сундук
+  nameGui: <dark_purple>Мистический сундук
+  radius: 10
+  EventGpsWork: false
+  EventRtpWork: false
+CloseOnDestroy: true
+Item:
+  Material:
+    Random: SOUL_CAMPFIRE
+    Default: CAMPFIRE
+    Bogat: CAMPFIRE
+    Legendary: SOUL_CAMPFIRE
+  Glow: true
+  Name: <bold><#950000><obf>xxx</obf> <#a20000>С<#b00000>и<#bd0000>г<#ca0000>н<#d70000>а<#e50000>л<#f20000>ь<#ff0000>н<#f20000>ы<#e50000>й <#d70000>о<#ca0000>г<#bd0000>о<#b00000>н<#a20000>ь
+    <#950000><obf>xxx</obf></bold>
+  Lore:
+  - '<#ffffe6>Уровень лута: %loot%'
+  - ''
+  - <#aaaaaa>При помощи этого предмета
+  - <#aaaaaa>можно призвать оригинальный
+  - <#aaaaaa>Мистический Сундук!
+  - <blue>FunEvents
+Bossbar:
+  toggle: true
+  stroke:
+    started: '%bruhfunsettings_theme_highlight%Мистик откроется через %bruhfunsettings_theme_danger%{timer} сек'
+    activated: '%bruhfunsettings_theme_highlight%Мистик открыт. До удаления: %bruhfunsettings_theme_danger%{timer} сек'
+    destroy: '%bruhfunsettings_theme_highlight%Мистик открыт. До удаления: %bruhfunsettings_theme_danger%{timer} сек'
+  style: SEGMENTED_20
+  color: RED
+Spawn-Sound:
+  toggle: true
+  sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+Hologram:
+  toggle: true
+  line-height: 0.25
+  offset:
+    x: 0.5
+    y: 1.7
+    bottom: 2.0
+    z: 0.5
+  lines:
+    started:
+    - '%bruhfunsettings_theme_primary%[Мистический Сундук]'
+    - '%bruhfunsettings_theme_primary%<obf>|||</obf> %bruhfunsettings_theme_primary%Идёт активация. %bruhfunsettings_theme_primary%<obf>|||</obf>'
+    - '%bruhfunsettings_theme_primary%До открытия: %bruhfunsettings_theme_primary%{timer} сек'
+    activated:
+    - '%bruhfunsettings_theme_primary%[Мистический Сундук]'
+    - '%bruhfunsettings_theme_primary%<obf>|||</obf> %bruhfunsettings_theme_primary%Открыт! %bruhfunsettings_theme_primary%<obf>|||</obf>'
+    destroy:
+    - '%bruhfunsettings_theme_primary%[Мистический Сундук]'
+    - '%bruhfunsettings_theme_primary%<obf>|||</obf> %bruhfunsettings_theme_primary%Удаление. %bruhfunsettings_theme_primary%<obf>|||</obf>'
+Message:
+  prestart:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_event_gradient_border_7228d9_1c0a33% ╔═══╦═╦══╦═╦══╦══╦══╦══╗</gradient>'
+    - '%bruhfunsettings_theme_border_or_7228d9% ║'
+    - '%bruhfunsettings_theme_border_or_8a3ee6% ║%bruhfunsettings_theme_text_or_e3ccff%     <obf>%bruhfunsettings_theme_primary_or_c599ff%|||</obf>%bruhfunsettings_theme_primary_or_c599ff%   [Мистический
+      сундук]   <obf>%bruhfunsettings_theme_primary_or_c599ff%|||</obf>'
+    - '%bruhfunsettings_theme_border_or_8a3ee6% ║%bruhfunsettings_theme_text_or_e3ccff%   Появится уже через%bruhfunsettings_theme_highlight_or_c599ff%
+      3 минуты!'
+    - '%bruhfunsettings_theme_border_or_7228d9% ║'
+    - '%bruhfunsettings_theme_event_gradient_border_7228d9_1c0a33% ╚═══╩═╩══╩═╩══╩══╩══╩══╝</gradient>'
+  spawn:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_event_gradient_border_7228d9_1c0a33% ╔═══╦═╦══╦═╦══╦══╦══╦══╗</gradient>'
+    - '%bruhfunsettings_theme_border_or_7228d9% ║'
+    - '%bruhfunsettings_theme_border_or_8a3ee6% ║%bruhfunsettings_theme_text_or_e3ccff%     <obf>%bruhfunsettings_theme_primary_or_c599ff%|||</obf>%bruhfunsettings_theme_primary_or_c599ff%   [Мистический
+      сундук]   <obf>%bruhfunsettings_theme_primary_or_c599ff%|||</obf>'
+    - '%bruhfunsettings_theme_border_or_8a3ee6% ║%bruhfunsettings_theme_text_or_e3ccff%   Уровень лута:%bruhfunsettings_theme_highlight_or_c599ff%
+      %loot%'
+    - '%bruhfunsettings_theme_border_or_8a3ee6% ║%bruhfunsettings_theme_text_or_e3ccff%   Призван игроком:%bruhfunsettings_theme_highlight_or_c599ff%
+      {player}'
+    - '%bruhfunsettings_theme_border_or_8a3ee6% ║%bruhfunsettings_theme_text_or_e3ccff%   Появился на координатах%bruhfunsettings_theme_highlight_or_c599ff%
+      <hover:show_text:''%bruhfunsettings_theme_highlight_or_ffff00%➥ Нажмите%bruhfunsettings_theme_text_or_white%, чтобы установить %bruhfunsettings_theme_highlight_or_ffff00%GPS<newline>%bruhfunsettings_theme_text_or_white%Стрелка
+      компаса будет<newline>%bruhfunsettings_theme_text_or_white%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>%bruhfunsettings_theme_highlight_or_c599ff%{cords}</click></hover>'
+    - '%bruhfunsettings_theme_border_or_7228d9% ║'
+    - '%bruhfunsettings_theme_event_gradient_border_7228d9_1c0a33% ╚═══╩═╩══╩═╩══╩══╩══╩══╝</gradient>'
+  errors:
+    minY: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Минимальная высота: {minY}'
+    maxY: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Максимальная высота: {maxY}'
+    world: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Установить можно только в обычном мире.'
+    blockUp: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Сверху не должно быть блоков!'
+Time:
+  prestart: 180
+  start: 300
+  place: 300
+  activated: 60
+  destroy-toggle: false
+  destroy: 60
+Command:
+  enabled: true
+  place:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Идёт
+    активация, до открытия {timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Призвал: %bruhfunsettings_theme_highlight_or_ffff55%{player}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_highlight_or_ffff55%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_highlight_or_ffff55%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/event gps''>[{cords}]</click></hover>'
+  duration:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Сундук
+    открыт ({timer_pretty})'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Призвал: %bruhfunsettings_theme_highlight_or_ffff55%{player}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_highlight_or_ffff55%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_highlight_or_ffff55%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/event gps''>[{cords}]</click></hover>'
+  end:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    закончился, удаление через %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_accent_or_ffaa00%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  remove:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: Удаление'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_accent_or_ffaa00%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+settings:
+  particles:
+    underchest:
+      offset:
+        x: 0.5
+        y: 0.1
+        z: 0.5
+      radius: 1.0
+      points: 26
+      circle-speed: 4
+      started:
+        first:
+          particle: FLAME
+          points: 4
+          rotate: 4.5
+          amount: 0
+          v1: 0
+          v2: 0
+          v3: 0
+          speed: 0
+        second:
+          particle: SMOKE_NORMAL
+          points: 26
+          rotate: 0
+          amount: 0
+          v1: 0
+          v2: 0
+          v3: 0
+          speed: 0
+      activated:
+        first:
+          particle: SPELL_WITCH
+          points: 4
+          rotate: 4.5
+          amount: 0
+          v1: 0
+          v2: 0
+          v3: 0
+          speed: 0
+        second:
+          particle: DRAGON_BREATH
+          points: 26
+          rotate: 0
+          amount: 0
+          v1: 0
+          v2: 0
+          v3: 0
+          speed: 0
+      destroy:
+        first:
+          particle: SPELL_WITCH
+          points: 4
+          rotate: 4.5
+          amount: 0
+          v1: 0
+          v2: 0
+          v3: 0
+          speed: 0
+        second:
+          particle: DRAGON_BREATH
+          points: 26
+          rotate: 0
+          amount: 0
+          v1: 0
+          v2: 0
+          v3: 0
+          speed: 0
+    burst:
+      spawn:
+        soul:
+          particle: SOUL
+          amount: 100
+          v1: 0
+          v2: 0
+          v3: 0
+          speed: 0.09
+          offset:
+            x: 0.5
+            y: 0.5
+            z: 0.5
+        rod:
+          particle: END_ROD
+          amount: 100
+          v1: 0
+          v2: 0
+          v3: 0
+          speed: 0.09
+          offset:
+            x: 0.5
+            y: 0.5
+            z: 0.5
+      activated:
+        cloud:
+          particle: SOUL
+          amount: 100
+          v1: 0.3
+          v2: 0.3
+          v3: 0.3
+          speed: 0
+          offset:
+            x: 0.5
+            y: 0.8
+            z: 0.5
+        wave:
+          particle: SOUL
+          amount: 100
+          v1: 0
+          v2: 0
+          v3: 0
+          speed: 0.15
+          offset:
+            x: 0.5
+            y: 0.8
+            z: 0.5
+      destroy:
+        smoke:
+          particle: SMOKE_LARGE
+          amount: 75
+          v1: 0.1
+          v2: 0.1
+          v3: 0.1
+          speed: 0.1
+          offset:
+            x: 0.5
+            y: 0.5
+            z: 0.5
+  sound:
+    spawn:
+    - ENTITY_VEX_AMBIENT 1 0.65
+    - ENTITY_EVOKER_CAST_SPELL 1 0.8
+    activated: BLOCK_CHEST_OPEN 0.8 1
+    destroy: ENTITY_GENERIC_EXTINGUISH_FIRE 1 1
+    before-open:
+      countdown-time: 5
+      sound: BLOCK_NOTE_BLOCK_PLING 1 0.9
+Firework:
+  toggle: true
+  height: 2.5
+  power: 2
+  effects:
+  - type: BALL_LARGE
+    trail: true
+    flicker: true
+    colors:
+    - CC0000
+    - CC6000
+    fade:
+    - '800000'
+    - '804000'
+  - type: BURST
+    trail: true
+    flicker: true
+    colors:
+    - CC6000
+    - CCAA00
+    fade:
+    - '804000'
+    - '808000'
+  - type: STAR
+    trail: true
+    flicker: true
+    colors:
+    - CC6000
+    - CCAA00
+    fade:
+    - '804000'
+    - '808000'
+Generator:
+  world: world
+  material: ENDER_CHEST
+  maxY: 120
+  minY: 30
+  flags:
+    pvp: allow
+    bruhfunitems-use-schematics: deny
+    bruhfunitems-use-tntitems: deny
+    build: deny
+    block-break: deny
+    block-place: deny
+    tnt: deny
+    lighter: deny
+    creeper-explosion: deny
+    ghast-fireball: deny
+    other-explosion: deny
+    enderman-grief: deny
+    fire-spread: deny
+    snowman-trails: deny
+    ravager-grief: deny
+    lava-fire: deny
+    water-flow: deny
+    lava-flow: deny
+    ice-melt: deny
+    chest-access: deny
+    bruhfunweapons-use-schematics: deny
+  zone:
+    radius: 25
+    flags:
+      build: allow
+      block-break: deny
+      bruhfunitems-use-schematics: deny
+      bruhfunweapons-use-schematics: deny
+  place-delay: 1.4
+ChestSettings:
+  RealItems: false

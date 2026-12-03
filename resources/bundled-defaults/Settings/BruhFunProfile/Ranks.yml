@@ -1,0 +1,39 @@
+Игрок:
+  Group: default
+  Genitive: 'Игрока'
+Барон:
+  Group: baron
+  Genitive: 'Барона'
+Страж:
+  Group: strazh
+  Genitive: 'Стража'
+Герой:
+  Group: hero
+  Genitive: 'Героя'
+Аспид:
+  Group: aspid
+  Genitive: 'Аспида'
+Сквид:
+  Group: squid
+  Genitive: 'Сквида'
+Глава:
+  Group: glava
+  Genitive: 'Главы'
+Элита:
+  Group: elite
+  Genitive: 'Элиты'
+Титан:
+  Group: titan
+  Genitive: 'Титана'
+Принц:
+  Group: princ
+  Genitive: 'Принца'
+Князь:
+  Group: knyaz
+  Genitive: 'Князя'
+Герцог:
+  Group: gercog
+  Genitive: 'Герцога'
+Админ:
+  Group: admin
+  Genitive: 'Админа'

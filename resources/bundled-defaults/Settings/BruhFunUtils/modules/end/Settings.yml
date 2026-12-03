@@ -1,0 +1,258 @@
+Settings:
+  timeZone: "Europe/Moscow"
+
+wipeSettings:
+  date: "19.07.2026"
+  openEndAt: "14:00"
+
+timerSettings:
+  fireballAttack: 2
+
+dragonSettings:
+  health: 600.0
+  flight:
+    speed: 0.7
+    steering: 0.08
+    pointReachDistance: 8.0
+    centerReachDistance: 0.35
+    perchTurnRate: 0.05
+    flapIntervalTicks: 2
+    sequentialPoints: false
+    pointsBeforeCenter:
+      min: 6
+      max: 10
+    landingDuration: 30s
+    centerPoints:
+      - "0 108 0"
+    points:
+      - "58 108 0"
+      - "35 113 15"
+      - "41 118 41"
+      - "15 121 35"
+      - "0 122 58"
+      - "-15 121 35"
+      - "-41 118 41"
+      - "-35 113 15"
+      - "-58 108 0"
+      - "-35 103 -15"
+      - "-41 98 -41"
+      - "-15 95 -35"
+      - "0 94 -58"
+      - "15 95 -35"
+      - "41 98 -41"
+      - "35 103 -15"
+  fireball:
+    damage: 3.0
+    radius: 3.0
+    speed: 0.6
+    knockback: 0.4
+    mouthDistance: 5.0
+    mouthHeight: 2.5
+    cloudDuration: 10s
+    cloudDelay: 1s
+    cloudInterval: 1s
+  blockAnimation:
+    horizontalVelocity: 0.4
+    verticalVelocity:
+      min: 0.35
+      max: 0.55
+    lifetimeTicks: 40
+    restoreDelay: 90s
+    particleCount: 20
+    particleSpread: 0.3
+
+restrictionSettings:
+  blockFlightDuringEvent: true
+  endOnlyThroughPortal: true
+  blockedFlightCommands:
+    - fly
+    - efly
+    - essentials:fly
+    - essentials:efly
+
+chorusSettings:
+  enabled: true
+  regrowDelay: 60s
+
+rewardSettings:
+  pointStickName: "настройка наград - enderevent"
+  minPerPoint: 1
+  maxPerPoint: 1
+  pvpTimeAdd: 30
+
+eggSettings:
+  spawnHeight: 20.0
+  fallSpeedPerTick: 0.12
+  spawnDelay: 2s
+  visual:
+    teleportDuration: 3
+    scale: 0.5
+    scaleAmplitude: 0.06
+    scaleStep: 0.25
+    spinStep: 0.13
+    ringPoints: 4
+    ringStep: 0.5
+    ringRadius: 1.05
+    ringAmplitude: 0.2
+    ringPulse: 0.19
+    haloPoints: 16
+    haloRadius: 1.8
+
+hologramSettings:
+  text:
+    - "&d✦ Возрождение Эндер Дракона ✦"
+    - "&dчерез {time}"
+  coords:
+    world: world_the_end
+    coords: 0.5 110 0.5
+
+breakingBlocksAtDragon:
+  - AMETHYST_BLOCK
+  - AMETHYST_CLUSTER
+  - BAMBOO_SLAB
+  - BAMBOO_STAIRS
+  - BIRCH_STAIRS
+  - BLACK_CONCRETE
+  - POLISHED_BLACKSTONE_BRICKS
+  - POLISHED_BLACKSTONE_BRICK_WALL
+  - POLISHED_BLACKSTONE_BRICK_STAIRS
+  - CHISELED_POLISHED_BLACKSTONE
+  - BLACK_CONCRETE_POWDER
+  - BLACK_STAINED_GLASS_PANE
+  - BLACK_WOOL
+  - BLACKSTONE
+  - BLACKSTONE_SLAB
+  - BLACKSTONE_STAIRS
+  - BROWN_CONCRETE_POWDER
+  - BROWN_MUSHROOM_BLOCK
+  - CHISELED_SANDSTONE
+  - COBBLED_DEEPSLATE
+  - DARK_OAK_SLAB
+  - DARK_OAK_STAIRS
+  - DARK_OAK_TRAPDOOR
+  - DARK_PRISMARINE_STAIRS
+  - DEEPSLATE
+  - DEEPSLATE_BRICK_SLAB
+  - DEEPSLATE_BRICK_STAIRS
+  - DEEPSLATE_BRICK_WALL
+  - DEEPSLATE_TILE_SLAB
+  - DEEPSLATE_TILE_STAIRS
+  - DEEPSLATE_TILE_WALL
+  - DEEPSLATE_TILES
+  - END_ROD
+  - END_STONE_BRICK_SLAB
+  - PURPLE_CONCRETE
+  - PURPLE_CONCRETE_POWDER
+  - PURPUR_STAIRS
+  - PURPLE_WOOL
+  - END_STONE_BRICK_STAIRS
+  - END_STONE_BRICK_WALL
+  - END_STONE_BRICKS
+  - GOLD_BLOCK
+  - GRAY_STAINED_GLASS_PANE
+  - GREEN_CONCRETE
+  - GREEN_CONCRETE_POWDER
+  - GREEN_STAINED_GLASS_PANE
+  - LADDER
+  - LANTERN
+  - LARGE_AMETHYST_BUD
+  - LEVER
+  - LIGHT_WEIGHTED_PRESSURE_PLATE
+  - LIME_GLAZED_TERRACOTTA
+  - LIME_STAINED_GLASS_PANE
+  - LIME_WOOL
+  - PURPLE_GLAZED_TERRACOTTA
+  - MAGENTA_STAINED_GLASS
+  - MEDIUM_AMETHYST_BUD
+  - MOSS_BLOCK
+  - MUD_BRICK_SLAB
+  - MUD_BRICK_STAIRS
+  - MUD_BRICK_WALL
+  - PACKED_MUD
+  - POLISHED_BASALT
+  - POLISHED_BLACKSTONE_BRICK_SLAB
+  - POLISHED_BLACKSTONE_BUTTON
+  - PURPLE_STAINED_GLASS
+  - PURPLE_STAINED_GLASS_PANE
+  - PURPUR_BLOCK
+  - PURPUR_PILLAR
+  - PURPUR_SLAB
+  - RAW_GOLD_BLOCK
+  - SAND
+  - SANDSTONE
+  - SANDSTONE_SLAB
+  - SANDSTONE_STAIRS
+  - SANDSTONE_WALL
+  - SMALL_AMETHYST_BUD
+  - SMITHING_TABLE
+  - SMOOTH_SANDSTONE
+  - SMOOTH_SANDSTONE_STAIRS
+  - SOUL_SAND
+  - SPRUCE_STAIRS
+  - SPRUCE_TRAPDOOR
+  - STRIPPED_DARK_OAK_LOG
+  - STRIPPED_SPRUCE_LOG
+  - TUFF
+  - TUFF_SLAB
+  - TUFF_STAIRS
+  - WARPED_TRAPDOOR
+
+bossbarSettings:
+  forSpawnDragon:
+    text: "До спавна Эндер Дракона: {time}"
+    color: PURPLE
+    type: PROGRESS
+    visibleFor: 5m
+    visibleWorld: world_the_end
+  forActiveDragon:
+    enabled: true
+    text: "Эндер Дракон"
+    color: PURPLE
+    type: PROGRESS
+    visibleWorld: world_the_end
+
+coordsSettings:
+  dragonSpawn:
+    world: world_the_end
+    coords: 0 110 0
+  joinInEnd:
+    world: world_the_end
+    coords:
+      - 46 88 0
+      - 0 88 43
+      - 42 88 7
+      - 1 88 -47
+      - 29 87 -81
+      - 73 88 -14
+      - 72 88 21
+      - 33 87 80
+  enderCrystal:
+    world: world_the_end
+    coords:
+      - 25 120 -58
+      - 58 115 -25
+      - 58 111 25
+      - 25 113 58
+      - 25 115 58
+      - 58 117 25
+      - 58 117 -25
+      - 25 115 -58
+  enderEgg:
+    world: world_the_end
+    coords:
+      - 41 88 51
+      - 39 88 -36
+      - 34 87 -77
+      - 73 87 49
+
+timingForSpawn:
+  - "17:00"
+  - "21:00"
+
+countdownMinutes:
+  - 99999
+
+playerClaimedEggSettings:
+  pvpTimeAdd: 30
+  effectsAdd:
+    - "GLOWING;30;1"

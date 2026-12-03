@@ -1,0 +1,37 @@
+name: Мощность
+item_types:
+- mace
+maxLevel: 3
+
+min-fall-distance: 1.5
+armor-damage:
+  '1': 40
+  '2': 80
+  '3': 150
+per-fall-block: 0
+ignore-unbreaking: false
+
+sound:
+  enabled: false
+  play-to-victim: false
+  sounds: []
+
+require-crit: false
+
+block-world: []
+block-regions: []
+block-world-message:
+- '&cЭто зачарование отключено в этом мире!'
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

@@ -1,0 +1,62 @@
+defaults:
+  chunk-radius: 10
+  verify-ticks: 20
+  search:
+    horizontal: 96
+    vertical: 64
+    markers:
+      - TRIAL_SPAWNER
+      - VAULT
+  bounds:
+    mode: CENTER_BOX
+    horizontal: 72
+    min-y-offset: 28
+    max-y-offset: 28
+    base-min-y-offset: 36
+    expand-x: 0
+    expand-y: 0
+    expand-z: 0
+  prepare:
+    enabled: false
+    clear:
+      radius: 0
+      upper-height: 0
+      lower-height: 0
+      keep-bedrock: true
+    floor:
+      enabled: false
+      from-y-offset: -10
+      to-y-offset: -1
+      palette: {}
+profiles:
+  Warden:
+    chunk-radius: 14
+    verify-ticks: 60
+    search:
+      horizontal: 176
+      vertical: 88
+      markers:
+        - REINFORCED_DEEPSLATE
+        - SCULK_SHRIEKER
+    bounds:
+      mode: EXPAND
+      expand-x: 12
+      expand-y: 8
+      expand-z: 12
+    prepare:
+      enabled: true
+      clear:
+        radius: 80
+        upper-height: 40
+        lower-height: 40
+        keep-bedrock: true
+      floor:
+        enabled: true
+        from-y-offset: -10
+        to-y-offset: -1
+        palette:
+          SCULK: 0.25
+          COBBLED_DEEPSLATE: 0.20
+          DEEPSLATE_BRICKS: 0.15
+          CRACKED_DEEPSLATE_BRICKS: 0.10
+          DEEPSLATE: 0.30

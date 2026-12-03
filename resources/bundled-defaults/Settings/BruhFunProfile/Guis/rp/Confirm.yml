@@ -1,0 +1,54 @@
+id: 'bruhfunprofile:confirm'
+provider: 'bruhfunprofile:confirm'
+type: chest
+size: 27
+title: "<font:minecraft:ts>%bruhfunsettings_theme_title%0B<white>1E2z2L</white></font>"
+
+items:
+  accept:
+    slot: 0,1,2,9,10,11,18,19,20
+    material: paper
+    model_data: {floats: 1.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_success_or_00ff00%[Купить]'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы подтвердить покупку'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] ConfirmAccept'
+
+  deny:
+    slot: 6,7,8,15,16,17,24,25,26
+    material: paper
+    model_data: {floats: 1.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[Отменить]'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отменить'
+    all_flags: true
+    on_click:
+      commands:
+        - '[back]'
+
+  subject:
+    slot: 13
+    material: '{ПодтверждениеМатериал}'
+    name: '{ПодтверждениеНазвание}'
+    lore:
+      - '{ПодтверждениеЛор}'
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - '%bruhfunsettings_theme_success_or_00ff00%❰❰❰ [Зелёное стекло]%bruhfunsettings_theme_text_or_ffffe6% Купить'
+      - '    %bruhfunsettings_theme_primary_or_ff0000%[Красное стекло]%bruhfunsettings_theme_text_or_ffffe6% Отменить %bruhfunsettings_theme_primary_or_ff0000%❱❱❱'
+    all_flags: true
+
+menu-events:
+  on_open:
+    commands:
+      - sound: 'minecraft:ui.button.click 1.0 1.0'

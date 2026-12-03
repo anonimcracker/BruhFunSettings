@@ -1,0 +1,153 @@
+id: bruhfundesign:customization
+provider: bruhfundesign:design_menu
+type: chest
+size: 54
+title: "<font:minecraft:design>%bruhfunsettings_theme_title%0A<white>1P2z2I</white></font>"
+items:
+  a:
+    slot: 0,1,2,9,10,11
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Установить Титул"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Титул%bruhfunsettings_theme_text_or_ffffe6% - это надпись справа"
+    - "%bruhfunsettings_theme_text_or_ffffe6%от вашего никнейма. Примеры:"
+    - ""
+    - "%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_left%%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_right% %player_name% %bruhfunsettings_theme_primary_or_ff0000%Черт"
+    - "%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_left%%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_right% %player_name% %bruhfunsettings_theme_primary_or_ff0000%Комик"
+    - "%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_left%%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_right% %player_name% %bruhfunsettings_theme_primary_or_ff0000%Хулиган"
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:lootboxes_page_1'
+  b:
+    slot: 3,4,5,12,13,14
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Скобки префикса"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_text_or_ffffe6%Примеры:"
+    - "%bruhfunsettings_theme_text_or_ffffe6%⎰%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%⎱ %player_name%"
+    - "%bruhfunsettings_theme_text_or_ffffe6%⦅%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%⦆ %player_name%"
+    - "%bruhfunsettings_theme_text_or_ffffe6%◀%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%▶ %player_name%"
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:lootboxes_brackets'
+  c:
+    slot: 6,7,8,15,16,17
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Установить цвет"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Откроем%bruhfunsettings_theme_text_or_ffffe6% меню для"
+    - "%bruhfunsettings_theme_text_or_ffffe6%установки цвета:"
+    - " %bruhfunsettings_theme_primary_or_ff0000%● %bruhfunsettings_theme_text_or_ffffe6%Титула"
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:lootboxes_page_2'
+  d:
+    slot: 18,19,20,27,28,29
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Медали"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Медали%bruhfunsettings_theme_text_or_ffffe6% - это значки"
+    - "%bruhfunsettings_theme_text_or_ffffe6%достижений в %bruhfunsettings_theme_highlight_or_ffff00%/profile"
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:medal_storage'
+  e:
+    slot: 21,22,23,30,31,32
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Эффекты убийства"
+    lore:
+    - "%bruhfunsettings_theme_accent_or_ff6600%➥%bruhfunsettings_theme_text_or_ffffe6% Раздел в разработке,"
+    - " %bruhfunsettings_theme_text_or_ffffe6%откроется позже."
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Анимации%bruhfunsettings_theme_text_or_ffffe6% отображаются"
+    - "%bruhfunsettings_theme_text_or_ffffe6%при убийстве игрока."
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[PLUGIN] NotOpened'
+  f:
+    slot: 24,25,26,33,34,35
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Элитры"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Текстуры элитр%bruhfunsettings_theme_text_or_ffffe6% изменяют"
+    - "%bruhfunsettings_theme_text_or_ffffe6%внешний вид ваших элитр."
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:lootboxes_elytra'
+  g:
+    slot: 36,37,38,45,46,47
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Префиксы"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Префикс%bruhfunsettings_theme_text_or_ffffe6% — это надпись"
+    - "%bruhfunsettings_theme_text_or_ffffe6%перед вашим никнеймом."
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:prefix_storage'
+  h:
+    slot: 39,40,41,42,43,44,48,49,50,51,52,53
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Скоро..."
+    lore: []
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+
+menu-events:
+  on_open:
+  - sound: minecraft:ui.button.click 1.0 1.0

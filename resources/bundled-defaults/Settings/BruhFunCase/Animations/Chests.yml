@@ -1,0 +1,85 @@
+
+id: chests
+type: chests
+name: 'Сундуки'
+
+auto-open: default
+
+settings:
+  title:
+    delay: 0
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Выбирай!'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+
+  hide-block: false
+  hide-hologram: true
+  bar-lead: 0
+  hit-sound: NONE
+
+  positions:
+    - { x: 1, y: 0, z: 3, facing: north }
+    - { x: -1, y: 0, z: 3, facing: north }
+    - { x: -3, y: 0, z: 1, facing: east }
+    - { x: -3, y: 0, z: -1, facing: east }
+    - { x: -1, y: 0, z: -3, facing: south }
+    - { x: 1, y: 0, z: -3, facing: south }
+    - { x: 3, y: 0, z: -1, facing: west }
+    - { x: 3, y: 0, z: 1, facing: west }
+
+  spawn:
+    delay: 150
+    block: CHEST
+    sound: 'BLOCK_NETHERITE_BLOCK_PLACE MASTER 1 1'
+
+  ring:
+    enabled: true
+    particle: FLAME
+    center: { x: 0.5, y: 3.0, z: 0.5 }
+    radius: 4.0
+    step: 0.06981317
+    max-angle: 12.5664
+    period: 3
+
+  select:
+    timeout: 10000
+    target: BLOCK
+    open-lid: true
+    sound: 'BLOCK_CHEST_OPEN MASTER 1 1 at=0.5,0,0.5'
+    lid-sound: 'BLOCK_CHEST_OPEN BLOCKS 0.5 0.90-1.00 at=0.5,0.5,0.5'
+
+  prize:
+    offset: { x: 0.5, y: 1.0, z: 0.5 }
+    name-visible: true
+
+  outline:
+    enabled: true
+    particle: FLAME
+    mode: RANDOM_EDGES
+    points-per-tick: 4
+    period: 1
+    y: 0
+    delay: 0
+    only-chosen: true
+    until-end: true
+
+  reveal:
+    idle: 2500
+    open-lid: true
+    break: false
+    fake-prize: true
+    sound: 'BLOCK_ENDER_CHEST_OPEN MASTER 1 1'
+    lid-sound: 'BLOCK_CHEST_OPEN BLOCKS 0.5 0.90-1.00 at=0.5,0.5,0.5'
+
+  finish:
+    driven-by-subclass: false
+    before-end: 3600
+    sound: 'BLOCK_NETHERITE_BLOCK_BREAK MASTER 1 1'
+    break-particle:
+      particle: ITEM
+      item: CHEST
+      speed: 0.1
+      grid: 0.25
+      fill: 0.375

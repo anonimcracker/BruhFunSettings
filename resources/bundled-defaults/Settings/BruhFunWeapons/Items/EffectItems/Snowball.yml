@@ -1,0 +1,134 @@
+ThrowEffect: Snowball
+Enabled: true
+RequireTargets: true
+
+ThrowSound: ENTITY_SNOWBALL_THROW 0.5 0.387
+HitSound: ENTITY_ZOMBIE_VILLAGER_CURE 0.7 1.2
+Cooldown: 20s
+Radius: 7
+Freezing: 1s
+FreezingAdd: ENEMY
+
+Item:
+  Material: SNOWBALL
+  Name: <gradient:#00FFC1:#01DDC3>[★] Снежок заморозка</gradient>
+  Lore:
+  - <#555555>●<#ffffff> <#aaaaaa>Каст:<#ffffff> <#5555ff>Ледяная сфера
+  - <#555555>●<#ffffff> <#aaaaaa>Радиус:<#ffffff> <#5555ff>7 блоков
+  - ''
+  - '<#555555>●<#ffffff> <#aaaaaa>Эффекты для противников:'
+  - <#555555>-<#ffffff> <#ff5555>Заморозка (00:01)
+  - <#555555>-<#ffffff> <#ff5555>Слабость (00:05)
+  glow: false
+  custom_model_data: 0
+  enchantments: {}
+  flags: []
+
+Particles:
+- type: CLOUD
+  Count: 80
+  Offset:
+  - 1.6
+  - 1.6
+  - 1.6
+  Extra: 0.05
+  Shape: CLOUD
+  speed: 0
+  radius: 0
+  y: 0
+  size: 0
+  locations: &id001 []
+- type: SNOWBALL
+  Count: 0
+  Offset:
+  - 1.0
+  - 1.0
+  - 1.0
+  Extra: 0.15
+  Shape: CLOUD
+  speed: 0
+  radius: 0
+  y: 0
+  size: 0
+  locations: *id001
+- type: SNOWBALL
+  Count: 0
+  Offset:
+  - -1.0
+  - 1.0
+  - 1.0
+  Extra: 0.15
+  Shape: CLOUD
+  speed: 0
+  radius: 0
+  y: 0
+  size: 0
+  locations: *id001
+- type: SNOWBALL
+  Count: 0
+  Offset:
+  - 1.0
+  - -1.0
+  - 1.0
+  Extra: 0.15
+  Shape: CLOUD
+  speed: 0
+  radius: 0
+  y: 0
+  size: 0
+  locations: *id001
+- type: SNOWBALL
+  Count: 0
+  Offset:
+  - 1.0
+  - 1.0
+  - -1.0
+  Extra: 0.15
+  Shape: CLOUD
+  speed: 0
+  radius: 0
+  y: 0
+  size: 0
+  locations: *id001
+- type: SNOWBALL
+  Count: 30
+  Offset:
+  - 1.5
+  - 1.5
+  - 1.5
+  Extra: 0.0
+  Shape: CLOUD
+  speed: 0
+  radius: 0
+  y: 0
+  size: 0
+  locations: *id001
+- type: DUST
+  Count: 10
+  Radius: 5.5
+  Extra: 1.0
+  Speed: 6.0
+  Size: 1.0
+  Shape: RIBBONS
+  y: 0
+  offset:
+  - 0
+  - 0
+  - 0
+  locations: *id001
+
+PotionEffects:
+- type: SLOW
+  Add: ENEMY
+  Duration: 6s
+  Amplifier: 5
+- type: WEAKNESS
+  Add: ENEMY
+  Duration: 5s
+  Amplifier: 0
+Fire: false
+BackInvisible: false
+ClearEffects: false
+GodMode: false
+FireTime: 0
+AllyRadius: 0.0

@@ -1,0 +1,72 @@
+Effect: Diz
+Enabled: true
+RequireTargets: true
+
+Sounds: ENTITY_ILLUSIONER_PREPARE_MIRROR 1.0 1.0
+Cooldown: 60s
+Radius: 10
+
+Item:
+  Material: ENDER_EYE
+  Name: <gradient:#00e45d:#008aff>[★] Дезор</gradient><#1479f7>и<gradient:#2868f0:#a100c2>ентация</gradient>
+  Lore:
+  - <#555555>●<#ffffff> <#aaaaaa>Каст:<#ffffff> <#5555ff>Звуковая волна
+  - <#555555>●<#ffffff> <#aaaaaa>Радиус:<#ffffff> <#5555ff>10 блоков
+  - ''
+  - '<#555555>●<#ffffff> <#aaaaaa>Эффекты для противников:'
+  - <#555555>-<#ffffff> <#ff5555>Иссушение III (00:10)
+  - <#555555>-<#ffffff> <#ff5555>Замедление V (00:05)
+  - <#555555>-<#ffffff> <#ff5555>Утомление V (00:05)
+  - <#555555>-<#ffffff> <#ff5555>Слепота (00:03)
+  - <#555555>-<#ffffff> <#ff5555>Тошнота (00:03)
+  - ''
+  - <#aaaaaa>Чем ближе цель, тем дольше
+  - <#aaaaaa>длительность эффектов
+  glow: false
+  custom_model_data: 0
+  enchantments: {}
+  flags: []
+
+Particles:
+- type: DRAGON_BREATH
+  Count: 360
+  Shape: CIRCLE
+  Radius: 1.0
+  Speed: 0.2
+  Y: 0.5
+  extra: 0
+  size: 0
+  offset:
+  - 0
+  - 0
+  - 0
+  locations: []
+  power: 1.0
+
+PotionEffects:
+- type: BLINDNESS
+  Add: ENEMY
+  Duration: 3s
+  Amplifier: 0
+- type: SLOW
+  Add: ENEMY
+  Duration: 5s
+  Amplifier: 4
+- type: WITHER
+  Add: ENEMY
+  Duration: 10s
+  Amplifier: 2
+- type: SLOW_DIGGING
+  Add: ENEMY
+  Duration: 5s
+  Amplifier: 4
+- type: CONFUSION
+  Add: ENEMY
+  Duration: 3s
+  Amplifier: 0
+Fire: false
+BackInvisible: false
+ClearEffects: false
+GodMode: false
+FireTime: 0
+AllyRadius: 0.0

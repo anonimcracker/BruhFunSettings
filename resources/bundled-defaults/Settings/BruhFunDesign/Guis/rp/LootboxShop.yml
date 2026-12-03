@@ -1,0 +1,25 @@
+id: bruhfundesign:lootbox_shop
+provider: bruhfundesign:design_menu
+type: chest
+size: 54
+title: "<font:minecraft:design>%bruhfunsettings_theme_title%0A<white>1W2z2O</white></font>"
+items:
+  a:
+    slot: 48,49,50
+    name: "%bruhfunsettings_theme_primary_or_00ff00%[Магазин лутбоксов]"
+    lore:
+      - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+      - ""
+      - "%bruhfunsettings_theme_text_or_ffffe6%За %bruhfunsettings_theme_highlight_or_ffff00%Токены%bruhfunsettings_theme_text_or_ffffe6% можно купить"
+      - "%bruhfunsettings_theme_highlight_or_ffff00%лутбоксы%bruhfunsettings_theme_text_or_ffffe6%."
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] MenuClick lootbox_shop a'

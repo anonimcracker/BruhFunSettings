@@ -1,0 +1,101 @@
+id: 'bruhfundmarket:offers'
+provider: 'bruhfundmarket:offers'
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_primary_or_cc0000%❖  ДонМаркет:%bruhfunsettings_theme_primary_or_ff0000% Биржа"
+
+items:
+  lot:
+    slot: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35
+    material: '{Материал}'
+    name: '%bruhfunsettings_theme_accent_or_ff5555%❖%bruhfunsettings_theme_accent_or_ffaa00% {Название}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ffaa00% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы убрать'
+      - '<st>%bruhfunsettings_theme_border_or_ff0000%                         '
+      - '%bruhfunsettings_theme_highlight_or_ffff55% ● %bruhfunsettings_theme_text_or_ffffff%Дилер:%bruhfunsettings_theme_highlight_or_ffff55% {Дилер}'
+      - '{Цель}'
+      - '%bruhfunsettings_theme_accent_or_ffaa00% $ %bruhfunsettings_theme_text_or_ffffff%Монет:%bruhfunsettings_theme_primary_or_55ff55% {Монеты}'
+      - '%bruhfunsettings_theme_accent_or_ff5555% {Знак} %bruhfunsettings_theme_text_or_ffffff%Курс:%bruhfunsettings_theme_highlight_or_ffff55% {Курс}%bruhfunsettings_theme_text_or_ffffff% за%bruhfunsettings_theme_primary_or_ff0066% 1⚡'
+      - '%bruhfunsettings_theme_primary_or_aa0000% ⟲ %bruhfunsettings_theme_text_or_ffffff%Истекает:%bruhfunsettings_theme_accent_or_ff5555% {Истекает}'
+      - '<st>%bruhfunsettings_theme_border_or_ff0000%                         '
+      - '%bruhfunsettings_theme_primary_or_ff0066% ⚕%bruhfunsettings_theme_text_or_ffffff% Цена:%bruhfunsettings_theme_primary_or_ff0066% {Цена}⚡'
+      - '%bruhfunsettings_theme_accent_or_caff17% ⚡%bruhfunsettings_theme_text_or_ffffff% Биржа баланс:%bruhfunsettings_theme_accent_or_caff17% {Биржа}'
+      - '<st>%bruhfunsettings_theme_border_or_ff0000%                         '
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{Истёк} == false'
+    on_click:
+      commands:
+        - '[PLUGIN] RemoveLot {Лот}'
+
+  lot_expired:
+    slot: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35
+    priority: 1
+    material: '{Материал}'
+    name: '%bruhfunsettings_theme_accent_or_ff5555%❖%bruhfunsettings_theme_accent_or_ffaa00% {Название}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ffaa00% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы забрать'
+      - '<st>%bruhfunsettings_theme_border_or_ff0000%                         '
+      - '%bruhfunsettings_theme_highlight_or_ffff55% ● %bruhfunsettings_theme_text_or_ffffff%Дилер:%bruhfunsettings_theme_highlight_or_ffff55% {Дилер}'
+      - '{Цель}'
+      - '%bruhfunsettings_theme_accent_or_ffaa00% $ %bruhfunsettings_theme_text_or_ffffff%Монет:%bruhfunsettings_theme_primary_or_55ff55% {Монеты}'
+      - '%bruhfunsettings_theme_accent_or_ff5555% {Знак} %bruhfunsettings_theme_text_or_ffffff%Курс:%bruhfunsettings_theme_highlight_or_ffff55% {Курс}%bruhfunsettings_theme_text_or_ffffff% за%bruhfunsettings_theme_primary_or_ff0066% 1⚡'
+      - '%bruhfunsettings_theme_primary_or_aa0000% ⟲ %bruhfunsettings_theme_text_or_ffffff%Статус:%bruhfunsettings_theme_accent_or_ff5555% Истёк'
+      - '<st>%bruhfunsettings_theme_border_or_ff0000%                         '
+      - '%bruhfunsettings_theme_primary_or_ff0066% ⚕%bruhfunsettings_theme_text_or_ffffff% Цена:%bruhfunsettings_theme_primary_or_ff0066% {Цена}⚡'
+      - '%bruhfunsettings_theme_accent_or_caff17% ⚡%bruhfunsettings_theme_text_or_ffffff% Биржа баланс:%bruhfunsettings_theme_accent_or_caff17% {Биржа}'
+      - '<st>%bruhfunsettings_theme_border_or_ff0000%                         '
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{Истёк} == true'
+    on_click:
+      commands:
+        - '[PLUGIN] RemoveLot {Лот}'
+
+  lot_missing:
+    slot: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35
+    priority: 2
+    material: '{Материал}'
+    name: '%bruhfunsettings_theme_accent_or_ff5555%❖%bruhfunsettings_theme_muted_or_aaaaaa% {Название}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ffaa00% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы забрать монеты'
+      - '<st>%bruhfunsettings_theme_border_or_ff0000%                         '
+      - '%bruhfunsettings_theme_highlight_or_ffff55% ● %bruhfunsettings_theme_text_or_ffffff%Дилер:%bruhfunsettings_theme_highlight_or_ffff55% {Дилер}'
+      - '{Цель}'
+      - '%bruhfunsettings_theme_accent_or_ffaa00% $ %bruhfunsettings_theme_text_or_ffffff%Монет:%bruhfunsettings_theme_primary_or_55ff55% {Монеты}'
+      - '%bruhfunsettings_theme_primary_or_aa0000% ⟲ %bruhfunsettings_theme_text_or_ffffff%Статус:%bruhfunsettings_theme_accent_or_ff5555% Товар снят с продажи'
+      - '<st>%bruhfunsettings_theme_border_or_ff0000%                         '
+      - '%bruhfunsettings_theme_muted_or_aaaaaa% Этот товар больше не продаётся'
+      - '%bruhfunsettings_theme_muted_or_aaaaaa% заберите монеты обратно'
+      - '<st>%bruhfunsettings_theme_border_or_ff0000%                         '
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{Пропал} == true'
+    on_click:
+      commands:
+        - '[PLUGIN] RemoveLot {Лот}'
+
+  empty:
+    slot: 22
+    material: dead_bush
+    name: '%bruhfunsettings_theme_muted_or_aaaaaa%Пустая страница'
+    lore: []
+
+  back:
+    slot: 36
+    material: spectral_arrow
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться..'
+    lore: []
+    all_flags: true
+    static: true
+    on_click:
+      commands:
+        - '[PLUGIN] OpenOrders'
+
+menu-events:
+  on_open:
+    commands:
+      - sound: 'minecraft:ui.button.click 1.0 1.0'

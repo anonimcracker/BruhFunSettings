@@ -1,0 +1,30 @@
+name: Бульдозер
+durability-per-block: 2
+item_types:
+- pickaxe
+- shovel
+blocked-blocks:
+- FURNACE
+maxLevel: 2
+block-world:
+- duel
+enable-particles: true
+particle: FLAME
+count: 1
+speed: 0.1
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+
+work-when-disabled: false
+drop-when-disabled: true
+block-regions: []
+block-world-message: []
+cancel-break-when-disabled: false

@@ -1,0 +1,505 @@
+id: bruhfundesign:no_rp_lootbox_space
+provider: bruhfundesign:design_menu
+type: chest
+size: 54
+title: "<b>%bruhfunsettings_theme_accent_or_ff6600%Лутбокс: <#FF00FF>Космические просторы"
+items:
+  b:
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  ac:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#191028>Пустота"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space ac"
+  c:
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  d:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться..."
+    lore: []
+    all_flags: true
+    material: tipped_arrow
+    color: "#00FF0000"
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] OpenBackMenu previous"
+  e:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#C0C2D3>Лунный свет"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space e"
+  f:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#B092D9>Сиреневый"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space f"
+  g:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#804AB5>Чароит"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space g"
+  h:
+    name: "%bruhfunsettings_theme_primary_or_00ff00%[Купить]"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Выбрать количество"
+    - "%bruhfunsettings_theme_accent_or_ff6600%[Shift+ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Купить 1 лутбокс"
+    material: lime_dye
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space h"
+    on_shift_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] BuyCase space 1 lootbox_space"
+  i:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#595C78>Стальной"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space i"
+  j:
+    name: "%bruhfunsettings_theme_accent_or_ff6600%[i] Как работает рандом?"
+    lore:
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%⏵ %bruhfunsettings_theme_text_or_ffffe6%Шансы выпадения:"
+    - "<#FFC800>✦ %bruhfunsettings_theme_text_or_ffffff%<gradient:#FFC800:#FF9600>Обычный</gradient><gradient:#FFC800:#FF9600> 61.9%</gradient>"
+    - "<#34D6FE>✦ %bruhfunsettings_theme_text_or_ffffff%<gradient:#34D6FE:#00CFFF>Редкий</gradient><gradient:#34D6FE:#00CFFF> 28.9%</gradient>"
+    - "<#FF007B>✦ %bruhfunsettings_theme_text_or_ffffff%<gradient:#FF007B:#FF0F71>Легендарный</gradient><gradient:#FF007B:#FF0F71> 9.3%</gradient>"
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%⏵ %bruhfunsettings_theme_text_or_ffffe6%Уникальная редкость"
+    - "%bruhfunsettings_theme_text_or_ffffe6%выдаётся %bruhfunsettings_theme_highlight_or_ffff00%бесплатно"
+    - "%bruhfunsettings_theme_text_or_ffffe6%после получения всех"
+    - "%bruhfunsettings_theme_text_or_ffffe6%остальных элементов"
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%⏵ %bruhfunsettings_theme_text_or_ffffe6%Если дизайн уже есть -"
+    - "%bruhfunsettings_theme_text_or_ffffe6%получите %bruhfunsettings_theme_primary_or_00ff00%токены%bruhfunsettings_theme_text_or_ffffe6%."
+    - ""
+    - "%bruhfunsettings_theme_primary_or_6600ff%✦ %bruhfunsettings_theme_text_or_ffffe6%Получено: %bruhfunsettings_theme_highlight_or_ffff00%{owned}%bruhfunsettings_theme_accent_or_ff6600%/{total} ({percent}%)"
+    material: name_tag
+  k:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#989BB3>Платина"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space k"
+  l:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#2929A3>Индиго"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space l"
+  m:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#25273C>Бездна"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space m"
+  n:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#7888D9>Васильковый"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space n"
+  o:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#800080>Пурпур"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space o"
+  p:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#E9EDFB>Белая звезда"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space p"
+  q:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#C3CAEE>Дымка"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space q"
+  r:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#BF80FF>Орхидея"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space r"
+  s:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#FFFFB3>Сверхновая"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space s"
+  t:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#D5D5D5:#FFFFFF>Серебро</gradient>"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FF007B>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    - "<#FF007B>⚕ %bruhfunsettings_theme_text_or_ffffe6%Гарант: %bruhfunsettings_theme_highlight_or_ffff00%0%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%25 %bruhfunsettings_theme_text_or_ffffe6%открытий"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%43,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space t"
+  u:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#59347F>Виноград"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space u"
+  v:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#FF9999>Туманность"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space v"
+  w:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#303030:#565656>Пепел</gradient>"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FF007B>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    - "<#FF007B>⚕ %bruhfunsettings_theme_text_or_ffffe6%Гарант: %bruhfunsettings_theme_highlight_or_ffff00%0%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%25 %bruhfunsettings_theme_text_or_ffffe6%открытий"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%43,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space w"
+  x:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#6600CC>Магнетар"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space x"
+  y:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#BB0000:#303030>Ужасы</gradient>"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FF007B>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    - "<#FF007B>⚕ %bruhfunsettings_theme_text_or_ffffe6%Гарант: %bruhfunsettings_theme_highlight_or_ffff00%0%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%25 %bruhfunsettings_theme_text_or_ffffe6%открытий"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%43,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    material: amethyst_shard
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_space y"
+  z:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#464646:#9E9E9E>Тене</gradient><#818181>в<#636363>о<#464646>й"
+    lore:
+    - ""
+    - "<#FF00FF>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Способ получения:"
+    - " %bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Нельзя купить отдельно"
+    - " %bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Не выпадает случайно"
+    - " %bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Выдаётся бесплатно"
+    - "%bruhfunsettings_theme_text_or_ffffe6%   после получения всех"
+    - "%bruhfunsettings_theme_text_or_ffffe6%   остальных элементов"
+    all_flags: true
+    material: amethyst_shard
+animation:
+- tick: 0
+  opcodes:
+  - set: c 0
+- tick: 3
+  opcodes:
+  - set: c 1,9
+  - set: d 3
+  - set: b 2,10,18
+  - set: e 11
+  - sound: minecraft:block.glass.place 0.8 1.15
+  - sound: minecraft:ui.toast.in 0.5 1.35
+- tick: 4
+  opcodes:
+  - set: b 27
+  - set: h 4
+  - set: i 12
+  - set: f 20
+  - set: g 28
+  - sound: minecraft:ui.toast.in 0.5 1.35
+  - sound: minecraft:block.glass.place 0.8 1.15
+- tick: 5
+  opcodes:
+  - set: c 36
+  - set: j 5
+  - set: k 13
+  - set: l 21
+  - set: m 29
+  - sound: minecraft:ui.toast.in 0.5 1.35
+  - sound: minecraft:block.glass.place 0.8 1.15
+- tick: 6
+  opcodes:
+  - set: p 30
+  - set: c 45
+  - set: b 37
+  - set: n 14
+  - set: o 22
+- tick: 7
+  opcodes:
+  - set: q 15
+  - set: c 46
+  - set: r 23
+  - set: s 31
+  - set: t 39
+  - set: b 6
+  - sound: minecraft:ui.toast.in 0.5 1.35
+  - sound: minecraft:block.glass.place 0.8 1.15
+- tick: 8
+  opcodes:
+  - set: c 7
+  - set: b 47
+  - set: u 24
+  - set: v 32
+  - set: w 40
+- tick: 9
+  opcodes:
+  - set: c 8
+  - set: b 16
+  - set: x 33
+  - set: y 41
+  - set: z 49
+  - sound: minecraft:ui.toast.in 0.5 1.35
+  - sound: minecraft:block.glass.place 0.8 1.15
+- tick: 10
+  opcodes:
+  - set: ac 34
+  - set: c 17
+- tick: 11
+  opcodes:
+  - set: b 26
+  - sound: minecraft:block.glass.place 0.8 1.15
+- tick: 12
+  opcodes:
+  - set: b 35,43,51
+- tick: 13
+  opcodes:
+  - set: c 44,52
+  - sound: minecraft:block.glass.place 0.8 1.15
+- tick: 14
+  opcodes:
+  - sound: minecraft:block.glass.place 0.8 1.15
+- tick: 15
+  opcodes:
+  - set: c 53

@@ -1,0 +1,96 @@
+id: 'ftreports:info'
+provider: 'ftreports:info'
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_primary_or_aa0000%Что это такое?"
+
+items:
+  outer:
+    slot: 0,1,2,3,5,6,7,8,9,17,18,26,27,35,36,37,38,40,42,43,44
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+
+  stats:
+    slot: 4
+    material: totem_of_undying
+    name: '%bruhfunsettings_theme_accent_or_ffaa00%Ваша Статистика'
+    lore:
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Всего жалоб: %bruhfunsettings_theme_accent_or_ffaa00%{total}'
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Из них принятые: %bruhfunsettings_theme_accent_or_ffaa00%{accepted}'
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Из них отклонённые: %bruhfunsettings_theme_accent_or_ffaa00%{declined}'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Репутация: %bruhfunsettings_theme_muted_or_555555%{reputation}'
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Доверие: %bruhfunsettings_theme_muted_or_555555%{trust}'
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%Влияние: %bruhfunsettings_theme_muted_or_555555%{influence}'
+    all_flags: true
+
+  reputation:
+    slot: 20
+    material: golden_carrot
+    name: '%bruhfunsettings_theme_accent_or_5555ff%Репутация'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffff%Ваше значение: %bruhfunsettings_theme_accent_or_5555ff%{reputationpct}'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffff%Этот параметр %bruhfunsettings_theme_success_or_55ff55%растёт %bruhfunsettings_theme_text_or_ffffff%с каждым'
+      - '%bruhfunsettings_theme_text_or_ffffff%разом, как %bruhfunsettings_theme_success_or_00aa00%Модератор %bruhfunsettings_theme_text_or_ffffff%проверил'
+      - '%bruhfunsettings_theme_text_or_ffffff%вас на читы и ничего не нашел.'
+      - '%bruhfunsettings_theme_text_or_ffffff%Соответственно параметр %bruhfunsettings_theme_accent_or_ffaa00%падает'
+      - '%bruhfunsettings_theme_text_or_ffffff%если %bruhfunsettings_theme_success_or_00aa00%Модератор %bruhfunsettings_theme_text_or_ffffff%выдал блокировку.'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffff%Чем выше %bruhfunsettings_theme_accent_or_5555ff%Репутация%bruhfunsettings_theme_text_or_ffffff%, тем меньше'
+      - '%bruhfunsettings_theme_success_or_00aa00%Модераторы %bruhfunsettings_theme_text_or_ffffff%будут подозревать Вас'
+      - '%bruhfunsettings_theme_text_or_ffffff%в нарушении правил сервера'
+    all_flags: true
+
+  trust:
+    slot: 22
+    material: glistering_melon_slice
+    name: '%bruhfunsettings_theme_accent_or_ff55ff%Доверие'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffff%Ваше значение: %bruhfunsettings_theme_accent_or_5555ff%{trustpct}'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffff%Чем %bruhfunsettings_theme_highlight_or_ffff55%Выше %bruhfunsettings_theme_text_or_ffffff%это значение, тем'
+      - '%bruhfunsettings_theme_accent_or_ffaa00%больше %bruhfunsettings_theme_text_or_ffffff%Вам можно %bruhfunsettings_theme_accent_or_ff55ff%доверять.'
+    all_flags: true
+
+  influence:
+    slot: 24
+    material: blaze_powder
+    name: '%bruhfunsettings_theme_highlight_or_ffff55%Влияние'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffff%Ваше значение: %bruhfunsettings_theme_accent_or_5555ff%{influence}'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%За каждый %bruhfunsettings_theme_success_or_55ff55%одобренный %bruhfunsettings_theme_text_or_ffffff%репорт'
+      - '%bruhfunsettings_theme_text_or_ffffff%вы получаете %bruhfunsettings_theme_accent_or_ff55ff%+5 балла %bruhfunsettings_theme_highlight_or_ffff55%влияния'
+      - '%bruhfunsettings_theme_highlight_or_ffff55%>> %bruhfunsettings_theme_text_or_ffffff%За каждые %bruhfunsettings_theme_accent_or_ffaa00%неудачные %bruhfunsettings_theme_text_or_ffffff%репорты'
+      - '%bruhfunsettings_theme_text_or_ffffff%вы теряете %bruhfunsettings_theme_primary_or_ff5555%-3 балла %bruhfunsettings_theme_highlight_or_ffff55%Влияния'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffff%Чем %bruhfunsettings_theme_accent_or_ffaa00%выше %bruhfunsettings_theme_highlight_or_ffff55%Влияние%bruhfunsettings_theme_text_or_ffffff%, тем <u>быстрее</u>'
+      - '%bruhfunsettings_theme_text_or_ffffff%на репорт отреагирует %bruhfunsettings_theme_success_or_00aa00%Модератор'
+    all_flags: true
+
+  back:
+    slot: 39
+    material: spectral_arrow
+    name: '%bruhfunsettings_theme_primary_or_ff5555%Назад'
+    lore: []
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] list'
+
+  advice:
+    slot: 41
+    material: knowledge_book
+    name: '%bruhfunsettings_theme_highlight_or_ffff55%Важная рекомендация'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffff%Если Вы хотите, чтобы на Ваши'
+      - '%bruhfunsettings_theme_text_or_ffffff%репорты %bruhfunsettings_theme_success_or_00aa00%Модераторы %bruhfunsettings_theme_text_or_ffffff%реагировали'
+      - '%bruhfunsettings_theme_text_or_ffffff%как можно %bruhfunsettings_theme_accent_or_55ffff%быстрее%bruhfunsettings_theme_text_or_ffffff%, Вы должны'
+      - '%bruhfunsettings_theme_text_or_ffffff%очень стараться отправлять'
+      - '%bruhfunsettings_theme_text_or_ffffff%только %bruhfunsettings_theme_success_or_55ff55%правильные %bruhfunsettings_theme_accent_or_ffaa00%репорты%bruhfunsettings_theme_text_or_ffffff%,'
+      - '%bruhfunsettings_theme_text_or_ffffff%Не путайте %bruhfunsettings_theme_accent_or_ffaa00%пвп-задротов %bruhfunsettings_theme_text_or_ffffff%с'
+      - '%bruhfunsettings_theme_text_or_ffffff%реальными %bruhfunsettings_theme_primary_or_ff5555%Читерами%bruhfunsettings_theme_text_or_ffffff%.'
+    all_flags: true

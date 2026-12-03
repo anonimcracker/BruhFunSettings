@@ -1,0 +1,85 @@
+length: 301
+loop: false
+sounds:
+- 0 entity.illusioner.mirror_move 1.0 0.8
+- 0 entity.enderman.teleport 1.0 0.9
+- 0 entity.wither.ambient 0.70 0.50
+- 0 entity.zombie_villager.converted 0.55 0.85
+- 0 entity.ender_dragon.hurt 0.60 0.50
+- 62 entity.chicken.egg 1.0 1.2
+- 301 block.beacon.deactivate 0.70 0.85
+- 301 entity.phantom.flap 0.25 0.50
+- 301 entity.zombie_villager.converted 0.55 0.50
+parts:
+  breath:
+    type: SPHERE
+    particle: dragon_breath
+    at: 0
+    until: 40
+    every: 2
+    count: 2
+    speed: 0.02
+    pos:
+      x: 0.0
+      y: 1.0
+      z: 0.0
+    radius: 1.2
+    step: 0.8
+    particle-power: 1.0
+  cage:
+    type: SHELL
+    particle: smoke
+    at: 0
+    until: 281
+    every: 20
+    count: 1
+    speed: 0.0
+    pos:
+      x: 0.0
+      y: -1.5
+      z: 0.0
+    step: 1.0
+    wide: 6
+    tall: 6
+    holes:
+    - -1.5 3.5 -1.5
+    - -1.5 3.5 0.5
+    - 0.5 3.5 -1.5
+    - 0.5 3.5 0.5
+  coal:
+    type: SPHERE
+    particle: item
+    item: coal_block
+    at: 0
+    until: 296
+    every: 5
+    count: 0
+    speed: 1.0
+    pos:
+      x: 0.0
+      y: 1.5
+      z: 0.0
+    radius: 5.0
+    step: 1.0
+    spin: -0.349066
+    push: -0.5
+  void:
+    type: GYRO
+    particle: dust
+    color: '320032'
+    size: 1.2
+    at: 0
+    until: 299
+    every: 2
+    count: 0
+    speed: 1.0
+    pos:
+      x: 0.0
+      y: 1.5
+      z: 0.0
+    radius: 5.0
+    step: 0.15
+    rings: 2
+    offset: -45.0
+    spin: 0.0
+    tumble: 0.069813

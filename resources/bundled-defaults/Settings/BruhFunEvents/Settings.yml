@@ -1,0 +1,159 @@
+AutoStart:
+  Toggle: true
+  Timezone: Europe/Moscow
+  Times:
+  - 00:00
+  - 00:45
+  - 01:30
+  - 02:15
+  - 03:00
+  - 03:45
+  - 04:30
+  - 05:15
+  - 06:00
+  - 06:45
+  - 07:30
+  - 08:15
+  - 09:00
+  - 09:45
+  - '10:30'
+  - '11:15'
+  - '12:00'
+  - '12:45'
+  - '13:30'
+  - '14:15'
+  - '15:00'
+  - '15:45'
+  - '16:30'
+  - '17:15'
+  - '18:00'
+  - '18:45'
+  - '19:30'
+  - '20:15'
+  - '21:00'
+  - '21:45'
+  - '22:30'
+  - '23:15'
+  ModeChance:
+    Event: 80
+    Vote: 20
+Generation:
+  PoolSize: 6
+  PoolPeriodTicks: 200
+  FillMillis: 3000
+  SyncMillis: 1500
+  ClusterSize: 128
+  ClusterPoints: 24
+  WaterMargin: 2
+  RingMargin: 6
+  RingPoints: 16
+  RealSpreadFactor: 2
+  RelaxFactor: 3
+  DefaultReach: 16
+  MaxHeightDifference: 2
+  RecentLocations:
+    limit: 20
+    min-distance: 256
+ChestSettings:
+  Size: 54
+  MinItems: 30
+  MaxItems: 50
+  TakeDelayTicks: 10
+  Sounds:
+    open: BLOCK_CHEST_OPEN 0.8 1
+    locked: BLOCK_CHEST_LOCKED 0.3 0.7
+    take: BLOCK_SOUL_SOIL_BREAK 1 0.9
+  RealItems: false
+  FillPerStep: 2
+  FillPeriodTicks: 1
+Placeholders:
+  VoteStatus:
+    'yes': '%bruhfunsettings_theme_primary_or_55ff55%Ваш выбор!'
+    'no': ''
+  VoteColor:
+    'yes': '%bruhfunsettings_theme_primary_or_55ff55%'
+    'no': '%bruhfunsettings_theme_muted_or_aaaaaa%'
+Vote:
+  Toggle: true
+  Duration: 60
+Rarities:
+  default:
+    Name: <#eb996a>Обычный
+    Weight: 0
+    Stars: '%bruhfunsettings_theme_muted_or_555555%[<#eb996a>★%bruhfunsettings_theme_muted_or_aaaaaa%★★★★%bruhfunsettings_theme_muted_or_555555%]'
+  solid:
+    Name: <#eb996a>Солидный
+    Weight: 30
+    Stars: '%bruhfunsettings_theme_muted_or_555555%[<#eb996a>★★%bruhfunsettings_theme_muted_or_aaaaaa%★★★%bruhfunsettings_theme_muted_or_555555%]'
+  bogat:
+    Name: <#e65400>Богатый
+    Weight: 18
+    Stars: '%bruhfunsettings_theme_muted_or_555555%[<#e65400>★★★%bruhfunsettings_theme_muted_or_aaaaaa%★★%bruhfunsettings_theme_muted_or_555555%]'
+  elite:
+    Name: <#fb0000>Элитный
+    Weight: 9
+    Stars: '%bruhfunsettings_theme_muted_or_555555%[<#fb0000>★★★★%bruhfunsettings_theme_muted_or_aaaaaa%★%bruhfunsettings_theme_muted_or_555555%]'
+  legendary:
+    Name: <gradient:#adff00:#ff7400>Легендарный</gradient>
+    Weight: 3
+    Stars: <dark_gray>[<gradient:#adff00:#ff7400>★★★★★</gradient><dark_gray>]
+  random:
+    Name: <#abfb00>С<#b5f400>л<#c0ee00>у<#cae700>ч<#d4e000>а<#ded900>й<#e9d300>н<#f3cc00>ы<#fdc500>й
+  none:
+    Name: <#eb996a>Обычный
+    Weight: 0
+    Stars: '%bruhfunsettings_theme_muted_or_555555%[<#eb996a>★%bruhfunsettings_theme_muted_or_aaaaaa%★★★★%bruhfunsettings_theme_muted_or_555555%]'
+Schematic:
+  undo-effects:
+    toggle: true
+    max-blocks: 80
+    particle-amount: 8
+    particle-spread: 0.2
+    volume: 0.05
+    pitch: 1.2
+    sound-every: 2
+StaticTheme:
+  primary: <#ff0000>
+  accent: <#ff6600>
+  text: <#ffffe6>
+  success: <#00ff00>
+  danger: <#ff0000>
+  highlight: <#ffff00>
+  muted: <#8c8c8c>
+  border: <#ff1a1a>
+  title: <white>
+  warning: <#ffaa00>
+PlayerDefaults:
+  SoundMainEvents: 75
+  SoundMiniEvents: 75
+  ShowMainEventsSpawnMsg: true
+  ShowMiniEventsSpawnMsg: true
+SoundDefaults:
+  Volume: 1.0
+  Pitch: 1.0
+TextFormatting:
+  InventoryStars:
+    Open: <dark_gray>[
+    Close: <dark_gray>]
+    InactiveColor: <gray>
+    SourceInactiveColor: <gray>
+    Symbol: ★
+    SourceSymbol: ★
+SoulCollector:
+  sound:
+    success: ENTITY_ITEM_PICKUP 1 1
+    not-enough: ENTITY_VILLAGER_TRADE 1 1
+  message:
+    success: '%bruhfunsettings_theme_primary_or_00ff00%[✔] Успешная покупка!'
+    not-enough: '%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% У вас нет%bruhfunsettings_theme_highlight_or_ffff00%
+      Проклятой Души!'
+  types:
+    solid:
+      cost: 5
+      name: <#eb996a>Солидный
+    elite:
+      cost: 7
+      name: '%bruhfunsettings_theme_primary_or_ff0000%Элитный'
+    legend:
+      cost: 10
+      name: <gradient:#ff6000:#ff005b>Легендарный</gradient>

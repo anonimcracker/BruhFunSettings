@@ -1,0 +1,68 @@
+id: bruhfundesign:lootboxes_elytra
+provider: bruhfundesign:design_menu
+type: chest
+size: 54
+title: "<font:minecraft:design>%bruhfunsettings_theme_title%0A<white>1R2z2O</white></font>"
+items:
+  oasis:
+    slot: 20
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Оазис"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%9,700 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Текстура элитр: Эльфийские"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Текстура элитр: Пикми"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Текстура элитр: Стрекоза"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 196.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:lootbox_oasis'
+  back:
+    slot: 45
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы вернуться"
+    all_flags: true
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] OpenBackMenu previous'
+  storage:
+    slot: 53
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Хранилище Текстур элитр"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Откроем меню"
+    - "%bruhfunsettings_theme_text_or_ffffe6%с вашими Текстурами элитр"
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:elytra_storage'

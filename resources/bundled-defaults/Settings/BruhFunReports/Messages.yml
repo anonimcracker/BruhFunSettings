@@ -1,0 +1,51 @@
+Help:
+- '%bruhfunsettings_theme_accent_or_ff6600%Репорты, помощь:'
+- '%bruhfunsettings_theme_text_or_ffffe6%/report %bruhfunsettings_theme_primary_or_ff0000%-
+  %bruhfunsettings_theme_highlight_or_ffff00%Показать помощь'
+- '%bruhfunsettings_theme_text_or_ffffe6%/report Ник %bruhfunsettings_theme_primary_or_ff0000%-
+  %bruhfunsettings_theme_highlight_or_ffff00%Отправить репорт'
+- '%bruhfunsettings_theme_text_or_ffffe6%/report Ник Чит/Тим %bruhfunsettings_theme_primary_or_ff0000%-
+  %bruhfunsettings_theme_highlight_or_ffff00%Быстрый репорт'
+- '%bruhfunsettings_theme_text_or_ffffe6%/report list %bruhfunsettings_theme_primary_or_ff0000%-
+  %bruhfunsettings_theme_highlight_or_ffff00%Открыть меню репортов'
+Sent: '%bruhfunsettings_theme_success_or_00ffcc%[✔] %bruhfunsettings_theme_text_or_ffffe6%Жалоба
+  успешно отправлена.'
+SentChat: '%bruhfunsettings_theme_success_or_00ff00%[✔] Жалоба отправлена!'
+Self: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Репорт
+  на самого себя нельзя отправить'
+NotFound: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Игрок
+  не найден.'
+Duplicate: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Вы
+  уже отправляли на данного игрока жалобу ранее.'
+Playtime: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Вы
+  должны наиграть больше {hours} {hours_word}'
+NoPvp: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Вы
+  не были в режиме пвп, с данным игроком.'
+UnknownReason: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Неизвестная
+  причина. Доступно: {reasons}'
+Cooldown: '<b>%bruhfunsettings_theme_primary_or_aa0000%[РЕПОРТЫ] </b>%bruhfunsettings_theme_text_or_ffffff%Необходимо
+  подождать: %bruhfunsettings_theme_accent_or_ffaa00%{seconds} {seconds_word}%bruhfunsettings_theme_text_or_ffffff%,
+  прежде чем, отправить новый репорт'
+CooldownChat: '%bruhfunsettings_theme_highlight_or_ffff00%[⚠] Упс!%bruhfunsettings_theme_text_or_ffffe6%
+  Пожаловаться на чат можно через %bruhfunsettings_theme_highlight_or_ffff00%{seconds}
+  сек.'
+Accepted: <b>%bruhfunsettings_theme_primary_or_aa0000%[РЕПОРТ] </b>%bruhfunsettings_theme_text_or_ffffff%Репорт
+  на %bruhfunsettings_theme_accent_or_ffaa00%{suspect} %bruhfunsettings_theme_text_or_ffffff%был
+  принят.
+DetectLocked: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Вы
+  не можете использовать эту функцию!'
+DetectCooldown: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Подождите
+  {seconds} {seconds_word} перед повторным использованием.'
+ChooseReason: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Сначала
+  выберите причину жалобы.'
+AlertsOn: '%bruhfunsettings_theme_success_or_55ff55%> %bruhfunsettings_theme_text_or_ffffff%Алерты
+  о жалобах включены.'
+AlertsOff: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Алерты
+  о жалобах выключены.'
+Claimed: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Эту
+  жалобу уже рассматривает %bruhfunsettings_theme_accent_or_ffaa00%{moderator}%bruhfunsettings_theme_text_or_ffffff%.'
+TargetOffline: '%bruhfunsettings_theme_primary_or_ff5555%> %bruhfunsettings_theme_text_or_ffffff%Игрок
+  %bruhfunsettings_theme_accent_or_ffaa00%{suspect} %bruhfunsettings_theme_text_or_ffffff%не
+  в сети, с ним нельзя работать.'
+NoPermission: '%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%Недостаточно
+  прав для модерации жалоб.'

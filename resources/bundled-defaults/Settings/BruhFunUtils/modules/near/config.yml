@@ -1,0 +1,23 @@
+enabled: true
+ignore-invisible: true
+
+default-radius: 0
+
+messages:
+  player-only: "<#FF0000>[✘] Ошибка!<#FFFFE6> Эта команда только для игроков."
+  no-permission: "<#FF0000>[✘] Ошибка!<#FFFFE6> У вас нет прав на эту команду!"
+  not-number: "<#FF0000>[✘] Ошибка!<#FFFFE6> Укажите число."
+  no-one-around: "<#FF6600>[✇]<#FFFFE6> Радар › Вокруг вас <#FFFF00>никого<#FFFFE6> нет."
+  exceeded-limit: "<#FF6600>[✇]<#FFFFE6> Радар › Стоп! Ваш лимит радара - <#FFFF00>%radar_limit%<#FFFFE6> блоков.\n<#FF6600>||<#FFFFE6> Купите <#FF6600>привилегию выше<#FFFFE6>, чтобы увеличить лимит!"
+  radar: "<#FF6600>[✇]<#FFFFE6> Радар › Игроки в радиусе <#FFFF00>%search_radius%<#FFFFE6> блоков от вас:"
+  radar-list: "<#FF6600>||<#FFFFE6> (<#FFFF00>%direction%<#FFFFE6>) <#FFFF00>%target_player%<#FFFFE6> - <#FFFF00>%distance%<#FFFFE6> блоков"
+
+directions:
+  east: "⇒"
+  south-east: "⇘"
+  south: "⇓"
+  south-west: "⇙"
+  west: "⇐"
+  north-west: "⇖"
+  north: "⇑"
+  north-east: "⇗"

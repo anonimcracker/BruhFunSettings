@@ -1,0 +1,14 @@
+Title: Фламинго
+File: Maps/jungle.duelmap
+Slots: 2
+Y: 60
+Spread: 10.0
+Spawns:
+- X: 93.5
+  Y: 7.0
+  Z: 102.5
+  Yaw: 0.0
+- X: 92.5
+  Y: 7.0
+  Z: 157.5
+  Yaw: 180.0

@@ -1,0 +1,174 @@
+Database:
+  managed-by: sql-settings.yml
+lootbox:
+  open-menu: bruhfundesign:customization
+  view-distance: 30
+  vault-rotation-ticks: 60
+  vault-rotation-steps: 120
+  vault-rotation-blend: 4
+  duplicate-points: 2450
+  legendary-guarantee: 25
+  hologram-interval: 20
+  viewer-interval: 20
+  default-key-model: 2
+  vault-particles:
+    height: 0.4
+    count: 12
+    spread-x: 0.18
+    spread-y: 0.25
+    spread-z: 0.18
+    speed: 0.01
+    period: 20
+animation:
+  view-range: 64
+  tracker-range: 32
+  tracker-interval: 20
+  test-reward:
+    material: DIAMOND
+    name: <aqua>Тест
+    color: white
+    model-data: 0
+    rarity: <#FFC800>Обычный
+    type: ''
+  label-types:
+    titles: Титул
+    title_colors: Цвет
+    prefix_colors: Цвет
+    brackets: Скобки
+  defaults:
+    creeper: Animations/default/creeper.yml
+    witch: Animations/default/witch.yml
+    zombie: Animations/default/zombie.yml
+    piglin: Animations/default/piglin.yml
+    spider: Animations/default/spider.yml
+    blaze: Animations/default/blaze.yml
+    Крипер: Animations/default/creeper.yml
+    Ведьма: Animations/default/witch.yml
+    Зомби: Animations/default/zombie.yml
+    Пиглин: Animations/default/piglin.yml
+    Паук: Animations/default/spider.yml
+    Ифрит: Animations/default/blaze.yml
+keys:
+  items-enabled: true
+  take-sound: minecraft:item.armor.equip_chain 1 1
+brackets:
+  default-left: '['
+  default-right: ']'
+medals:
+  duke-permission: group.gercog
+  check-interval: 100
+  late-slots:
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 20
+  - 21
+  - 22
+  - 23
+  - 24
+gui:
+  overwrite-on-start: false
+models:
+  default: 1
+  brackets: 90
+  medals: 0
+  colors: 122
+rarity:
+  default:
+    color: <#FFC800>
+    title-model: 128
+  tiers:
+    FF00FF:
+      color: <#FF00FF>
+      title-model: 134
+    FF007B:
+      color: <#FF007B>
+      title-model: 132
+    34D6FE:
+      color: <#34D6FE>
+      title-model: 130
+markers:
+  legendary: Легендарный
+  unique: Уникальный
+  color: 'Цвет:'
+lore-filter:
+  status: 'статус:'
+  collected: 'получено:'
+  rarity:
+  - 'редкость:'
+  - 'rarity:'
+  state:
+  - itemstatus
+  - нажмите
+  - получается
+  - 'гарант:'
+  - 'стоимость:'
+  - 'баланс:'
+format:
+  number: '%,d'
+prefix:
+  donate-limit: 12
+  ranks:
+    player: default
+    baron: baron
+    strazh: strazh
+    geroy: hero
+    aspid: aspid
+    skvid: squid
+    glava: glava
+    elite: elite
+    titan: titan
+    princ: princ
+    knyaz: knyaz
+    gercog: gercog
+    sponsor: sponsor
+    tiktok: tiktok
+    youtube: youtube
+    start: start
+    mlmoder: mlmoder
+    moder: moder
+    stmoder: stmoder
+    glmoder: glmoder
+    mlsotrudnik: mlsotrudnik
+    sotrudnik: sotrudnik
+    stsotrudnik: stsotrudnik
+    zamkyrva: zamkyrva
+    kyrva: kyrva
+    mladmin: mladmin
+    event: event
+    admin: admin
+    tehadmin: tehadmin
+    staff: staff
+    zamowner: zamowner
+    owner: owner
+status:
+  owned: <#FFFF00>[Получено]
+  active: <#00FF00>[Установлено]
+completed:
+  titles:
+    lootbox_band_offnikov: hooligan
+    lootbox_circus_left: clown
+    lootbox_hell_estate: lucifer
+    lootbox_honest_business: mafia
+    lootbox_mother_called: bastard
+  brackets:
+    lootbox_luxury: legendary_bracket
+    lootbox_ancient_signs: ancient_1
+    lootbox_mystic: mystic_1
+  prefix_colors:
+    lootbox_tropical_jungle: flora
+  title_colors:
+    lootbox_flame_sunset: berry_boom
+    lootbox_space: shadow
+  elytras:
+    lootbox_oasis: oasis_elf
+preview:
+  title: <white>{bracketLeft}{prefixColor}%luckperms_prefix%<white>{bracketRight}
+    &f%player_name% {titleColor}{itemName}
+  bracket: <white>{itemLeft}{prefixColor}%luckperms_prefix%<white>{itemRight} &f%player_name%
+  prefixColor: <white>{bracketLeft}{itemColor}%luckperms_prefix%<white>{bracketRight}
+    &f%player_name%
+  titleColor: <white>{bracketLeft}{prefixColor}%luckperms_prefix%<white>{bracketRight}
+    &f%player_name% {itemColor}{activeTitle}

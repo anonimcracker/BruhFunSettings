@@ -1,0 +1,40 @@
+enabled: true
+sweep-period-ticks: 100
+notify-cooldown-ms: 3000
+message: "&c[✘] &fЭтот предмет запрещён на сервере и был удалён."
+materials:
+  - WRITABLE_BOOK
+  - ARMOR_STAND
+  - SHIELD
+  - FILLED_MAP
+  - MAP
+  - CHAIN
+patterns:
+  - "^(.+_)?BOAT$"
+  - "^(.+_)?RAFT$"
+  - "^(.+_)?CHAIN$"
+  - "^(.+_)?SPEAR$"
+  - "^(WAXED_)?((EXPOSED|WEATHERED|OXIDIZED)_)?COPPER_CHEST$"
+  - "^(WAXED_)?((EXPOSED|WEATHERED|OXIDIZED)_)?COPPER_GOLEM_STATUE$"
+enchantments:
+  - wind_burst
+  - riptide
+potions:
+  types:
+    - TURTLE_MASTER
+    - LONG_TURTLE_MASTER
+    - STRONG_TURTLE_MASTER
+    - SLOW_FALLING
+    - LONG_SLOW_FALLING
+    - INFESTED
+    - OOZING
+  effects:
+    - slow_falling
+    - infested
+    - oozing
+  splash-max-amplifier:
+    jump_boost: 0
+mobs-immune-to-splash:
+  enabled: true
+  exceptions:
+    - ZOMBIE_VILLAGER

@@ -1,0 +1,255 @@
+id: 'bruhfunbattlepass:quest_list'
+provider: 'bruhfunbattlepass:quest_list'
+type: chest
+size: 54
+title: "<font:minecraft:battlepass><white>0G<white>1H2z3I</white></font>"
+
+items:
+  close:
+    slot: 25
+    material: paper
+    model_data:
+      floats: 1
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[✘]%bruhfunsettings_theme_accent_or_ff6600% Закрыть'
+    lore: []
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[BACK]'
+
+  quest_363:
+    material: paper
+    model_data:
+      floats: 363
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% {Действие} {Предмет} %bruhfunsettings_theme_highlight_or_ffff00%{Количество}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚘%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_ffff00%{Прогресс}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Количество}'
+      - ' {Полоса}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+      - '%bruhfunsettings_theme_accent_or_ff6600%  ●%bruhfunsettings_theme_text_or_ffffe6% Опыт пропуска %bruhfunsettings_theme_highlight_or_ffff00%+{Опыт}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⌛%bruhfunsettings_theme_text_or_ffffe6% До обновления: %bruhfunsettings_theme_highlight_or_ffff00%{Обновление}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] QuestTap {Пул} {Задание}'
+
+  submit_363:
+    material: paper
+    model_data:
+      floats: 363
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% {Действие} {Предмет} %bruhfunsettings_theme_highlight_or_ffff00%{Количество}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚘%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_ffff00%{Прогресс}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Количество}'
+      - ' {Полоса}'
+      - '%bruhfunsettings_theme_accent_or_ff6600%➥%bruhfunsettings_theme_highlight_or_ffff00% [ЛКМ]%bruhfunsettings_theme_text_or_ffffe6% сдать один предмет'
+      - '%bruhfunsettings_theme_accent_or_ff6600%➥%bruhfunsettings_theme_highlight_or_ffff00% [Shift + ЛКМ]%bruhfunsettings_theme_text_or_ffffe6% сдать стак предметов'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+      - '%bruhfunsettings_theme_accent_or_ff6600%  ●%bruhfunsettings_theme_text_or_ffffe6% Опыт пропуска %bruhfunsettings_theme_highlight_or_ffff00%+{Опыт}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⌛%bruhfunsettings_theme_text_or_ffffe6% До обновления: %bruhfunsettings_theme_highlight_or_ffff00%{Обновление}'
+    all_flags: true
+    on_left_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} 1'
+    on_right_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} 1'
+    on_shift_left_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} stack'
+    on_shift_right_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} stack'
+
+  quest_364:
+    material: paper
+    model_data:
+      floats: 364
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% {Действие} {Предмет} %bruhfunsettings_theme_highlight_or_ffff00%{Количество}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚘%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_ffff00%{Прогресс}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Количество}'
+      - ' {Полоса}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+      - '%bruhfunsettings_theme_accent_or_ff6600%  ●%bruhfunsettings_theme_text_or_ffffe6% Опыт пропуска %bruhfunsettings_theme_highlight_or_ffff00%+{Опыт}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⌛%bruhfunsettings_theme_text_or_ffffe6% До обновления: %bruhfunsettings_theme_highlight_or_ffff00%{Обновление}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] QuestTap {Пул} {Задание}'
+
+  submit_364:
+    material: paper
+    model_data:
+      floats: 364
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% {Действие} {Предмет} %bruhfunsettings_theme_highlight_or_ffff00%{Количество}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚘%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_ffff00%{Прогресс}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Количество}'
+      - ' {Полоса}'
+      - '%bruhfunsettings_theme_accent_or_ff6600%➥%bruhfunsettings_theme_highlight_or_ffff00% [ЛКМ]%bruhfunsettings_theme_text_or_ffffe6% сдать один предмет'
+      - '%bruhfunsettings_theme_accent_or_ff6600%➥%bruhfunsettings_theme_highlight_or_ffff00% [Shift + ЛКМ]%bruhfunsettings_theme_text_or_ffffe6% сдать стак предметов'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+      - '%bruhfunsettings_theme_accent_or_ff6600%  ●%bruhfunsettings_theme_text_or_ffffe6% Опыт пропуска %bruhfunsettings_theme_highlight_or_ffff00%+{Опыт}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⌛%bruhfunsettings_theme_text_or_ffffe6% До обновления: %bruhfunsettings_theme_highlight_or_ffff00%{Обновление}'
+    all_flags: true
+    on_left_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} 1'
+    on_right_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} 1'
+    on_shift_left_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} stack'
+    on_shift_right_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} stack'
+
+  quest_366:
+    material: paper
+    model_data:
+      floats: 366
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% {Действие} {Предмет} %bruhfunsettings_theme_highlight_or_ffff00%{Количество}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚘%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_ffff00%{Прогресс}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Количество}'
+      - ' {Полоса}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+      - '%bruhfunsettings_theme_accent_or_ff6600%  ●%bruhfunsettings_theme_text_or_ffffe6% Опыт пропуска %bruhfunsettings_theme_highlight_or_ffff00%+{Опыт}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⌛%bruhfunsettings_theme_text_or_ffffe6% До обновления: %bruhfunsettings_theme_highlight_or_ffff00%{Обновление}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] QuestTap {Пул} {Задание}'
+
+  submit_366:
+    material: paper
+    model_data:
+      floats: 366
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% {Действие} {Предмет} %bruhfunsettings_theme_highlight_or_ffff00%{Количество}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚘%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_ffff00%{Прогресс}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Количество}'
+      - ' {Полоса}'
+      - '%bruhfunsettings_theme_accent_or_ff6600%➥%bruhfunsettings_theme_highlight_or_ffff00% [ЛКМ]%bruhfunsettings_theme_text_or_ffffe6% сдать один предмет'
+      - '%bruhfunsettings_theme_accent_or_ff6600%➥%bruhfunsettings_theme_highlight_or_ffff00% [Shift + ЛКМ]%bruhfunsettings_theme_text_or_ffffe6% сдать стак предметов'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+      - '%bruhfunsettings_theme_accent_or_ff6600%  ●%bruhfunsettings_theme_text_or_ffffe6% Опыт пропуска %bruhfunsettings_theme_highlight_or_ffff00%+{Опыт}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⌛%bruhfunsettings_theme_text_or_ffffe6% До обновления: %bruhfunsettings_theme_highlight_or_ffff00%{Обновление}'
+    all_flags: true
+    on_left_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} 1'
+    on_right_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} 1'
+    on_shift_left_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} stack'
+    on_shift_right_click:
+      commands:
+        - '[PLUGIN] QuestSubmit {Пул} {Задание} stack'
+
+  done:
+    material: paper
+    model_data:
+      floats: 362
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% {Действие} {Предмет} %bruhfunsettings_theme_highlight_or_ffff00%{Количество}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ff6600%✔%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_muted_or_8c8c8c%[Забрано]'
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚘%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_ffff00%{Прогресс}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Количество}'
+      - ' {Полоса}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+      - '%bruhfunsettings_theme_accent_or_ff6600%  ●%bruhfunsettings_theme_text_or_ffffe6% Опыт пропуска %bruhfunsettings_theme_highlight_or_ffff00%+{Опыт}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⌛%bruhfunsettings_theme_text_or_ffffe6% До обновления: %bruhfunsettings_theme_highlight_or_ffff00%{Обновление}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] QuestTap {Пул} {Задание}'
+
+  locked_365:
+    material: paper
+    model_data:
+      floats: 365
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% {Действие} {Предмет} %bruhfunsettings_theme_highlight_or_ffff00%{Количество}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ff6600%✘%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_primary_or_ff0000%[Закрыто]'
+      - '%bruhfunsettings_theme_accent_or_ff6600%ℹ%bruhfunsettings_theme_text_or_ffffe6% Доступно с {Требуется}%bruhfunsettings_theme_text_or_ffffe6% статуса'
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚘%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_ffff00%{Прогресс}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Количество}'
+      - ' {Полоса}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+      - '%bruhfunsettings_theme_accent_or_ff6600%  ●%bruhfunsettings_theme_text_or_ffffe6% Опыт пропуска %bruhfunsettings_theme_highlight_or_ffff00%+{Опыт}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⌛%bruhfunsettings_theme_text_or_ffffe6% До обновления: %bruhfunsettings_theme_highlight_or_ffff00%{Обновление}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] QuestTap {Пул} {Задание}'
+
+  locked_367:
+    material: paper
+    model_data:
+      floats: 367
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% {Действие} {Предмет} %bruhfunsettings_theme_highlight_or_ffff00%{Количество}'
+    lore:
+      - '%bruhfunsettings_theme_accent_or_ff6600%✘%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_primary_or_ff0000%[Закрыто]'
+      - '%bruhfunsettings_theme_accent_or_ff6600%ℹ%bruhfunsettings_theme_text_or_ffffe6% Доступно с {Требуется}%bruhfunsettings_theme_text_or_ffffe6% статуса'
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚘%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_ffff00%{Прогресс}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Количество}'
+      - ' {Полоса}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+      - '%bruhfunsettings_theme_accent_or_ff6600%  ●%bruhfunsettings_theme_text_or_ffffe6% Опыт пропуска %bruhfunsettings_theme_highlight_or_ffff00%+{Опыт}'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⌛%bruhfunsettings_theme_text_or_ffffe6% До обновления: %bruhfunsettings_theme_highlight_or_ffff00%{Обновление}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] QuestTap {Пул} {Задание}'

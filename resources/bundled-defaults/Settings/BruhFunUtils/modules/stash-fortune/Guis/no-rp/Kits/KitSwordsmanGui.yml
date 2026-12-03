@@ -1,0 +1,169 @@
+extends:
+  - './_KitBaseGui.yml'
+
+id: 'bruhfunstashfortune:kit_swordsman'
+provider: 'bruhfunstashfortune:kit'
+type: chest
+size: 54
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%❖ %bruhfunsettings_theme_accent_or_ff6600%Набор Мечника"
+
+items:
+  i1:
+    slot: 0
+    damage: 0
+    name: "%bruhfunsettings_theme_gradient_accent_8a9ba8_d1dbe3_d1dbe3_8a9ba8%⚔ Шлем Мечника ⚔</gradient>"
+    lore: "%bruhfunsettings_theme_muted_or_aaaaaa%[Тайник удачи]"
+    enchantments:
+      respiration: 2
+      protection: 2
+      aqua_affinity: 1
+      unbreaking: 3
+    all_flags: true
+    material: diamond_helmet
+  i2:
+    slot: 1
+    damage: 0
+    name: "%bruhfunsettings_theme_gradient_accent_8a9ba8_d3dde5_d3dde5_8a9ba8%⚔ Нагрудник Мечника ⚔</gradient>"
+    lore: "%bruhfunsettings_theme_muted_or_aaaaaa%[Тайник удачи]"
+    enchantments:
+      protection: 2
+      unbreaking: 3
+    all_flags: true
+    material: diamond_chestplate
+  i3:
+    slot: 2
+    damage: 0
+    name: "%bruhfunsettings_theme_gradient_accent_8a9ba8_cbd7e0_cbd7e0_8a9ba8%⚔ Поножи Мечника ⚔</gradient>"
+    lore: "%bruhfunsettings_theme_muted_or_aaaaaa%[Тайник удачи]"
+    enchantments:
+      protection: 2
+      unbreaking: 3
+    all_flags: true
+    material: diamond_leggings
+  i4:
+    slot: 3
+    damage: 0
+    name: "%bruhfunsettings_theme_gradient_accent_8a9ba8_d1dbe3_d1dbe3_8a9ba8%⚔ Ботинки Мечника ⚔</gradient>"
+    lore: "%bruhfunsettings_theme_muted_or_aaaaaa%[Тайник удачи]"
+    enchantments:
+      protection: 2
+      unbreaking: 3
+      feather_falling: 2
+    all_flags: true
+    material: diamond_boots
+  i5:
+    slot: 4
+    damage: 0
+    name: "%bruhfunsettings_theme_gradient_accent_8a9ba8_cbd7e0_cbd7e0_8a9ba8%⚔ Клинок Мечника ⚔</gradient>"
+    lore: "%bruhfunsettings_theme_muted_or_aaaaaa%[Тайник удачи]"
+    enchantments:
+      sharpness: 3
+      unbreaking: 3
+    all_flags: true
+    material: diamond_sword
+  i6:
+    slot: 5,21,22
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Тотем бессмертия</gradient>"
+    lore: []
+    all_flags: true
+    material: totem_of_undying
+  i7:
+    slot: 6
+    max_stack_size: 64
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Зелье</gradient>"
+    lore: []
+    all_flags: true
+    material: potion
+  i8:
+    slot: 7
+    max_stack_size: 64
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Зелье</gradient>"
+    lore: []
+    all_flags: true
+    material: potion
+  i9:
+    slot: 8
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Взрывное зелье</gradient>"
+    lore: []
+    all_flags: true
+    material: splash_potion
+  i10:
+    slot: 9
+    name: "%bruhfunsettings_theme_primary_or_a50000%[★] %bruhfunsettings_theme_gradient_accent_a50000_da0000_ff1400_ff7000%Огненный шар</gradient>"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_muted_or_8c8c8c% %bruhfunsettings_theme_muted_or_aaaaaa%Каст: %bruhfunsettings_theme_highlight_or_5555ff%Огненный шар"
+      - "%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_muted_or_8c8c8c% %bruhfunsettings_theme_muted_or_aaaaaa%Радиус взрыва: %bruhfunsettings_theme_highlight_or_5555ff%5 блоков"
+      - ""
+      - "%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_muted_or_8c8c8c% %bruhfunsettings_theme_muted_or_aaaaaa%Эффекты для игроков:"
+      - " %bruhfunsettings_theme_muted_or_8c8c8c%- %bruhfunsettings_theme_danger_or_ff5555%Поджог"
+      - " %bruhfunsettings_theme_muted_or_8c8c8c%- %bruhfunsettings_theme_danger_or_ff5555%Слабость и медлительность"
+      - " %bruhfunsettings_theme_muted_or_8c8c8c%- %bruhfunsettings_theme_danger_or_ff5555%Урон по прочности брони"
+      - " %bruhfunsettings_theme_muted_or_8c8c8c%- %bruhfunsettings_theme_danger_or_ff5555%Отбрасывание"
+      - " %bruhfunsettings_theme_muted_or_8c8c8c%- %bruhfunsettings_theme_danger_or_ff5555%Взрыв блоков"
+    all_flags: true
+    amount: 8
+    material: fire_charge
+  i11:
+    slot: 10,11
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Ведро лавы</gradient>"
+    lore: []
+    all_flags: true
+    material: lava_bucket
+  i12:
+    slot: 12,13
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Ведро воды</gradient>"
+    lore: []
+    all_flags: true
+    material: water_bucket
+  i13:
+    slot: 14
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Вагонетка</gradient>"
+    lore: []
+    all_flags: true
+    material: minecart
+  i14:
+    slot: 15
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Вагонетка с динамитом</gradient>"
+    lore: []
+    all_flags: true
+    material: tnt_minecart
+  i15:
+    slot: 16
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Динамит</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x16"
+    lore: []
+    all_flags: true
+    amount: 16
+    material: tnt
+  i16:
+    slot: 17
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Яйцо призыва кошки</gradient>"
+    lore: []
+    all_flags: true
+    material: cat_spawn_egg
+  i17:
+    slot: 18
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Яйцо призыва пчелы</gradient>"
+    lore: []
+    all_flags: true
+    material: bee_spawn_egg
+  i18:
+    slot: 19
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Ведро молока</gradient>"
+    lore: []
+    all_flags: true
+    material: milk_bucket
+  i19:
+    slot: 20
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Бирюзовая глазурованная керамика</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x64"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Блоки для строительства"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%[Тайник удачи]"
+    all_flags: true
+    amount: 64
+    material: cyan_glazed_terracotta
+  i20:
+    slot: 23
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Бирюзовый шалкеровый ящик</gradient>"
+    lore: " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы посмотреть содержимое"
+    all_flags: true
+    material: cyan_shulker_box

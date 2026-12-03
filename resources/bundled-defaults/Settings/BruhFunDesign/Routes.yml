@@ -1,0 +1,49 @@
+buy-buttons:
+  a: 1
+  f: 1
+  b: 2
+  e: 2
+  c: 3
+  g: 3
+
+quantity-button: w
+
+routes:
+  lootboxes:d: bruhfundesign:lootbox_circus_left
+  lootboxes:e: bruhfundesign:lootbox_honest_business
+  lootboxes:f: bruhfundesign:lootbox_hell_estate
+  lootboxes:g: bruhfundesign:customization
+  lootboxes:h: bruhfundesign:lootbox_band_offnikov
+  lootboxes:i: bruhfundesign:lootbox_mother_called
+  lootboxes:j: bruhfundesign:title_storage
+  lootboxes_page_1:d: bruhfundesign:lootbox_mystic
+  lootboxes_page_1:e: bruhfundesign:lootbox_luxury
+  lootboxes_page_1:f: bruhfundesign:lootboxes
+  lootboxes_page_1:g: bruhfundesign:lootbox_ancient_signs
+  lootboxes_page_2:d: bruhfundesign:lootbox_flame_sunset
+  lootboxes_page_2:e: bruhfundesign:lootbox_tropical_jungle
+  lootboxes_page_2:f: bruhfundesign:lootboxes_page_1
+  lootboxes_page_2:g: bruhfundesign:lootbox_space
+  lootboxes_main_page_1:a: bruhfundesign:lootbox_band_offnikov
+  lootboxes_main_page_1:b: bruhfundesign:lootbox_honest_business
+  lootboxes_main_page_1:c: bruhfundesign:lootbox_circus_left
+  lootboxes_main_page_1:d: bruhfundesign:lootbox_hell_estate
+  lootboxes_main_page_1:e: bruhfundesign:lootbox_mother_called
+  lootboxes_main_page_2:a: bruhfundesign:lootbox_space
+  lootboxes_main_page_2:b: bruhfundesign:lootbox_tropical_jungle
+  lootboxes_main_page_2:c: bruhfundesign:lootbox_flame_sunset
+  lootboxes_brackets:a: bruhfundesign:lootbox_ancient_signs
+  lootboxes_brackets:b: bruhfundesign:lootbox_luxury
+  lootboxes_brackets:c: bruhfundesign:lootbox_mystic
+  lootbox_shop:a: bruhfundesign:lootboxes_page_1
+  lootbox_ancient_signs:f: action:quantity:ancient_signs
+  lootbox_band_offnikov:f: action:quantity:band_offnikov
+  lootbox_circus_left:f: action:quantity:circus_left
+  lootbox_flame_sunset:f: action:quantity:flame_sunset
+  lootbox_hell_estate:f: action:quantity:hell_estate
+  lootbox_honest_business:f: action:quantity:honest_business
+  lootbox_luxury:f: action:quantity:luxury
+  lootbox_mother_called:f: action:quantity:mother_called
+  lootbox_mystic:f: action:quantity:mystic
+  lootbox_space:h: action:quantity:space
+  lootbox_tropical_jungle:f: action:quantity:tropical_jungle

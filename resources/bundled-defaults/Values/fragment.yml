@@ -1,0 +1,4 @@
+separator: '<st>{primary|ff0000}                         '
+price_line: '{primary|00ff00}$ {text|ffffe6}{label}: {primary|00ff00}{price} ТК'
+balance_line: '{accent|009900}⛁ {text|ffffe6}Баланс: {accent|009900}{balance} ТК'
+click: '{accent|ff6600}➥ {text|ffffe6}Нажмите, чтобы {action}'

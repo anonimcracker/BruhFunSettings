@@ -1,0 +1,170 @@
+id: bruhfunsettings:sound
+provider: bruhfunsettings:settings
+type: chest
+size: 54
+title: <b>%bruhfunsettings_theme_primary%❖ %bruhfunsettings_theme_accent%Настройки
+items:
+  chat:
+    slot: 0
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Чат'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    material: writable_book
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:chat'
+  border_red:
+    slot: 1,2,3,4,5,6,7,8,10,17,19,26,28,35,37,44,46,47,48,49,50,51,52,53
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  social:
+    slot: 9
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Соц. взаимодействия'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    material: bell
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:social'
+  border_orange:
+    slot: 11,12,13,14,15,16,38,39,40,41,42,43
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  sound:
+    slot: 18
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Звуки'
+    lore: '%bruhfunsettings_theme_success%[✔ Раздел открыт]'
+    material: music_disc_ward
+  loot:
+    slot: 27
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Сервер'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    material: hopper
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:loot'
+  visual:
+    slot: 36
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Визуал'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    material: dragon_breath
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:visual'
+  time:
+    slot: 45
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Погода и время'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    material: clock
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:time'
+SettingsItem:
+  sound_main:
+    default: 75
+    slot: 20
+    binding: bruhfunevents_sound_main
+    '0':
+      material: jukebox
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Спавн серверных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы поменять громкость'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Текущая громкость:%bruhfunsettings_theme_highlight_or_ffff00% 0%'
+      - ''
+      - '%bruhfunsettings_theme_muted%Громкость при спавне'
+      - '%bruhfunsettings_theme_muted%серверного ивента'
+    '25':
+      material: jukebox
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Спавн серверных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы поменять громкость'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Текущая громкость:%bruhfunsettings_theme_highlight_or_ffff00% 25%'
+      - ''
+      - '%bruhfunsettings_theme_muted%Громкость при спавне'
+      - '%bruhfunsettings_theme_muted%серверного ивента'
+    '50':
+      material: jukebox
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Спавн серверных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы поменять громкость'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Текущая громкость:%bruhfunsettings_theme_highlight_or_ffff00% 50%'
+      - ''
+      - '%bruhfunsettings_theme_muted%Громкость при спавне'
+      - '%bruhfunsettings_theme_muted%серверного ивента'
+    '75':
+      material: jukebox
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Спавн серверных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы поменять громкость'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Текущая громкость:%bruhfunsettings_theme_highlight_or_ffff00% 75%'
+      - ''
+      - '%bruhfunsettings_theme_muted%Громкость при спавне'
+      - '%bruhfunsettings_theme_muted%серверного ивента'
+    '100':
+      material: jukebox
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Спавн серверных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы поменять громкость'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Текущая громкость:%bruhfunsettings_theme_highlight_or_ffff00% 100%'
+      - ''
+      - '%bruhfunsettings_theme_muted%Громкость при спавне'
+      - '%bruhfunsettings_theme_muted%серверного ивента'
+  sound_mini:
+    default: 75
+    slot: 21
+    binding: bruhfunevents_sound_mini
+    '0':
+      material: jukebox
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Спавн призывных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы поменять громкость'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Текущая громкость:%bruhfunsettings_theme_highlight_or_ffff00% 0%'
+      - ''
+      - '%bruhfunsettings_theme_muted%Громкость при спавне'
+      - '%bruhfunsettings_theme_muted%призывного ивента'
+    '25':
+      material: jukebox
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Спавн призывных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы поменять громкость'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Текущая громкость:%bruhfunsettings_theme_highlight_or_ffff00% 25%'
+      - ''
+      - '%bruhfunsettings_theme_muted%Громкость при спавне'
+      - '%bruhfunsettings_theme_muted%призывного ивента'
+    '50':
+      material: jukebox
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Спавн призывных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы поменять громкость'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Текущая громкость:%bruhfunsettings_theme_highlight_or_ffff00% 50%'
+      - ''
+      - '%bruhfunsettings_theme_muted%Громкость при спавне'
+      - '%bruhfunsettings_theme_muted%призывного ивента'
+    '75':
+      material: jukebox
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Спавн призывных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы поменять громкость'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Текущая громкость:%bruhfunsettings_theme_highlight_or_ffff00% 75%'
+      - ''
+      - '%bruhfunsettings_theme_muted%Громкость при спавне'
+      - '%bruhfunsettings_theme_muted%призывного ивента'
+    '100':
+      material: jukebox
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Спавн призывных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы поменять громкость'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Текущая громкость:%bruhfunsettings_theme_highlight_or_ffff00% 100%'
+      - ''
+      - '%bruhfunsettings_theme_muted%Громкость при спавне'
+      - '%bruhfunsettings_theme_muted%призывного ивента'

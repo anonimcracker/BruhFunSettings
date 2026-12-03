@@ -1,0 +1,55 @@
+PERSONAL:
+  TeamMin: 1
+  TeamMax: 1
+  Queue: false
+  Rated: false
+  KeepInventory: false
+  Maps:
+  - farm
+  - jungle
+  Armor: []
+DEFAULT:
+  TeamMin: 1
+  TeamMax: 1
+  Queue: true
+  Rated: false
+  KeepInventory: false
+  Maps:
+  - farm
+  - jungle
+  Armor:
+  - DIAMOND
+  - NETHERITE
+RANKING:
+  TeamMin: 1
+  TeamMax: 1
+  Queue: true
+  Rated: true
+  KeepInventory: true
+  Maps:
+  - farm
+  - jungle
+  Armor:
+  - NETHERITE
+TEAM:
+  TeamMin: 2
+  TeamMax: 3
+  Queue: true
+  Rated: false
+  KeepInventory: false
+  Maps:
+  - team
+  Armor:
+  - DIAMOND
+  - NETHERITE
+BLOOD:
+  TeamMin: 1
+  TeamMax: 50
+  Queue: false
+  Rated: false
+  KeepInventory: false
+  Maps:
+  - farm
+  Armor:
+  - DIAMOND
+  - NETHERITE

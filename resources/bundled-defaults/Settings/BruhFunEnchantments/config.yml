@@ -1,0 +1,358 @@
+debug: false
+chances:
+  bulldozer: 10
+  megabulldozer: 0
+  experienced: 10
+  magnet: 15
+  autosmelt: 15
+  woodcutter: 15
+  jumper: 15
+  lavawalker: 10
+  pinger: 15
+  sniper: 10
+  bomber: 10
+  gardener: 15
+  poison: 10
+  vampirism: 10
+  oxidation: 10
+  detection: 10
+  stupor: 8
+  scout: 8
+  gravity: 10
+  returning: 10
+  divinetouch: 0
+  heavykick: 0
+  unstable: 0
+  heavy: 0
+  stupor-mace: 8
+  mightiness: 8
+  tailspin: 8
+  vampirism-mace: 8
+  blacklist: 1
+  web: 0
+
+repair-cost:
+  bulldozer: 10
+  megabulldozer: 0
+  experienced: 10
+  magnet: 15
+  autosmelt: 15
+  woodcutter: 15
+  jumper: 15
+  lavawalker: 10
+  pinger: 15
+  sniper: 10
+  bomber: 10
+  poison: 10
+  vampirism: 10
+  oxidation: 10
+  gardener: 6
+  detection: 10
+  stupor: 8
+  scout: 8
+  gravity: 10
+  returning: 7
+  divinetouch: 5
+  heavykick: 5
+  unstable: 6
+  heavy: 10
+  stupor-mace: 8
+  mightiness: 10
+  tailspin: 8
+  vampirism-mace: 10
+  blacklist: 5
+  wind_burst: 1
+  vanishing_curse: 1
+  unbreaking: 1
+  thorns: 1
+  swift_sneak: 1
+  sweeping_edge: 1
+  soul_speed: 1
+  smite: 1
+  silk_touch: 1
+  sharpness: 1
+  riptide: 1
+  respiration: 1
+  quick_charge: 1
+  punch: 1
+  protection: 1
+  projectile_protection: 1
+  power: 1
+  piercing: 1
+  multishot: 1
+  mending: 1
+  lure: 1
+  lunge: 1
+  luck_of_the_sea: 1
+  loyalty: 1
+  looting: 1
+  knockback: 1
+  infinity: 1
+  impaling: 1
+  frost_walker: 1
+  fortune: 1
+  flame: 1
+  fire_protection: 1
+  fire_aspect: 1
+  feather_falling: 1
+  efficiency: 1
+  depth_strider: 1
+  density: 1
+  channeling: 1
+  breach: 1
+  blast_protection: 1
+  binding_curse: 1
+  bane_of_arthropods: 1
+  aqua_affinity: 1
+  web: 1
+
+enchant-settings:
+  max-enchant-table-level: 30
+  max-enchants: 3
+  max-enchants-books: 3
+  give-protection-stones-block: true
+  mending-off: true
+  region-bypass-permission: bruhfunregions.admin
+  count-blocks-as-normal-break: true
+  tool-damage: true
+  tool-damage-per-block: 1
+  force-enchant-command: true
+  allow-over-max-level: false
+  balance-limit: 0
+  weapon-enchants-require-crit: true
+
+restrictions:
+  disable-all: false
+  disabled-worlds: []
+  disabled-regions: []
+  bypass-permission: ''
+  message-cooldown-seconds: 2
+  message:
+  - '&cЗачарования здесь отключены!'
+
+auto-sell:
+  accumulate: true
+  min-amount: 64
+  min-amounts: {}
+
+combat:
+  players-only: true
+  apply-to-projectiles: false
+  knockback:
+    enabled: true
+    require-armor: true
+    affect-vertical: false
+    affect-damage-knockback: true
+    weapons:
+    - sword
+    reduce-percent:
+      none: 40
+      '1': 25
+      '2': 10
+    armor-percent:
+      NETHERITE: 0
+      DIAMOND: 0
+      LEATHER: 0
+      CHAINMAIL: 0
+      IRON: 0
+      GOLDEN: 0
+      COPPER: 0
+      TURTLE: 0
+      OTHER: 0
+  damage-reduction:
+    enabled: true
+    require-full-set: false
+    multipliers:
+      NETHERITE: 0.9
+      DIAMOND: 0.95
+      LEATHER: 1.0
+      CHAINMAIL: 1.0
+      IRON: 1.0
+      GOLDEN: 1.0
+      COPPER: 1.0
+      TURTLE: 1.0
+      OTHER: 1.0
+
+particles:
+  enabled: true
+  max-per-action: 24
+  view-radius: 24.0
+  max-sounds-per-tick: 4
+
+mending:
+  leftover-to-player: false
+  max-repair-per-orb: 20
+  multipliers:
+    NETHERITE: 0.5
+    DIAMOND: 0.75
+  netherite_multiplier: 0.5
+  max-level: 1
+  repair-all-armor: true
+  repair-all-requires-mending: true
+
+armor-durability:
+  enabled: true
+  full-wear-damage: 5
+  include-elytra: false
+  percent:
+    without-mending:
+      HELMET: 2
+      CHESTPLATE: 2
+      LEGGINGS: 2
+      BOOTS: 2.66666666666667
+    mending:
+      HELMET: 1.33333333333333
+      CHESTPLATE: 1.33333333333333
+      LEGGINGS: 0.666666666666667
+      BOOTS: 1.33333333333333
+
+hooks:
+  clans:
+    require-ally-damage: true
+
+vanilla-enchant-limits:
+  protection: 5
+  fire_protection: 5
+  blast_protection: 5
+  projectile_protection: 5
+  sharpness: 7
+  smite: 7
+  bane_of_arthropods: 7
+  fire_aspect: 3
+  efficiency: 10
+  unbreaking: 5
+  fortune: 5
+  looting: 5
+  luck_of_the_sea: 5
+  lure: 5
+  power: 6
+  piercing: 5
+  mending: 1
+
+lore:
+  enchant-color: '&7'
+  curse-color: '&c'
+
+messages:
+  help:
+  - '&e&lBruhFunEnchantments &2Использование:'
+  - ''
+  - '&e/BruhFunEnchantments reload - перезагрузить конфиг'
+  - '&e/BruhFunEnchantments enchant <зачарование> [уровень] [ник] - выдать зачарование
+    на предмет в руке'
+  - '&e/BruhFunEnchantments enchantall - зачаровать предмет в руке на максимальные чары'
+  - '&e/BruhFunEnchantments book <зачарование> [уровень] <ник> - выдать книгу с нужным
+    зачарованием'
+  - '&e/BruhFunEnchantments giveitem <ник> <материал> <кол-во> [параметры] - выдать предмет'
+  config-reloaded: '&aКонфигурация перезагружена'
+  only-player: '&cЭта команда только для игроков'
+  item-hand: '&cЧтобы зачаровать возьми предмет в руку'
+  all-enchants: '&aВсе доступные зачарования для этого предмета выданы'
+  enchant-null: Такого зачарования не существует
+  no-valid-level: '&cНекорректный уровень зачарования'
+  player-not-found: '&cИгрок с таким ником не найден!'
+  book-give: '&aКнига создана'
+  enchant-give: '&aЗачарование наложено'
+  enchant-off: '&aЗачарование снято'
+  enchant-usage: '&cИспользование: /BruhFunEnchantments enchant <зачарование> [уровень]
+    [ник]'
+  target-item-hand: '&cУ игрока нет предмета в руке'
+  enchant-not-allowed: '&cЭто зачарование нельзя наложить на такой предмет'
+  giveitem-usage: '&cИспользование: /BruhFunEnchantments giveitem <игрок> <материал> <кол-во>
+    [параметры]'
+  giveitem-bad-material: '&cНеверный материал.'
+  giveitem-failed: '&cНевозможно создать предмет.'
+  giveitem-done: '&aПредмет выдан {player}.'
+  enchant-received: '&aВам наложили зачарование'
+  balance-limit: '&cБаланс выходит за ограничения — предметы просто подбираются, автопродажа
+    отключена.'
+  giveitem-invalid-parameter: 'неверный параметр предмета: {parameter}'
+
+anvil:
+  combine-bonus-percent: 12
+  material-repair-divisor: 4
+  minimum-tool-cost: 1
+  tool-suffixes:
+  - _HOE
+  - _SWORD
+  - _PICKAXE
+  - _AXE
+  - _SHOVEL
+  - TRIDENT
+  - BOW
+  - CHESTPLATE
+  - LEGGINGS
+  - HELMET
+  - ELYTRA
+  - BOOTS
+  repair-materials:
+    DIAMOND_PICKAXE: DIAMOND
+    DIAMOND_AXE: DIAMOND
+    DIAMOND_SWORD: DIAMOND
+    DIAMOND_SHOVEL: DIAMOND
+    DIAMOND_HOE: DIAMOND
+    DIAMOND_HELMET: DIAMOND
+    DIAMOND_CHESTPLATE: DIAMOND
+    DIAMOND_LEGGINGS: DIAMOND
+    DIAMOND_BOOTS: DIAMOND
+    NETHERITE_PICKAXE: NETHERITE_INGOT
+    NETHERITE_AXE: NETHERITE_INGOT
+    NETHERITE_SWORD: NETHERITE_INGOT
+    NETHERITE_SHOVEL: NETHERITE_INGOT
+    NETHERITE_HOE: NETHERITE_INGOT
+    NETHERITE_HELMET: NETHERITE_INGOT
+    NETHERITE_CHESTPLATE: NETHERITE_INGOT
+    NETHERITE_LEGGINGS: NETHERITE_INGOT
+    NETHERITE_BOOTS: NETHERITE_INGOT
+    IRON_PICKAXE: IRON_INGOT
+    IRON_AXE: IRON_INGOT
+    IRON_SWORD: IRON_INGOT
+    IRON_SHOVEL: IRON_INGOT
+    IRON_HOE: IRON_INGOT
+    IRON_HELMET: IRON_INGOT
+    IRON_CHESTPLATE: IRON_INGOT
+    IRON_LEGGINGS: IRON_INGOT
+    IRON_BOOTS: IRON_INGOT
+    CHAINMAIL_HELMET: IRON_INGOT
+    CHAINMAIL_CHESTPLATE: IRON_INGOT
+    CHAINMAIL_LEGGINGS: IRON_INGOT
+    CHAINMAIL_BOOTS: IRON_INGOT
+    GOLDEN_PICKAXE: GOLD_INGOT
+    GOLDEN_AXE: GOLD_INGOT
+    GOLDEN_SWORD: GOLD_INGOT
+    GOLDEN_SHOVEL: GOLD_INGOT
+    GOLDEN_HOE: GOLD_INGOT
+    GOLDEN_HELMET: GOLD_INGOT
+    GOLDEN_CHESTPLATE: GOLD_INGOT
+    GOLDEN_LEGGINGS: GOLD_INGOT
+    GOLDEN_BOOTS: GOLD_INGOT
+    LEATHER_HELMET: LEATHER
+    LEATHER_CHESTPLATE: LEATHER
+    LEATHER_LEGGINGS: LEATHER
+    LEATHER_BOOTS: LEATHER
+    STONE_PICKAXE: STONE
+    STONE_AXE: STONE
+    STONE_SWORD: STONE
+    STONE_SHOVEL: STONE
+    STONE_HOE: STONE
+    ELYTRA: PHANTOM_MEMBRANE
+    TURTLE_HELMET: TURTLE_SCUTE
+    WOODEN_PICKAXE: OAK_PLANKS
+    WOODEN_AXE: OAK_PLANKS
+    WOODEN_SWORD: OAK_PLANKS
+    WOODEN_SHOVEL: OAK_PLANKS
+    WOODEN_HOE: OAK_PLANKS
+    SHIELD: OAK_PLANKS
+
+command-settings:
+  default-item-amount: 1
+  default-enchant-level: 1
+  enchantall-excluded:
+  - megabulldozer
+  - divinetouch
+  - heavykick
+  - heavy
+  - unstable
+  suggested-amounts:
+  - '1'
+  - '64'

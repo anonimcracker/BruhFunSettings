@@ -1,0 +1,86 @@
+prizes:
+- chance: 16.6667
+  material: basehead-e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTdhN2FlN2NkY2Y2MTZlOGI3YTQyMjFhNjIxYjI0MzU3NTNjNjBlZDZhMjU4ZWEwNjBkYWUzMDAyZmZlOWUyOCJ9fX0=
+  amount: 1
+  enchanted: false
+  display_name: '%bruhfunsettings_theme_accent_or_ff6600%Сфера Хаоса'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Сферами%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Сфера Хаоса%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfuntalismans give %player_name% haosa'
+- chance: 16.6667
+  material: basehead-e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzcxYTlhNDk4YjRmYTVlYzQ5MzYyZjliYzg4ZWRhNGY1MmIwNGRlNDlkNzVhYTNjYTMzMmExZmVhMWFhMGU1NyJ9fX0=
+  amount: 1
+  enchanted: false
+  display_name: '%bruhfunsettings_theme_accent_or_ff6600%Сфера Сатира'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Сферами%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Сфера Сатира%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfuntalismans give %player_name% satira'
+- chance: 16.6667
+  material: basehead-e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTQxMWFjMTczODFiOWZjZTliYWIzYzcyYWZkYjdmMTk4NTcwZGFmNDczMmJkODExZDMxYzIyN2Q4MGZhMzliMSJ9fX0=
+  amount: 1
+  enchanted: false
+  display_name: '%bruhfunsettings_theme_accent_or_ff6600%Сфера Бестии'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Сферами%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Сфера Бестии%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfuntalismans give %player_name% bestii'
+- chance: 16.6667
+  material: basehead-e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzE2YWRjNmJhZmNiNTdmZDcwN2RlZTdkZDZhNzM2ZmUxMjY3MTFkNTNhMWZkNmNlNzg5ZGE0MWIzYmUxM2YyYSJ9fX0=
+  amount: 1
+  enchanted: false
+  display_name: '%bruhfunsettings_theme_accent_or_ff6600%Сфера Ареса'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Сферами%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Сфера Ареса%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfuntalismans give %player_name% aresa'
+- chance: 16.6667
+  material: basehead-e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2UzYzExOGQ2OTZkOTEwZTU0ZGUwMmNhNGQ4MDc1NDNmOWIxOGMwMDhjOTgzOGQyZmY2OTM3NzYyMmZiMWQzMiJ9fX0=
+  amount: 1
+  enchanted: false
+  display_name: '%bruhfunsettings_theme_accent_or_ff6600%Сфера Гидры'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Сферами%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Сфера Гидры%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfuntalismans give %player_name% gidry'
+- chance: 16.6667
+  material: basehead-e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzY4MDNlNmQ1NjY3YTJkNjEwNjI4YmMzYjMyZjg2M2NkYTQ5NWM0NjU2MTZkZTY1NWNiMzI5OTMzYjYxYWY3NyJ9fX0=
+  amount: 1
+  enchanted: false
+  display_name: '%bruhfunsettings_theme_accent_or_ff6600%Сфера Икара'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс со Сферами%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Сфера Икара%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfuntalismans give %player_name% ikara'
+

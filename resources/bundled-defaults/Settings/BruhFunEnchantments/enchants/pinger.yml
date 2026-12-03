@@ -1,0 +1,29 @@
+name: Пингер
+item_types:
+- axe
+- shovel
+- hoe
+sound-enable: true
+title: ' '
+subtitle: '&7Предмет почти сломался!'
+fadein: 10
+stay: 20
+fadeout: 10
+sounds:
+- BLOCK_NOTE_BLOCK_PLING:1.0:0.0
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+block-regions: []
+block-world: []
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

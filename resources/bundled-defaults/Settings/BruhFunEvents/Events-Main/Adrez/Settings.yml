@@ -1,0 +1,118 @@
+Settings:
+  toggle: true
+  name: Адская резня
+  radius: 50
+  EventGpsWork: true
+  EventRtpWork: false
+SoulItem:
+  ChanceDrop: 0
+  Glow: true
+  Material: soul_lantern
+  Name: <#d40202>[★]<#ffffe6> <#d40202>П<#ce0211>р<gradient:#c80220:#8900c4>оклятая душа</gradient>
+  Lore:
+  - <#5555ff>Обменяй души на ценные
+  - <#5555ff>ресурсы у Собирателя душ
+  - <blue>(/warp soulcollector)
+Bossbar:
+  toggle: true
+  text: '%bruhfunsettings_theme_danger%Адская резня %bruhfunsettings_theme_highlight%- Осталось мобов: %bruhfunsettings_theme_danger%{mobs}'
+  style: SEGMENTED_20
+  color: RED
+Spawn-Sound:
+  toggle: true
+  sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+Message:
+  prestart:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_event_gradient_border_270000_ff0000% ╔═══╦═╦══╦═╦</gradient>%bruhfunsettings_theme_border_or_ea0000%═%bruhfunsettings_theme_event_gradient_border_d50000_000000%═╦══╦══╦══╗</gradient>'
+    - '%bruhfunsettings_theme_border_or_black% ║'
+    - '%bruhfunsettings_theme_border_or_black% ║%bruhfunsettings_theme_text_or_ffffe6%     <obf>%bruhfunsettings_theme_border_or_black%|||</obf>%bruhfunsettings_theme_primary_or_db0000%   [Адская
+      резня]   %bruhfunsettings_theme_border_or_black%<obf>|||</obf>'
+    - '%bruhfunsettings_theme_border_or_black% ║%bruhfunsettings_theme_text_or_ffffe6%   Портал скоро откроется!'
+    - '%bruhfunsettings_theme_border_or_black% ║%bruhfunsettings_theme_text_or_ffffe6%   Телепортация:%bruhfunsettings_theme_primary_or_cc0000%
+      %bruhfunsettings_theme_primary_or_e60000%<hover:show_text:''%bruhfunsettings_theme_primary_or_ff0000%➥ Нажмите%bruhfunsettings_theme_text_or_white%,
+      чтобы отправиться к %bruhfunsettings_theme_primary_or_ff0000%Порталу''><click:run_command:''/warp portal''>/warp portal</click></hover>'
+    - '%bruhfunsettings_theme_border_or_black% ║'
+    - '%bruhfunsettings_theme_event_gradient_border_270000_ff0000% ╚═══╩═╩══╩═╩</gradient>%bruhfunsettings_theme_border_or_ea0000%═%bruhfunsettings_theme_event_gradient_border_d50000_000000%═╩══╩══╩══╝</gradient>'
+  spawn:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_event_gradient_border_270000_ff0000% ╔═══╦═╦══╦═╦</gradient>%bruhfunsettings_theme_border_or_ea0000%═%bruhfunsettings_theme_event_gradient_border_d50000_000000%═╦══╦══╦══╗</gradient>'
+    - '%bruhfunsettings_theme_border_or_black% ║'
+    - '%bruhfunsettings_theme_border_or_black% ║%bruhfunsettings_theme_text_or_ffffe6%     <obf>%bruhfunsettings_theme_border_or_black%|||</obf>%bruhfunsettings_theme_primary_or_db0000%   [Адская
+      резня]   %bruhfunsettings_theme_border_or_black%<obf>|||</obf>'
+    - '%bruhfunsettings_theme_border_or_black% ║%bruhfunsettings_theme_text_or_ffffe6%   Портал на резню активирован!'
+    - '%bruhfunsettings_theme_border_or_black% ║%bruhfunsettings_theme_text_or_ffffe6%   Телепортация:%bruhfunsettings_theme_primary_or_cc0000%
+      %bruhfunsettings_theme_primary_or_e60000%<hover:show_text:''%bruhfunsettings_theme_primary_or_ff0000%➥ Нажмите%bruhfunsettings_theme_text_or_white%,
+      чтобы отправиться к %bruhfunsettings_theme_primary_or_ff0000%Порталу''><click:run_command:''/warp portal''>/warp portal</click></hover>'
+    - '%bruhfunsettings_theme_border_or_black% ║'
+    - '%bruhfunsettings_theme_event_gradient_border_270000_ff0000% ╚═══╩═╩══╩═╩</gradient>%bruhfunsettings_theme_border_or_ea0000%═%bruhfunsettings_theme_event_gradient_border_d50000_000000%═╩══╩══╩══╝</gradient>'
+Time:
+  prestart: 180
+  activated: 600
+  destroy-toggle: false
+  destroy: 60
+Command:
+  enabled: true
+  prestart:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}: '
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» До
+    открытия портала {timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_highlight_or_ffff55%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/event gps''>[{cords}]</click></hover>'
+  duration:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Идёт
+    страшный бой...'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_accent_or_ffaa00%/warp portal'
+  start:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    появился, до начала {timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_highlight_or_ffff55%/warp portal'
+  end:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    закончился, удаление через {timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_highlight_or_ffff55%/warp portal'
+  remove:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Удаление'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_highlight_or_ffff55%/warp portal'
+Reward-targets:
+  easy:
+    Name: '%bruhfunsettings_theme_success_or_55ff55%Лёгкий'
+  hard:
+    Name: '%bruhfunsettings_theme_action_danger%Сложный'
+Mobs:
+  spawn-control:
+    time-for-spawn-mob: 15
+    spawn-mob:
+      min: 10
+      max: 20
+    need-kills: 400
+    holo: '%bruhfunsettings_theme_action_danger%{MobHealth}/{MobHealthMax}'
+    mob:
+    - PIGLIN;CROSSBOW;30-60;EASY
+    - PIGLIN;DIAMOND_SWORD;30-80;EASY
+    - PIGLIN_BRUTE;NETHERITE_AXE;50-80;EASY
+    - WITHER_SKELETON;NETHERITE_SWORD;120-180;HARD
+Title: ''
+Subtitle: '%bruhfunsettings_theme_action_danger%Ивент завершён.'
+Cant-tp-message: '%bruhfunsettings_theme_highlight%Портал ещё не открыт!'
+Event-not-active:
+- '%bruhfunsettings_theme_highlight%Данный портал телепортирует только на %bruhfunsettings_theme_highlight%ивенты'
+- '%bruhfunsettings_theme_highlight%Для входа в ад, Вам необходимо строить свой портал'
+Blocked-commands:
+- /spawn
+- /home
+- /warp
+- /tpa
+- /tpaccept
+Generator:
+  world-event: event
+  world-spawn: spawn
+  adrez_cords: 0 65 0
+  spawn_coords: 0 90 0

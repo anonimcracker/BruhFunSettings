@@ -1,0 +1,66 @@
+Effect: Fireball
+Enabled: true
+RequireTargets: true
+
+ThrowSound: ITEM_FIRECHARGE_USE 1.0 0.7
+Sounds: ENTITY_BLAZE_SHOOT 0.6 0.9
+Cooldown: 30s
+Radius: 5
+Fire: true
+FireTime: 10
+
+Fireball:
+  BlockLimit: 57
+  BlockRange: 5
+  BlockYRange: 2
+  ArmorDamage: 8
+  Knockback: 1.35
+  KnockbackY: 0.9
+
+Item:
+  Material: FIRE_CHARGE
+  Name: <gradient:#A50000:#FF0700>[★] Огнен</gradient><#FF1600>н<gradient:#FF2500:#FF7000>ый
+    шар</gradient>
+  Lore:
+  - <#555555>●<#ffffff> <#aaaaaa>Каст:<#ffffff> <#5555ff>Огненный шар
+  - <#555555>●<#ffffff> <#aaaaaa>Радиус взрыва:<#ffffff> <#5555ff>5 блоков
+  - ''
+  - '<#555555>●<#ffffff> <#aaaaaa>Эффекты для игроков:'
+  - <#555555>-<#ffffff> <#ff5555>Поджог
+  - <#555555>-<#ffffff> <#ff5555>Слабость и медлительность
+  - <#555555>-<#ffffff> <#ff5555>Урон по прочности брони
+  - <#555555>-<#ffffff> <#ff5555>Отбрасывание
+  - <#555555>-<#ffffff> <#ff5555>Взрыв блоков
+  glow: false
+  custom_model_data: 0
+  enchantments: {}
+  flags: []
+
+Particles:
+- type: FLAME
+  Count: 360
+  Shape: CIRCLE
+  Radius: 5.0
+  Speed: 0.133
+  Y: 0.5
+  extra: 0
+  size: 0
+  offset:
+  - 0
+  - 0
+  - 0
+  locations: []
+
+PotionEffects:
+- type: WEAKNESS
+  Add: ENEMY
+  Duration: 5s
+  Amplifier: 1
+- type: SLOW
+  Add: ENEMY
+  Duration: 5s
+  Amplifier: 2
+BackInvisible: false
+ClearEffects: false
+GodMode: false
+AllyRadius: 0.0

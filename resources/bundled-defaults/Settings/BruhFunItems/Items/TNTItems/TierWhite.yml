@@ -1,0 +1,30 @@
+Enabled: true
+Radius: 10
+SpecialRadius: 1
+Fuse: 3s
+
+SpecialBlocks: []
+
+IgnoreBlocks:
+- END_PORTAL_FRAME
+- END_PORTAL
+- NETHER_PORTAL
+- BEDROCK
+- BARRIER
+- SPAWNER
+- TRIAL_SPAWNER
+- VAULT
+- ANCIENT_DEBRIS
+- CRYING_OBSIDIAN
+- OBSIDIAN
+
+Item:
+  Material: TNT
+  Name: '&4[★] &cTNT - TIER &7WHITE'
+  Lore:
+  - '&9Этот динамит взрывается'
+  - '&9в 10 раз сильнее обычного'
+  glow: false
+  custom_model_data: 0
+  enchantments: {}
+  flags: []

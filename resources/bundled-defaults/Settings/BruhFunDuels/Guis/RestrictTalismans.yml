@@ -1,0 +1,241 @@
+size: 36
+title: <b>%bruhfunsettings_theme_primary_or_cc0000%⚔%bruhfunsettings_theme_accent_or_ff6600%
+  Дуэль:%bruhfunsettings_theme_primary_or_ff0000% ограничения
+items:
+  a:
+    slot: 0,1,7,8,9,17,18,26,27,28,34,35
+    action: item
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+    material: red_stained_glass_pane
+    color: ''
+  ft-ftid-tal-karatel:
+    slot: 24
+    action: item
+    name: <b><obf><#A80B0B>xxx</b></obf><b><gradient:#A80B0B:#AC25D5> Талисман </gradient><#9B2FD4>К<gradient:#8938D3:#0F7BCA>арателя
+      </gradient><obf><#0F7BCA>xxx
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Несёт строгий приговор,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Карая всех врагов,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Но ослабляя тело.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Разрешить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_danger_or_ff0000% [Запрещено]'
+    model_data:
+      floats: 7
+      flags: []
+      colors: []
+      strings: []
+    material: totem_of_undying
+    color: ''
+    all_flags: false
+  b:
+    slot: 4
+    action: back
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600%
+      Вернуться..'
+    lore: []
+    all_flags: true
+    material: tipped_arrow
+    color: ''
+  c:
+    slot: 11
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Тотем бессмертия'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    all_flags: true
+    material: totem_of_undying
+    color: ''
+  d:
+    slot: 31
+    action: ban_all
+    name: '%bruhfunsettings_theme_success_or_00ff00%[Разрешить все]'
+    lore: []
+    all_flags: true
+    material: lime_dye
+    color: ''
+  ft-ftid-tal-vihrya:
+    slot: 21
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Талисман Вихря'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Вихрь не знает покоя,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Ускоряя владельца'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%И закаляя его дух.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    model_data:
+      floats: 2
+      flags: []
+      colors: []
+      strings: []
+    material: totem_of_undying
+    color: ''
+    all_flags: false
+  ft-ftid-tal-nishev:
+    slot: 22
+    action: item
+    name: <gradient:#323232:#DFDFDF>[★] Нишев</gradient><#F4F4F4>ый<gradient:#DFDFDF:#323232>
+      Талисман</gradient>
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Ты не слышал о нём.'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%И не услышишь.'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Он не для всех.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    model_data:
+      floats: 12
+      flags: []
+      colors: []
+      strings: []
+    material: totem_of_undying
+    color: ''
+    all_flags: false
+  ft-ftid-tal-razdora:
+    slot: 14
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Талисман Раздора'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Раздор жаждет хаоса,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Даруя безумный темп,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Но разрушая броню.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    model_data:
+      floats: 4
+      flags: []
+      colors: []
+      strings: []
+    material: totem_of_undying
+    color: ''
+    all_flags: false
+  ft-ftid-tal-yarosti:
+    slot: 13
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Талисман Ярости'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Чистая, дикая агрессия.'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Граничит с безумием,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Меняя жизнь на урон.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    model_data:
+      floats: 5
+      flags: []
+      colors: []
+      strings: []
+    material: totem_of_undying
+    color: ''
+    all_flags: false
+  ft-ftid-tal-tirana:
+    slot: 20
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Талисман Тирана'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Тиран подавляет слабых.'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Дает защиту и силу,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Взимая кровавый налог.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    model_data:
+      floats: 8
+      flags: []
+      colors: []
+      strings: []
+    material: totem_of_undying
+    color: ''
+    all_flags: false
+  ft-ftid-tal-demona:
+    slot: 12
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Талисман Демона'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Печать разжигает ярость,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Ускоряя удары сердца'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%И силу каждой атаки.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    model_data:
+      floats: 3
+      flags: []
+      colors: []
+      strings: []
+    material: totem_of_undying
+    color: ''
+    all_flags: false
+  ft-ftid-tal-mraka:
+    slot: 15
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Талисман Мрака'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Мрак сгущается рядом,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Укрывая владельца'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%И питая его силы.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    model_data:
+      floats: 1
+      flags: []
+      colors: []
+      strings: []
+    material: totem_of_undying
+    color: ''
+    all_flags: false
+  ft-ftid-tal-krush:
+    slot: 23
+    action: item
+    name: <b><obf><#8D0000>xxx</b></obf><b><gradient:#8D0000:#F90000> Талисман К</gradient><#ED0000>р<gradient:#E10000:#8D0000>ушителя
+      </gradient><obf><#8D0000>xxx
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Легендарный символ.'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Несокрушимая мощь,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Ломающая преграды.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    model_data:
+      floats: 6
+      flags: []
+      colors: []
+      strings: []
+    material: totem_of_undying
+    color: ''
+    all_flags: false

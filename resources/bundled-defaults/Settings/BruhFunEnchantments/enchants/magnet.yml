@@ -1,0 +1,30 @@
+name: Магнит
+item_types:
+- axe
+- shovel
+- hoe
+blocked-blocks:
+- STONE
+- COBBLESTONE
+block-world:
+- duel
+block-world-message:
+- '&cМагнит отключен в этом мире!'
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false
+auto-sell: true
+
+containers: drop
+block-regions: []

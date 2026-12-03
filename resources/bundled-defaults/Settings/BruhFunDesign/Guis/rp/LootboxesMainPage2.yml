@@ -1,0 +1,141 @@
+id: bruhfundesign:lootboxes_page_2
+provider: bruhfundesign:design_menu
+type: chest
+size: 54
+title: "<font:minecraft:design>%bruhfunsettings_theme_title%0A<white>1T2z2O</white></font>"
+items:
+  a:
+    slot: 20
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Космические просторы"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#464646:#9E9E9E>Тене</gradient><#818181>в<#636363>о<#464646>й"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#D5D5D5:#FFFFFF>Серебро</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#303030:#565656>Пепел</gradient>"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 151.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuClick lootboxes_main_page_2 a'
+    all_flags: true
+  b:
+    slot: 21
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Тропические джунгли"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#90FF2C:#CFFFD4>Фло</gradient><#87DDEA>р<#3EBBFF>а"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#C3E320:#8CFF61>Мохито</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#83FF00:#19E500>Щавель</gradient>"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 151.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuClick lootboxes_main_page_2 b'
+    all_flags: true
+  c:
+    slot: 22
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Пламенный закат"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#FF2C4D:#FFB1A8>Ягодны</gradient><#FF9AAE>й<gradient:#FF83B4:#FF3EC6> бум</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#FF5E9C:#FFB199>Персик</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#FFE259:#FFA751>Манго</gradient>"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 151.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuClick lootboxes_main_page_2 c'
+    all_flags: true
+  d:
+    slot: 45
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы вернуться"
+    all_flags: true
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] OpenBackMenu previous'
+  e:
+    slot: 52
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Цвет титула"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Откроем меню"
+    - "%bruhfunsettings_theme_text_or_ffffe6%с цветами титула"
+    model_data:
+      floats: 175.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:title_color_storage'
+    all_flags: true
+  f:
+    slot: 53
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Цвет префикса"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Откроем меню"
+    - "%bruhfunsettings_theme_text_or_ffffe6%с цветами префикса"
+    model_data:
+      floats: 175.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:prefix_color_storage'
+    all_flags: true

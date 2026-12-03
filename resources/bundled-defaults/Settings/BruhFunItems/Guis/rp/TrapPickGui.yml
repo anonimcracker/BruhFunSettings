@@ -1,0 +1,328 @@
+id: bruhfunitems:trap_pick
+provider: bruhfunitems:trap_pick
+type: chest
+size: 36
+args:
+  slot: '1'
+  pick: H
+  count: '1'
+title: <font:minecraft:ts><white>0A1C2z2{PickWord}</font>
+
+items:
+  back:
+    slot: 11
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600%
+      Скины на трапку'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы выйти из настройки'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Ставится первый скин очереди,'
+    - '%bruhfunsettings_theme_text_or_ffffe6%который есть в наличии.'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] OpenMenu bruhfunitems:trap_main'
+    model_data:
+      floats: 274.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  q1:
+    slot: 12
+    display_name: '{Queue1Name}'
+    lore:
+    - '{Queue1Lore}'
+    
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  q2:
+    slot: 13
+    display_name: '{Queue2Name}'
+    lore:
+    - '{Queue2Lore}'
+    
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  q3:
+    slot: 14
+    display_name: '{Queue3Name}'
+    lore:
+    - '{Queue3Lore}'
+    
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  
+  Insidious:
+    slot: 27
+    local_args:
+      skin: Insidious
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin} {slot}'
+    model_data:
+      floats: 189.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Frozen:
+    slot: 28
+    local_args:
+      skin: Frozen
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin} {slot}'
+    model_data:
+      floats: 188.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Cursed:
+    slot: 29
+    local_args:
+      skin: Cursed
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin} {slot}'
+    model_data:
+      floats: 190.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Painful:
+    slot: 30
+    local_args:
+      skin: Painful
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin} {slot}'
+    model_data:
+      floats: 192.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Singular:
+    slot: 31
+    local_args:
+      skin: Singular
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin} {slot}'
+    model_data:
+      floats: 187.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Inevitable:
+    slot: 32
+    local_args:
+      skin: Inevitable
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin} {slot}'
+    model_data:
+      floats: 193.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Flame:
+    slot: 33
+    local_args:
+      skin: Flame
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin} {slot}'
+    model_data:
+      floats: 191.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Dragon:
+    slot: 34
+    local_args:
+      skin: Dragon
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin} {slot}'
+    model_data:
+      floats: 194.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Pumpkin:
+    slot: 35
+    local_args:
+      skin: Pumpkin
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin} {slot}'
+    model_data:
+      floats: 361.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  exchange:
+    slot: 15
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[➥]%bruhfunsettings_theme_accent_or_ff6600%
+      Обменять скины'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы обменять'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Все физические скины из'
+    - '%bruhfunsettings_theme_text_or_ffffe6%инвентаря станут виртуальными.'
+    on_click:
+      commands:
+      - '[PLUGIN] MenuExchange'
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []

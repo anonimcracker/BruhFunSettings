@@ -1,0 +1,42 @@
+length: 301
+loop: false
+sounds:
+  - '1 entity.blaze.hurt 0.70 0.50'
+  - '2 entity.ender_dragon.flap 0.70 0.85'
+  - '2 block.shulker_box.close 0.60 1.50'
+  - '301 entity.blaze.hurt 0.70 0.85'
+  - '301 entity.ender_dragon.flap 0.70 0.85'
+  - '301 block.shulker_box.open 0.55 1.75'
+parts:
+  cage:
+    type: SHELL
+    particle: flame
+    at: 1
+    until: 281
+    every: 20
+    count: 1
+    speed: 0.0
+    pos: {x: 0.0, y: -1.5, z: 0.0}
+    step: 1.0
+    wide: 6
+    tall: 6
+    holes:
+      - '-1.5 3.5 -1.5'
+      - '-1.5 3.5 0.5'
+      - '0.5 3.5 -1.5'
+      - '0.5 3.5 0.5'
+  drip:
+    type: RING
+    particle: lava
+    at: 1
+    until: 297
+    every: 4
+    count: 0
+    speed: 1.0
+    pos: {x: 0.0, y: 3.5, z: 0.0}
+    radius: 2.828427
+    points: 4
+    offset: 45.0
+    jitter: 0.0
+    rise: 0.5
+    spread: 0.0

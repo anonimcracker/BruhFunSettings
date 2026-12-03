@@ -1,0 +1,141 @@
+id: bruhfunsettings:loot2
+provider: bruhfunsettings:settings
+type: chest
+size: 54
+title: <b>%bruhfunsettings_theme_primary%❖ %bruhfunsettings_theme_accent%Настройки
+items:
+  chat:
+    slot: 0
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Чат'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    material: writable_book
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:chat'
+  border_red:
+    slot: 1,2,3,4,5,6,7,8,10,17,19,26,28,35,37,44,46,47,48,49,50,51,52,53
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  social:
+    slot: 9
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Соц. взаимодействия'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    material: bell
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:social'
+  border_orange:
+    slot: 11,12,13,14,15,16,38,39,40,41,42,43
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  sound:
+    slot: 18
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Звуки'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    material: music_disc_ward
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:sound'
+  loot:
+    slot: 27
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Сервер'
+    lore: '%bruhfunsettings_theme_success%[✔ Раздел открыт]'
+    material: hopper
+  visual:
+    slot: 36
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Визуал'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    material: dragon_breath
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:visual'
+  time:
+    slot: 45
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Погода и время'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    material: clock
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:time'
+  page_previous:
+    slot: 48
+    priority: 5
+    material: arrow
+    model_data:
+      floats: 1.0
+    name: '%bruhfunsettings_theme_primary%[←]%bruhfunsettings_theme_accent% Предыдущая страница'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы перейти'
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:loot'
+SettingsItem:
+  shulker:
+    default: 1
+    slot: 20
+    binding: perm:bruhfun.loot.shulker
+    '1':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Предметы в шалкер'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_primary%[Включено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Лутать ли автоматически'
+      - '%bruhfunsettings_theme_muted%предметы в шалкер?'
+      - ''
+      - '%bruhfunsettings_theme_muted%Работает как умный фильтр:'
+      - '%bruhfunsettings_theme_success%✔ Все особые предметы'
+      - '%bruhfunsettings_theme_success%✔ Ценный ванильный лут %bruhfunsettings_theme_muted%(алмазы, тнт)'
+      - '%bruhfunsettings_theme_danger%✘ Игнорирует мусор %bruhfunsettings_theme_muted%(песок, камни)'
+    '2':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Предметы в шалкер'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_muted%[Отключено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Лутать ли автоматически'
+      - '%bruhfunsettings_theme_muted%предметы в шалкер?'
+      - ''
+      - '%bruhfunsettings_theme_muted%Работает как умный фильтр:'
+      - '%bruhfunsettings_theme_success%✔ Все особые предметы'
+      - '%bruhfunsettings_theme_success%✔ Ценный ванильный лут %bruhfunsettings_theme_muted%(алмазы, тнт)'
+      - '%bruhfunsettings_theme_danger%✘ Игнорирует мусор %bruhfunsettings_theme_muted%(песок, камни)'
+  bags:
+    default: 1
+    slot: 21
+    binding: perm:bruhfun.loot.bags
+    '1':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Предметы из мешочков'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_primary%[Включено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Лутать ли автоматически'
+      - '%bruhfunsettings_theme_muted%предметы в мешочках?'
+      - ''
+      - '%bruhfunsettings_theme_muted%Работает как умный фильтр:'
+      - '%bruhfunsettings_theme_success%✔ Все особые предметы'
+      - '%bruhfunsettings_theme_success%✔ Ценный ванильный лут %bruhfunsettings_theme_muted%(алмазы, тнт)'
+      - '%bruhfunsettings_theme_danger%✘ Игнорирует мусор %bruhfunsettings_theme_muted%(песок, камни)'
+    '2':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Предметы из мешочков'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_muted%[Отключено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Лутать ли автоматически'
+      - '%bruhfunsettings_theme_muted%предметы в мешочках?'
+      - ''
+      - '%bruhfunsettings_theme_muted%Работает как умный фильтр:'
+      - '%bruhfunsettings_theme_success%✔ Все особые предметы'
+      - '%bruhfunsettings_theme_success%✔ Ценный ванильный лут %bruhfunsettings_theme_muted%(алмазы, тнт)'
+      - '%bruhfunsettings_theme_danger%✘ Игнорирует мусор %bruhfunsettings_theme_muted%(песок, камни)'

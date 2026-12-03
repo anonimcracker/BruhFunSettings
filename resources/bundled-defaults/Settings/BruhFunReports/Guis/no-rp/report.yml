@@ -1,0 +1,121 @@
+id: 'ftreports:report'
+provider: 'ftreports:report'
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%⚑ %bruhfunsettings_theme_accent_or_ff6600%Пожаловаться на %bruhfunsettings_theme_primary_or_ff0000%{target}"
+
+items:
+  outer:
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+
+  inner:
+    material: '%bruhfunsettings_theme_inner_material%'
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    all_flags: true
+
+  stats:
+    material: writable_book
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Статистика репортов'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы посмотреть'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] list'
+
+  other:
+    material: blaze_powder
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Прочее'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отправить жалобу'
+      - '%bruhfunsettings_theme_text_or_ffffe6%Другие нарушения правил'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] category other'
+
+  cheat:
+    material: totem_of_undying
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Читы'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отправить жалобу'
+      - '%bruhfunsettings_theme_text_or_ffffe6%Использование запрещённых модификаций'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] category cheat'
+
+  chat:
+    material: paper
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Чат'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отправить жалобу'
+      - '%bruhfunsettings_theme_text_or_ffffe6%Флуд, реклама или оскорбления'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] category chat'
+
+  team:
+    material: pufferfish
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Тим+'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отправить жалобу'
+      - '%bruhfunsettings_theme_text_or_ffffe6%Игра в команде против правил'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] category team'
+
+  back:
+    material: tipped_arrow
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться в профиль'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы вернуться'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+        - '[PLUGIN] profile'
+
+animation:
+  - tick: 0
+    opcodes:
+      - set: outer 0,1,2,3,5,6,7,8,9,10,11,12,14,15,16,17,18,19,20,21,23,24,25,26,27,28,29,30,32,33,34,35,36,37,38,39,41,42,43,44
+      - set: inner 4,40
+  - tick: 1
+    opcodes:
+      - set: inner 3,5,39,41
+      - remove: 12,14,21,23,30,32
+  - tick: 3
+    opcodes:
+      - set: inner 2,6,11,15,29,33,38,42
+      - remove: 20,24
+  - tick: 5
+    opcodes:
+      - set: inner 10,16,19,25,28,34
+  - tick: 6
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1 1'
+  - tick: 7
+    opcodes:
+      - set: stats 22
+  - tick: 10
+    opcodes:
+      - set: other 32
+  - tick: 12
+    opcodes:
+      - set: cheat 30
+  - tick: 15
+    opcodes:
+      - set: chat 12
+  - tick: 18
+    opcodes:
+      - set: team 14
+  - tick: 20
+    opcodes:
+      - set: back 4

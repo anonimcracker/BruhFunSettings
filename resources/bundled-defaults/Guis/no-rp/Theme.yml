@@ -1,0 +1,74 @@
+id: bruhfunsettings:theme
+provider: bruhfunsettings:settings
+type: chest
+size: 45
+title: <b>%bruhfunsettings_theme_primary%★ %bruhfunsettings_theme_accent%Выбор темы
+items:
+  outer:
+    slot: 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  inner:
+    slot: 2,3,5,6,10,11,12,13,14,15,16,19,20,24,25,28,29,30,31,32,33,34,38,39,40,41,42
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  back:
+    slot: 4
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[⟲]%bruhfunsettings_theme_accent% Вернуться...'
+    lore: []
+    material: spectral_arrow
+    all_flags: true
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:visual'
+  colors:
+    slot: 23
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Цветная тема'
+    lore:
+    - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы выбрать цвет'
+    - ''
+    - '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Свой цвет оформления'
+    - ''
+    - '%bruhfunsettings_theme_text%Подберите цвет под себя'
+    material: magma_cream
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:theme-colors'
+SettingsItem:
+  theme:
+    mode: selector
+    binding: player_theme
+    '1':
+      slot: 22
+      material: snowball
+      name: <#FF0000>[❖]<#FF6600> Красочная тема
+      lore:
+      - ' <#FF6600>➥ Нажмите<#FFFFE6>, чтобы выбрать'
+      - ''
+      - '<#FF6600>★<#FFFFE6> Статус: <#FFFF00>[Не выбрана]'
+      - ''
+      - <#FFFFE6>Яркое стандартное оформление
+      selected-lore:
+      - ''
+      - '<#FF6600>★<#FFFFE6> Статус: <#00FF00>[Выбрана]'
+      - ''
+      - <#FFFFE6>Яркое стандартное оформление
+    '2':
+      slot: 21
+      material: coal
+      name: <#D51515>[❖]<#D74444> Тёмная тема
+      lore:
+      - ' <#D74444>➥ Нажмите<#C3C3A9>, чтобы выбрать'
+      - ''
+      - '<#D74444>★<#C3C3A9> Статус: <#D51515>[Не выбрана]'
+      - ''
+      - <#C3C3A9>Приглушённые тёмные тона
+      selected-lore:
+      - ''
+      - '<#D74444>★<#C3C3A9> Статус: <#009933>[Выбрана]'
+      - ''
+      - <#C3C3A9>Приглушённые тёмные тона

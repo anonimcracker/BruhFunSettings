@@ -1,0 +1,119 @@
+EnderDungeon:
+  World: world_the_end
+  Brush:
+    name: <#E0C068>[★]<white> <#E0C068>К<#DCBB64>и<gradient:#D8B560:#A9742F>сть археолога</gradient>
+    material: BRUSH
+    lore:
+    - <#FF6600>★<#FFFFE6> Очисток осталось:<#FFFF00> {count}
+  Timers:
+    CooldownSand: 30s
+    SandBreak: 5s
+  SandRewardsCount:
+    min: 1
+    max: 1
+
+ItemSettings:
+  UpdateHologram:
+  - '&c{time}'
+  UpdateItems:
+  - CHEST;5m
+  - BARREL;5m
+  - TRAPPED_CHEST;5m
+  RewardsCount:
+    min: 5
+    max: 7
+
+SpawnerSettings:
+  UpdateHologram: []
+  NeedKillMob: 9
+  SpawnMobEvery: 1s
+  MobSpawningCount: 3
+  CooldownTime: 495s
+  RewardsCount:
+    min: 5
+    max: 7
+
+CaseSettings:
+  UpdateHologram:
+  - '&c{time}'
+  CooldownTime: 390s
+  RewardsCount:
+    min: 5
+    max: 7
+
+VaseSettings:
+  RewardsCount:
+    min: 1
+    max: 1
+
+OtherSettings:
+  RegenerateOnEnable: true
+  RecoveryTime: 30s
+  RecoveryIgnore:
+  - CHORUS_PLANT
+  - CHORUS_FLOWER
+  Database: sqlite
+  FlySlowMultiplier: 0.5
+  FlySlowRadius: 100
+  FlySlowHeight: 128
+  FlySlowMargin: 16
+  DangSpawn:
+    World: world
+    Type:
+      Medniy:
+        Type: Schematic
+        Spawn: 2000;-30;2000
+        Schematic: medniy
+        Mobs:
+        - BREEZE
+        - SPIDER
+        - ZOMBIE
+        - BOGGED
+      Warden:
+        Type: Schematic
+        Spawn: -2000;-50;-2000
+        Schematic: warden
+        MaxWarden: 2
+        Mobs:
+        - WARDEN
+
+TrialSettings:
+  DurationSeconds: 200
+  HologramRadius: 5
+  HologramHeight: 1.6
+  HologramLineGap: 0.273
+  HologramPeriod: 10
+  ActiveRange: 14
+  IdleRange: 1
+
+MysticChest:
+  Key: OMINOUS_TRIAL_KEY
+  OpenTime: 2000s
+  NormalOpenSeconds: 1800
+  OpenHologramHeight: 1.0
+  HologramHeight: 1.3
+  RewardsCount:
+    min: 9
+    max: 9
+  Rewards:
+  - TOTEM_OF_UNDYING;1;1
+  - BLAZE_ROD;16;34
+  - SHULKER_SPAWN_EGG;1;1
+  - BEACON;1;1
+  - ANVIL;1;1
+  - DIAMOND_HORSE_ARMOR;1;1
+  - FERMENTED_SPIDER_EYE;16;35
+  - CHERRY_PLANKS;7;32
+  - ENDER_PEARL;8;16
+  - DIAMOND_AXE;1;1
+  - DIAMOND_PICKAXE;1;1
+  - NETHERITE_AXE;1;1
+  - NETHERITE_PICKAXE;1;1
+  - COOKED_MUTTON;32;61
+  - ROTTEN_FLESH;10;32
+  - DIAMOND_SWORD;1;1
+  - GOLDEN_CARROT;2;16
+  - GOLDEN_APPLE;1;4
+  - EXPERIENCE_BOTTLE;8;32
+  - DIAMOND;2;8
+  - NETHERITE_INGOT;1;2

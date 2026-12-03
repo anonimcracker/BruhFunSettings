@@ -1,0 +1,105 @@
+database:
+  managed-by: sql-settings.yml
+profile-cache-seconds: 3600
+profile-failure-cache-seconds: 300
+refresh-seconds: 20
+refresh-players-seconds: 300
+refresh-clans-seconds: 60
+afk-seconds: 180
+kill-rules:
+  enabled: true
+  min-armor-pieces: 2
+  ignore-invisible: true
+  min-hits: 3
+  fight-window-seconds: 60
+sample-seconds: 60
+online-bucket-seconds: 600
+page-size: 10
+max-places: 100
+clan-max-places: 15
+viewer-radius: 28
+viewer-check-ticks: 20
+shader-marker: §c§f§e§f
+wipe-start: '2000-01-01T00:00:00+00:00'
+default-period: h24
+podium-period: h24
+periods:
+- id: h24
+  seconds: 86400
+- id: d7
+  seconds: 604800
+- id: wipe
+  seconds: 0
+header-spaces:
+  kills: 24
+  online: 24
+  clans: 27
+scrollbar:
+  thumb-char: ꊑ
+  track-char: ꊐ
+  thumb-color: '#FFFF00'
+  track-color: black
+figure-equipment:
+  '1':
+    offhand: IRON_AXE
+    chest: GOLDEN_CHESTPLATE
+    legs: NETHERITE_LEGGINGS
+    feet: NETHERITE_BOOTS
+  '2':
+    mainhand: STONE_HOE
+    offhand: STONE_AXE
+    chest: IRON_CHESTPLATE
+    legs: CHAINMAIL_LEGGINGS
+    feet: CHAINMAIL_BOOTS
+  '3':
+    mainhand: GOLDEN_SWORD
+    offhand: TRIDENT
+    chest: GOLDEN_CHESTPLATE
+    legs: GOLDEN_LEGGINGS
+    feet: DIAMOND_BOOTS
+reward:
+  enabled: true
+  time: 00:00
+  zone: Europe/Moscow
+  amount: 100
+  source: top
+  boards:
+  - kills
+  - online
+wipe-reward:
+  boards:
+  - kills
+  - online
+  places:
+    '1': 5000
+    '2': 3000
+    '3': 2000
+    '4': 1000
+    '5': 1000
+    '6': 500
+    '7': 500
+    '8': 500
+    '9': 500
+    '10': 500
+  medal-commands: []
+parameters:
+  viewer-delay-ticks: 20
+  refresh-delay-ticks: 20
+  payout-delay-ticks: 1200
+  payout-period-ticks: 1200
+  shutdown-seconds: 5
+  target-range: 8
+  podium-places: 3
+  prefix-places: 3
+  refresh-tolerance-millis: 1000
+  missing-name: '?'
+  player-name-color: white
+  clan-default-color: white
+  full-brightness: 15
+  transparent-argb:
+  - 0
+  - 0
+  - 0
+  - 0
+  head-material: PLAYER_HEAD
+  theme-thumb-sentinel: '#ffff00'

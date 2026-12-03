@@ -1,0 +1,377 @@
+items:
+  roza:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#FF4D94>Роза"
+    plain: Роза
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FF4D94>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_flame_sunset
+    button: ac
+  limonad:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#FFFF80>Лимонад"
+    plain: Лимонад
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFFF80>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_flame_sunset
+    button: e
+  solnce:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#E6E600>Солнце"
+    plain: Солнце
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#E6E600>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_flame_sunset
+    button: h
+  dyuna:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#FFCC80>Дюна"
+    plain: Дюна
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFCC80>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_flame_sunset
+    button: i
+  abrikos:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#FFA366>Абрикос"
+    plain: Абрикос
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFA366>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_flame_sunset
+    button: j
+  korall:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#FF6666>Коралл"
+    plain: Коралл
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FF6666>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_flame_sunset
+    button: k
+  cedra:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#FFFF00>Цедра"
+    plain: Цедра
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FFFF00>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_flame_sunset
+    button: l
+  med:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#FFCC00>Мёд"
+    plain: Мёд
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FFCC00>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_flame_sunset
+    button: m
+  karamel:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#CC7A00>Карамель"
+    plain: Карамель
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#CC7A00>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_flame_sunset
+    button: n
+  granat:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#CC0000>Гранат"
+    plain: Гранат
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#CC0000>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_flame_sunset
+    button: o
+  mandarin:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#FF9933>Мандарин"
+    plain: Мандарин
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FF9933>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_flame_sunset
+    button: p
+  plamya:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#E65C00>Пламя"
+    plain: Пламя
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#E65C00>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_flame_sunset
+    button: q
+  vishnya:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#B30047>Вишня"
+    plain: Вишня
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#B30047>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_flame_sunset
+    button: r
+  apelsin:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#FF6600>Апельсин"
+    plain: Апельсин
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FF6600>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_flame_sunset
+    button: s
+  peach:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Цвет: <gradient:#FF5E9C:#FFB199>Персик</gradient>"
+    plain: Персик
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF5E9C:#FFB199>"
+    material: amethyst_shard
+    price: 43900
+    menu: lootbox_flame_sunset
+    button: t
+  flamingo:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#FF80B3>Фламинго"
+    plain: Фламинго
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FF80B3>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_flame_sunset
+    button: u
+  zhar:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#FF3333>Жар"
+    plain: Жар
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FF3333>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_flame_sunset
+    button: v
+  mango:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Цвет: <gradient:#FFE259:#FFA751>Манго</gradient>"
+    plain: Манго
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FFE259:#FFA751>"
+    material: amethyst_shard
+    price: 43900
+    menu: lootbox_flame_sunset
+    button: w
+  fuksiya:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#E6005C>Фуксия"
+    plain: Фуксия
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#E6005C>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_flame_sunset
+    button: x
+  sakura:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Цвет: <gradient:#FF9AD9:#F13DB6>Сакура</gradient>"
+    plain: Сакура
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF9AD9:#F13DB6>"
+    material: amethyst_shard
+    price: 43900
+    menu: lootbox_flame_sunset
+    button: y
+  pustota:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#191028>Пустота"
+    plain: Пустота
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#191028>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_space
+    button: ac
+  lunnyy_svet:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#C0C2D3>Лунный свет"
+    plain: Лунный свет
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#C0C2D3>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_space
+    button: e
+  sirenevyy:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#B092D9>Сиреневый"
+    plain: Сиреневый
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#B092D9>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_space
+    button: f
+  charoit:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#804AB5>Чароит"
+    plain: Чароит
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#804AB5>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_space
+    button: g
+  stalnoy:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#595C78>Стальной"
+    plain: Стальной
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#595C78>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_space
+    button: i
+  platina:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#989BB3>Платина"
+    plain: Платина
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#989BB3>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_space
+    button: k
+  indigo:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#2929A3>Индиго"
+    plain: Индиго
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#2929A3>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_space
+    button: l
+  vasilkovyy:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#7888D9>Васильковый"
+    plain: Васильковый
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#7888D9>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_space
+    button: n
+  purpur:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#800080>Пурпур"
+    plain: Пурпур
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#800080>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_space
+    button: o
+  belaya_zvezda:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#E9EDFB>Белая звезда"
+    plain: Белая звезда
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#E9EDFB>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_space
+    button: p
+  dymka:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#C3CAEE>Дымка"
+    plain: Дымка
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#C3CAEE>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_space
+    button: q
+  orhideya:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#BF80FF>Орхидея"
+    plain: Орхидея
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#BF80FF>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_space
+    button: r
+  sverhnovaya:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#FFFFB3>Сверхновая"
+    plain: Сверхновая
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FFFFB3>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_space
+    button: s
+  silver:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Цвет: <gradient:#D5D5D5:#FFFFFF>Серебро</gradient>"
+    plain: Серебро
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#D5D5D5:#FFFFFF>"
+    material: amethyst_shard
+    price: 43900
+    menu: lootbox_space
+    button: t
+  vinograd:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#59347F>Виноград"
+    plain: Виноград
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#59347F>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_space
+    button: u
+  tumannost:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#FF9999>Туманность"
+    plain: Туманность
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FF9999>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_space
+    button: v
+  ash:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Цвет: <gradient:#303030:#565656>Пепел</gradient>"
+    plain: Пепел
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#303030:#565656>"
+    material: amethyst_shard
+    price: 43900
+    menu: lootbox_space
+    button: w
+  magnetar:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#6600CC>Магнетар"
+    plain: Магнетар
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#6600CC>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_space
+    button: x
+  uzhasy:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Цвет: <gradient:#BB0000:#303030>Ужасы</gradient>"
+    plain: Ужасы
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#BB0000:#303030>"
+    material: amethyst_shard
+    price: 43900
+    menu: lootbox_space
+    button: y
+  shadow:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient><#FFFFE6>Цвет: <gradient:#464646:#9E9E9E>Тене</gradient><#818181>в<#636363>о<#464646>й"
+    plain: Теневой
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    color: "<gradient:#464646:#9E9E9E>"
+    material: amethyst_shard
+    menu: lootbox_space
+    button: z
+  berry_boom:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient><#FFFFE6>Цвет: <gradient:#FF2C4D:#FFB1A8>Ягодны</gradient><#FF9AAE>й<gradient:#FF83B4:#FF3EC6> бум</gradient>"
+    plain: Ягодный бум
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    color: "<gradient:#FF2C4D:#FFB1A8>"
+    material: amethyst_shard
+    menu: lootbox_flame_sunset
+    button: z
+  abyss:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#25273C>Бездна"
+    plain: Бездна
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#25273C>"
+    material: amethyst_shard
+    menu: lootbox_space
+    button: m
+    price: 27900

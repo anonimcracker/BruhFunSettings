@@ -1,0 +1,257 @@
+items:
+  player:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#30FF00>Игрок"
+    plain: Игрок
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#30FF00>"
+    material: name_tag
+    price: 0
+    target: 0
+  baron:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#5BFCE3>Барон"
+    plain: Барон
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#5BFCE3>"
+    material: name_tag
+    price: 0
+    target: 0
+  strazh:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#CCFC00>Страж"
+    plain: Страж
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#CCFC00>"
+    material: name_tag
+    price: 0
+    target: 0
+  geroy:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#00FC65>Герой"
+    plain: Герой
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#00FC65>"
+    material: name_tag
+    price: 0
+    target: 0
+  aspid:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#00C0EF>Аспид"
+    plain: Аспид
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#00C0EF>"
+    material: name_tag
+    price: 0
+    target: 0
+  skvid:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#00EFE7>Сквид"
+    plain: Сквид
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#00EFE7>"
+    material: name_tag
+    price: 0
+    target: 0
+  glava:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#EF7000>Глава"
+    plain: Глава
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#EF7000>"
+    material: name_tag
+    price: 0
+    target: 0
+  elite:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#C000EF>Элита"
+    plain: Элита
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#C000EF>"
+    material: name_tag
+    price: 0
+    target: 0
+  titan:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#EF3F00>Титан"
+    plain: Титан
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#EF3F00>"
+    material: name_tag
+    price: 0
+    target: 0
+  princ:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#FC1E00>Принц"
+    plain: Принц
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#FC1E00>"
+    material: name_tag
+    price: 0
+    target: 0
+  knyaz:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#FC0000>Князь"
+    plain: Князь
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#FC0000>"
+    material: name_tag
+    price: 0
+    target: 0
+  gercog:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#EA0000>Герцог"
+    plain: Герцог
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#EA0000>"
+    material: name_tag
+    price: 0
+    target: 0
+  sponsor:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#F6E3B1>Спонсор"
+    plain: Спонсор
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#F6E3B1>"
+    material: name_tag
+    price: 0
+    target: 0
+  tiktok:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#000000>ТикТок"
+    plain: ТикТок
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#000000>"
+    material: name_tag
+    price: 0
+    target: 0
+  youtube:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#FF0000>YouTube"
+    plain: YouTube
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#FF0000>"
+    material: name_tag
+    price: 0
+    target: 0
+  start:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#FFFF55>Стажёр"
+    plain: Стажёр
+    rarity: "<gradient:#FFC800:#FF9600>Привилегия</gradient>"
+    color: "<#FFFF55>"
+    material: name_tag
+    price: 0
+    target: 0
+  mlmoder:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#10997D>Мл.Модер"
+    plain: Мл.Модер
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#10997D>"
+    material: name_tag
+    price: 0
+    target: 0
+  moder:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#3099EE>Модер"
+    plain: Модер
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#3099EE>"
+    material: name_tag
+    price: 0
+    target: 0
+  stmoder:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#004EFB>Ст.Модер"
+    plain: Ст.Модер
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#004EFB>"
+    material: name_tag
+    price: 0
+    target: 0
+  glmoder:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#B2D301>Гл.Модер"
+    plain: Гл.Модер
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#B2D301>"
+    material: name_tag
+    price: 0
+    target: 0
+  mlsotrudnik:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#FFA32F>Мл.Сотрудник"
+    plain: Мл.Сотрудник
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#FFA32F>"
+    material: name_tag
+    price: 0
+    target: 0
+  sotrudnik:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#DA6EF1>Сотрудник"
+    plain: Сотрудник
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#DA6EF1>"
+    material: name_tag
+    price: 0
+    target: 0
+  stsotrudnik:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#FF2F2F>Ст.Сотрудник"
+    plain: Ст.Сотрудник
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#FF2F2F>"
+    material: name_tag
+    price: 0
+    target: 0
+  zamkyrva:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#C6DEF1>Зам.Куратор"
+    plain: Зам.Куратор
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#C6DEF1>"
+    material: name_tag
+    price: 0
+    target: 0
+  kyrva:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#DBCDF0>Куратор"
+    plain: Куратор
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#DBCDF0>"
+    material: name_tag
+    price: 0
+    target: 0
+  mladmin:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#09B6F9>Мл.Админ"
+    plain: Мл.Админ
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#09B6F9>"
+    material: name_tag
+    price: 0
+    target: 0
+  event:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#FFAA00>Организатор"
+    plain: Организатор
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#FFAA00>"
+    material: name_tag
+    price: 0
+    target: 0
+  admin:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#F81212>Админ"
+    plain: Админ
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#F81212>"
+    material: name_tag
+    price: 0
+    target: 0
+  tehadmin:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#734DD9>Тех.Админ"
+    plain: Тех.Админ
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#734DD9>"
+    material: name_tag
+    price: 0
+    target: 0
+  staff:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#D52B80>Staff"
+    plain: Staff
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#D52B80>"
+    material: name_tag
+    price: 0
+    target: 0
+  zamowner:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#FF2574>Зам.Владелец"
+    plain: Зам.Владелец
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#FF2574>"
+    material: name_tag
+    price: 0
+    target: 0
+  owner:
+    name: "<gradient:#FF0000:#FF6600>[❖] </gradient><#FF0000>Владелец"
+    plain: Владелец
+    rarity: "<gradient:#FFC800:#FF9600>Персонал</gradient>"
+    color: "<#FF0000>"
+    material: name_tag
+    price: 0
+    target: 0

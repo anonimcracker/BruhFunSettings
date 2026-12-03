@@ -1,0 +1,41 @@
+length: 600
+loop: false
+sounds:
+  - '2 entity.wither.break_block 0.50 1.00'
+  - '2 entity.evoker_fangs.attack 0.50 0.85'
+  - '2 ui.toast.challenge_complete 0.35 1.50'
+  - '2 entity.ender_dragon.growl 0.20 1.50'
+  - '600 item.totem.use 0.70 1.50'
+  - '600 entity.evoker.prepare_attack 0.70 0.65'
+  - '600 entity.ender_dragon.hurt 0.55 0.75'
+parts:
+  orb:
+    type: SPHERE
+    particle: dust
+    color: '9000FF'
+    size: 1.0
+    at: 0
+    until: 598
+    every: 2
+    count: 0
+    speed: 1.0
+    pos: {x: 0.0, y: 2.5, z: 0.0}
+    radius: 6.0
+    step: 0.6
+    offset: 0.0
+    spin: -0.017453
+    push: 0.0
+  tears:
+    type: RING
+    particle: falling_obsidian_tear
+    at: 0
+    until: 599
+    every: 1
+    count: 0
+    speed: 1.0
+    pos: {x: 0.0, y: 6.5, z: 0.0}
+    radius: 0.5
+    points: 1
+    offset: 0.0
+    spin: 1.0
+    cycle: 10

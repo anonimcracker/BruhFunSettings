@@ -1,0 +1,14 @@
+sPerma: '%bruhfunsettings_theme_highlight_or_ffff00%⚠ %bruhfunsettings_theme_text_or_ffffe6%нет
+  прав'
+ReloadGonDone: '%bruhfunsettings_theme_highlight_or_ffff00%⚠ %bruhfunsettings_theme_text_or_ffffe6%конфиг
+  перезагружен'
+Used: '%bruhfunsettings_theme_primary_or_00ff00%[✔] Успешно!&r%bruhfunsettings_theme_text_or_ffffe6%
+  Модификатор активирован.'
+CombatBlocked: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!&r%bruhfunsettings_theme_text_or_ffffe6%
+  Активация предмета недоступна во время&r%bruhfunsettings_theme_highlight_or_ffff00%
+  PVP&r%bruhfunsettings_theme_text_or_ffffe6%!'
+StatusActive: '%bruhfunsettings_theme_primary_or_00ff00%✔ [Активен]'
+StatusLeft: '%bruhfunsettings_theme_text_or_ffffe6%Осталось:%bruhfunsettings_theme_highlight_or_ffff00%
+  {time}'
+StatusInactive: '%bruhfunsettings_theme_muted_or_8c8c8c%✘ [Отключен]'
+prefix: ''

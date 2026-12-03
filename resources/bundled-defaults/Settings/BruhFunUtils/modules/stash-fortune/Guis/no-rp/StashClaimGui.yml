@@ -1,0 +1,55 @@
+extends:
+  - './_StashFrameGui.yml'
+
+id: 'bruhfunstashfortune:stash_claim'
+provider: 'bruhfunstashfortune:stash_claim'
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Тайник удачи"
+
+items:
+  claim:
+    material: chest
+    name: "%bruhfunsettings_theme_success_or_00ff00%[Получить награду]"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы получить"
+      - ""
+      - "%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус:%bruhfunsettings_theme_success_or_00ff00% [Выполнено]"
+    on_click:
+      commands:
+        - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+        - '[PLUGIN] StashClaim'
+
+animation:
+  - tick: 0
+    opcodes:
+      - set: b 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+  - tick: 1
+    opcodes:
+      - set: c 38,39,40,41,42
+      - sound: block.glass.place 1.0 1.0
+  - tick: 2
+    opcodes:
+      - sound: block.glass.place 1.0 1.0
+  - tick: 3
+    opcodes:
+      - set: c 28,29,30,31,32,33,34
+      - sound: block.glass.place 1.0 1.0
+  - tick: 5
+    opcodes:
+      - set: c 19,20,21,22,23,24,25
+      - sound: block.glass.place 1.0 1.0
+  - tick: 6
+    opcodes:
+      - set: c 10,11,12,13,14,15,16
+  - tick: 7
+    opcodes:
+      - set: c 2,3,4,5,6
+      - sound: block.glass.place 1.0 1.0
+  - tick: 9
+    opcodes:
+      - set: rewards 40
+  - tick: 10
+    opcodes:
+      - set: claim 22
+      - sound: block.note_block.bell 0.7 1.2

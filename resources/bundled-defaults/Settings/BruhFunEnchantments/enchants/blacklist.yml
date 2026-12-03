@@ -1,0 +1,34 @@
+name: Блэк-Лист
+item_types:
+- axe
+- shovel
+maxLevel: 18
+title: '&7Настройка фильтра'
+panel-type: RED_STAINED_GLASS_PANE
+panel-name: ' '
+enabled-type: LIME_DYE
+enabled-name: '&aВключено'
+disabled-type: RED_DYE
+disabled-name: '&cВыключено'
+blocked-type: BARRIER
+blocked-name: '&cСлот недоступен'
+price-start: 10000
+price-additional: 10000
+blocked-lore:
+- '&fНажмите, чтобы купить'
+- '&fСтоимость - &a%price% токенов'
+success-message: '&aВы купили новый слот'
+unsuccess-message: '&cУ вас не хватает токенов'
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false
+restrictions:
+  enabled: false
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-regions: []
+block-world: []
+block-world-message: []
+block-region-message: []
+disabled-message: []

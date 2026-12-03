@@ -1,0 +1,10 @@
+FreezingService:
+  FadeTicks: 20
+  WatchdogPeriod: 2
+DurationScaler:
+  MinScaledTicks: 20
+InvisibilityUtil:
+  RestoreDelayPaddingTicks: 5
+  MinRestoredTicks: 40
+EditQueue:
+  PerTick: 512

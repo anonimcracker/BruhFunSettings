@@ -1,0 +1,142 @@
+MaxEnterCount: 100000
+EnterTime: 1m
+SchematicItemDefaultSkin: Default
+Translation: https://raw.githubusercontent.com/InventivetalentDev/minecraft-assets/1.21.4/assets/minecraft/lang/ru_ru.json
+PvpMode: 30
+WindChargeSchematicCooldown: 3s
+Sounds:
+  Error: ENTITY_VILLAGER_NO 1.0 1.0
+  NoMoney: ENTITY_VILLAGER_NO 1.0 0.7
+  Convert:
+  - ENTITY_ITEM_PICKUP 1.0 1.0
+  - ENTITY_ITEM_PICKUP 0.8 1.2
+  ToolBreak: ENTITY_ITEM_BREAK 1.0 1.0
+  BreakBlock: BLOCK_STONE_BREAK 1.0 0.8
+  TntPrimed: ENTITY_TNT_PRIMED 1.0 1.0
+  TntExplode: ENTITY_GENERIC_EXPLODE 4.0 1.0
+  Fireball:
+  - ENTITY_GENERIC_EXPLODE 1.0 0.9
+  - ENTITY_BLAZE_DEATH 0.8 0.7
+  - BLOCK_FIRE_AMBIENT 1.0 0.8
+  SnowBurst:
+  - BLOCK_GLASS_BREAK 1.0 1.5
+  - BLOCK_SNOW_BREAK 1.0 0.8
+Gameplay:
+  MaxGiveAmount: 2304
+  AoeMinRadius: 1
+  AoeMaxRadius: 16
+  SpecialBlockMaxRadius: 10
+  TntChainMinDelay: 1
+  TntChainDelaySpread: 10
+  TntLiquidRadiusPercent: 50
+  RaidCommandSuppressMs: 1000
+  RaidPickupDelay: 40
+  SpawnerDropPickupDelay: 10
+  MinStructureTicks: 20
+  TrapPullPeriod: 2
+  TrapPullDuration: 30
+  TrapPullStep: 0.18
+  TrapPullStopDistance: 0.35
+  TrapParticlePeriod: 10
+  TrapParticleYOffset: 0.5
+ResourcePack:
+  Marker: font:minecraft:ts
+  PickGlyphs:
+  - H
+  - I
+  - J
+CommandSuppress:
+  WindowMs: 1500
+  Markers:
+  - данной команды
+  - не существует
+  - unknown command
+  - unknown or incomplete command
+Placeholders:
+  Installed: '%bruhfunsettings_theme_success_or_00ff00%[Установлено]'
+  NotInstalled: '%bruhfunsettings_theme_highlight_or_ffff00%[Не установлено]'
+  Active:
+  - ''
+  - '%bruhfunsettings_theme_highlight_or_ffff00% ★ %bruhfunsettings_theme_text_or_ffffe6%Статус:
+    {SkinStatus}'
+  - '%bruhfunsettings_theme_accent_or_ff6600% ⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во:
+    %bruhfunsettings_theme_accent_or_ff6600%{SkinCount} шт.'
+  - ''
+  - '%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Установить
+    скин'
+  - '%bruhfunsettings_theme_accent_or_ff6600%[ШИФТ+ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Взять
+    скины предметом'
+  - ''
+  - '%bruhfunsettings_theme_accent_or_ff6600%[ПКМ] %bruhfunsettings_theme_text_or_ffffe6%Купить
+    скины'
+  NotActive:
+  - ''
+Database:
+  managed-by: sql-settings.yml
+Tnt:
+  MaxDamage: 30.0
+  Animation:
+    Particles:
+      Enabled: true
+      Layers:
+      - Type: EXPLOSION_EMITTER
+        Count: 3
+        OffsetX: 1.2
+        OffsetY: 0.6
+        OffsetZ: 1.2
+        Speed: 0.0
+        DelayTicks: 0
+      - Type: EXPLOSION
+        Count: 35
+        OffsetX: 2.2
+        OffsetY: 1.6
+        OffsetZ: 2.2
+        Speed: 0.01
+        DelayTicks: 0
+      - Type: LAVA
+        Count: 30
+        OffsetX: 2.0
+        OffsetY: 1.5
+        OffsetZ: 2.0
+        Speed: 0.01
+        DelayTicks: 0
+      - Type: SMOKE
+        Count: 18
+        OffsetX: 2.0
+        OffsetY: 1.2
+        OffsetZ: 2.0
+        Speed: 0.05
+        DelayTicks: 0
+      - Type: SMOKE
+        Count: 14
+        OffsetX: 2.0
+        OffsetY: 1.2
+        OffsetZ: 2.0
+        Speed: 0.04
+        DelayTicks: 6
+      - Type: SMOKE
+        Count: 10
+        OffsetX: 2.0
+        OffsetY: 1.2
+        OffsetZ: 2.0
+        Speed: 0.03
+        DelayTicks: 14
+      Tape:
+        Enabled: true
+        Count: 12
+        MinLifeSeconds: 5
+        MaxLifeSeconds: 7
+    Hologram:
+      HeightOffset: 1.0
+      UpdatePeriodTicks: 2
+      Lines:
+      - '&6{seconds}'
+Region:
+  Priority: 1000
+  Flags:
+    pvp: allow
+    block-break: deny
+    block-place: deny
+    tnt: deny
+    chest-access: deny
+    use: allow

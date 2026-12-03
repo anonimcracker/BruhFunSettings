@@ -1,0 +1,189 @@
+
+id: snowgolems
+type: snowgolems
+name: 'Зимогоры'
+
+auto-open: default
+
+settings:
+  title:
+    delay: 12200
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Ударь зимагора!'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+
+  hide-block: false
+  hide-hologram: true
+  bar-lead: 0
+
+  hit-sound: 'ENTITY_PLAYER_ATTACK_STRONG PLAYERS 1 1'
+
+  start-sound: 'BLOCK_BEACON_POWER_SELECT MASTER 0.7 0.5'
+
+  positions:
+    - { x: 1, y: 0, z: 3 }
+    - { x: -1, y: 0, z: 3 }
+    - { x: -3, y: 0, z: 1 }
+    - { x: -3, y: 0, z: -1 }
+    - { x: -1, y: 0, z: -3 }
+    - { x: 1, y: 0, z: -3 }
+    - { x: 3, y: 0, z: -1 }
+    - { x: 3, y: 0, z: 1 }
+
+  mob:
+    type: STRAY
+    health: 20.0
+    no-ai: true
+    look-at: ALTAR_CENTER
+    look-update: ONCE_ON_SPAWN
+    look-period: 1
+    look-radius: 8
+    eye-height: 1.74
+    look-pitch: false
+    equipment:
+      main-hand: BOW
+      helmet: CHAINMAIL_HELMET
+    helmet-delay: 150
+    ambient: 'ENTITY_STRAY_AMBIENT HOSTILE 1 0.838-1.179'
+    ambient-period: 800
+
+  altar:
+    sound: ''
+    block: SPAWNER
+    position: { x: 0, y: 2, z: 0 }
+    center: { x: 0, y: 2.5, z: 0 }
+    place-delay: 2000
+    remove-delay: 26750
+
+    block-entity:
+      mob: STRAY
+      delay: 20
+      min-spawn-delay: 200
+      max-spawn-delay: 800
+      spawn-count: 4
+      max-nearby-entities: 0
+      required-player-range: 16
+      spawn-range: 4
+
+    pillar:
+      particle: DUST
+      delay: 150
+      steps: 20
+      step-ticks: 1
+      y-start: 0.6
+      y-step: 0.1
+      size-start: 0.05
+      size-step: 0.05
+      count: 20
+      color: '800080'
+      color-jitter: 30
+      spread-xz: 0.13
+      spread-y-factor: 0.28
+
+    cloud:
+      particle: DUST
+      delay: 150
+      size: 2.5
+      count: 10
+      period: 2
+      duration: 48
+      radius-xz: 1.5
+      radius-y: 1.05
+      color: '000000'
+      color-jitter: 30
+
+    charge:
+      particle: DUST
+      delay: 2100
+      duration: 200
+      count: 10
+      size-per-tick: 0.015
+      radius: [0.3, 1.6]
+      y-spread: [0.2, 2.8]
+      color: 'FFA500'
+      color-jitter: 30
+      emit-chance: [0.1, 1.0]
+      drip:
+        particle: DRIPPING_LAVA
+        delay: 4100
+        y: 2.0
+        radius: 0.68
+        count: 1
+        period: 1
+        speed: 1
+        chance: [0.375, 0.65]
+      sound: 'BLOCK_BUBBLE_COLUMN_UPWARDS_AMBIENT MASTER 0.7 0.5'
+      sound-delay: 2600
+      sound-period: [4, 1]
+      sound-offset: 0.5
+
+  summon:
+    delay: 7050
+    shuffle: true
+    gaps: [3000, 50, 50, 350, 300, 100, 900]
+    sound: 'ENTITY_WITHER_SPAWN MASTER 0.05 2.5 at=0,0.5,0'
+    puff: 'DUST 9 size=1.0 color=808080 offset=0.2,0.45,0.2 speed=0.2 y=0.5 delay=2'
+    beam:
+      particle: DUST
+      size: 1.0
+      points: 30
+      from: { x: 0, y: 2.5, z: 0 }
+      to-y: 0.5
+      color-from: 'FFA500'
+      color-to: '808080'
+      repeats: 3
+      repeat-period: 4
+      first-delay: 4
+
+  select:
+    timeout: 30000
+    sound: 'BLOCK_ENCHANTMENT_TABLE_USE MASTER 1 1'
+    hurt-sound: 'ENTITY_STRAY_HURT HOSTILE 1 0.982'
+    replace-with: SKELETON
+
+  volley:
+    enable-ai-delay: 50
+    aggressive-delay: 100
+    aim-at-target: true
+    delay: 900
+    arrow-y: 1.64
+    arrow-speed: 1.6
+    aim-height: 0.663
+    aim-arc: 0.2
+    arrow-life: 200
+    arrow-no-gravity: true
+    shoot-sound: 'ENTITY_SKELETON_SHOOT HOSTILE 1 0.852-1.13'
+
+  death:
+    delay: 1150
+    sound: 'ENTITY_SKELETON_SHOOT MASTER 1 1'
+    vanilla-sound: 'ENTITY_SKELETON_DEATH HOSTILE 1 1.106'
+    particle: 'POOF 20 offset=0.2,0.2,0.2 speed=0.1 y=1.0'
+    pose-delay: 50
+    corpse-ticks: 23
+    corpse-poof: true
+
+  prize:
+    winner-offset: { x: 0, y: 1.0, z: 0 }
+    fake-offset: { x: 0, y: 0.5, z: 0 }
+    name-visible: true
+
+  outline:
+    enabled: true
+    only-chosen: true
+    particle: FLAME
+    mode: RANDOM_EDGES
+    points-per-tick: 4
+    period: 1
+    y: 0
+    delay: 1200
+    until-end: true
+
+  finish:
+    driven-by-subclass: false
+    idle: 3000
+    sound: 'BLOCK_BEACON_POWER_SELECT MASTER 0.7 0.5'
+    fake-reveal-silent: true
+    before-end: 6000

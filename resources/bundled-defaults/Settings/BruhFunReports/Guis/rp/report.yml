@@ -1,0 +1,301 @@
+id: ftreports:report
+provider: ftreports:report
+type: chest
+size: 45
+title: <font:minecraft:profile>%bruhfunsettings_theme_title%0A%bruhfunsettings_theme_text_or_ffffff%1B1D1E1L1J2z2K</white></font>
+
+items:
+  back:
+    slot: 8
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600%
+      Вернуться'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы вернуться в профиль'
+    all_flags: true
+    on_click:
+      commands:
+      - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+      - '[PLUGIN] profile'
+  
+  chat:
+    slot: 10,11,12
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Чат'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы выбрать причину'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Флуд, реклама или оскорбления'
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_chat} == false'
+    on_click:
+      commands:
+      - '[PLUGIN] select chat'
+  
+  chat_mark:
+    slot: 10
+    material: paper
+    model_data:
+      floats: 180.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_accent_or_ff6600%Выбранная причина'
+    lore: []
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_chat} == true'
+    on_click:
+      commands:
+      - '[PLUGIN] select chat'
+  
+  chat_rest:
+    slot: 11,12
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Чат'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы выбрать причину'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Флуд, реклама или оскорбления'
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_chat} == true'
+    on_click:
+      commands:
+      - '[PLUGIN] select chat'
+  
+  team:
+    slot: 14,15,16
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Тим+'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы выбрать причину'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Больше %bruhfunsettings_theme_highlight_or_ffff00%5%bruhfunsettings_theme_text_or_ffffe6%
+      игроков в команде'
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_team} == false'
+    on_click:
+      commands:
+      - '[PLUGIN] select team'
+  
+  team_mark:
+    slot: 16
+    material: paper
+    model_data:
+      floats: 181.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_accent_or_ff6600%Выбранная причина'
+    lore: []
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_team} == true'
+    on_click:
+      commands:
+      - '[PLUGIN] select team'
+  
+  team_rest:
+    slot: 14,15
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Тим+'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы выбрать причину'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Больше %bruhfunsettings_theme_highlight_or_ffff00%5%bruhfunsettings_theme_text_or_ffffe6%
+      игроков в команде'
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_team} == true'
+    on_click:
+      commands:
+      - '[PLUGIN] select team'
+  
+  cheat:
+    slot: 19,20,21
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Читы'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы выбрать причину'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Запрещённый софт'
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_cheat} == false'
+    on_click:
+      commands:
+      - '[PLUGIN] select cheat'
+  
+  cheat_mark:
+    slot: 19
+    material: paper
+    model_data:
+      floats: 180.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_accent_or_ff6600%Выбранная причина'
+    lore: []
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_cheat} == true'
+    on_click:
+      commands:
+      - '[PLUGIN] select cheat'
+  
+  cheat_rest:
+    slot: 20,21
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Читы'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы выбрать причину'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Запрещённый софт'
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_cheat} == true'
+    on_click:
+      commands:
+      - '[PLUGIN] select cheat'
+  
+  other:
+    slot: 23,24,25
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Прочее'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы выбрать причину'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Прочие нарушения правил'
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_other} == false'
+    on_click:
+      commands:
+      - '[PLUGIN] select other'
+  
+  other_mark:
+    slot: 25
+    material: paper
+    model_data:
+      floats: 181.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_accent_or_ff6600%Выбранная причина'
+    lore: []
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_other} == true'
+    on_click:
+      commands:
+      - '[PLUGIN] select other'
+  
+  other_rest:
+    slot: 23,24
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Прочее'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы выбрать причину'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Прочие нарушения правил'
+    all_flags: true
+    on_view:
+      requirements:
+      - check: '{sel_other} == true'
+    on_click:
+      commands:
+      - '[PLUGIN] select other'
+  
+  submit:
+    slot: 29,30,31,32,33
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Пожаловаться'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы отправить жалобу'
+    all_flags: true
+    on_click:
+      commands:
+      - '[PLUGIN] submit'

@@ -1,0 +1,118 @@
+Tasks:
+  wolf:
+    entity: WOLF
+    icon: WOLF_SPAWN_EGG
+    name: Волк
+    target:
+    - 3
+    - 5
+    reward: 4
+    weight: 1
+  zombie:
+    entity: ZOMBIE
+    icon: ZOMBIE_HEAD
+    name: Зомби
+    target:
+    - 9
+    - 15
+    reward: 4
+    weight: 1
+  cow:
+    entity: COW
+    icon: COW_SPAWN_EGG
+    name: Корова
+    target:
+    - 9
+    - 15
+    reward: 4
+    weight: 1
+  skeleton:
+    entity: SKELETON
+    icon: SKELETON_SKULL
+    name: Скелет
+    target:
+    - 8
+    - 12
+    reward: 4
+    weight: 1
+  spider:
+    entity: SPIDER
+    icon: SPIDER_SPAWN_EGG
+    name: Паук
+    target:
+    - 6
+    - 10
+    reward: 4
+    weight: 1
+  creeper:
+    entity: CREEPER
+    icon: CREEPER_HEAD
+    name: Крипер
+    target:
+    - 4
+    - 8
+    reward: 4
+    weight: 1
+  drowned:
+    entity: DROWNED
+    icon: DROWNED_SPAWN_EGG
+    name: Утопленник
+    target:
+    - 6
+    - 10
+    reward: 4
+    weight: 1
+  enderman:
+    entity: ENDERMAN
+    icon: ENDERMAN_SPAWN_EGG
+    name: Эндермен
+    target:
+    - 3
+    - 6
+    reward: 4
+    weight: 1
+  witch:
+    entity: WITCH
+    icon: WITCH_SPAWN_EGG
+    name: Ведьма
+    target:
+    - 2
+    - 4
+    reward: 4
+    weight: 1
+  sheep:
+    entity: SHEEP
+    icon: SHEEP_SPAWN_EGG
+    name: Овца
+    target:
+    - 6
+    - 10
+    reward: 4
+    weight: 1
+  chicken:
+    entity: CHICKEN
+    icon: CHICKEN_SPAWN_EGG
+    name: Курица
+    target:
+    - 8
+    - 16
+    reward: 4
+    weight: 1
+  pig:
+    entity: PIG
+    icon: PIG_SPAWN_EGG
+    name: Свинья
+    target:
+    - 6
+    - 10
+    reward: 4
+    weight: 1
+  rabbit:
+    entity: RABBIT
+    icon: RABBIT_SPAWN_EGG
+    name: Кролик
+    target:
+    - 3
+    - 6
+    reward: 4
+    weight: 1

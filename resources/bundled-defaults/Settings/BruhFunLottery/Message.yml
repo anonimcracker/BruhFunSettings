@@ -1,0 +1,15 @@
+SuccessfullyBuyed: '%bruhfunsettings_theme_primary_or_00ff00%[✔] Куплен %bruhfunsettings_theme_highlight_or_ffff00%{count}%bruhfunsettings_theme_text_or_ffffe6%
+  %bruhfunsettings_theme_highlight_or_ffff00%билет%bruhfunsettings_theme_text_or_ffffe6%
+  на тираж %bruhfunsettings_theme_highlight_or_ffff00%«{item_name}%bruhfunsettings_theme_highlight_or_ffff00%»%bruhfunsettings_theme_text_or_ffffe6%
+  #%bruhfunsettings_theme_highlight_or_ffff00%{id_bought}%bruhfunsettings_theme_text_or_ffffe6%
+  от %bruhfunsettings_theme_highlight_or_ffff00%{data}%bruhfunsettings_theme_text_or_ffffe6%.'
+Won: '%bruhfunsettings_theme_primary_or_00ff00%[✔] Успешно! %bruhfunsettings_theme_text_or_ffffff%Вы
+  успешно выйграли предмет «{ItemName}%bruhfunsettings_theme_text_or_ffffff%».'
+Lost: '%bruhfunsettings_theme_primary_or_ff5555%Увы, вы проиграли в «%bruhfunsettings_theme_primary_or_ff5555%{ItemName}%bruhfunsettings_theme_primary_or_ff5555%».'
+RoundLocked: '%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffff%Ставки
+  на «{ItemName}%bruhfunsettings_theme_text_or_ffffff%» закрыты. Скоро розыгрыш!'
+SoldOut: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Все билеты на этот розыгрыш уже
+  раскуплены.'
+WithdrawError: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Не удалось списать монеты.'
+EnoughMoney: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Недостаточно монет!'
+OnlyPlayer: Команда доступна только игрокам.

@@ -1,0 +1,41 @@
+id: 'ftreports:moderate'
+provider: 'ftreports:moderate'
+type: chest
+size: 54
+title: "%bruhfunsettings_theme_primary_or_aa0000%Жалобы"
+
+items:
+  outer:
+    slot: 0,1,2,3,4,5,6,7,8,9,17,27,35,36,44,45,46,47,48,49,50,51,52,53
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+
+  prev:
+    slot: 18
+    material: arrow
+    name: '%bruhfunsettings_theme_accent_or_ffaa00%Предыдущая страница'
+    lore: []
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{has_prev} == true'
+    on_click:
+      commands:
+        - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+        - '[PLUGIN] page prev'
+
+  next:
+    slot: 26
+    material: arrow
+    name: '%bruhfunsettings_theme_accent_or_ffaa00%Следующая страница'
+    lore: []
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{has_next} == true'
+    on_click:
+      commands:
+        - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+        - '[PLUGIN] page next'

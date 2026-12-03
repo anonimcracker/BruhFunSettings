@@ -1,0 +1,561 @@
+id: bruhfundesign:lootbox_tropical_jungle
+provider: bruhfundesign:design_menu
+type: chest
+size: 54
+title: "<font:minecraft:design>%bruhfunsettings_theme_title%0A<white>1U2z2O</white></font>"
+items:
+  ac:
+    slot: 34
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#174AD3>Лазурит"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle ac"
+  d:
+    slot: 45
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы вернуться"
+    all_flags: true
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] OpenBackMenu previous"
+  e:
+    slot: 11
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#99FF99>Росток"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle e"
+  f:
+    slot: "48,49,50"
+    name: "%bruhfunsettings_theme_primary_or_00ff00%[Купить]"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Выбрать количество"
+    - "%bruhfunsettings_theme_accent_or_ff6600%[Shift+ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Купить 1 лутбокс"
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle f"
+    on_shift_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] BuyCase tropical_jungle 1 lootbox_tropical_jungle"
+  g:
+    slot: 12
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#00CC00>Клевер"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle g"
+  h:
+    slot: 20
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#26733D>Хвоя"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle h"
+  i:
+    slot: 28
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#33FF33>Неон"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle i"
+  j:
+    slot: 46
+    name: "%bruhfunsettings_theme_accent_or_ff6600%[i] Как работает рандом?"
+    lore:
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%⏵ %bruhfunsettings_theme_text_or_ffffe6%Шансы выпадения:"
+    - "<#FFC800>✦ %bruhfunsettings_theme_text_or_ffffff%<gradient:#FFC800:#FF9600>Обычный</gradient><gradient:#FFC800:#FF9600> 61.9%</gradient>"
+    - "<#34D6FE>✦ %bruhfunsettings_theme_text_or_ffffff%<gradient:#34D6FE:#00CFFF>Редкий</gradient><gradient:#34D6FE:#00CFFF> 28.9%</gradient>"
+    - "<#FF007B>✦ %bruhfunsettings_theme_text_or_ffffff%<gradient:#FF007B:#FF0F71>Легендарный</gradient><gradient:#FF007B:#FF0F71> 9.3%</gradient>"
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%⏵ %bruhfunsettings_theme_text_or_ffffe6%Уникальная редкость"
+    - "%bruhfunsettings_theme_text_or_ffffe6%выдаётся %bruhfunsettings_theme_highlight_or_ffff00%бесплатно"
+    - "%bruhfunsettings_theme_text_or_ffffe6%после получения всех"
+    - "%bruhfunsettings_theme_text_or_ffffe6%остальных элементов"
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%⏵ %bruhfunsettings_theme_text_or_ffffe6%Если дизайн уже есть -"
+    - "%bruhfunsettings_theme_text_or_ffffe6%получите %bruhfunsettings_theme_primary_or_00ff00%токены%bruhfunsettings_theme_text_or_ffffe6%."
+    - ""
+    - "%bruhfunsettings_theme_primary_or_6600ff%✦ %bruhfunsettings_theme_text_or_ffffe6%Получено: %bruhfunsettings_theme_highlight_or_ffff00%{owned}%bruhfunsettings_theme_accent_or_ff6600%/{total} ({percent}%)"
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+  k:
+    slot: 13
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#99FFD6>Мята"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle k"
+  l:
+    slot: 21
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#B3F0FF>Бриз"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle l"
+  m:
+    slot: 29
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#1AFFA3>Жадеит"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle m"
+  n:
+    slot: 14
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#00CC7A>Лагуна"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle n"
+  o:
+    slot: 22
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#00B8E6>Аквамарин"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle o"
+  p:
+    slot: 30
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#66FF33>Салатовый"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle p"
+  q:
+    slot: 15
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#B3FF99>Фисташка"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle q"
+  r:
+    slot: 23
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#009999>Тиффани"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle r"
+  s:
+    slot: 31
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#39E600>Малахит"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle s"
+  t:
+    slot: 39
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#C3E320:#8CFF61>Мохито</gradient>"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FF007B>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    - "<#FF007B>⚕ %bruhfunsettings_theme_text_or_ffffe6%Гарант: %bruhfunsettings_theme_highlight_or_ffff00%0%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%25 %bruhfunsettings_theme_text_or_ffffe6%открытий"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%43,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle t"
+  u:
+    slot: 24
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#2A9CF4>Сапфир"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FFC800:#FF9600>Обычный</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle u"
+  v:
+    slot: 32
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#00CCFF>Циан"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle v"
+  w:
+    slot: 40
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#83FF00:#19E500>Щавель</gradient>"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FF007B>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    - "<#FF007B>⚕ %bruhfunsettings_theme_text_or_ffffe6%Гарант: %bruhfunsettings_theme_highlight_or_ffff00%0%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%25 %bruhfunsettings_theme_text_or_ffffe6%открытий"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%43,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle w"
+  x:
+    slot: 33
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <#31B997>Морская волна"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#34D6FE>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%27,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle x"
+  y:
+    slot: 41
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#20CEE3:#3476FF>Лазурный</gradient>"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    - ""
+    - "<#FF007B>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    - "<#FF007B>⚕ %bruhfunsettings_theme_text_or_ffffe6%Гарант: %bruhfunsettings_theme_highlight_or_ffff00%0%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%25 %bruhfunsettings_theme_text_or_ffffe6%открытий"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%43,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    all_flags: true
+    model_data:
+      floats: 122.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - "[PLUGIN] MenuClick lootbox_tropical_jungle y"
+  z:
+    slot: 52
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient>%bruhfunsettings_theme_text_or_ffffe6%Цвет: <gradient:#90FF2C:#CFFFD4>Фло</gradient><#87DDEA>р<#3EBBFF>а"
+    lore:
+    - ""
+    - "<#FF00FF>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: <gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Способ получения:"
+    - " %bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Нельзя купить отдельно"
+    - " %bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Не выпадает случайно"
+    - " %bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_text_or_ffffe6%Выдаётся бесплатно"
+    - "%bruhfunsettings_theme_text_or_ffffe6%   после получения всех"
+    - "%bruhfunsettings_theme_text_or_ffffe6%   остальных элементов"
+    all_flags: true
+    model_data:
+      floats: 124.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+menu-events:
+  on_open:
+  - sound: minecraft:ui.button.click 1.0 1.0

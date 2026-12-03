@@ -1,0 +1,122 @@
+size: 54
+title: <b>%bruhfunsettings_theme_primary_or_cc0000%⚔%bruhfunsettings_theme_accent_or_ff6600%
+  Дуэль c%bruhfunsettings_theme_primary_or_ff0000% {name}
+items:
+  a:
+    slot: 0,1,2,3,5,6,7,8,9,12,13,14,17,22,31,36,39,41,44,45,46,47,51,52,53
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+    material: black_stained_glass_pane
+    color: ''
+    action: ''
+  b:
+    slot: 4
+    action: none
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_text_or_ffffff%
+      Статистика игрока%bruhfunsettings_theme_highlight_or_ffff00% {name}'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Рейтинг:%bruhfunsettings_theme_highlight_or_ffff00% {rating}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Убийства:%bruhfunsettings_theme_highlight_or_ffff00% {kills}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Смертей:%bruhfunsettings_theme_highlight_or_ffff00% {deaths}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Сыгранно дуэлей:%bruhfunsettings_theme_highlight_or_ffff00% {games}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Побед:%bruhfunsettings_theme_highlight_or_ffff00% {wins} %bruhfunsettings_theme_accent_or_ff6600%({winrate}%)'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Поражений:%bruhfunsettings_theme_highlight_or_ffff00% {losses}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Ничьи:%bruhfunsettings_theme_highlight_or_ffff00% {draws}'
+    all_flags: true
+    material: player_head
+    color: ''
+  c:
+    slot: 10,11,18,19,20,21,27,28,29,30,37,38
+    action: confirm_accept
+    name: '%bruhfunsettings_theme_success_or_00ff00%[Принять запрос]'
+    lore: []
+    all_flags: true
+    material: green_stained_glass_pane
+    color: ''
+  d:
+    slot: 15,16,23,24,25,26,32,33,34,35,42,43
+    action: confirm_deny
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[Отклонить запрос]'
+    lore: []
+    all_flags: true
+    material: red_stained_glass_pane
+    color: ''
+  e:
+    slot: 40
+    action: none
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Выбрана карта:%bruhfunsettings_theme_highlight_or_ffff00% {map}'
+    lore: []
+    all_flags: true
+    material: paper
+    color: ''
+  f:
+    slot: 48
+    action: keep
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Сохранение инвентаря'
+    lore:
+    - '%bruhfunsettings_theme_danger_or_ff0000%⏵%bruhfunsettings_theme_text_or_ffffff%
+      После смерти'
+    - '%bruhfunsettings_theme_text_or_ffffff% вещи %bruhfunsettings_theme_danger_or_ff0000%Выпадают%bruhfunsettings_theme_text_or_ffffff%.'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_danger_or_ff0000% [Выключено]'
+    all_flags: true
+    material: totem_of_undying
+    color: ''
+  g:
+    slot: 49
+    action: restrict
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Ограничения'
+    lore:
+    - '%bruhfunsettings_theme_text_or_ffffff%Противник настроил %bruhfunsettings_theme_danger_or_ff0000%ограничения'
+    - '%bruhfunsettings_theme_text_or_ffffff%для этой дуэли.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы посмотреть'
+    all_flags: true
+    material: chest_minecart
+    color: ''
+  h:
+    slot: 50
+    action: bet
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_text_or_ffffff%
+      Текущая ставка:%bruhfunsettings_theme_highlight_or_ffff00% {bet}'
+    lore:
+    - '%bruhfunsettings_theme_text_or_ffffff%Противник поставил %bruhfunsettings_theme_highlight_or_ffff00%Ставку'
+    - '%bruhfunsettings_theme_text_or_ffffff%на этот бой. Если Вы'
+    - '%bruhfunsettings_theme_text_or_ffffff%победите, получите%bruhfunsettings_theme_success_or_00ff00%
+      Монеты%bruhfunsettings_theme_text_or_ffffff%.'
+    - '%bruhfunsettings_theme_text_or_ffffff%В случае поражения'
+    - '%bruhfunsettings_theme_danger_or_ff0000%потеряете%bruhfunsettings_theme_text_or_ffffff%
+      их.'
+    all_flags: true
+    material: gold_ingot
+    color: ''
+  no_bet:
+    slot: 50
+    action: bet_alt
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_text_or_ffffff%
+      Ставка отсутствует'
+    lore: []
+    all_flags: true
+    material: barrier
+    color: ''
+  no_restrictions:
+    slot: 49
+    action: restrict_alt
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Ограничений нет'
+    lore: []
+    all_flags: true
+    material: barrier
+    color: ''

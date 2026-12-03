@@ -1,0 +1,265 @@
+Settings:
+  toggle: true
+  name: Маяк убийца
+  nameGui: '%bruhfunsettings_theme_action_danger%Маяк убийца'
+  radius: 50
+  EventGpsWork: true
+  EventRtpWork: true
+CloseOnDestroy: true
+Bossbar:
+  toggle: true
+  stroke:
+    started: '%bruhfunsettings_theme_danger%Маяк убийца %bruhfunsettings_theme_highlight%- До активации: %bruhfunsettings_theme_danger%{timer}
+      сек'
+    activated: '%bruhfunsettings_theme_danger%Маяк убийца %bruhfunsettings_theme_highlight%- Открыт!'
+    destroy: '%bruhfunsettings_theme_danger%Маяк убийца %bruhfunsettings_theme_highlight%- До удаления: %bruhfunsettings_theme_danger%{timer}
+      сек'
+  style: SEGMENTED_20
+  color: RED
+Spawn-Sound:
+  toggle: true
+  sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+Hologram:
+  toggle: false
+  offset:
+    x: 0.5
+    y: 1.5
+    z: 0.5
+  lines:
+    started:
+    - '%bruhfunsettings_theme_muted%Сундук закрыт'
+    activated:
+    - '%bruhfunsettings_theme_muted%Сундук открыт'
+    destroy:
+    - '%bruhfunsettings_theme_muted%Сундук закрыт'
+Message:
+  prestart:
+    toggle: true
+    lines:
+    - ' %bruhfunsettings_theme_border_or_951b00%╔%bruhfunsettings_theme_border_or_9d2600%═%bruhfunsettings_theme_border_or_a63200%═%bruhfunsettings_theme_border_or_ae3d00%╦%bruhfunsettings_theme_border_or_b74800%═%bruhfunsettings_theme_border_or_bf5400%═%bruhfunsettings_theme_border_or_c85f01%╦%bruhfunsettings_theme_border_or_d06a01%═%bruhfunsettings_theme_border_or_d87601%═%bruhfunsettings_theme_border_or_e18101%╦%bruhfunsettings_theme_border_or_e98c01%═%bruhfunsettings_theme_border_or_f29801%═%bruhfunsettings_theme_border_or_faa301%╦%bruhfunsettings_theme_border_or_f29801%═%bruhfunsettings_theme_border_or_e98c01%═%bruhfunsettings_theme_border_or_e18101%╦%bruhfunsettings_theme_border_or_d87601%═%bruhfunsettings_theme_border_or_d06a01%═%bruhfunsettings_theme_border_or_c85f01%╦%bruhfunsettings_theme_border_or_bf5400%═%bruhfunsettings_theme_border_or_b74800%═%bruhfunsettings_theme_border_or_ae3d00%╦%bruhfunsettings_theme_border_or_a63200%═%bruhfunsettings_theme_border_or_9d2600%═%bruhfunsettings_theme_border_or_951b00%╗'
+    - ' %bruhfunsettings_theme_border_or_951b00%║'
+    - ' %bruhfunsettings_theme_border_or_951b00%║%bruhfunsettings_theme_text_or_ffffe6%     %bruhfunsettings_theme_primary_or_fa7601%<obf>|||</obf>%bruhfunsettings_theme_primary_or_fa7601%   [Маяк
+      убийца]   %bruhfunsettings_theme_primary_or_fa7601%<obf>|||</obf>'
+    - ' %bruhfunsettings_theme_border_or_951b00%║%bruhfunsettings_theme_text_or_ffffe6%   Появится уже через%bruhfunsettings_theme_highlight_or_fac800%
+      3 минуты!'
+    - ' %bruhfunsettings_theme_border_or_951b00%║'
+    - ' %bruhfunsettings_theme_border_or_951b00%╚%bruhfunsettings_theme_border_or_9d2600%═%bruhfunsettings_theme_border_or_a63200%═%bruhfunsettings_theme_border_or_ae3d00%╩%bruhfunsettings_theme_border_or_b74800%═%bruhfunsettings_theme_border_or_bf5400%═%bruhfunsettings_theme_border_or_c85f01%╩%bruhfunsettings_theme_border_or_d06a01%═%bruhfunsettings_theme_border_or_d87601%═%bruhfunsettings_theme_border_or_e18101%╩%bruhfunsettings_theme_border_or_e98c01%═%bruhfunsettings_theme_border_or_f29801%═%bruhfunsettings_theme_border_or_faa301%╩%bruhfunsettings_theme_border_or_f29801%═%bruhfunsettings_theme_border_or_e98c01%═%bruhfunsettings_theme_border_or_e18101%╩%bruhfunsettings_theme_border_or_d87601%═%bruhfunsettings_theme_border_or_d06a01%═%bruhfunsettings_theme_border_or_c85f01%╩%bruhfunsettings_theme_border_or_bf5400%═%bruhfunsettings_theme_border_or_b74800%═%bruhfunsettings_theme_border_or_ae3d00%╩%bruhfunsettings_theme_border_or_a63200%═%bruhfunsettings_theme_border_or_9d2600%═%bruhfunsettings_theme_border_or_951b00%╝'
+  spawn:
+    toggle: true
+    lines:
+    - ' %bruhfunsettings_theme_border_or_951b00%╔%bruhfunsettings_theme_border_or_9d2600%═%bruhfunsettings_theme_border_or_a63200%═%bruhfunsettings_theme_border_or_ae3d00%╦%bruhfunsettings_theme_border_or_b74800%═%bruhfunsettings_theme_border_or_bf5400%═%bruhfunsettings_theme_border_or_c85f01%╦%bruhfunsettings_theme_border_or_d06a01%═%bruhfunsettings_theme_border_or_d87601%═%bruhfunsettings_theme_border_or_e18101%╦%bruhfunsettings_theme_border_or_e98c01%═%bruhfunsettings_theme_border_or_f29801%═%bruhfunsettings_theme_border_or_faa301%╦%bruhfunsettings_theme_border_or_f29801%═%bruhfunsettings_theme_border_or_e98c01%═%bruhfunsettings_theme_border_or_e18101%╦%bruhfunsettings_theme_border_or_d87601%═%bruhfunsettings_theme_border_or_d06a01%═%bruhfunsettings_theme_border_or_c85f01%╦%bruhfunsettings_theme_border_or_bf5400%═%bruhfunsettings_theme_border_or_b74800%═%bruhfunsettings_theme_border_or_ae3d00%╦%bruhfunsettings_theme_border_or_a63200%═%bruhfunsettings_theme_border_or_9d2600%═%bruhfunsettings_theme_border_or_951b00%╗'
+    - ' %bruhfunsettings_theme_border_or_951b00%║'
+    - ' %bruhfunsettings_theme_border_or_951b00%║%bruhfunsettings_theme_text_or_ffffe6%     %bruhfunsettings_theme_primary_or_fa7601%<obf>|||</obf>%bruhfunsettings_theme_primary_or_fa7601%   [Маяк
+      убийца]   %bruhfunsettings_theme_primary_or_fa7601%<obf>|||</obf>'
+    - ' %bruhfunsettings_theme_border_or_951b00%║%bruhfunsettings_theme_text_or_ffffe6%   Уровень лута: %loot%'
+    - ' %bruhfunsettings_theme_border_or_951b00%║%bruhfunsettings_theme_text_or_ffffe6%   Появился на координатах <hover:show_text:''%bruhfunsettings_theme_highlight_or_ffff00%➥
+      Нажмите%bruhfunsettings_theme_text_or_white%, чтобы установить %bruhfunsettings_theme_highlight_or_ffff00%GPS<newline>%bruhfunsettings_theme_text_or_white%Стрелка
+      компаса будет<newline>%bruhfunsettings_theme_text_or_white%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>%bruhfunsettings_theme_highlight_or_ffff00%{cords}</click></hover>'
+    - ' %bruhfunsettings_theme_border_or_951b00%║'
+    - ' %bruhfunsettings_theme_border_or_951b00%╚%bruhfunsettings_theme_border_or_9d2600%═%bruhfunsettings_theme_border_or_a63200%═%bruhfunsettings_theme_border_or_ae3d00%╩%bruhfunsettings_theme_border_or_b74800%═%bruhfunsettings_theme_border_or_bf5400%═%bruhfunsettings_theme_border_or_c85f01%╩%bruhfunsettings_theme_border_or_d06a01%═%bruhfunsettings_theme_border_or_d87601%═%bruhfunsettings_theme_border_or_e18101%╩%bruhfunsettings_theme_border_or_e98c01%═%bruhfunsettings_theme_border_or_f29801%═%bruhfunsettings_theme_border_or_faa301%╩%bruhfunsettings_theme_border_or_f29801%═%bruhfunsettings_theme_border_or_e98c01%═%bruhfunsettings_theme_border_or_e18101%╩%bruhfunsettings_theme_border_or_d87601%═%bruhfunsettings_theme_border_or_d06a01%═%bruhfunsettings_theme_border_or_c85f01%╩%bruhfunsettings_theme_border_or_bf5400%═%bruhfunsettings_theme_border_or_b74800%═%bruhfunsettings_theme_border_or_ae3d00%╩%bruhfunsettings_theme_border_or_a63200%═%bruhfunsettings_theme_border_or_9d2600%═%bruhfunsettings_theme_border_or_951b00%╝'
+Time:
+  prestart: 180
+  start: 300
+  activated: 60
+  destroy-toggle: false
+  destroy: 60
+Command:
+  enabled: true
+  start:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}: '
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    появился, до начала %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  duration:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус:%bruhfunsettings_theme_highlight_or_ffff55% » Сундуки
+    открыты!'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  end:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    закончился, удаление через %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  prestart:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}: '
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Еще
+    не появился, появится через %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  remove:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: Удаление'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+money:
+  period: 3
+  count: 1500
+  message: <dark_green>[$] %bruhfunsettings_theme_text_or_ffffe6%Вы получили %bruhfunsettings_theme_highlight%{money}$ %bruhfunsettings_theme_text_or_ffffe6%от
+    <aqua>Маяка%bruhfunsettings_theme_text_or_ffffe6%!
+  range: 15
+  skip:
+    non-survival: true
+    flying: false
+    allow-flight: false
+    invulnerable: false
+    vanished: true
+  top:
+    enabled: true
+    limit: 5
+    header: '%bruhfunsettings_theme_primary%[Маяк убийца] %bruhfunsettings_theme_text%Больше всего монет заработали:'
+    line: '%bruhfunsettings_theme_accent%#{place} %bruhfunsettings_theme_text%{player} — %bruhfunsettings_theme_highlight%{money}$'
+Generation:
+  Type: Random
+  Random:
+    World: world
+    Radius: 2500
+    MinY: 30
+    MaxY: 120
+  Static:
+    World: world
+    X: 0
+    Y: 80
+    Z: 0
+  Schematic: beacon.schem
+  Offset:
+    X: 0
+    Y: 0
+    Z: 0
+  ignore-air-blocks: true
+  clear-above: true
+  fill-below: 2
+  clear-above-height: 6
+  clear-interior: true
+Dust:
+  block: BEDROCK
+  period: 21
+  radius: 15
+  circle-radius: 1
+  circle-density: 1
+  high: -1.5
+  amount: 1
+  speed: 0.8
+  particle: FLAME
+  potion-effects:
+    GLOWING:
+      duration: 4
+      amplifier: 1
+    HUNGER:
+      duration: 4
+      amplifier: 5
+  sound:
+    toggle: true
+    high: -3.5
+    sound: ENTITY_BLAZE_SHOOT 1 0.5
+settings:
+  particles:
+    tnt:
+      explosion:
+        particle: EXPLOSION_HUGE
+        amount: 30
+        v1: 2
+        v2: 2
+        v3: 2
+      end-rod:
+        particle: END_ROD
+        amount: 50
+        v1: 2
+        v2: 2
+        v3: 2
+        speed: 0.25
+  sound:
+    before-open:
+      countdown-time: 5
+      sound: BLOCK_NOTE_BLOCK_PLING 2 1
+Generator:
+  radius: 2500
+  world: world
+  schem: beacon.schem
+  BlockMaterial:
+  - ender_chest
+  maxY: 120
+  minY: 30
+  ignore-air-blocks: false
+  clear-above: true
+  flags:
+    pvp: allow
+    bruhfunitems-use-schematics: deny
+    bruhfunitems-use-tntitems: deny
+    build: deny
+    block-break: deny
+    block-place: deny
+    tnt: deny
+    lighter: deny
+    creeper-explosion: deny
+    ghast-fireball: deny
+    other-explosion: deny
+    enderman-grief: deny
+    fire-spread: deny
+    snowman-trails: deny
+    ravager-grief: deny
+    lava-fire: deny
+    water-flow: deny
+    lava-flow: deny
+    ice-melt: deny
+    chest-access: deny
+    bruhfunweapons-use-schematics: deny
+  check-floor:
+    toggle: false
+    radius: 4
+    step: 3
+  check-air:
+    toggle: false
+    radius: 5
+    high: 4
+    step: 2
+  banned-biomes:
+  - OCEAN
+  - RIVER
+  - MOUNTAINS
+  - LUKEWARM_OCEAN
+  - FOREST
+  - SWAMP
+  - BEACH
+  banned-blocks:
+  - WATER
+  - LAVA
+  - SNOW
+  - OAK_LEAVES
+  - SPRUCE_LEAVES
+  - BIRCH_LEAVES
+  - JUNGLE_LEAVES
+  - ACACIA_LEAVES
+  - DARK_OAK_LEAVES
+  - AZURE_BLUET
+  - ALLIUM
+  - BLUE_ORCHID
+  - POPPY
+  - DANDELION
+  - SEAGRASS
+  - DEAD_BUSH
+  - FERN
+  - SHORT_GRASS
+  - RED_MUSHROOM
+  - BROWN_MUSHROOM
+  - LILY_OF_THE_VALLEY
+  - CORNFLOWER
+  - OXEYE_DAISY
+  - PINK_TULIP
+  - WHITE_TULIP
+  - ORANGE_TULIP
+  - RED_TULIP
+  - LARGE_FERN
+  - TALL_GRASS
+  - PEONY
+  - ROSE_BUSH
+  - SUNFLOWER
+  - LILAC
+  - CACTUS
+  - SUGAR_CANE
+  - KELP
+  - LILY_PAD

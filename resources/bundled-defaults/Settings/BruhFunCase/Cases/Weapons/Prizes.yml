@@ -1,0 +1,519 @@
+prizes:
+- chance: 2.7027
+  material: crossbow
+  amount: 1
+  enchanted: true
+  display_name: '<b><#A00000>Арбалет Крушителя</b>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Арбалет Крушителя%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% arbalet-krushitelya 1'
+- chance: 2.7027
+  material: bow
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный лук</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный лук%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_bow_a616829d 1'
+- chance: 2.7027
+  material: bow
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный лук</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный лук%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_bow_5394f85a 1'
+- chance: 2.7027
+  material: bow
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный лук</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный лук%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_bow_f4fa4fba 1'
+- chance: 2.7027
+  material: bow
+  amount: 1
+  enchanted: true
+  display_name: '<b><gradient:#FF6600:#702CFF>Лук Фантома</gradient></b>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Лук Фантома%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% luk-fantoma 1'
+- chance: 2.7027
+  material: fire_charge
+  amount: 6
+  enchanted: false
+  display_name: '<gradient:#CF0000:#FF7000>Огненный шар</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Огненный шар%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfunweapons give EffectItems Fireball %player_name% 6'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_67f7fb25 1'
+- chance: 2.7027
+  material: snowball
+  amount: 2
+  enchanted: false
+  display_name: '<gradient:#00F8C1:#01DDC3>Снежок заморозка</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Снежок заморозка%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfunweapons give EffectItems Snowball %player_name% 2'
+- chance: 2.7027
+  material: phantom_membrane
+  amount: 2
+  enchanted: false
+  display_name: '<gradient:#FFBC55:#E55B94>Божья аура</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Божья аура%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfunweapons give EffectItems God %player_name% 2'
+- chance: 2.7027
+  material: sugar
+  amount: 4
+  enchanted: false
+  display_name: '<gradient:#55FFD9:#55FF82>Явная пыль</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Явная пыль%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfunweapons give EffectItems Dust %player_name% 4'
+- chance: 2.7027
+  material: ender_eye
+  amount: 4
+  enchanted: false
+  display_name: '<gradient:#00B7AE:#A100C2>Дезориентация</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Дезориентация%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfunweapons give EffectItems Diz %player_name% 4'
+- chance: 2.7027
+  material: netherite_scrap
+  amount: 2
+  enchanted: false
+  display_name: '<gradient:#A40000:#FF0000>Трапка</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Трапка%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfunweapons give SchematicItems Trap %player_name% 2'
+- chance: 2.7027
+  material: dried_kelp
+  amount: 4
+  enchanted: false
+  display_name: '<gradient:#5E00B9:#7E00FF>Пласт</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Пласт%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] bruhfunweapons give SchematicItems Plast %player_name% 4'
+- chance: 2.7027
+  material: trident
+  amount: 1
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Трезубец</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Трезубец%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] minecraft:give %player_name% trident 1'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_7b833c17 1'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_ed13e9e3 1'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_aae2e9c2 1'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_1087ecfd 1'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_d0f985c7 1'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_ab939e16 1'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_f4bd5792 1'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_e9e75c1e 1'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_f8e0d190 1'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_68612e34 1'
+- chance: 2.7027
+  material: bow
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный лук</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный лук%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_bow_3372f48e 1'
+- chance: 2.7027
+  material: netherite_sword
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный меч</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный меч%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_netherite_sword_d87af451 1'
+- chance: 2.7027
+  material: bow
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный лук</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный лук%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_bow_aa6ed366 1'
+- chance: 2.7027
+  material: bow
+  amount: 1
+  enchanted: true
+  display_name: '<gradient:#FF6D36:#FFAA17>Улучшенный лук</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Улучшенный лук%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% bcase_bow_f4fa4fba 1'
+- chance: 2.7027
+  material: bow
+  amount: 1
+  enchanted: true
+  display_name: '<b><#A30000>Лук Крушителя</b>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Лук Крушителя%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] givekit luk-krushitelya %player_name%'
+- chance: 2.7027
+  material: tipped_arrow
+  amount: 48
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Стрела терапии</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Стрела терапии%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% strela-terapii 48'
+- chance: 2.7027
+  material: tipped_arrow
+  amount: 49
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Кровавая стрела</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Кровавая стрела%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% strela-krov 49'
+- chance: 2.7027
+  material: tipped_arrow
+  amount: 48
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Мучительная стрела</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Мучительная стрела%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% strela-muchitel 48'
+- chance: 2.7027
+  material: tipped_arrow
+  amount: 54
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Стрела Зевса</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Стрела Зевса%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% strela-zeus 54'
+- chance: 2.7027
+  material: tipped_arrow
+  amount: 49
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Световая стрела</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Световая стрела%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% strela-svet 49'
+- chance: 2.7027
+  material: tipped_arrow
+  amount: 53
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Стрела обледенения</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Стрела обледенения%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] ei give %player_name% strela-obleden 53'
+- chance: 2.7027
+  material: wind_charge
+  amount: 32
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Порыв ветра</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Порыв ветра%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] minecraft:give %player_name% wind_charge 32'
+- chance: 2.7027
+  material: mace
+  amount: 1
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Булава</gradient>'
+  give_commands:
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Оружием%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Булава%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+  - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+  - '[CONSOLE] minecraft:give %player_name% mace 1'

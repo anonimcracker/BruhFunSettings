@@ -1,0 +1,34 @@
+enabled: true
+disallowed-mobs:
+  - CREEPER
+  - VILLAGER
+  - ZOMBIE_VILLAGER
+  - WITHER_SKELETON
+  - PILLAGER
+  - TRADER_LLAMA
+  - WANDERING_TRADER
+
+guaranteed-allowed-mobs: [CREEPER]
+
+chance: 50
+
+messages:
+  deny: "&c[✘] &fЭтого моба нельзя устанавливать в спавнер"
+  reload: "&aконфигурация перезагружена."
+  luck: "&aУдачно!"
+  unluck: "&cНе удачно!"
+
+guaranteed-egg:
+  name: "#FF0000[$] #FF4500Яйцо призыва {entity}"
+  lore:
+    - "#00FF00[100% шанс в спавнере]"
+
+disallowed-egg:
+  lore:
+    - "#FFFF00⚠ Внимание! &fЭтого моба"
+    - "&fнельзя установить в спавнер"
+
+guaranteed-spawner:
+  name: "&fРассадник монстров"
+  lore:
+    - "&fМоб: &6Пустой (100%)"

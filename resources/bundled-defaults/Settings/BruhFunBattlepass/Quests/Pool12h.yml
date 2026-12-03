@@ -1,0 +1,105 @@
+
+h12_break_stone:
+  type: BREAK_BLOCK
+  target: STONE
+  display: 'Камень'
+  amount: [400, 600]
+  weight: 10
+
+h12_submit_bread:
+  type: SUBMIT_ITEM
+  target: BREAD
+  display: 'Хлеб'
+  amount: [10, 16]
+  weight: 10
+
+h12_break_dark_oak_log:
+  type: BREAK_BLOCK
+  target: DARK_OAK_LOG
+  display: 'Бревно тёмного дуба'
+  amount: [48, 80]
+  weight: 10
+
+h12_craft_firework:
+  type: CRAFT
+  target: FIREWORK_ROCKET
+  display: 'Фейерверк'
+  amount: [16, 32]
+  weight: 10
+
+h12_submit_feather:
+  type: SUBMIT_ITEM
+  target: FEATHER
+  display: 'Перо'
+  amount: [8, 16]
+  weight: 10
+
+h12_break_cornflower:
+  type: BREAK_BLOCK
+  target: CORNFLOWER
+  display: 'Василёк'
+  amount: [8, 16]
+  weight: 10
+
+h12_break_oak_log:
+  type: BREAK_BLOCK
+  target: OAK_LOG
+  display: 'Дубовое бревно'
+  amount: [48, 96]
+  weight: 10
+
+h12_break_sand:
+  type: BREAK_BLOCK
+  target: SAND
+  display: 'Песок'
+  amount: [96, 192]
+  weight: 10
+
+h12_break_gravel:
+  type: BREAK_BLOCK
+  target: GRAVEL
+  display: 'Гравий'
+  amount: [96, 192]
+  weight: 10
+
+h12_submit_wheat:
+  type: SUBMIT_ITEM
+  target: WHEAT
+  display: 'Пшеница'
+  amount: [24, 48]
+  weight: 10
+
+h12_submit_bone:
+  type: SUBMIT_ITEM
+  target: BONE
+  display: 'Кость'
+  amount: [12, 24]
+  weight: 10
+
+h12_craft_torch:
+  type: CRAFT
+  target: TORCH
+  display: 'Факел'
+  amount: [48, 96]
+  weight: 10
+
+h12_craft_bread:
+  type: CRAFT
+  target: BREAD
+  display: 'Хлеб'
+  amount: [12, 24]
+  weight: 10
+
+h12_kill_zombie:
+  type: KILL_MOB
+  target: ZOMBIE
+  display: 'Зомби'
+  amount: [15, 30]
+  weight: 10
+
+h12_kill_skeleton:
+  type: KILL_MOB
+  target: SKELETON
+  display: 'Скелета'
+  amount: [12, 24]
+  weight: 10

@@ -1,0 +1,52 @@
+Enabled: true
+Radius: 11
+SpecialRadius: 1
+Fuse: 6s
+
+SpecialBlocks:
+- type: REINFORCED_DEEPSLATE
+  Need: 1
+  ReplaceWith: CRYING_OBSIDIAN
+- type: CRYING_OBSIDIAN
+  Need: 1
+  ReplaceWith: OBSIDIAN
+- type: OBSIDIAN
+  Need: 1
+- type: END_PORTAL_FRAME
+  Need: 1
+  ReplaceWith: AIR
+- type: END_PORTAL
+  Need: 1
+  ReplaceWith: AIR
+- type: JIGSAW
+  Need: 1
+  ReplaceWith: AIR
+- type: STRUCTURE_BLOCK
+  Need: 1
+  ReplaceWith: AIR
+- type: CHAIN_COMMAND_BLOCK
+  Need: 1
+  ReplaceWith: AIR
+- type: SLIME_BLOCK
+  Need: 1
+  ReplaceWith: AIR
+
+IgnoreBlocks:
+- NETHER_PORTAL
+- BEDROCK
+- BARRIER
+- SPAWNER
+- TRIAL_SPAWNER
+- VAULT
+
+Item:
+  Material: TNT
+  Name: '&4[★] &cTNT - TIER &8BLACK'
+  Lore:
+  - '&9Этот динамит взрывается'
+  - '&9в 10 раз сильнее обычного'
+  - '&9и способен взорвать обсидиан'
+  glow: false
+  custom_model_data: 0
+  enchantments: {}
+  flags: []

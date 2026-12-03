@@ -1,0 +1,205 @@
+id: bruhfunitems:trap_buy_count
+provider: bruhfunitems:trap_buy_count
+type: chest
+size: 45
+args:
+  count: '1'
+title: <b>%bruhfunsettings_theme_primary_or_cc0000%●%bruhfunsettings_theme_accent_or_ff6600%
+  Купить скины
+
+items:
+  b:
+    material: '%bruhfunsettings_theme_outer_material%'
+    display_name: '%bruhfunsettings_theme_outer_name%'
+  c:
+    material: '%bruhfunsettings_theme_inner_material%'
+    display_name: '%bruhfunsettings_theme_inner_name%'
+  d:
+    material: chest
+    display_name: '%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Ввести
+      количество'
+    on_click:
+      commands:
+      - '[PLUGIN] MenuAskBuy {skin}'
+  e:
+    material: paper
+    display_name: '%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Количество:
+      %bruhfunsettings_theme_accent_or_ffff00%1 шт'
+    lore:
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice1} ТК'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenConfirm {skin} 1'
+    on_shift_left_click:
+      commands:
+      - '[PLUGIN] MenuBuy {skin} 1'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  f:
+    amount: 8
+    material: paper
+    display_name: '%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Количество:
+      %bruhfunsettings_theme_accent_or_ffff00%8 шт'
+    lore:
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice8} ТК'
+    - '%bruhfunsettings_theme_primary_or_ff6600% ⚕%bruhfunsettings_theme_text_or_ffffe6%
+      Кол-во: %bruhfunsettings_theme_accent_or_ff6600%8 шт.'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenConfirm {skin} 8'
+    on_shift_left_click:
+      commands:
+      - '[PLUGIN] MenuBuy {skin} 8'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  g:
+    amount: 16
+    material: paper
+    display_name: '%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Количество:
+      %bruhfunsettings_theme_accent_or_ffff00%16 шт'
+    lore:
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice16} ТК'
+    - '%bruhfunsettings_theme_primary_or_ff6600% ⚕%bruhfunsettings_theme_text_or_ffffe6%
+      Кол-во: %bruhfunsettings_theme_accent_or_ff6600%16 шт.'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenConfirm {skin} 16'
+    on_shift_left_click:
+      commands:
+      - '[PLUGIN] MenuBuy {skin} 16'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  h:
+    amount: 48
+    material: paper
+    display_name: '%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Количество:
+      %bruhfunsettings_theme_accent_or_ffff00%48 шт'
+    lore:
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice48} ТК'
+    - '%bruhfunsettings_theme_primary_or_ff6600% ⚕%bruhfunsettings_theme_text_or_ffffe6%
+      Кол-во: %bruhfunsettings_theme_accent_or_ff6600%48 шт.'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenConfirm {skin} 48'
+    on_shift_left_click:
+      commands:
+      - '[PLUGIN] MenuBuy {skin} 48'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  i:
+    amount: 64
+    material: paper
+    display_name: '%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Количество:
+      %bruhfunsettings_theme_accent_or_ffff00%64 шт'
+    lore:
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice64} ТК'
+    - '%bruhfunsettings_theme_primary_or_ff6600% ⚕%bruhfunsettings_theme_text_or_ffffe6%
+      Кол-во: %bruhfunsettings_theme_accent_or_ff6600%64 шт.'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenConfirm {skin} 64'
+    on_shift_left_click:
+      commands:
+      - '[PLUGIN] MenuBuy {skin} 64'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  skin_icon:
+    slot: 13
+    display_name: '%bruhfunsettings_theme_primary_or_ff6c00%[★] {SkinName} скин'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы сменить скин'
+    - ''
+    - '{SkinMenuLore}'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ff0000%⚕%bruhfunsettings_theme_text_or_ffffe6%
+      Кол-во: %bruhfunsettings_theme_accent_or_ffff00%{SkinCount} шт.'
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] OpenMenu bruhfunitems:trap_main'
+
+animation:
+- tick: 0
+  opcodes:
+  - sound: minecraft:ui.button.click 1.0 1.0
+  - set: b 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+  - set: c 38,39,40,41,42
+- tick: 1
+  opcodes:
+  - set: c 28,29,30,31,32,33,34
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 2
+  opcodes:
+  - set: c 19,20,21,22,23,24,25
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 3
+  opcodes:
+  - set: c 10,11,12,13,14,15,16
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 4
+  opcodes:
+  - set: c 2,3,4,5,6
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 5
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 6
+  opcodes:
+  - set: d 31
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 7
+  opcodes:
+  - set: e 20
+  - set: f 21
+  - set: g 22
+  - set: h 23
+  - set: i 24
+- tick: 8
+  opcodes:
+  - set: skin_icon 13
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 9
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0

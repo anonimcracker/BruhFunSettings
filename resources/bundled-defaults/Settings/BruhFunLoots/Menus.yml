@@ -1,0 +1,213 @@
+title: <primary>❖ <accent>{title}
+animation:
+  ticks: 10
+  sweep-share: 0.55
+  reveal-bottom-up: true
+selection:
+  name: <primary>[✦] <text>{title}
+  lore:
+  - ''
+  - <accent>➥ Нажмите<text>, чтобы выбрать
+arrow:
+  name: <primary>[●] <text>{title}
+  lore:
+  - <accent>➥ Нажмите<text>, чтобы перейти
+reward:
+  chance: '<text>Шанс: <accent>{value}'
+  weight: '<text>Вес: <accent>{value}'
+  amount: '<text>Количество: <accent>{value}'
+  click: '<text>ЛКМ / ПКМ: <success>{value}'
+  shift: '<text>SHIFT + ЛКМ / ПКМ: <accent>{value}'
+  remove: <danger>CTRL + Q<text> — удалить награду
+  percent: '%'
+  range-separator: –
+  fishing-step: +0.1 / −0.1
+  default-step: +1 / −1
+  fishing-shift: +1 / −1
+  default-shift: +10 / −10
+  unloaded-material: BARRIER
+messages:
+  no-permission: недостаточно прав
+  catalog: 'каталог наград: plugins/BruhFunLoots'
+  readers: 'подключены: {readers}'
+  usage: /bruhfunloots reload
+  reload-error: не обновлены награды {reader}
+  reloaded: 'обновлены таблицы наград: {loaded}/{total}'
+  forbidden-item: этот предмет нельзя добавить в награды
+  edit-error: не удалось изменить награды. исходная таблица сохранена, попробуй ещё
+    раз
+  add-help: ЛКМ по предмету в своём нижнем инвентаре добавляет его копию в награды
+    или удали её
+  edit-conflict: таблица изменена другим редактором. нажми «Назад» и открой её снова
+  table-full: в таблице больше нет свободных мест
+layout:
+  size: 54
+  page-size: 45
+  columns: 9
+  navigation-start: 10
+  navigation-width: 7
+  back-slot: 49
+  previous-slot: 45
+  next-slot: 53
+  animation-center-x: 4
+  animation-center-y: 2
+  animation-distance: 7
+  task-delay: 1
+  task-period: 1
+sound:
+  click:
+    key: minecraft:ui.button.click
+    volume: 0.5
+    pitch: 1.0
+  open:
+    key: minecraft:ui.button.click
+    volume: 1.0
+    pitch: 1.0
+labels:
+  root: Награды
+  events: Награды ивентов
+  dungeons: Награды данжей
+  stashes: Награды тайников
+  back: Назад
+  previous: Предыдущая страница
+  next: Следующая страница
+  pagination: '{title} ({current}/{total})'
+  unloaded-item: Предмет не загрузился
+  fortune: Тайник удачи
+  add: Добавить награду
+  page-count: ({current}/{total})
+pool-names:
+  default: Обычный
+  solid: Солидный
+  bogat: Богатый
+  elite: Элитный
+  legendary: Легендарный
+  none: Награды
+  easy: Лёгкий
+  hard: Сложный
+  meteorite: Метеорит
+stash-names:
+  sfers: Сферы
+  instr: Инструменты
+  bronya: Броня
+  res: Ресурсы
+  sword: Оружие
+pool-labels:
+  unknown: Награды
+  additional: Дополнительные
+  separator: ' · '
+  add: Добавить награду
+buttons:
+  root-events:
+    slot: 20
+    material: BEACON
+    title: Ивенты
+  root-dungeons:
+    slot: 22
+    material: VAULT
+    title: Данжи
+  root-stashes:
+    slot: 24
+    material: CHEST
+    title: Тайники
+  root-fishing:
+    slot: 31
+    material: FISHING_ROD
+    title: Рыбалка
+  event-beacon:
+    slot: 10
+    material: BEACON
+    title: Маяк-убийца
+  event-geyser:
+    slot: 11
+    material: WATER_BUCKET
+    title: Гейзер
+  event-meteorite:
+    slot: 12
+    material: MAGMA_BLOCK
+    title: Метеоритный дождь
+  event-volcano:
+    slot: 13
+    material: LAVA_BUCKET
+    title: Вулкан
+  event-deathchest:
+    slot: 14
+    material: TRAPPED_CHEST
+    title: Сундук смерти
+  event-adrez:
+    slot: 15
+    material: SKELETON_SKULL
+    title: Адская резня
+  event-airdrop:
+    slot: 16
+    material: BARREL
+    title: Аирдроп
+  event-altar:
+    slot: 19
+    material: ENCHANTING_TABLE
+    title: Алтарь
+  event-mystic:
+    slot: 20
+    material: AMETHYST_SHARD
+    title: Мистик
+  event-end:
+    slot: 21
+    material: DRAGON_EGG
+    title: Эндер-ивент
+  dungeon-normal-vault:
+    slot: 10
+    material: VAULT
+    title: Обычное хранилище
+  dungeon-ominous-vault:
+    slot: 11
+    material: OMINOUS_TRIAL_KEY
+    title: Зловещее хранилище
+  dungeon-copper-pots:
+    slot: 12
+    material: DECORATED_POT
+    title: Вазы медных данжей
+  dungeon-end-pots:
+    slot: 13
+    material: DECORATED_POT
+    title: Вазы Энда
+  dungeon-spawners:
+    slot: 14
+    material: TRIAL_SPAWNER
+    title: Спавнеры испытаний
+  dungeon-end-sand:
+    slot: 15
+    material: END_STONE
+    title: Песок Энда
+  dungeon-warden:
+    slot: 16
+    material: SCULK_CATALYST
+    title: Награды Хранителя
+  dungeon-copper-barrels:
+    slot: 19
+    material: BARREL
+    title: Бочки медных данжей
+  dungeon-copper-chests:
+    slot: 20
+    material: CHEST
+    title: Сундуки медных данжей
+  dungeon-warden-chests:
+    slot: 21
+    material: CHEST
+    title: Сундуки города Хранителя
+  dungeon-trial-normal:
+    slot: 22
+    material: CHEST
+    title: Обычный сундук испытаний
+  dungeon-trial-ominous:
+    slot: 23
+    material: ENDER_CHEST
+    title: Эндер-сундук испытаний
+  navigation-back:
+    slot: 49
+    material: ARROW
+    title: Назад
+icons:
+  back: ARROW
+  pool: CHEST
+  stash: CHEST
+  add: LIME_STAINED_GLASS_PANE

@@ -1,0 +1,27 @@
+name: Лаваход
+item_types:
+- boots
+apply-damage: true
+sound-enable: true
+particle: SMOKE_LARGE
+amount: 5
+speed: 0.05
+sound: BLOCK_LAVA_EXTINGUISH
+volume: 0.1
+pitch: 1.0
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+block-regions: []
+block-world: []
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

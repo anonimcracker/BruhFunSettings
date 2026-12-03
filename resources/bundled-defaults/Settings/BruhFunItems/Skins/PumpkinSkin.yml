@@ -1,0 +1,314 @@
+Name: Тыквенный
+Price: 300
+Radius: 8
+MenuMaterial: PUMPKIN
+MenuActiveMaterial: LIME_DYE
+MenuGlow: false
+MenuActiveGlow: true
+MenuCustomModel: 361
+MenuActiveCustomModel: 403
+
+MenuLore:
+- '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Эффекты:'
+- '%bruhfunsettings_theme_text%  Для игроков внутри трапки:'
+- '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%Сила IV%bruhfunsettings_theme_accent%
+  (10 сек.)'
+- '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%Моментальный урон
+  II%bruhfunsettings_theme_text% (при установке)'
+- ''
+- '%bruhfunsettings_theme_text%  Для игроков снаружи в радиусе%bruhfunsettings_theme_highlight%
+  3 блоков%bruhfunsettings_theme_text%:'
+- '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%Свечение%bruhfunsettings_theme_accent%
+  (15 сек.)'
+
+Effects:
+- type: INCREASE_DAMAGE
+  Add: ALL
+  Duration: 10s
+  Amplifier: 3
+  Radius: 4.5
+- type: HARM
+  Add: ALL
+  Duration: 1s
+  Amplifier: 1
+  Radius: 4.5
+- type: GLOWING
+  Add: ALL
+  Duration: 15s
+  Amplifier: 0
+  MinRadius: 4.5
+  Radius: 7.5
+
+Cooldown: []
+
+Particles:
+- type: PORTAL
+  shape: CLOUD
+  count: 1
+  offset:
+  - 0
+  - 0
+  - 0
+  extra: 0
+  locations:
+  - x: -2.5
+    y: -2.0
+    z: -2.5
+  - x: -2.5
+    y: 0.0
+    z: -2.5
+  - x: -2.5
+    y: 2.0
+    z: -2.5
+  - x: -2.5
+    y: -2.0
+    z: -1.5
+  - x: -2.5
+    y: 0.0
+    z: -1.5
+  - x: -2.5
+    y: 2.0
+    z: -1.5
+  - x: -2.5
+    y: -2.0
+    z: -0.5
+  - x: -2.5
+    y: 0.0
+    z: -0.5
+  - x: -2.5
+    y: 2.0
+    z: -0.5
+  - x: -2.5
+    y: -2.0
+    z: 0.5
+  - x: -2.5
+    y: 0.0
+    z: 0.5
+  - x: -2.5
+    y: 2.0
+    z: 0.5
+  - x: -2.5
+    y: -2.0
+    z: 1.5
+  - x: -2.5
+    y: 0.0
+    z: 1.5
+  - x: -2.5
+    y: 2.0
+    z: 1.5
+  - x: -2.5
+    y: -2.0
+    z: 2.5
+  - x: -2.5
+    y: 0.0
+    z: 2.5
+  - x: -2.5
+    y: 2.0
+    z: 2.5
+  - x: -1.5
+    y: -2.0
+    z: -2.5
+  - x: -1.5
+    y: 0.0
+    z: -2.5
+  - x: -1.5
+    y: 2.0
+    z: -2.5
+  - x: -1.5
+    y: -2.0
+    z: -1.5
+  - x: -1.5
+    y: 3.0
+    z: -0.5
+  - x: -1.5
+    y: -2.0
+    z: 1.5
+  - x: -1.5
+    y: -2.0
+    z: 2.5
+  - x: -1.5
+    y: 0.0
+    z: 2.5
+  - x: -1.5
+    y: 2.0
+    z: 2.5
+  - x: -0.5
+    y: -2.0
+    z: -2.5
+  - x: -0.5
+    y: 0.0
+    z: -2.5
+  - x: -0.5
+    y: 2.0
+    z: -2.5
+  - x: -0.5
+    y: -2.0
+    z: -1.5
+  - x: -0.5
+    y: -2.0
+    z: -0.5
+  - x: -0.5
+    y: -2.0
+    z: 0.5
+  - x: -0.5
+    y: -2.0
+    z: 1.5
+  - x: -0.5
+    y: -2.0
+    z: 2.5
+  - x: -0.5
+    y: 0.0
+    z: 2.5
+  - x: -0.5
+    y: 2.0
+    z: 2.5
+  - x: 0.5
+    y: -2.0
+    z: -2.5
+  - x: 0.5
+    y: 0.0
+    z: -2.5
+  - x: 0.5
+    y: 2.0
+    z: -2.5
+  - x: 0.5
+    y: -2.0
+    z: -1.5
+  - x: 0.5
+    y: 3.0
+    z: -0.5
+  - x: 0.5
+    y: -2.0
+    z: 1.5
+  - x: 0.5
+    y: -2.0
+    z: 2.5
+  - x: 0.5
+    y: 0.0
+    z: 2.5
+  - x: 0.5
+    y: 2.0
+    z: 2.5
+  - x: 1.5
+    y: -2.0
+    z: -2.5
+  - x: 1.5
+    y: 0.0
+    z: -2.5
+  - x: 1.5
+    y: 2.0
+    z: -2.5
+  - x: 1.5
+    y: -2.0
+    z: -1.5
+  - x: 1.5
+    y: -2.0
+    z: -0.5
+  - x: 1.5
+    y: -2.0
+    z: 0.5
+  - x: 1.5
+    y: -2.0
+    z: 1.5
+  - x: 1.5
+    y: -2.0
+    z: 2.5
+  - x: 1.5
+    y: 0.0
+    z: 2.5
+  - x: 1.5
+    y: 2.0
+    z: 2.5
+  - x: 2.5
+    y: -2.0
+    z: -2.5
+  - x: 2.5
+    y: 0.0
+    z: -2.5
+  - x: 2.5
+    y: 2.0
+    z: -2.5
+  - x: 2.5
+    y: -2.0
+    z: -1.5
+  - x: 2.5
+    y: 0.0
+    z: -1.5
+  - x: 2.5
+    y: 2.0
+    z: -1.5
+  - x: 2.5
+    y: -2.0
+    z: -0.5
+  - x: 2.5
+    y: 0.0
+    z: -0.5
+  - x: 2.5
+    y: 2.0
+    z: -0.5
+  - x: 2.5
+    y: -2.0
+    z: 0.5
+  - x: 2.5
+    y: 0.0
+    z: 0.5
+  - x: 2.5
+    y: 2.0
+    z: 0.5
+  - x: 2.5
+    y: -2.0
+    z: 1.5
+  - x: 2.5
+    y: 0.0
+    z: 1.5
+  - x: 2.5
+    y: 2.0
+    z: 1.5
+  - x: 2.5
+    y: -2.0
+    z: 2.5
+  - x: 2.5
+    y: 0.0
+    z: 2.5
+  - x: 2.5
+    y: 2.0
+    z: 2.5
+  speed: 0
+  radius: 0
+  y: 0
+  size: 0
+
+ActionOnStartTrap:
+- '[SOUND] BLOCK_ANVIL_PLACE 0.7 1.1'
+- '[SOUND] ENTITY_WITCH_CELEBRATE 0.7 0.7'
+ActionOnStopTrap:
+- '[SOUND] BLOCK_ANVIL_PLACE 0.7 1.1'
+- '[SOUND] ENTITY_WITCH_CELEBRATE 0.7 0.5'
+
+Schematic:
+  Trap: ''
+  Plast:
+    DOWN: pumpkin_down
+    UP: pumpkin_up
+    NORTH: pumpkin_north
+    SOUTH: pumpkin_south
+    EAST: pumpkin_east
+    WEST: pumpkin_west
+    NORTH_EAST: pumpkin_northeast
+    NORTH_WEST: pumpkin_northwest
+    SOUTH_EAST: pumpkin_southeast
+    SOUTH_WEST: pumpkin_southwest
+
+Timer:
+  TimeTrap: 15s
+  Schem:
+    DOWN: 1m
+    UP: 1m
+    NORTH: 30s
+    SOUTH: 30s
+    EAST: 30s
+    WEST: 30s
+    NORTH_EAST: 30s
+    NORTH_WEST: 30s
+    SOUTH_EAST: 30s
+    SOUTH_WEST: 30s

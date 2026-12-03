@@ -1,0 +1,132 @@
+Settings:
+  toggle: true
+  name: Аирдроп
+  radius: 10
+  EventGpsWork: false
+  EventRtpWork: false
+Spawn-Sound:
+  toggle: true
+  sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+Item:
+  Material: redstone_torch
+  Glow: true
+  Name: <gradient:#ff1515:#ff9800>[★] Аи</gradient><#ffa50e>р<gradient:#ffb21d:#ffda48>дроп</gradient>
+  Lore:
+  - <#ff9800>➥ Установите<#ffffe6>, чтобы отправить
+  - <#ffffe6>сигнал в воздух для
+  - <#ffffe6>призыва <#ffda48>Аирдропа
+Hologram:
+  toggle: true
+  offset:
+    x: 0.5
+    y: 2.0
+    z: 0.5
+  lines:
+    Called:
+    - '%bruhfunsettings_theme_danger%[Аирдроп]'
+    - '%bruhfunsettings_theme_danger%<obf>1</obf> %bruhfunsettings_theme_highlight%Вызван! %bruhfunsettings_theme_danger%<obf>1</obf>'
+    Open:
+    - '%bruhfunsettings_theme_danger%[Аирдроп]'
+    - '%bruhfunsettings_theme_danger%<obf>1</obf> %bruhfunsettings_theme_highlight%Открыт! %bruhfunsettings_theme_danger%<obf>1</obf>'
+Bossbar:
+  toggle: true
+  stroke:
+    Called: '%bruhfunsettings_theme_danger%Аир-дроп %bruhfunsettings_theme_highlight%- вызвали: %bruhfunsettings_theme_danger%{TimeOpen} сек'
+    Open: '%bruhfunsettings_theme_danger%Аир-дроп %bruhfunsettings_theme_highlight%- получаем: %bruhfunsettings_theme_danger%{TimeOpen} сек'
+  style: SEGMENTED_20
+  color: RED
+Message:
+  spawn:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_event_airdrop_header%'
+    - '%bruhfunsettings_theme_border_or_f9481f% ║%bruhfunsettings_theme_text_or_ffffe6% Призван игроком%bruhfunsettings_theme_event_primary_or_ff383a%
+      {player}'
+    - '%bruhfunsettings_theme_border_or_f9481f% ║%bruhfunsettings_theme_text_or_ffffe6% на координатах%bruhfunsettings_theme_accent_or_3ef6a6%
+      %bruhfunsettings_theme_event_primary_or_ff8e3e%<hover:show_text:''%bruhfunsettings_theme_event_primary_or_ff8e3e%➥ Нажмите%bruhfunsettings_theme_text_or_white%,
+      чтобы установить %bruhfunsettings_theme_event_primary_or_ff8e3e%GPS<newline>%bruhfunsettings_theme_text_or_white%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_white%указывать
+      на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>%bruhfunsettings_theme_text_or_white%'
+    - '%bruhfunsettings_theme_border_or_fa4b1c% ╚<b>%bruhfunsettings_theme_border_or_fa4f19%═%bruhfunsettings_theme_border_or_fb5217%═</b>%bruhfunsettings_theme_event_gradient_border_fb5614_ff7909%═════════</gradient>%bruhfunsettings_theme_border_or_ff8413%═%bruhfunsettings_theme_event_gradient_border_ff901c_ffde5d%═══════╝</gradient>'
+  errors:
+    minY: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Минимальная высота: {minY}'
+    maxY: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Максимальная высота: {maxY}'
+    world: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Установить можно только в обычном мире.'
+Command:
+  enabled: true
+  place:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}: '
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Air
+    Drop %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_primary%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_primary%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  duration:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Лутание
+    %bruhfunsettings_theme_highlight_or_ffff55%({timer_pretty})'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_primary%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_primary%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  end:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    закончился, удаление через {timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_highlight_or_ffff55%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_highlight_or_ffff55%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/event gps''>[{cords}]</click></hover>'
+Sound:
+  Called: BLOCK_LAVA_EXTINGUISH 1.0 1.0
+  ItemAdd: BLOCK_LAVA_EXTINGUISH 0.8 1.2
+Gui:
+  Name: <b><gradient:#ff1515:#ff9800>[★] Аи</gradient></b><b><#ffa50e>р</b><b><gradient:#ffb21d:#ffda48>дроп</gradient></b>
+  NeOstil:
+    Name: <gradient:#181818:#ff5300>[★] Предмет еще не остыл</gradient>
+    Material: blaze_powder
+Time:
+  LitDelay: 1
+  Called-1-Stage: 5
+  Called-2-Stage: 46
+  ThrowDelay: 3
+  BarrelFall: 5
+  BarrelFallTicks: 105
+  BarrelHeight: 39
+  Open: 120
+  ItemAdd: 10
+  OstilTimer: 20
+Animation:
+  Material: PODZOL
+  Count: 15
+  Spread: 1.4
+Generation:
+  world: world
+  maxY: 120
+  minY: 30
+  flags:
+    pvp: allow
+    bruhfunitems-use-schematics: deny
+    bruhfunitems-use-tntitems: deny
+    build: deny
+    block-break: deny
+    block-place: deny
+    tnt: deny
+    lighter: deny
+    creeper-explosion: deny
+    ghast-fireball: deny
+    other-explosion: deny
+    enderman-grief: deny
+    fire-spread: deny
+    snowman-trails: deny
+    ravager-grief: deny
+    lava-fire: deny
+    water-flow: deny
+    lava-flow: deny
+    ice-melt: deny
+    chest-access: deny
+    bruhfunweapons-use-schematics: deny
+  zone:
+    radius: 25
+    flags:
+      build: allow
+      block-break: deny
+      bruhfunitems-use-schematics: deny
+      bruhfunweapons-use-schematics: deny

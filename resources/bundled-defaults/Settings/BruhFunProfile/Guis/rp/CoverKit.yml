@@ -1,0 +1,61 @@
+id: 'bruhfunprofile:cover_kit'
+provider: 'bruhfunprofile:cover_kit'
+type: chest
+size: 45
+title: "<font:minecraft:profile>%bruhfunsettings_theme_title%0A<white>1E2z2I</white></font>"
+
+defaults:
+  child: &child
+    material: paper
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[✦]%bruhfunsettings_theme_accent_or_ff6600% {ОбложкаНазвание}'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы {ОбложкаДействие}'
+      - '{ОбложкаЛор}'
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+    all_flags: true
+
+items:
+  child_1:
+    slot: 20
+    <<+: *child
+    on_left_click:
+      commands:
+        - '[PLUGIN] KitCover 1'
+
+  child_2:
+    slot: 22
+    <<+: *child
+    on_left_click:
+      commands:
+        - '[PLUGIN] KitCover 2'
+
+  child_3:
+    slot: 24
+    <<+: *child
+    on_left_click:
+      commands:
+        - '[PLUGIN] KitCover 3'
+
+  back:
+    slot: 40
+    material: paper
+    model_data: {floats: 173.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы вернуться'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Covers'
+
+menu-events:
+  on_open:
+    commands:
+      - sound: 'minecraft:ui.button.click 1.0 1.0'

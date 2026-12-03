@@ -1,0 +1,27 @@
+skin:
+  count: '{primary}⚕{text} Кол-во: {highlight}{count} шт.'
+  status: '{primary}★{text} Статус: {state}'
+  installed: '{success}[Установлено]'
+  not_installed: '{primary}[Не установлено]'
+  priority: '{primary}⚙{text} Приоритет: {highlight}№{number}'
+  star: '{primary|ff6c00}[★] {skin} скин'
+  star_numbered: '{primary|ff0000}[{position}]{accent|ff6600} {primary|ff6c00}[★] {skin} скин'
+  hint:
+    unqueue: '{accent}[ЛКМ] {text}Убрать из очереди'
+    main: '{accent}[ЛКМ] {text}Сделать основным'
+    take: '{accent}[ШИФТ+ЛКМ] {text}Взять скины предметом'
+    buy: '{accent}[ПКМ] {text}Купить скины'
+    enqueue: '{accent}[ЛКМ] {text}Добавить в очередь'
+    full: '{primary}Очередь заполнена'
+queue:
+  empty_name: '{primary}[{slot}]{accent} Слот пуст'
+  name: '{primary}[{slot}]{accent} {primary}[★] {skin} скин'
+  empty_lore: "{text}Пустая очередь — обычные трапки.\n{text}Заполняется в меню приоритета."
+  ended: '{primary}Кончился — идёт следующий'
+ordinal:
+  1: 'первый'
+  2: 'второй'
+  3: 'третий'
+raid:
+  book_title: 'RaidBlock'
+  book_author: 'BruhFunItems'

@@ -1,0 +1,60 @@
+name: '%bruhfunsettings_theme_modifier_title_primary%<b>●</b>&r%bruhfunsettings_theme_modifier_title_primary%
+  &r%bruhfunsettings_theme_modifier_title_text%<b>Подтверждение действия</b>'
+size: 5
+slots:
+- A A B A A A C A A
+- A B B B A C C C A
+- B B B B I C C C C
+- A B B B A C C C A
+- A A B A A A C A A
+
+items:
+  border:
+    slot: A
+    material: GRAY_STAINED_GLASS_PANE
+    name: ' '
+  
+  accept:
+    slot: B
+    action: accept
+    material: YELLOW_STAINED_GLASS_PANE
+    sound_click: UI_BUTTON_CLICK 1.0 1.0
+    name: '%bruhfunsettings_theme_modifier_success%[Подтвердить]'
+    lore:
+      no-cooldown:
+      - '%bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+        чтобы перейти'
+      cooldown:
+      - '%bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+        чтобы перейти'
+      - ''
+      - '%bruhfunsettings_theme_modifier_warning%⚠&r%bruhfunsettings_theme_text_or_ffffe6%
+        Модификатор уже&r%bruhfunsettings_theme_accent_or_ff6600% активирован&r%bruhfunsettings_theme_text_or_ffffe6%!'
+      - '%bruhfunsettings_theme_primary_or_ff6600%⌛&r%bruhfunsettings_theme_text_or_ffffe6%
+        Оставшееся время:&r%bruhfunsettings_theme_highlight_or_ffff00% {time}'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%Действие приведёт к&r%bruhfunsettings_theme_highlight_or_ffff00%
+        перезаписи'
+      - '%bruhfunsettings_theme_text_or_ffffe6%текущего эффекта модификатора!'
+  
+  cancel:
+    slot: C
+    action: cancel
+    material: RED_STAINED_GLASS_PANE
+    sound_click: UI_BUTTON_CLICK 1.0 1.0
+    name: '%bruhfunsettings_theme_action_danger%[Отменить]'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите&r%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы вернуться'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Текущий эффект модификатора'
+    - '%bruhfunsettings_theme_text_or_ffffe6%останется&r%bruhfunsettings_theme_highlight_or_ffff00%
+      без изменений&r%bruhfunsettings_theme_text_or_ffffe6%.'
+  
+  item:
+    slot: I
+static-item-defaults:
+  model-data: 0
+  lore: []
+  action: ''
+  sound-click: ''

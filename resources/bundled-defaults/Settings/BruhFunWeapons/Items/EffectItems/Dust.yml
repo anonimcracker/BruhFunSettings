@@ -1,0 +1,69 @@
+Effect: Dust
+Enabled: true
+RequireTargets: true
+
+Sounds: ENTITY_ILLUSIONER_PREPARE_BLINDNESS 1.0 1.0
+Cooldown: 60s
+Radius: 10
+BackInvisible: true
+
+Item:
+  Material: SUGAR
+  Name: <gradient:#55ffff:#55ff82>[★] Явная пыль</gradient>
+  Lore:
+  - <#555555>●<#ffffff> <#aaaaaa>Каст:<#ffffff> <#5555ff>Световая вспышка
+  - <#555555>●<#ffffff> <#aaaaaa>Радиус:<#ffffff> <#5555ff>10 блоков
+  - ''
+  - '<#555555>●<#ffffff> <#aaaaaa>Эффекты для противников:'
+  - <#555555>-<#ffffff> <#ff5555>Свечение (00:30)
+  - <#555555>-<#ffffff> <#ff5555>Слепота (00:01)
+  - ''
+  - <#aaaaaa>Чем ближе цель, тем дольше
+  - <#aaaaaa>длительность эффектов
+  glow: false
+  custom_model_data: 0
+  enchantments: {}
+  flags: []
+
+Particles:
+- type: CLOUD
+  Count: 360
+  Shape: CIRCLE
+  Radius: 5.0
+  Speed: 0.133
+  Y: 0.5
+  extra: 0
+  size: 0
+  offset:
+  - 0
+  - 0
+  - 0
+  locations: &id001 []
+- type: CLOUD
+  Count: 180
+  Shape: STATIC_CIRCLE
+  Radius: 2.5
+  Y: 0.8
+  extra: 0
+  speed: 0
+  size: 0
+  offset:
+  - 0
+  - 0
+  - 0
+  locations: *id001
+
+PotionEffects:
+- type: BLINDNESS
+  Add: ENEMY
+  Duration: 1s
+  Amplifier: 0
+- type: GLOWING
+  Add: ENEMY
+  Duration: 30s
+  Amplifier: 0
+Fire: false
+ClearEffects: false
+GodMode: false
+FireTime: 0
+AllyRadius: 0.0

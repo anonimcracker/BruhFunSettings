@@ -1,0 +1,11 @@
+TimeSoon: 5
+TimeSoonText: Скоро
+ActiveLotteries: 6
+TimeFormat:
+  Seconds: '{value} сек.'
+  Minutes: '{value} мин. {seconds} сек.'
+  Hours: '{value} час. {minutes} мин.'
+Database:
+  managed-by: sql-settings.yml
+DefaultLotteryType: random
+DefaultLotterySlot: -1

@@ -1,0 +1,23 @@
+Enabled: true
+Type: Spawner
+MaxBreak: 1
+
+SpawnerAddLore:
+- '&fМоб: &6{MobName}'
+
+SpawnerEmptyLore:
+- '&fМоб: &7Пустой'
+
+Item:
+  Glow: true
+  Material: GOLDEN_PICKAXE
+  Name: '&x&F&C&E&E&5&4[&x&F&A&E&5&5&8★&x&F&9&D&C&5&C] &x&F&6&C&9&6&4Б&x&F&4&C&0&6&7о&x&F&2&B&7&6&Bж&x&F&1&A&D&6&Fь&x&E&F&A&4&7&3е
+    &x&E&C&9&2&7&Bк&x&E&A&8&8&7&Fа&x&E&9&7&F&8&3с&x&E&7&7&6&8&6а&x&E&5&6&D&8&Aн&x&E&4&6&3&8&Eи&x&E&2&5&A&9&2е'
+  Lore:
+  - '&7Божье касание'
+  custom_model_data: 0
+  enchantments: {}
+  flags: []
+Radius: 0
+AllowedWorlds: []
+SpawnerTooltipFlag: HIDE_ADDITIONAL_TOOLTIP

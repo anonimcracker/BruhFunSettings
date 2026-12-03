@@ -1,0 +1,388 @@
+id: bruhfunmonsterhunt:shop
+provider: bruhfunmonsterhunt:shop
+type: chest
+size: 54
+title: <b>%bruhfunsettings_theme_primary_or_ff0000%❖ %bruhfunsettings_theme_accent_or_ff6600%Магазин охотника
+items:
+  ft-ftid-fw_cotton_candy:
+    slot: 12
+    args:
+      product: fw_cotton_candy
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm fw_cotton_candy'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy fw_cotton_candy'
+  ft-ftid-midnight_sword:
+    slot: 28
+    args:
+      product: midnight_sword
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm midnight_sword'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy midnight_sword'
+  ft-ftid-elven_axe:
+    slot: 29
+    args:
+      product: elven_axe
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm elven_axe'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy elven_axe'
+  ft-ftid-elven_pickaxe:
+    slot: 30
+    args:
+      product: elven_pickaxe
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm elven_pickaxe'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy elven_pickaxe'
+  ft-ftid-zveroboy-potion-hunt:
+    slot: 16
+    args:
+      product: zveroboy-potion-hunt
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm zveroboy-potion-hunt'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy zveroboy-potion-hunt'
+  ft-ftid-ghost-unthorns-leggings:
+    slot: 21
+    args:
+      product: ghost-unthorns-leggings
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm ghost-unthorns-leggings'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy ghost-unthorns-leggings'
+  ft-ftid-explosive_tangerine:
+    slot: 14
+    args:
+      product: explosive_tangerine
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm explosive_tangerine'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy explosive_tangerine'
+  ft-ftid-ghost-unthorns-chestplate:
+    slot: 20
+    args:
+      product: ghost-unthorns-chestplate
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm ghost-unthorns-chestplate'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy ghost-unthorns-chestplate'
+  ft-ftid-extra-potion-buff:
+    slot: 40
+    args:
+      product: extra-potion-buff
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm extra-potion-buff'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy extra-potion-buff'
+  ft-ftid-extra-potion-levitation:
+    slot: 38
+    args:
+      product: extra-potion-levitation
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm extra-potion-levitation'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy extra-potion-levitation'
+  ft-ftid-ghost-boots:
+    slot: 22
+    args:
+      product: ghost-boots
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm ghost-boots'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy ghost-boots'
+  ft-ftid-fw_pine:
+    slot: 11
+    args:
+      product: fw_pine
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm fw_pine'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy fw_pine'
+  ft-ftid-sf-asgard-pickaxe:
+    slot: 37
+    args:
+      product: sf-asgard-pickaxe
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm sf-asgard-pickaxe'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy sf-asgard-pickaxe'
+  outer:
+    slot: 0,1,2,3,5,6,7,8,9,17,18,26,27,35,36,44,45,46,47,48,49,50,51,52,53
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  back:
+    slot: 4
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться...'
+    lore: []
+    color: '#00FF0000'
+    all_flags: true
+    material: tipped_arrow
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[BACK]'
+  ft-ftid-freezing_infusion:
+    slot: 15
+    args:
+      product: freezing_infusion
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm freezing_infusion'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy freezing_infusion'
+  ft-ftid-fw_magic:
+    slot: 10
+    args:
+      product: fw_magic
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm fw_magic'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy fw_magic'
+  ft-ftid-ghost-trident:
+    slot: 32
+    args:
+      product: ghost-trident
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm ghost-trident'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy ghost-trident'
+  ft-ftid-tal-devil:
+    slot: 25
+    args:
+      product: tal-devil
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm tal-devil'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy tal-devil'
+  ft-ftid-ghost-helmet:
+    slot: 19
+    args:
+      product: ghost-helmet
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm ghost-helmet'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy ghost-helmet'
+  ft-ftid-sf-asgard-crossbow:
+    slot: 34
+    args:
+      product: sf-asgard-crossbow
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm sf-asgard-crossbow'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy sf-asgard-crossbow'
+  ft-ftid-tal-grinch:
+    slot: 23
+    args:
+      product: tal-grinch
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm tal-grinch'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy tal-grinch'
+  ft-ftid-elven_arrow:
+    slot: 13
+    args:
+      product: elven_arrow
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm elven_arrow'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy elven_arrow'
+  ft-ftid-sf-asgard-sword:
+    slot: 33
+    args:
+      product: sf-asgard-sword
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm sf-asgard-sword'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy sf-asgard-sword'
+  ft-ftid-pancakes:
+    slot: 39
+    args:
+      product: pancakes
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm pancakes'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy pancakes'
+  ft-ftid-extra-boots-jump:
+    slot: 41
+    args:
+      product: extra-boots-jump
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm extra-boots-jump'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy extra-boots-jump'
+  ft-ftid-elven_bow:
+    slot: 31
+    args:
+      product: elven_bow
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm elven_bow'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy elven_bow'
+  ft-ftid-sphere-dracula:
+    slot: 24
+    args:
+      product: sphere-dracula
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[MH] confirm sphere-dracula'
+    on_shift_left_click:
+      commands:
+      - '[MH] quick-buy sphere-dracula'
+  inner:
+    material: '%bruhfunsettings_theme_inner_material%'
+    name: '%bruhfunsettings_theme_inner_name%'
+  air:
+    material: air
+animation:
+- tick: 0
+  opcodes:
+  - set: air 0-53
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 1
+  opcodes:
+  - set: outer 0,1,2,3,5,6,7,8,9,17,18,26,27,35,36,44,45,46,47,48,49,50,51,52,53
+- tick: 2
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - set: inner 37,38,39,40,41,42,43
+- tick: 3
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - set: inner 28,29,30,31,32,33,34
+- tick: 4
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - set: inner 19,20,21,22,23,24,25
+- tick: 5
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - set: inner 10,11,12,13,14,15,16
+- tick: 6
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - set: inner 4
+- tick: 7
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 8
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - set: ft-ftid-sf-asgard-pickaxe 37
+  - set: ft-ftid-extra-potion-levitation 38
+  - set: ft-ftid-pancakes 39
+  - set: ft-ftid-extra-potion-buff 40
+  - set: ft-ftid-extra-boots-jump 41
+- tick: 9
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - set: ft-ftid-midnight_sword 28
+  - set: ft-ftid-elven_axe 29
+  - set: ft-ftid-elven_pickaxe 30
+  - set: ft-ftid-elven_bow 31
+  - set: ft-ftid-ghost-trident 32
+  - set: ft-ftid-sf-asgard-sword 33
+  - set: ft-ftid-sf-asgard-crossbow 34
+- tick: 10
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - set: ft-ftid-ghost-helmet 19
+  - set: ft-ftid-ghost-unthorns-chestplate 20
+  - set: ft-ftid-ghost-unthorns-leggings 21
+  - set: ft-ftid-ghost-boots 22
+  - set: ft-ftid-tal-grinch 23
+  - set: ft-ftid-sphere-dracula 24
+  - set: ft-ftid-tal-devil 25
+- tick: 11
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - set: ft-ftid-fw_magic 10
+  - set: ft-ftid-fw_pine 11
+  - set: ft-ftid-fw_cotton_candy 12
+  - set: ft-ftid-elven_arrow 13
+  - set: ft-ftid-explosive_tangerine 14
+  - set: ft-ftid-freezing_infusion 15
+  - set: ft-ftid-zveroboy-potion-hunt 16
+- tick: 12
+  opcodes:
+  - set: back 4
+- tick: 13
+  opcodes:
+  - remove: 0-53

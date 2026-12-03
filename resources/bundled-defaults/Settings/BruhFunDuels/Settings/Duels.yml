@@ -1,0 +1,86 @@
+Poll:
+  Ticks: 10
+  RequestSeconds: 60
+  InviteSeconds: 120
+  SearchSeconds: 60
+  ArrivalSeconds: 40
+  CleanMinutes: 30
+  PendingSeconds: 60
+Rating:
+  Start: 100
+  Min: 0
+  K: 24
+  Scale: 400
+  MinGain: 1
+  SearchRange: 100
+  SearchRangePerSecond: 20
+Duel:
+  WaitSeconds: 5
+  BossbarProgressTicks: 1
+  WaitingProgress:
+    Start: 0.967
+    Step: 0.0033
+    NoticeTick: 90
+  CountdownSeconds: 5
+  LootSeconds: 60
+  LeaveWarnings:
+  - 30
+  - 20
+  - 10
+  - 9
+  - 8
+  - 7
+  - 6
+  - 5
+  - 4
+  - 3
+  - 2
+  - 1
+  IdleWarningSeconds: 300
+  IdleRepeatSeconds: 120
+  MaxMinutes: 30
+  LeaveConfirmSeconds: 10
+  HelpAt:
+  - 3
+  - 0
+  DuelSubcommands:
+  - leave
+  - early
+  - surrender
+  - draw
+  - ignore
+  AllowedCommands:
+  - duel
+  - hub
+  - cc
+  - msg
+  - r
+  - trap-skins
+  - tpskins
+  - tpskin
+  - trap-skin
+  - clan pvp
+  - clan chat
+  Bet:
+    Min: 100
+    Max: 1000000000
+  Stats:
+    ResetCost: 24900
+    HistoryLimit: 5
+    HistoryTime: MM-dd HH:mm:ss
+    TopSize: 3
+    ProfileTopSize: 10
+  CombatLockSeconds: 3600
+Party:
+  CodeLength: 6
+  Alphabet: ABCDEFGHJKLMNPQRSTUVWXYZ23456789
+  CodeAttempts: 128
+DurationWords:
+  Seconds:
+  - секунду
+  - секунды
+  - секунд
+  Minutes:
+  - минуту
+  - минуты
+  - минут

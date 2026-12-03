@@ -1,0 +1,19 @@
+Enabled: true
+Type: Bedrock
+MaxBreak: 1
+
+Item:
+  Glow: true
+  Material: GOLDEN_PICKAXE
+  Name: '&x&F&C&8&4&0&0[&x&F&A&7&E&0&9★&x&F&8&7&8&1&2] &x&F&4&6&C&2&4М&x&F&2&6&6&2&Dо&x&F&0&6&0&3&6щ&x&E&E&5&A&4&0н&x&E&C&5&3&4&9ы&x&E&A&4&D&5&2й
+    &x&E&6&4&1&6&4у&x&E&4&3&B&6&Dд&x&E&2&3&5&7&6а&x&E&0&2&F&7&Fр'
+  Lore:
+  - '&7Мощный удар'
+  custom_model_data: 0
+  enchantments: {}
+  flags: []
+Radius: 0
+AllowedWorlds: []
+SpawnerAddLore: []
+SpawnerEmptyLore: []
+SpawnerTooltipFlag: HIDE_ADDITIONAL_TOOLTIP

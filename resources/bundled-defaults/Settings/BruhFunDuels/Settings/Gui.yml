@@ -1,0 +1,109 @@
+Gui:
+  Layout:
+    TeamMembers:
+    - 12
+    - 13
+    - 14
+    TeamCandidates:
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    CurrentRestrictions:
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+  Team:
+    LeaderItem: c
+    MemberName: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Игрок%bruhfunsettings_theme_highlight_or_ffff00% {name}'
+  Profile:
+    RatingItem: g
+    HistoryItem: e
+    AvailableMaterial: paper
+    AvailableResetLore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы сбросить'
+    - ''
+    - '%bruhfunsettings_theme_highlight_or_ffff00%◎%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_highlight_or_ffff00%{price} ТК'
+    - '%bruhfunsettings_theme_success_or_00ff00%⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_ff6600%{balance} ТК'
+    PricePattern: Цена:(<[^>]*>|%bruhfunsettings_theme_[a-z0-9_]+%)? [\d,]+ ТК
+    PriceReplacement: Цена:$1 {price} ТК
+    BalancePattern: Баланс:(<[^>]*>|%bruhfunsettings_theme_[a-z0-9_]+%)? [\d,]+ ТК
+    BalanceReplacement: Баланс:$1 {balance} ТК
+  Stats:
+    HistoryItem: d
+  Restrictions:
+    PreviewHint: ➥ Нажмите
+    AdditionalSlot: 5
+    AdditionalName: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Дополнительные предметы'
+    AdditionalIcon: CHEST
+    CustomName: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_text_or_ffffff%
+      {title}'
+    CustomLore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+  RandomMapTitle: Рандомная карта
+  Replacements:
+    Restrictions:
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить: чтобы %bruhfunsettings_theme_highlight_or_ffff00%Разрешить
+      '%bruhfunsettings_theme_success_or_00ff00% [Разрешено]': '%bruhfunsettings_theme_danger_or_ff0000%
+        [Запрещено]'
+      '%bruhfunsettings_theme_text_or_ffffff% Запретить всё': '%bruhfunsettings_theme_text_or_ffffff%
+        Разрешить всё'
+    InventoryKeep:
+      '%bruhfunsettings_theme_danger_or_ff0000%⏵': '%bruhfunsettings_theme_success_or_00ff00%⏵'
+      '%bruhfunsettings_theme_danger_or_ff0000%Выпадают': '%bruhfunsettings_theme_success_or_00ff00%Сохраняются'
+      '%bruhfunsettings_theme_danger_or_ff0000% [Выключено]': '%bruhfunsettings_theme_success_or_00ff00%
+        [Включено]'
+    SelectedMap:
+      '%bruhfunsettings_theme_muted_or_888888%❱❱': '%bruhfunsettings_theme_success_or_00ff00%❱❱'

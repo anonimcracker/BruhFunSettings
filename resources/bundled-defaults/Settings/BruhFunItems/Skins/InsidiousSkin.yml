@@ -1,0 +1,61 @@
+Name: 'Коварный'
+Price: 180
+Radius: 5
+MenuMaterial: NETHER_WART_BLOCK
+MenuActiveMaterial: LIME_DYE
+MenuGlow: false
+MenuActiveGlow: true
+MenuCustomModel: 189
+MenuActiveCustomModel: 278
+SpecialEffect: INSIDIOUS
+
+MenuLore:
+  - '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Эффекты:'
+  - '%bruhfunsettings_theme_accent%  Для врагов в радиусе%bruhfunsettings_theme_highlight% 5 блоков%bruhfunsettings_theme_accent%:'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%Поджог%bruhfunsettings_theme_accent% (6 сек.)'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%Иссушение II%bruhfunsettings_theme_accent% (3 сек.)'
+
+Effects:
+  - type: WITHER
+    Add: ENEMY
+    Duration: 3s
+    Amplifier: 1
+    Radius: 5
+
+Fire:
+  Seconds: 6
+  Radius: 5
+
+Cooldown: []
+
+ActionOnStartTrap: []
+ActionOnStopTrap:
+  - '[SOUND] BLOCK_PISTON_EXTEND 1.0 1.0'
+
+Schematic:
+  Trap: ''
+  Plast:
+    DOWN: 'insidious_down'
+    UP: 'insidious_up'
+    NORTH: 'insidious_north'
+    SOUTH: 'insidious_south'
+    EAST: 'insidious_east'
+    WEST: 'insidious_west'
+    NORTH_EAST: 'insidious_northeast'
+    NORTH_WEST: 'insidious_northwest'
+    SOUTH_EAST: 'insidious_southeast'
+    SOUTH_WEST: 'insidious_southwest'
+
+Timer:
+  TimeTrap: 15s
+  Schem:
+    DOWN: 1m
+    UP: 1m
+    NORTH: 30s
+    SOUTH: 30s
+    EAST: 30s
+    WEST: 30s
+    NORTH_EAST: 30s
+    NORTH_WEST: 30s
+    SOUTH_EAST: 30s
+    SOUTH_WEST: 30s

@@ -1,0 +1,242 @@
+id: bruhfunsettings:social
+provider: bruhfunsettings:settings
+type: chest
+size: 54
+title: <b>%bruhfunsettings_theme_primary%❖ %bruhfunsettings_theme_accent%Настройки
+items:
+  chat:
+    slot: 0
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Чат'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы
+      открыть'
+    material: writable_book
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:chat'
+  border_red:
+    slot: 1,2,3,4,5,6,7,8,10,17,19,26,28,35,37,44,46,47,48,49,50,51,52,53
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  social:
+    slot: 9
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Соц. взаимодействия'
+    lore: '%bruhfunsettings_theme_success%[✔ Раздел открыт]'
+    material: bell
+  border_orange:
+    slot: 11,12,13,14,15,16,38,39,40,41,42,43
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  sound:
+    slot: 18
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Звуки'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы
+      открыть'
+    material: music_disc_ward
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:sound'
+  raids:
+    slot: 21
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Оповещения о
+      рейдах'
+    lore:
+    - '%bruhfunsettings_theme_highlight_or_ffff00% ⚠%bruhfunsettings_theme_text% В разработке'
+    - ''
+    - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Уведомления в: %bruhfunsettings_theme_danger%[Выключено]'
+    - ''
+    - '%bruhfunsettings_theme_muted%При взрывах на ваших базах'
+    - '%bruhfunsettings_theme_muted%будет приходить уведомление'
+    - '%bruhfunsettings_theme_muted%в соц сети.'
+    material: gray_dye
+  loot:
+    slot: 27
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Сервер'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы
+      открыть'
+    material: hopper
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:loot'
+  near:
+    slot: 29
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Поиск ближайших
+      игроков%bruhfunsettings_theme_muted% (/near max)'
+    lore:
+    - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы начать
+      поиск'
+    - ''
+    - '%bruhfunsettings_theme_muted%Отображение ников игроков'
+    - '%bruhfunsettings_theme_muted%в определенном радиусе от Вас'
+    material: compass
+    on_left_click:
+      commands:
+      - '[close]'
+      - '[player] near max'
+  visual:
+    slot: 36
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Визуал'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы
+      открыть'
+    material: dragon_breath
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:visual'
+  time:
+    slot: 45
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Погода и время'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы
+      открыть'
+    material: clock
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:time'
+SettingsItem:
+  auto_teleport:
+    default: 1
+    slot: 22
+    binding: essentials_auto_tp
+    '0':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Автопринятие
+        телепортов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_muted%[Отключено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Автоматическое принятие запросов'
+      - '%bruhfunsettings_theme_muted%на телепорт от соклановцев'
+    '1':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Автопринятие
+        телепортов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_primary%[Включено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Автоматическое принятие запросов'
+      - '%bruhfunsettings_theme_muted%на телепорт от соклановцев'
+  teleport_requests:
+    default: 2
+    slot: 23
+    binding: scope_tp
+    '0':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Запросы на
+        телепортации'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_danger%[Никого]'
+    '1':
+      material: orange_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Запросы на
+        телепортации'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_accent%[Соклановцев]'
+    '2':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Запросы на
+        телепортации'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_success%[Всех]'
+  coins:
+    default: 2
+    slot: 24
+    binding: scope_pay
+    '0':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Получение
+        монет'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_danger%[Никого]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Получение монет от других игроков'
+      - '%bruhfunsettings_theme_muted%через команду /pay [ник] [сумма]'
+    '1':
+      material: orange_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Получение
+        монет'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_accent%[Соклановцев]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Получение монет от других игроков'
+      - '%bruhfunsettings_theme_muted%через команду /pay [ник] [сумма]'
+    '2':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Получение
+        монет'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_success%[Всех]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Получение монет от других игроков'
+      - '%bruhfunsettings_theme_muted%через команду /pay [ник] [сумма]'
+  experience:
+    default: 2
+    slot: 25
+    '0':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Получение
+        опыта'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_danger%[Никого]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Получение опыта от других'
+      - '%bruhfunsettings_theme_muted%игроков через /profile <ник>'
+    '1':
+      material: orange_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Получение
+        опыта'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_accent%[Соклановцев]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Получение опыта от других'
+      - '%bruhfunsettings_theme_muted%игроков через /profile <ник>'
+    '2':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Получение
+        опыта'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_success%[Всех]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Получение опыта от других'
+      - '%bruhfunsettings_theme_muted%игроков через /profile <ник>'
+  duels:
+    default: 1
+    slot: 20
+    binding: duels_requests
+    '0':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Запросы на
+        дуэли'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+    '1':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Запросы на
+        дуэли'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_success%[Включено]'

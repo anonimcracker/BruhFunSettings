@@ -1,0 +1,116 @@
+id: 'bruhfunitems:trap_take_count'
+provider: 'bruhfunitems:trap_take_count'
+type: chest
+size: 45
+args:
+  count: '1'
+title: "<b>%bruhfunsettings_theme_primary_or_cc0000%●%bruhfunsettings_theme_accent_or_ff6600% Взять скины предметом"
+
+items:
+  b:
+    material: '%bruhfunsettings_theme_outer_material%'
+    display_name: '%bruhfunsettings_theme_outer_name%'
+  c:
+    material: '%bruhfunsettings_theme_inner_material%'
+    display_name: '%bruhfunsettings_theme_inner_name%'
+  d:
+    material: chest
+    display_name: "%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Ввести количество"
+    on_click:
+      commands:
+        - '[PLUGIN] MenuAskTake {skin}'
+  e:
+    material: paper
+    display_name: "%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Количество: %bruhfunsettings_theme_accent_or_ffff00%1 шт"
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] MenuTake {skin} 1'
+  f:
+    amount: 8
+    material: paper
+    display_name: "%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Количество: %bruhfunsettings_theme_accent_or_ffff00%8 шт"
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] MenuTake {skin} 8'
+  g:
+    amount: 16
+    material: paper
+    display_name: "%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Количество: %bruhfunsettings_theme_accent_or_ffff00%16 шт"
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] MenuTake {skin} 16'
+  h:
+    amount: 48
+    material: paper
+    display_name: "%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Количество: %bruhfunsettings_theme_accent_or_ffff00%48 шт"
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] MenuTake {skin} 48'
+  i:
+    amount: 64
+    material: paper
+    display_name: "%bruhfunsettings_theme_primary_or_ff6600%[⚕] %bruhfunsettings_theme_accent_or_ffffe6%Количество: %bruhfunsettings_theme_accent_or_ffff00%64 шт"
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] MenuTake {skin} 64'
+  skin_icon:
+    slot: 4
+    display_name: "%bruhfunsettings_theme_primary_or_ff6c00%[★] {SkinName} скин"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы сменить скин"
+      - ""
+      - "{SkinMenuLore}"
+      - ""
+      - "%bruhfunsettings_theme_primary_or_ff6600% ⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во: %bruhfunsettings_theme_accent_or_ff6600%{SkinCount} шт."
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] OpenMenu bruhfunitems:trap_main'
+
+animation:
+  - tick: 0
+    opcodes:
+      - sound: minecraft:ui.button.click 1.0 1.0
+      - sound: minecraft:block.glass.place 1.0 1.0
+      - set: b 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+  - tick: 1
+    opcodes:
+      - sound: minecraft:block.glass.place 1.0 1.0
+      - set: c 38,39,40,41,42
+  - tick: 2
+    opcodes:
+      - sound: minecraft:block.glass.place 1.0 1.0
+      - set: c 28,29,30,31,32,33,34
+  - tick: 3
+    opcodes:
+      - sound: minecraft:block.glass.place 1.0 1.0
+      - set: c 19,20,21,22,23,24,25
+  - tick: 4
+    opcodes:
+      - sound: minecraft:block.glass.place 1.0 1.0
+      - set: c 10,11,12,13,14,15,16
+  - tick: 5
+    opcodes:
+      - sound: minecraft:block.glass.place 1.0 1.0
+      - set: c 2,3,4,5,6
+  - tick: 6
+    opcodes:
+      - sound: minecraft:block.glass.place 1.0 1.0
+      - set: d 31
+  - tick: 7
+    opcodes:
+      - sound: minecraft:block.glass.place 1.0 1.0
+      - set: e 20
+      - set: f 21
+      - set: g 22
+      - set: h 23
+      - set: i 24
+  - tick: 8
+    opcodes:
+      - sound: minecraft:block.glass.place 1.0 1.0
+      - set: skin_icon 4

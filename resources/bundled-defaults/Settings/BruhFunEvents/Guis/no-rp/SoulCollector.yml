@@ -1,0 +1,102 @@
+id: bruhfunevents:soulcollector
+provider: bruhfunevents:soulcollector
+type: chest
+size: 45
+title: <b>%bruhfunsettings_theme_primary_or_9370db%★%bruhfunsettings_theme_accent_or_4d4d4d% Собиратель душ
+items:
+  border:
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  solid:
+    name: '%bruhfunsettings_theme_primary_or_00ff00%[Обменять x5]'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы Обменять'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Проклятую душу на'
+    - '%bruhfunsettings_theme_text_or_ffffe6%предмет%bruhfunsettings_theme_text_or_ff6600% Солидного %bruhfunsettings_theme_text_or_ffffe6%уровня'
+    amount: 5
+    material: SOUL_LANTERN
+    on_left_click:
+      commands:
+      - '[PLUGIN] Souls solid'
+    on_right_click:
+      commands:
+      - '[PLUGIN] Souls solid'
+  elite:
+    name: '%bruhfunsettings_theme_primary_or_00ff00%[Обменять x7]'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы Обменять'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Проклятую душу на'
+    - '%bruhfunsettings_theme_text_or_ffffe6%предмет%bruhfunsettings_theme_text_or_ff0000% Элитного %bruhfunsettings_theme_text_or_ffffe6%уровня'
+    amount: 7
+    material: SOUL_LANTERN
+    on_left_click:
+      commands:
+      - '[PLUGIN] Souls elite'
+    on_right_click:
+      commands:
+      - '[PLUGIN] Souls elite'
+  legend:
+    name: '%bruhfunsettings_theme_primary_or_00ff00%[Обменять x10]'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы Обменять'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Проклятую душу на предмет'
+    - '%bruhfunsettings_theme_gradient_text_ff6000_ff005b%Легендарного</gradient>%bruhfunsettings_theme_text_or_ffffe6% уровня'
+    amount: 10
+    material: SOUL_LANTERN
+    on_left_click:
+      commands:
+      - '[PLUGIN] Souls legend'
+    on_right_click:
+      commands:
+      - '[PLUGIN] Souls legend'
+animation:
+- tick: 0
+  opcodes:
+  - set: border 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+- tick: 1
+  opcodes:
+  - set: border 38,39,40,41,42
+- tick: 1
+  opcodes:
+  - set: border 28,34
+- tick: 3
+  opcodes:
+  - set: border 10,16
+- tick: 5
+  opcodes:
+  - set: border 2,3,4,5,6
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 6
+  opcodes:
+  - set: border 29,30,31,32,33
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 6
+  opcodes:
+  - set: border 19,20,21,22,23,24,25
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 8
+  opcodes:
+  - set: border 11,12,13,14,15
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 11
+  opcodes:
+  - remove: 29,30,31,32,33
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 13
+  opcodes:
+  - remove: 19,21,23,25
+  - set: solid 20
+  - set: elite 22
+  - set: legend 24
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 13
+  opcodes:
+  - remove: 11,12,13,14,15
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 7
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 9
+  opcodes:
+  - sound: minecraft:block.glass.place 1.0 1.0

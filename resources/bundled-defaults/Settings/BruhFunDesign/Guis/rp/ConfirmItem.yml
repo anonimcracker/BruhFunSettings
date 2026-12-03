@@ -1,0 +1,44 @@
+id: bruhfundesign:confirm_item
+provider: bruhfundesign:design_menu
+type: chest
+size: 27
+title: <font:minecraft:ts>%bruhfunsettings_theme_title%0B<white>1E2z2L</white></font>
+items:
+  c:
+    name: '%bruhfunsettings_theme_primary_or_00ff00%[Купить]'
+    lore: ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить'
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] ConfirmPurchase'
+    slot: 0,1,2,9,10,11,18,19,20
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+  d:
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[Отменить]'
+    lore: ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отменить'
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] OpenBackMenu previous'
+    slot: 6,7,8,15,16,17,24,25,26
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+  e:
+    name: '{itemName}'
+    lore:
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%{itemId}'
+    material: paper
+    slot: 13
+    all_flags: true

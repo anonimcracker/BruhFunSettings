@@ -1,0 +1,519 @@
+prizes:
+- chance: 2.7027
+  material: sniffer_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Нюхач</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Нюхач%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% sniffer_spawn_egg 3'
+- chance: 2.7027
+  material: panda_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Панда</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Панда%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% panda_spawn_egg 3'
+- chance: 2.7027
+  material: wolf_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Волк</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Волк%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% wolf_spawn_egg 3'
+- chance: 2.7027
+  material: sheep_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Овца</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Овца%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% sheep_spawn_egg 3'
+- chance: 2.7027
+  material: snow_golem_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Снежный голем</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Снежный голем%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% snow_golem_spawn_egg 3'
+- chance: 2.7027
+  material: villager_spawn_egg
+  amount: 1
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Житель</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Житель%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% villager_spawn_egg 1'
+- chance: 2.7027
+  material: horse_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Лошадь</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Лошадь%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% horse_spawn_egg 3'
+- chance: 2.7027
+  material: wandering_trader_spawn_egg
+  amount: 1
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Странствующий торговец</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Странствующий торговец%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% wandering_trader_spawn_egg 1'
+- chance: 2.7027
+  material: creeper_spawn_egg
+  amount: 1
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Яйцо призыва крипера</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Яйцо призыва крипера%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% creeper_spawn_egg 1'
+- chance: 2.7027
+  material: enderman_spawn_egg
+  amount: 1
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Эндермен</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Эндермен%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% enderman_spawn_egg 1'
+- chance: 2.7027
+  material: warden_spawn_egg
+  amount: 1
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Хранитель</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Хранитель%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% warden_spawn_egg 1'
+- chance: 2.7027
+  material: spider_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Паук</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Паук%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% spider_spawn_egg 3'
+- chance: 2.7027
+  material: cave_spider_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Пещерный паук</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Пещерный паук%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% cave_spider_spawn_egg 3'
+- chance: 2.7027
+  material: zombie_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Зомби</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Зомби%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% zombie_spawn_egg 3'
+- chance: 2.7027
+  material: skeleton_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Скелет</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Скелет%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% skeleton_spawn_egg 3'
+- chance: 2.7027
+  material: slime_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Слизень</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Слизень%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% slime_spawn_egg 3'
+- chance: 2.7027
+  material: breeze_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Бриз</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Бриз%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% breeze_spawn_egg 3'
+- chance: 2.7027
+  material: shulker_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Шалкер</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Шалкер%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% shulker_spawn_egg 3'
+- chance: 2.7027
+  material: drowned_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Утопленник</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Утопленник%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% drowned_spawn_egg 3'
+- chance: 2.7027
+  material: wither_skeleton_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Визер-скелет</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Визер-скелет%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% wither_skeleton_spawn_egg 3'
+- chance: 2.7027
+  material: stray_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Зимогор</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Зимогор%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% stray_spawn_egg 3'
+- chance: 2.7027
+  material: blaze_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Ифрит</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Ифрит%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% blaze_spawn_egg 3'
+- chance: 2.7027
+  material: guardian_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Страж</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Страж%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% guardian_spawn_egg 3'
+- chance: 2.7027
+  material: endermite_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Эндермит</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Эндермит%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% endermite_spawn_egg 3'
+- chance: 2.7027
+  material: evoker_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Вызыватель</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Вызыватель%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% evoker_spawn_egg 3'
+- chance: 2.7027
+  material: magma_cube_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Лавовый куб</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Лавовый куб%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% magma_cube_spawn_egg 3'
+- chance: 2.7027
+  material: silverfish_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Чешуйница</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Чешуйница%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% silverfish_spawn_egg 3'
+- chance: 2.7027
+  material: vindicator_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Поборник</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Поборник%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% vindicator_spawn_egg 3'
+- chance: 2.7027
+  material: zombie_villager_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Зомби-житель</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Зомби-житель%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% zombie_villager_spawn_egg 3'
+- chance: 2.7027
+  material: parrot_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Попугай</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Попугай%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% parrot_spawn_egg 3'
+- chance: 2.7027
+  material: cow_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Корова</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Корова%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% cow_spawn_egg 3'
+- chance: 2.7027
+  material: ocelot_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Оцелот</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Оцелот%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% ocelot_spawn_egg 3'
+- chance: 2.7027
+  material: chicken_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Курица</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Курица%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% chicken_spawn_egg 3'
+- chance: 2.7027
+  material: cat_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Кошка</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Кошка%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% cat_spawn_egg 3'
+- chance: 2.7027
+  material: iron_golem_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Железный голем</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Железный голем%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% iron_golem_spawn_egg 3'
+- chance: 2.7027
+  material: fox_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Лиса</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Лиса%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% fox_spawn_egg 3'
+- chance: 2.7027
+  material: pig_spawn_egg
+  amount: 3
+  enchanted: false
+  display_name: '<gradient:#FF6D36:#FFAA17>Свинья</gradient>'
+  give_commands:
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╔══╦══╦═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╦══╦══╦%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╦══╦══╗</gradient>'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%        <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_accent_or_ffaa00%   [Кейс]   <obf>%bruhfunsettings_theme_accent_or_ffaa00%|||</obf>%bruhfunsettings_theme_text_or_ffffff%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   %bruhfunsettings_theme_accent_or_ffaa00%Кейс с Яйцами призыва%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%   Выигрыш: %bruhfunsettings_theme_accent_or_ff6600%Свинья%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_border_or_472f00% ║%bruhfunsettings_theme_text_or_ffffe6%'
+    - '[MESSAGE] %bruhfunsettings_theme_event_gradient_border_472f00_f8a500% ╚══╩══╩═</gradient>%bruhfunsettings_theme_border_or_ffaa00%═╩══╩══╩%bruhfunsettings_theme_event_gradient_border_f8a500_472f00%══╩══╩══╝</gradient>'
+    - '[CONSOLE] minecraft:give %player_name% pig_spawn_egg 3'

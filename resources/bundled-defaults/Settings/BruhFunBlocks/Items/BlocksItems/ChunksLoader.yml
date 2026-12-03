@@ -1,0 +1,124 @@
+Enabled: true
+Worlds:
+- world
+TimeShowBorder: 30
+ParticleViewDistance: 64
+Limits:
+  PerChunk:
+    Enabled: true
+    Max: 1
+  PerPlayer:
+    Enabled: true
+    Max: 4
+  Server:
+    Enabled: true
+    Max: 100
+
+Colors:
+  1x1:
+    Idle:
+    - '#D9FA02'
+    - '#DFEC02'
+    - '#E6DE02'
+    - '#ECD002'
+    - '#F3C202'
+    - '#FAB402'
+    - '#C9A403'
+    - '#989405'
+    - '#688506'
+    - '#377508'
+    - '#07660A'
+    Boundary: '#07660A'
+    Beam: '#07660A'
+  3x3:
+    Idle:
+    - '#D9FA02'
+    - '#DFEC02'
+    - '#E6DE02'
+    - '#ECD002'
+    - '#F3C202'
+    - '#FAB402'
+    - '#FBB401'
+    - '#FCB501'
+    - '#FDB500'
+    - '#FEB600'
+    - '#FFB700'
+    Boundary: '#FFCC00'
+    Beam: '#FFCC00'
+  5x5:
+    Idle:
+    - '#D9FA02'
+    - '#DFEC02'
+    - '#E6DE02'
+    - '#ECD002'
+    - '#F3C202'
+    - '#FAB402'
+    - '#EE942D'
+    - '#E27458'
+    - '#D65483'
+    - '#CA34AE'
+    - '#BE14D9'
+    Boundary: '#FF0066'
+    Beam: '#FF0066'
+
+Item:
+  1x1:
+    Material: structure_block
+    Name: <#FFCE00>[★]<white> <#FFCE00>П<#FFC800>р<gradient:#FEC200:#FA7002>огрузчик
+      чанков</gradient><white> <#99FF33>[1x1]
+    Lore:
+    - <#5555ff>Прогружает чанк, в котором
+    - <#5555ff>находится этот прогрузчик.
+    - ''
+    - '<#aaaaaa>Активность в зоне:'
+    - <#00ff00>✔ <#55ff55>Рост культур и редстоун
+    - <#00ff00>✔ <#55ff55>Работа спаунеров
+    - <#ff0000>✘ <#ff5555>Натуральный спаун мобов
+    - ''
+    - <#aaaaaa>Нажмите на него, чтобы на
+    - <#aaaaaa>30 секунд увидеть границы
+    - <#aaaaaa>прогружаемой области (1x1).
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  3x3:
+    Material: structure_block
+    Name: <#FFCE00>[★]<white> <#FFCE00>П<#FFC800>р<gradient:#FEC200:#FA7002>огрузчик
+      чанков</gradient><white> <#FFCC00>[3x3]
+    Lore:
+    - <#5555ff>Прогружает чанк, в котором
+    - <#5555ff>находится этот прогрузчик.
+    - ''
+    - '<#aaaaaa>Активность в зоне:'
+    - <#00ff00>✔ <#55ff55>Рост культур и редстоун
+    - <#00ff00>✔ <#55ff55>Работа спаунеров
+    - <#ff0000>✘ <#ff5555>Натуральный спаун мобов
+    - ''
+    - <#aaaaaa>Нажмите на него, чтобы на
+    - <#aaaaaa>30 секунд увидеть границы
+    - <#aaaaaa>прогружаемой области (3x3).
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  5x5:
+    Material: structure_block
+    Name: <#FFCE00>[★]<white> <#FFCE00>П<#FFC800>р<gradient:#FEC200:#FA7002>огрузчик
+      чанков</gradient><white> <#FF0066>[5x5]
+    Lore:
+    - <#5555ff>Прогружает чанк, в котором
+    - <#5555ff>находится этот прогрузчик.
+    - ''
+    - '<#aaaaaa>Активность в зоне:'
+    - <#00ff00>✔ <#55ff55>Рост культур и редстоун
+    - <#00ff00>✔ <#55ff55>Работа спаунеров
+    - <#ff0000>✘ <#ff5555>Натуральный спаун мобов
+    - ''
+    - <#aaaaaa>Нажмите на него, чтобы на
+    - <#aaaaaa>30 секунд увидеть границы
+    - <#aaaaaa>прогружаемой области (5x5).
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []

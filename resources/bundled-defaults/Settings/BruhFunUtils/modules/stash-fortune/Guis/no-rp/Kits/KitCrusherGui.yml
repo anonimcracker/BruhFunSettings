@@ -1,0 +1,234 @@
+extends:
+  - './_KitBaseGui.yml'
+
+id: 'bruhfunstashfortune:kit_crusher'
+provider: 'bruhfunstashfortune:kit'
+type: chest
+size: 54
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%❖ %bruhfunsettings_theme_accent_or_ff6600%Набор Крушителя"
+
+items:
+  i1:
+    slot: 0
+    damage: 0
+    name: "<obf><b><#950000>xxx<gradient:#950000:#EA0000> Шлем К</gradient><#F80000>ру<gradient:#EA0000:#950000>шителя </gradient><#950000>xxx"
+    lore: "<#950000>[<#9E0000>★<#A80000>]<#B10000> <#BA0000>О<#C30000>р<#CC0000>и<#D60000>г<#DF0000>и<#E80000>н<#F10000>а<#FA0000>ль<#F10000>н<#E80000>ы<#DF0000>й<#D60000> <#CC0000>п<#C30000>р<#BA0000>е<#B10000>д<#A80000>м<#9E0000>е<#950000>т"
+    enchantments:
+      respiration: 3
+      protection: 5
+      unbreaking: 5
+      fire_protection: 5
+      projectile_protection: 5
+      blast_protection: 5
+      aqua_affinity: 1
+      mending: 1
+    all_flags: true
+    material: netherite_helmet
+  i2:
+    slot: 1
+    damage: 0
+    name: "<obf><b><#950000>xxx<gradient:#950000:#F90000> Нагрудник </gradient><#EF0000>К<gradient:#E50000:#950000>рушителя </gradient><#950000>xxx"
+    lore: "<#950000>[<#9E0000>★<#A80000>]<#B10000> <#BA0000>О<#C30000>р<#CC0000>и<#D60000>г<#DF0000>и<#E80000>н<#F10000>а<#FA0000>ль<#F10000>н<#E80000>ы<#DF0000>й<#D60000> <#CC0000>п<#C30000>р<#BA0000>е<#B10000>д<#A80000>м<#9E0000>е<#950000>т"
+    enchantments:
+      protection: 5
+      blast_protection: 5
+      projectile_protection: 5
+      unbreaking: 5
+      mending: 1
+      fire_protection: 5
+    all_flags: true
+    material: netherite_chestplate
+  i3:
+    slot: 2
+    damage: 0
+    name: "<obf><b><#950000>xxx<gradient:#950000:#EC0000> Поножи </gradient><#F90000>Кр<gradient:#EC0000:#950000>ушителя </gradient><#950000>xxx"
+    lore: "<#950000>[<#9E0000>★<#A80000>]<#B10000> <#BA0000>О<#C30000>р<#CC0000>и<#D60000>г<#DF0000>и<#E80000>н<#F10000>а<#FA0000>ль<#F10000>н<#E80000>ы<#DF0000>й<#D60000> <#CC0000>п<#C30000>р<#BA0000>е<#B10000>д<#A80000>м<#9E0000>е<#950000>т"
+    enchantments:
+      protection: 5
+      blast_protection: 5
+      projectile_protection: 5
+      unbreaking: 5
+      mending: 1
+      fire_protection: 5
+    all_flags: true
+    material: netherite_leggings
+  i4:
+    slot: 3
+    damage: 0
+    name: "<obf><b><#950000>xxx<gradient:#950000:#F80000> Ботинки К</gradient><#ED0000>р<gradient:#E20000:#950000>ушителя </gradient><#950000>xxx"
+    lore: "<#950000>[<#9E0000>★<#A80000>]<#B10000> <#BA0000>О<#C30000>р<#CC0000>и<#D60000>г<#DF0000>и<#E80000>н<#F10000>а<#FA0000>ль<#F10000>н<#E80000>ы<#DF0000>й<#D60000> <#CC0000>п<#C30000>р<#BA0000>е<#B10000>д<#A80000>м<#9E0000>е<#950000>т"
+    enchantments:
+      protection: 5
+      feather_falling: 4
+      unbreaking: 5
+      fire_protection: 5
+      projectile_protection: 5
+      blast_protection: 5
+      depth_strider: 3
+      soul_speed: 3
+      mending: 1
+    all_flags: true
+    material: netherite_boots
+  i5:
+    slot: 4
+    damage: 0
+    name: "<obf><b><#950000>xxx<gradient:#950000:#F50000> Меч Кру</gradient><#E70000>ш<gradient:#DA0000:#950000>ителя </gradient><#950000>xxx"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Опытный III"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Вампиризм II"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Окисление II"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Яд III"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Детекция III"
+      - "%bruhfunsettings_theme_primary_or_950000%[★] %bruhfunsettings_theme_gradient_accent_950000_d60000_d60000_950000%Оригинальный предмет</gradient>"
+    enchantments:
+      fire_aspect: 2
+      sharpness: 7
+      unbreaking: 5
+      smite: 7
+      bane_of_arthropods: 7
+      looting: 5
+      sweeping_edge: 3
+      mending: 1
+    all_flags: true
+    material: netherite_sword
+  i6:
+    slot: 5,13,14,15,16,17,18,19
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Тотем бессмертия</gradient>"
+    lore: []
+    all_flags: true
+    material: totem_of_undying
+  i7:
+    slot: 6
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Зачарованное золотое яблоко</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x16"
+    lore: []
+    all_flags: true
+    amount: 16
+    material: enchanted_golden_apple
+  i8:
+    slot: 7
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Золотое яблоко</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x48"
+    lore: []
+    all_flags: true
+    amount: 48
+    material: golden_apple
+  i9:
+    slot: 8
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Золотая морковь</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x32"
+    lore: []
+    all_flags: true
+    amount: 32
+    material: golden_carrot
+  i10:
+    slot: 9,27
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Плод хоруса</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x64"
+    lore: []
+    all_flags: true
+    amount: 64
+    material: chorus_fruit
+  i11:
+    slot: 10,11
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Эндер-жемчуг</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x16"
+    lore: []
+    all_flags: true
+    amount: 16
+    material: ender_pearl
+  i12:
+    slot: 12
+    damage: 0
+    name: "<obf><b><#950000>xxx<gradient:#950000:#FA0000> Трезубец К</gradient><#EF0000>р<gradient:#E40000:#950000>ушителя </gradient><#950000>xxx"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Скаут III"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Опытный III"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Вампиризм II"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Ступор III"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Притяжение II"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Окисление II"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Возвращение"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Подрывник"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Яд III"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Детекция III"
+      - "%bruhfunsettings_theme_primary_or_950000%[★] %bruhfunsettings_theme_gradient_accent_950000_d60000_d60000_950000%Оригинальный предмет</gradient>"
+    enchantments:
+      loyalty: 3
+      fire_aspect: 2
+      sharpness: 7
+      unbreaking: 5
+      impaling: 5
+      channeling: 1
+      mending: 1
+    all_flags: true
+    material: trident
+  i13:
+    slot: 20
+    damage: 0
+    name: "<obf><b><#950000>xxx<gradient:#950000:#F80000> Арбалет К</gradient><#ED0000>р<gradient:#E20000:#950000>ушителя </gradient><#950000>xxx"
+    lore: "<#950000>[<#9E0000>★<#A80000>]<#B10000> <#BA0000>О<#C30000>р<#CC0000>и<#D60000>г<#DF0000>и<#E80000>н<#F10000>а<#FA0000>ль<#F10000>н<#E80000>ы<#DF0000>й<#D60000> <#CC0000>п<#C30000>р<#BA0000>е<#B10000>д<#A80000>м<#9E0000>е<#950000>т"
+    enchantments:
+      unbreaking: 3
+      quick_charge: 3
+      piercing: 5
+      multishot: 1
+      mending: 1
+    all_flags: true
+    material: crossbow
+  i14:
+    slot: 21
+    damage: 0
+    name: "<obf><b><#950000>xxx<gradient:#950000:#F70000> Кирка Кр</gradient><#EB0000>у<gradient:#DF0000:#950000>шителя </gradient><#950000>xxx"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Бульдозер II"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Опытный III"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Магнит"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Авто-Плавка"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Паутина"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Пингер"
+      - "%bruhfunsettings_theme_primary_or_950000%[★] %bruhfunsettings_theme_gradient_accent_950000_d60000_d60000_950000%Оригинальный предмет</gradient>"
+    enchantments:
+      efficiency: 10
+      unbreaking: 5
+      fortune: 5
+      mending: 1
+    all_flags: true
+    material: netherite_pickaxe
+  i15:
+    slot: 22,23
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Обработанная стрела</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x64"
+    lore: []
+    potion_contents:
+      instant_damage: 0 0
+    all_flags: true
+    amount: 64
+    material: tipped_arrow
+  i16:
+    slot: 24,25
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Обработанная стрела</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x64"
+    lore: []
+    potion_contents:
+      poison: 320 1
+    all_flags: true
+    amount: 64
+    material: tipped_arrow
+  i17:
+    slot: 26
+    damage: 0
+    name: "<obf><b><#950000>xxx<gradient:#950000:#EC0000> Элитры </gradient><#F90000>Кр<gradient:#EC0000:#950000>ушителя </gradient><#950000>xxx"
+    lore: "<#950000>[<#9E0000>★<#A80000>]<#B10000> <#BA0000>О<#C30000>р<#CC0000>и<#D60000>г<#DF0000>и<#E80000>н<#F10000>а<#FA0000>ль<#F10000>н<#E80000>ы<#DF0000>й<#D60000> <#CC0000>п<#C30000>р<#BA0000>е<#B10000>д<#A80000>м<#9E0000>е<#950000>т"
+    enchantments:
+      unbreaking: 5
+      mending: 1
+    all_flags: true
+    material: elytra
+  i18:
+    slot: 28,29,30,31,32,33,34
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Пузырёк опыта</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x64"
+    lore: []
+    all_flags: true
+    amount: 64
+    material: experience_bottle
+  i19:
+    slot: 35
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Кристалл Энда</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x6"
+    lore: []
+    all_flags: true
+    amount: 6
+    material: end_crystal

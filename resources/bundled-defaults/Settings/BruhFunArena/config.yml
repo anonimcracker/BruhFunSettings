@@ -1,0 +1,113 @@
+arena-region: arena
+
+arena-boundaries:
+  world: spawn
+  min:
+    x: -269
+    y: 56
+    z: -25
+  max:
+    x: -181
+    y: 77
+    z: 71
+
+arena-locations:
+  '1':
+    world: spawn
+    x: -246.5
+    y: 68
+    z: 8.5
+    yaw: 0.0
+    pitch: 0.0
+  '2':
+    world: spawn
+    x: -225.5
+    y: 67
+    z: -9.5
+    yaw: 0.0
+    pitch: 0.0
+  '3':
+    world: spawn
+    x: -205.5
+    y: 68
+    z: 49.5
+    yaw: 0.0
+    pitch: 0.0
+  '4':
+    world: spawn
+    x: -236.5
+    y: 67
+    z: 53.5
+    yaw: 0.0
+    pitch: 0.0
+
+exit-location:
+  world: spawn
+  x: -15.5
+  y: 77
+  z: 91.5
+  yaw: 1.26
+  pitch: 3.43
+
+spectator-location:
+  world: spawn
+  x: -235.5
+  y: 80
+  z: 8.5
+  yaw: 87.12
+  pitch: 2.58
+
+leave-npc: guide_leave
+
+chest-location:
+  world: spawn
+  x: -235
+  y: 68
+  z: 58
+  yaw: 0.0
+  pitch: 0.0
+
+teleport-timers:
+  onarena: 3
+  leave: 30
+  npc-leave: 15
+
+pvp-duration: 30
+
+bossbar-title: <#FFFFE6>&lРежим <#FF0000>&lPVP<#FFFFE6>&l- <#00FF00>&lАКТИВЕН
+
+sounds:
+  spectate: block.note_block.pling 1.0 1.0
+  spectate-leave: block.note_block.pling 1.0 1.0
+
+allowed-cmds:
+- /leave
+- /bruhfunarena:leave
+- /shop
+
+effects:
+  arena:
+  - BLINDNESS:0:2
+  - GLOWING:1:5
+  leave:
+  - BLINDNESS:0:2
+  - GLOWING:1:3
+
+messages:
+  chestsOpened: <#FF6600>[i] <#FFFF00>Сундуки смерти<#FFFFE6> уже открыты. Дождитесь
+    запуска следующей <#FFFF00>Арены смерти<#FFFFE6>!
+  teleportStarted: <#FF6600>[i] <#FFFFE6>Телепортация через <#FFFF00>%time% сек<#FFFFE6>!
+  teleportCancelled: <#FFFF00>[⚠] Телепорт отменён!<#FFFFE6> Вы сдвинулись с места.
+  commandBlocked: <#FF0000>[✘] <#FFFFE6>Вы не можете<#FFFF00> использовать %command%<#FFFFE6>
+    в этом месте!
+  needChest: '%bruhfunsettings_theme_accent_or_ff6600%[i] %bruhfunsettings_theme_text_or_ffffe6%Дождитесь
+    запуска следующей %bruhfunsettings_theme_highlight_or_ffff00%Арены смерти%bruhfunsettings_theme_text_or_ffffe6%!'
+  successfulTeleport: <#00FF00>[✔] <#FFFFE6>Успешная телепортация на <#FFFF00>Арену
+    смерти<#FFFFE6>!
+  successfulLeave: <#00FF00>[✔] <#FFFFE6>Успешная телепортация!
+  successfulSpectate: '%bruhfunsettings_theme_success_or_00ff00%[✔] %bruhfunsettings_theme_text_or_ffffe6%Успешная
+    телепортация на %bruhfunsettings_theme_highlight_or_ffff00%смотровую площадку%bruhfunsettings_theme_text_or_ffffe6%!'
+  spectatorLeave: '%bruhfunsettings_theme_success_or_00ff00%[✔] %bruhfunsettings_theme_text_or_ffffe6%Вы
+    были телепортированы со %bruhfunsettings_theme_highlight_or_ffff00%смотровой площадки%bruhfunsettings_theme_text_or_ffffe6%.'
+  teleportBossbar: '<#FF6600>Телепортация через: <#FFFF00>%time% сек.'
+  noPermission: '%bruhfunsettings_theme_danger%недостаточно прав'

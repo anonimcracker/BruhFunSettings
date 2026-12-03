@@ -1,0 +1,35 @@
+name: Притяжение
+item_types:
+- trident
+block-world: spawn
+block-regions:
+- spawn:spawn
+maxLevel: 2
+chance:
+  '1': 100.0
+  '2': 100.0
+cooldown: 3
+power:
+  '1': 1.0
+  '2': 2.0
+sound-enable: true
+soundAlone:
+  sounds:
+  - ENTITY_EXPERIENCE_ORB_PICKUP:1.0:1.0
+soundAround:
+  sounds:
+  - ENTITY_WITHER_SPAWN:1.0:1.0
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

@@ -1,0 +1,44 @@
+id: bruhfunmonsterhunt:confirm
+provider: bruhfunmonsterhunt:confirm
+type: chest
+size: 27
+title: <b>%bruhfunsettings_theme_primary_or_ff0000%● %bruhfunsettings_theme_accent_or_ff6600%Подтверждение покупки
+items:
+  a:
+    slot: 0,1,2,9,10,11,18,19,20
+    name: '%bruhfunsettings_theme_success_or_00ff00%[Купить]'
+    lore: ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы подтвердить'
+    all_flags: true
+    material: lime_stained_glass_pane
+    on_click:
+      commands:
+      - '[MH] buy'
+  b:
+    slot: 6,7,8,15,16,17,24,25,26
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[Отменить]'
+    lore: ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отменить'
+    all_flags: true
+    material: red_stained_glass_pane
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[BACK]'
+  c:
+    slot: 13
+    args:
+      selected: 'true'
+  reroll-template:
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Сменить задания'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%ℹ%bruhfunsettings_theme_text_or_ffffe6% Что делает:'
+    - ' %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Новых заданий сразу: %bruhfunsettings_theme_highlight_or_ffff00%{TaskCount}'
+    - ' %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Полученные жетоны сохраняются'
+    - ' %bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Текущий прогресс сбросится!'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_highlight_or_ffff00% $%bruhfunsettings_theme_text_or_ffffe6% Цена: %bruhfunsettings_theme_highlight_or_ffff00%{RerollPrice} ТК'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_accent_or_ff6600%{TK} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    all_flags: true
+    material: recovery_compass

@@ -1,0 +1,431 @@
+id: bruhfunitems:trap_main
+provider: bruhfunitems:trap_main
+type: chest
+size: 45
+args:
+  count: '1'
+title: <b>%bruhfunsettings_theme_primary_or_cc0000%●%bruhfunsettings_theme_accent_or_ff6600%
+  Скины на%bruhfunsettings_theme_primary_or_ff0000% Трапку
+
+items:
+  b:
+    material: '%bruhfunsettings_theme_outer_material%'
+    display_name: '%bruhfunsettings_theme_outer_name%'
+  c:
+    material: '%bruhfunsettings_theme_inner_material%'
+    display_name: '%bruhfunsettings_theme_inner_name%'
+  priority:
+    material: COMPARATOR
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[⚙]%bruhfunsettings_theme_accent_or_ff6600%
+      Приоритет скинов'
+    lore:
+    - '%bruhfunsettings_theme_text_or_ffffe6%Ставится первый скин очереди,'
+    - '%bruhfunsettings_theme_text_or_ffffe6%который есть в наличии.'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Настроить
+      очередь'
+    on_left_click:
+      commands:
+      - '[PLUGIN] OpenMenu bruhfunitems:trap_priority'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  q1:
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+    display_name: '{Queue1Name}'
+    lore:
+    - '{Queue1Lore}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  q2:
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+    display_name: '{Queue2Name}'
+    lore:
+    - '{Queue2Lore}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  q3:
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+    display_name: '{Queue3Name}'
+    lore:
+    - '{Queue3Lore}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  
+  Insidious:
+    slot: 20
+    material: NETHER_WART_BLOCK
+    local_args:
+      skin: Insidious
+    display_name: '%bruhfunsettings_theme_primary_or_ff6c00%[★] Коварный скин'
+    lore:
+    - '{SkinMenuLore}'
+    - '{SkinHave}'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice} ТК'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinLeft {skin}'
+    on_shift_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinShiftLeft {skin}'
+    on_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    on_shift_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Frozen:
+    slot: 21
+    material: ICE
+    local_args:
+      skin: Frozen
+    display_name: '%bruhfunsettings_theme_primary_or_ff6c00%[★] Ледяной скин'
+    lore:
+    - '{SkinMenuLore}'
+    - '{SkinHave}'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice} ТК'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinLeft {skin}'
+    on_shift_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinShiftLeft {skin}'
+    on_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    on_shift_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Cursed:
+    slot: 22
+    material: RESPAWN_ANCHOR
+    local_args:
+      skin: Cursed
+    display_name: '%bruhfunsettings_theme_primary_or_ff6c00%[★] Проклятый скин'
+    lore:
+    - '{SkinMenuLore}'
+    - '{SkinHave}'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice} ТК'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinLeft {skin}'
+    on_shift_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinShiftLeft {skin}'
+    on_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    on_shift_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Painful:
+    slot: 23
+    material: NETHERITE_BLOCK
+    local_args:
+      skin: Painful
+    display_name: '%bruhfunsettings_theme_primary_or_ff6c00%[★] Мучительный скин'
+    lore:
+    - '{SkinMenuLore}'
+    - '{SkinHave}'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice} ТК'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinLeft {skin}'
+    on_shift_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinShiftLeft {skin}'
+    on_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    on_shift_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Singular:
+    slot: 24
+    material: BLACK_CONCRETE
+    local_args:
+      skin: Singular
+    display_name: '%bruhfunsettings_theme_primary_or_ff6c00%[★] Сингулярный скин'
+    lore:
+    - '{SkinMenuLore}'
+    - '{SkinHave}'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice} ТК'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinLeft {skin}'
+    on_shift_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinShiftLeft {skin}'
+    on_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    on_shift_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Inevitable:
+    slot: 29
+    material: STRUCTURE_VOID
+    local_args:
+      skin: Inevitable
+    display_name: '%bruhfunsettings_theme_primary_or_ff6c00%[★] Неизбежный скин'
+    lore:
+    - '{SkinMenuLore}'
+    - '{SkinHave}'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice} ТК'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinLeft {skin}'
+    on_shift_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinShiftLeft {skin}'
+    on_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    on_shift_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Flame:
+    slot: 30
+    material: MAGMA_BLOCK
+    local_args:
+      skin: Flame
+    display_name: '%bruhfunsettings_theme_primary_or_ff6c00%[★] Пламенный скин'
+    lore:
+    - '{SkinMenuLore}'
+    - '{SkinHave}'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice} ТК'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinLeft {skin}'
+    on_shift_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinShiftLeft {skin}'
+    on_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    on_shift_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Dragon:
+    slot: 31
+    material: DRAGON_HEAD
+    local_args:
+      skin: Dragon
+    display_name: '%bruhfunsettings_theme_primary_or_ff6c00%[★] Драконий скин'
+    lore:
+    - '{SkinMenuLore}'
+    - '{SkinHave}'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice} ТК'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinLeft {skin}'
+    on_shift_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinShiftLeft {skin}'
+    on_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    on_shift_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Pumpkin:
+    slot: 32
+    material: DRAGON_HEAD
+    local_args:
+      skin: Pumpkin
+    display_name: '%bruhfunsettings_theme_primary_or_ff6c00%[★] Драконий скин'
+    lore:
+    - '{SkinMenuLore}'
+    - '{SkinHave}'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_primary_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6%
+      Цена: %bruhfunsettings_theme_accent_or_00ff00%{SkinPrice} ТК'
+    - '%bruhfunsettings_theme_primary_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6%
+      Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinLeft {skin}'
+    on_shift_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SkinShiftLeft {skin}'
+    on_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    on_shift_right_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuOpenBuy {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  exchange:
+    material: ENDER_EYE
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[➥]%bruhfunsettings_theme_accent_or_ff6600%
+      Обменять скины'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600%Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы обменять'
+    - '%bruhfunsettings_theme_text_or_ffffe6%все физические скины'
+    - '%bruhfunsettings_theme_text_or_ffffe6%на виртуальные'
+    on_click:
+      commands:
+      - '[PLUGIN] MenuExchange'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+
+animation:
+- tick: 0
+  opcodes:
+  - set: b 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+  - set: c 10,11,12,13,14,15,16,19,20,21,22,23,24,25,28,29,30,31,32,33,34,38,39,40,41,42
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 2
+  opcodes:
+  - set: c 2,3,4,5,6
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 3
+  opcodes:
+  - set: exchange 40
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 4
+  opcodes:
+  - set: Inevitable 29
+  - set: Flame 30
+  - set: Dragon 31
+  - set: Pumpkin 32
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 6
+  opcodes:
+  - set: Insidious 20
+  - set: Frozen 21
+  - set: Cursed 22
+  - set: Painful 23
+  - set: Singular 24
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 8
+  opcodes:
+  - set: priority 4
+  - set: q1 12
+  - set: q2 13
+  - set: q3 14
+  - sound: minecraft:block.glass.place 1.0 1.0
+  - sound: minecraft:block.glass.place 1.0 1.0

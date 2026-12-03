@@ -1,0 +1,171 @@
+id: 'bruhfunbattlepass:levels'
+provider: 'bruhfunbattlepass:levels'
+type: chest
+size: 54
+title: "<font:minecraft:battlepass><white>0B<white>1C2z3F</white></font>"
+
+items:
+  tab_levels:
+    slot: 1,2,3
+    material: paper
+    model_data:
+      floats: 1
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Награды'
+    lore: []
+    all_flags: true
+
+  tab_quests:
+    slot: 5,6,7
+    material: paper
+    model_data:
+      floats: 1
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% Задания'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[open] bruhfunbattlepass:quests'
+
+  info:
+    slot: 17
+    material: paper
+    model_data:
+      floats: 1
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_highlight_or_ffff00%ИНФОРМАЦИЯ'
+    lore:
+      - '%bruhfunsettings_theme_highlight_or_ffff00%🔥%bruhfunsettings_theme_text_or_ffffe6% Уровень:%bruhfunsettings_theme_highlight_or_ffff00% {УровеньИгрока} (%bruhfunsettings_theme_accent_or_ff6600%{ОпытИгрока}/{ОпытИгрокаНужно} опыта%bruhfunsettings_theme_highlight_or_ffff00%)'
+      - '%bruhfunsettings_theme_accent_or_ff6600%[Боевой Статус]:%bruhfunsettings_theme_muted_or_8c8c8c% {Статус}'
+      - '%bruhfunsettings_theme_accent_or_ff6600%[Выполнено заданий]:%bruhfunsettings_theme_highlight_or_ffff00% {Выполнено}'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%Выполняй задания, получай'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%уровни и крутые награды!'
+    all_flags: true
+
+  level_done:
+    material: paper
+    model_data:
+      floats: 396
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_text_or_ffffe6%[Уровень #{Уровень}] %bruhfunsettings_theme_muted_or_8c8c8c%Пройден'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%Награды:'
+      - '{Награды}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelOpen {Уровень}'
+
+  level_claim:
+    material: paper
+    model_data:
+      floats: 399
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_text_or_ffffe6%[Уровень #{Уровень}] %bruhfunsettings_theme_success_or_00ff00%Награда доступна'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%Награды:'
+      - '{Награды}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelOpen {Уровень}'
+
+  level_progress:
+    material: paper
+    model_data:
+      floats: 398
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_text_or_ffffe6%[Уровень #{Уровень}] %bruhfunsettings_theme_highlight_or_ffff00%В процессе'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%Накоплено опыта:%bruhfunsettings_theme_highlight_or_ffff00% {Опыт}/{ОпытНужно}'
+      - '%bruhfunsettings_theme_text_or_ffffe6%Награды:'
+      - '{Награды}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelOpen {Уровень}'
+
+  level_locked:
+    material: paper
+    model_data:
+      floats: 397
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_text_or_ffffe6%[Уровень #{Уровень}] %bruhfunsettings_theme_primary_or_ff0000%Не пройден'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%Награды:'
+      - '{Награды}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelOpen {Уровень}'
+
+  level_status:
+    material: paper
+    model_data:
+      floats: 400
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_text_or_ffffe6%[Уровень #{Уровень}] %bruhfunsettings_theme_primary_or_ff0000%Нужен статус выше'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%Доступно с {Требуется}%bruhfunsettings_theme_text_or_ffffe6% статуса'
+      - '%bruhfunsettings_theme_text_or_ffffe6%Награды:'
+      - '{Награды}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelOpen {Уровень}'
+
+  previous:
+    slot: 45
+    material: paper
+    model_data:
+      floats: 369
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_text_or_ffffe6%Предыдущая страница'
+    lore: []
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelsPage prev'
+
+  next:
+    slot: 53
+    material: paper
+    model_data:
+      floats: 370
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_text_or_ffffe6%Следующая страница'
+    lore: []
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelsPage next'

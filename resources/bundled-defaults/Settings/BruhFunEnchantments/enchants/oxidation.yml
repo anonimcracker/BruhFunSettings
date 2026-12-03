@@ -1,0 +1,34 @@
+name: Окисление
+item_types:
+- sword
+- trident
+block-world:
+- admin
+block-regions:
+- spawn:spawn
+- spawn:spawn
+sound:
+  enabled: true
+  sounds:
+  - ENTITY_EXPERIENCE_ORB_PICKUP:1.0:1.0
+cooldown: 0
+chance:
+  '1': 30
+  '2': 45
+durability: 2
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+
+require-crit: true
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

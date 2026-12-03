@@ -1,0 +1,77 @@
+
+d3_submit_ender_chest:
+  type: SUBMIT_ITEM
+  target: ENDER_CHEST
+  display: 'Эндер-сундук'
+  amount: [12, 20]
+  weight: 10
+
+d3_submit_iron_ingot:
+  type: SUBMIT_ITEM
+  target: IRON_INGOT
+  display: 'Железный слиток'
+  amount: [192, 320]
+  weight: 10
+
+d3_craft_end_crystal:
+  type: CRAFT
+  target: END_CRYSTAL
+  display: 'Кристалл энда'
+  amount: [6, 10]
+  weight: 10
+
+d3_break_diamond_ore:
+  type: BREAK_BLOCK
+  target: [DIAMOND_ORE, DEEPSLATE_DIAMOND_ORE]
+  display: 'Алмазная руда'
+  amount: [24, 40]
+  weight: 10
+
+d3_submit_apple:
+  type: SUBMIT_ITEM
+  target: APPLE
+  display: 'Яблоко'
+  amount: [12, 24]
+  weight: 10
+
+d3_submit_lapis:
+  type: SUBMIT_ITEM
+  target: LAPIS_LAZULI
+  display: 'Лазурит'
+  amount: [480, 800]
+  weight: 10
+
+d3_submit_diamond:
+  type: SUBMIT_ITEM
+  target: DIAMOND
+  display: 'Алмаз'
+  amount: [24, 48]
+  weight: 10
+
+d3_kill_wither_skeleton:
+  type: KILL_MOB
+  target: WITHER_SKELETON
+  display: 'Скелета-иссушителя'
+  amount: [12, 24]
+  weight: 10
+
+d3_break_ancient_debris:
+  type: BREAK_BLOCK
+  target: ANCIENT_DEBRIS
+  display: 'Древние обломки'
+  amount: [6, 12]
+  weight: 10
+
+d3_craft_enchanting_table:
+  type: CRAFT
+  target: ENCHANTING_TABLE
+  display: 'Стол зачарований'
+  amount: [3, 6]
+  weight: 10
+
+d3_submit_emerald:
+  type: SUBMIT_ITEM
+  target: EMERALD
+  display: 'Изумруд'
+  amount: [48, 96]
+  weight: 10

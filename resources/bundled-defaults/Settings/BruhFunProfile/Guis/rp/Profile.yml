@@ -1,0 +1,233 @@
+id: 'bruhfunprofile:profile'
+provider: 'bruhfunprofile:profile'
+type: chest
+size: 45
+title: "<font:minecraft:profile>%bruhfunsettings_theme_title%0A<white>1{Обложка}1D2z2C</white></font>󏾿<font:minecraft:title_1><white>{player}</font>"
+
+defaults:
+  card: &card
+    name: '{Ник}'
+    lore:
+      - '%bruhfunsettings_theme_primary_or_ff0000%✥%bruhfunsettings_theme_text_or_ffffe6% Наиграно: %bruhfunsettings_theme_primary_or_ff0000%{Наиграно}'
+      - '<#FF6A00>৩%bruhfunsettings_theme_text_or_ffffe6% Общее время: <#FF6A00>{ОбщееВремя}'
+      - '<#FFBF00>☠%bruhfunsettings_theme_text_or_ffffe6% Смертей: <#FFBF00>{Смерти}'
+      - '<#E9FF00>🗡%bruhfunsettings_theme_text_or_ffffe6% Убийств: <#E9FF00>{Убийства}'
+      - '<#00FF2A>⭐%bruhfunsettings_theme_text_or_ffffe6% Опыт: <#00FF2A>{Опыт}'
+      - '<#00FF94>$%bruhfunsettings_theme_text_or_ffffe6% Монет: <#00FF94>{Монеты}'
+      - '<#AA00FF>⛁%bruhfunsettings_theme_text_or_ffffe6% Токенов: <#AA00FF>{Токены}'
+      - '<#FF00AA>❄%bruhfunsettings_theme_text_or_ffffe6% Снежинки: <#FF00AA>{Снежинки}'
+    model_data: {floats: 1.0, flags: [], colors: [], strings: []}
+    all_flags: true
+
+items:
+  privacy_open:
+    slot: 34
+    material: paper
+    model_data: {floats: 162.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% Приватность профиля'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы закрыть профиль'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_success_or_00ff00%[Открыт]'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%Другие игроки %bruhfunsettings_theme_success_or_00ff00%видят'
+      - '%bruhfunsettings_theme_text_or_ffffe6%ваш профиль'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Доступно от: %bruhfunsettings_theme_primary%Князь'
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{ПриватностьЗакрыт} == false'
+    on_click:
+      commands:
+        - '[PLUGIN] Privacy'
+
+  privacy_closed:
+    slot: 34
+    material: paper
+    model_data: {floats: 161.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% Приватность профиля'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть профиль'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_primary_or_ff0000%[Закрыт]'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%Другие игроки %bruhfunsettings_theme_primary_or_ff0000%не видят'
+      - '%bruhfunsettings_theme_text_or_ffffe6%ваш профиль'
+    all_flags: true
+    on_view:
+      requirements:
+        - check: '{ПриватностьЗакрыт} == true'
+    on_click:
+      commands:
+        - '[PLUGIN] Privacy'
+
+  settings:
+    slot: 35
+    material: paper
+    model_data: {floats: 152.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚙]%bruhfunsettings_theme_accent_or_ff6600% Настройки аккаунта'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%ℹ%bruhfunsettings_theme_text_or_ffffe6% Разделы:'
+      - ' %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Чат и соц. взаимодействия'
+      - ' %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Звуки, сервер, визуал'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLAYER] settings'
+
+  card:
+    slot: 0
+    material: 'player-{player}'
+    <<+: *card
+
+  card_area:
+    slot: 1,2,3,4,5,6,7,8,9,10
+    material: paper
+    <<+: *card
+    model_data: {floats: [1.0, 1.0], flags: [], colors: [], strings: []}
+
+  medals:
+    slot: 27,28,29,30,31
+    material: paper
+    model_data: {floats: 1.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Медали'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%Здесь хранятся ваши'
+      - '%bruhfunsettings_theme_text_or_ffffe6%полученные %bruhfunsettings_theme_highlight_or_ffff00%медали'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00%Откроем%bruhfunsettings_theme_text_or_ffffe6% меню, в котором'
+      - '%bruhfunsettings_theme_text_or_ffffe6%можно посмотреть и установить'
+      - '%bruhfunsettings_theme_text_or_ffffe6%все ваши медали'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Design bruhfundesign:medal_storage'
+
+  medal_1:
+    slot: 27
+    priority: 1
+    material: sunflower
+    name: '{Медаль1}'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Достижение:'
+      - '{Достижение1}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Design bruhfundesign:medal_storage'
+
+  medal_2:
+    slot: 28
+    priority: 1
+    material: sunflower
+    name: '{Медаль2}'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Достижение:'
+      - '{Достижение2}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Design bruhfundesign:medal_storage'
+
+  medal_3:
+    slot: 29
+    priority: 1
+    material: sunflower
+    name: '{Медаль3}'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Достижение:'
+      - '{Достижение3}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Design bruhfundesign:medal_storage'
+
+  medal_4:
+    slot: 30
+    priority: 1
+    material: sunflower
+    name: '{Медаль4}'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Достижение:'
+      - '{Достижение4}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Design bruhfundesign:medal_storage'
+
+  medal_5:
+    slot: 31
+    priority: 1
+    material: sunflower
+    name: '{Медаль5}'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Достижение:'
+      - '{Достижение5}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Design bruhfundesign:medal_storage'
+
+  customization:
+    slot: 39
+    material: paper
+    model_data: {floats: 154.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Кастомизация профиля'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%ℹ%bruhfunsettings_theme_text_or_ffffe6% Можно настроить:'
+      - ' %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Медали и %bruhfunsettings_theme_highlight_or_ffff00%титул'
+      - ' %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Цвет %bruhfunsettings_theme_highlight_or_ffff00%префикса'
+      - ' %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Скобки %bruhfunsettings_theme_highlight_or_ffff00%ника'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Design bruhfundesign:customization'
+
+  modificators:
+    slot: 40
+    material: paper
+    model_data: {floats: 159.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚝]%bruhfunsettings_theme_accent_or_ff6600% Модификаторы'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%Ваши активные %bruhfunsettings_theme_highlight_or_ffff00%модификаторы'
+    all_flags: true
+    on_click:
+      commands:
+        - '[CONSOLE] bruhfunmenu open donshop:modifiers {viewer}'
+
+  covers:
+    slot: 41
+    material: paper
+    model_data: {floats: 164.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[✦]%bruhfunsettings_theme_accent_or_ff6600% Обложки профиля'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%Магазин обложек для'
+      - '%bruhfunsettings_theme_text_or_ffffe6%оформления %bruhfunsettings_theme_highlight_or_ffff00%профиля'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%ℹ%bruhfunsettings_theme_text_or_ffffe6% Можно купить и'
+      - '%bruhfunsettings_theme_text_or_ffffe6%установить свою %bruhfunsettings_theme_highlight_or_ffff00%обложку'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Covers'
+
+menu-events:
+  on_open:
+    commands:
+      - sound: 'minecraft:ui.button.click 1.0 1.0'

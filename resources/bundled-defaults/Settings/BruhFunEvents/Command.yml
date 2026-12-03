@@ -1,0 +1,16 @@
+Usage:
+- '%bruhfunsettings_theme_primary%[Ивенты]'
+- '%bruhfunsettings_theme_accent%/event delay %bruhfunsettings_theme_text%— расписание и состояние ивентов'
+- '%bruhfunsettings_theme_accent%/event gps %bruhfunsettings_theme_text%— маршрут к активному ивенту'
+Delay:
+  Header: '%bruhfunsettings_theme_primary%[Ивенты] %bruhfunsettings_theme_text%Текущие события'
+  No-MainEvents:
+  - '%bruhfunsettings_theme_muted%Следующий ивент через %bruhfunsettings_theme_highlight%{timer_pretty}'
+Gps:
+  Toggle: true
+  Command: gps {cords}
+  Message:
+    no-events: '%bruhfunsettings_theme_primary%[Ивенты] %bruhfunsettings_theme_text%В этом мире пока нет доступных ивентов. До следующего: %bruhfunsettings_theme_accent%/event
+      delay'
+    selected: '%bruhfunsettings_theme_primary%[Ивенты] %bruhfunsettings_theme_text%Компас указывает на %bruhfunsettings_theme_highlight%{name}%bruhfunsettings_theme_text%:
+      {cords}'

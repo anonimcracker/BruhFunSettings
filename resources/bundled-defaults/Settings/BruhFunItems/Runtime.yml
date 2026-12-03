@@ -1,0 +1,8 @@
+TntService:
+  CleanupPeriodTicks: 1200
+TntHolograms:
+  LineHeight: 0.28
+  MoveEpsilonSquared: 0.0025
+TntTapes:
+  ViewDistanceSquared: 1024.0
+  RiseTicks: 12

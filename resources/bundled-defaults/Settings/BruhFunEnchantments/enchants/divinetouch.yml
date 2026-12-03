@@ -1,0 +1,74 @@
+name: Божье касание
+empty-spawner-name: '&7Пустой'
+item_types:
+- pickaxe
+sound-enable: true
+sounds:
+- ITEM_SHIELD_BREAK:1.0:1.0
+spawnername: '&aСпавнер: &c%mob%'
+spawner:
+  lore:
+  - '&aСпавнер: &c%mob%'
+  lore-100:
+  - '&#FF0000(100% шанс успеха)'
+deny-message: '&cМожно ломать только спавнер'
+mobs:
+  ZOMBIE: Зомби
+  SKELETON: Скелет
+  CREEPER: Крипер
+  SPIDER: Паук
+  ENDERMAN: Эндермен
+  BLAZE: Блейз
+  WITCH: Ведьма
+  SLIME: Слизень
+  MAGMA_CUBE: Магмовый куб
+  GHAST: Гаст
+  PIGLIN: Пиглин
+  PIGLIN_BRUTE: Брутальный пиглин
+  ZOMBIFIED_PIGLIN: Зомбифицированный пиглин
+  WITHER_SKELETON: Скелет-иссушитель
+  SILVERFISH: Рыба
+  SHULKER: Шалкер
+  GUARDIAN: Страж
+  ELDER_GUARDIAN: Древний страж
+  VINDICATOR: Вызыватель
+  EVOKER: Призыватель
+  PILLAGER: Разбойник
+  ILLUSIONER: Иллюзионист
+  RAVAGER: Опустошитель
+  STRAY: Заблудший
+  HUSK: Иссушенный зомби
+  DROWNED: Утопленник
+  PHANTOM: Фантом
+  HOGLIN: Хоглин
+  ZOGLIN: Зоглин
+  BEE: Пчела
+  VEX: Вредина
+  CAT: Кот
+  WOLF: Волк
+  FOX: Лиса
+  RABBIT: Кролик
+  POLAR_BEAR: Полярный медведь
+  BAT: Летучая мышь
+  LLAMA: Лама
+  PARROT: Попугай
+  TURTLE: Черепаха
+  DOLPHIN: Дельфин
+  STRIDER: Лавомер
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+block-regions: []
+block-world: []
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false
+unknown-spawner-name: '{mob}'

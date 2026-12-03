@@ -1,0 +1,192 @@
+id: 'bruhfunbattlepass:case_tokens'
+provider: 'bruhfunbattlepass:case'
+type: chest
+size: 54
+title: "<b><#ff0000>❖ <#ff6600>Кейсы:<#ff0000> Кейс с токенами"
+
+case: tokens
+display: 'Кейс с токенами'
+price: 150
+rolls: 1
+
+reward_slots: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34
+reward_name: '%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_gradient_primary_accent_ff6d36_ffaa17%{Предмет}</gradient>'
+
+items:
+  reward:
+    material: '{Материал}'
+    amount: '{Количество}'
+    name: '{Название}'
+    lore:
+      - '{Лор}'
+    all_flags: true
+
+  inner:
+    material: '%bruhfunsettings_theme_inner_material%'
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    static: true
+
+  outer:
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    static: true
+
+  overflow:
+    material: filled_map
+    color: '#46402E'
+    name: '%bruhfunsettings_theme_accent_or_ff6600%И ещё {Остаток} наград.'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%⚕%bruhfunsettings_theme_accent_or_ff6600% Другие награды:'
+      - '{Остальные}'
+    all_flags: true
+
+  back:
+    material: tipped_arrow
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться...'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%[Вернуться к списку]'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[open] bruhfunbattlepass:shop'
+    color: "#FF0000"
+
+  help:
+    material: knowledge_book
+    name: '%bruhfunsettings_theme_primary_or_ff0000%ℹ%bruhfunsettings_theme_accent_or_ff6600% Помощь'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%Из кейса выпадает %bruhfunsettings_theme_highlight_or_ffff00%{Роллов}%bruhfunsettings_theme_text_or_ffffe6% награда'
+      - '%bruhfunsettings_theme_text_or_ffffe6%случайным образом из списка выше.'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%Чем реже награда, тем ниже шанс.'
+    all_flags: true
+
+  buy:
+    material: lime_dye
+    name: '%bruhfunsettings_theme_primary_or_00ff00%[Купить]'
+    lore:
+      - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+      - '%bruhfunsettings_theme_highlight_or_ffff00% $%bruhfunsettings_theme_text_or_ffffe6% Цена: %bruhfunsettings_theme_highlight_or_ffff00%{Цена} ☢'
+      - '%bruhfunsettings_theme_accent_or_ff6600% ⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_accent_or_ff6600%{Баланс} ☢'
+      - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] CaseOpenConfirm'
+
+rewards:
+  tokens_250:
+    weight: 20
+    material: sunflower
+    amount: 1
+    all_flags: true
+    name: '%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_gradient_primary_accent_ff6d36_ffaa17%250 Токенов</gradient>'
+    commands: [ 'points give %player% 250' ]
+
+  tokens_500:
+    weight: 16
+    material: sunflower
+    amount: 2
+    all_flags: true
+    name: '%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_gradient_primary_accent_ff6d36_ffaa17%500 Токенов</gradient>'
+    commands: [ 'points give %player% 500' ]
+
+  tokens_1000:
+    weight: 12
+    material: sunflower
+    amount: 4
+    all_flags: true
+    name: '%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_gradient_primary_accent_ff6d36_ffaa17%1,000 Токенов</gradient>'
+    commands: [ 'points give %player% 1000' ]
+
+  tokens_2500:
+    weight: 8
+    material: sunflower
+    amount: 8
+    all_flags: true
+    name: '%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_gradient_primary_accent_ff6d36_ffaa17%2,500 Токенов</gradient>'
+    commands: [ 'points give %player% 2500' ]
+
+  tokens_5000:
+    weight: 5
+    material: sunflower
+    amount: 16
+    all_flags: true
+    name: '%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_gradient_primary_accent_ff6d36_ffaa17%5,000 Токенов</gradient>'
+    commands: [ 'points give %player% 5000' ]
+
+  tokens_10000:
+    weight: 3
+    material: sunflower
+    amount: 32
+    all_flags: true
+    name: '%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_gradient_primary_accent_ff6d36_ffaa17%10,000 Токенов</gradient>'
+    commands: [ 'points give %player% 10000' ]
+
+  tokens_27900:
+    weight: 1
+    material: sunflower
+    amount: 64
+    all_flags: true
+    name: '%bruhfunsettings_theme_gradient_accent_ff55ff_ff00ff_ffaa17%● 27,900 Токенов</gradient>'
+    commands: [ 'points give %player% 27900' ]
+
+  battle_500:
+    weight: 14
+    material: nether_star
+    all_flags: true
+    name: '%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_gradient_primary_accent_ff6d36_ffaa17%Боевой баланс</gradient> <#FF00FF>500 ✇'
+    points: 500
+
+  battle_1000:
+    weight: 8
+    material: nether_star
+    all_flags: true
+    name: '%bruhfunsettings_theme_accent_or_ff6600%● %bruhfunsettings_theme_gradient_primary_accent_ff6d36_ffaa17%Боевой баланс</gradient> <#FF00FF>1,000 ✇'
+    points: 1000
+
+animation:
+  - tick: 0
+    opcodes:
+      - sound: 'minecraft:ui.button.click 1 1'
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - dynamic: reward 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34
+      - dynamic: overflow 35
+      - set: inner 38,39,40,41,42
+      - set: outer 45,46,48,50,52,53
+      - set: back 47
+      - set: help 49
+      - set: buy 51
+  - tick: 1
+    opcodes:
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - set: inner 37,43
+  - tick: 2
+    opcodes:
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - set: inner 36,44
+  - tick: 3
+    opcodes:
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - set: outer 40
+  - tick: 4
+    opcodes:
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - set: outer 39,41
+  - tick: 5
+    opcodes:
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - set: outer 38,42
+  - tick: 6
+    opcodes:
+      - set: outer 37,43
+  - tick: 7
+    opcodes:
+      - set: outer 36,44

@@ -1,0 +1,511 @@
+Default:
+  Common: []
+  Premium: []
+  Supreme: []
+
+Levels:
+  1:
+    Common:
+      - type: CHARGES
+        amount: 100
+    Premium:
+      - type: CHARGES
+        amount: 50
+    Supreme:
+      - type: CHARGES
+        amount: 100
+  2:
+    Common:
+      - type: CHARGES
+        amount: 115
+    Premium:
+      - type: CHARGES
+        amount: 55
+    Supreme:
+      - type: CHARGES
+        amount: 115
+  3:
+    Common:
+      - type: CHARGES
+        amount: 130
+      - type: CASE
+        case: books
+    Premium:
+      - type: CHARGES
+        amount: 65
+    Supreme:
+      - type: CHARGES
+        amount: 130
+  4:
+    Common:
+      - type: CHARGES
+        amount: 145
+    Premium:
+      - type: CHARGES
+        amount: 70
+    Supreme:
+      - type: CHARGES
+        amount: 145
+  5:
+    Common:
+      - type: CHARGES
+        amount: 160
+      - type: CASE
+        case: all
+      - type: COMMAND
+        display: 'Ключ испытаний'
+        amount: 1
+        commands:
+          - 'stash givekey %player% trial {Количество}'
+    Premium:
+      - type: CHARGES
+        amount: 80
+      - type: CASE
+        case: tools
+    Supreme:
+      - type: CHARGES
+        amount: 160
+      - type: CASE
+        case: resources
+  6:
+    Common:
+      - type: CHARGES
+        amount: 175
+    Premium:
+      - type: CHARGES
+        amount: 85
+    Supreme:
+      - type: CHARGES
+        amount: 175
+  7:
+    Common:
+      - type: CHARGES
+        amount: 190
+      - type: CASE
+        case: all
+    Premium:
+      - type: CHARGES
+        amount: 95
+      - type: COMMAND
+        display: 'Ключ испытаний'
+        amount: 1
+        commands:
+          - 'stash givekey %player% trial {Количество}'
+    Supreme:
+      - type: CHARGES
+        amount: 190
+      - type: COMMAND
+        display: 'Ключ испытаний'
+        amount: 1
+        commands:
+          - 'stash givekey %player% trial {Количество}'
+  8:
+    Common:
+      - type: CHARGES
+        amount: 205
+    Premium:
+      - type: CHARGES
+        amount: 100
+    Supreme:
+      - type: CHARGES
+        amount: 205
+  9:
+    Common:
+      - type: CHARGES
+        amount: 220
+    Premium:
+      - type: CHARGES
+        amount: 110
+    Supreme:
+      - type: CHARGES
+        amount: 220
+  10:
+    Common:
+      - type: CHARGES
+        amount: 235
+      - type: COMMAND
+        display: 'Ключ испытаний'
+        amount: 1
+        commands:
+          - 'stash givekey %player% trial {Количество}'
+    Premium:
+      - type: CHARGES
+        amount: 115
+      - type: CASE
+        case: weapons
+      - type: COMMAND
+        display: 'Ключ испытаний'
+        amount: 1
+        commands:
+          - 'stash givekey %player% trial {Количество}'
+    Supreme:
+      - type: CHARGES
+        amount: 235
+      - type: CASE
+        case: tokens
+      - type: COMMAND
+        display: 'Ключ испытаний'
+        amount: 1
+        commands:
+          - 'stash givekey %player% trial {Количество}'
+  11:
+    Common:
+      - type: CHARGES
+        amount: 250
+    Premium:
+      - type: CHARGES
+        amount: 125
+    Supreme:
+      - type: CHARGES
+        amount: 250
+  12:
+    Common:
+      - type: CHARGES
+        amount: 265
+    Premium:
+      - type: CHARGES
+        amount: 130
+    Supreme:
+      - type: CHARGES
+        amount: 265
+  13:
+    Common:
+      - type: CHARGES
+        amount: 280
+      - type: COMMAND
+        display: 'Ключ испытаний'
+        amount: 1
+        commands:
+          - 'stash givekey %player% trial {Количество}'
+    Premium:
+      - type: CHARGES
+        amount: 140
+      - type: COMMAND
+        display: 'Ключ испытаний'
+        amount: 1
+        commands:
+          - 'stash givekey %player% trial {Количество}'
+    Supreme:
+      - type: CHARGES
+        amount: 280
+      - type: COMMAND
+        display: 'Ключ испытаний'
+        amount: 1
+        commands:
+          - 'stash givekey %player% trial {Количество}'
+  14:
+    Common:
+      - type: CHARGES
+        amount: 295
+    Premium:
+      - type: CHARGES
+        amount: 145
+    Supreme:
+      - type: CHARGES
+        amount: 295
+  15:
+    Common:
+      - type: CHARGES
+        amount: 1500
+      - type: CASE
+        case: weapons
+    Premium:
+      - type: CHARGES
+        amount: 155
+      - type: CASE
+        case: weapons
+    Supreme:
+      - type: CHARGES
+        amount: 310
+      - type: CASE
+        case: weapons
+  16:
+    Common:
+      - type: CHARGES
+        amount: 325
+    Premium:
+      - type: CHARGES
+        amount: 160
+    Supreme:
+      - type: CHARGES
+        amount: 325
+  17:
+    Common:
+      - type: CHARGES
+        amount: 340
+    Premium:
+      - type: CHARGES
+        amount: 170
+    Supreme:
+      - type: CHARGES
+        amount: 340
+  18:
+    Common:
+      - type: CHARGES
+        amount: 355
+    Premium:
+      - type: CHARGES
+        amount: 175
+    Supreme:
+      - type: CHARGES
+        amount: 355
+  19:
+    Common:
+      - type: CHARGES
+        amount: 370
+    Premium:
+      - type: CHARGES
+        amount: 185
+    Supreme:
+      - type: CHARGES
+        amount: 370
+  20:
+    Common:
+      - type: CHARGES
+        amount: 385
+    Premium:
+      - type: CHARGES
+        amount: 190
+    Supreme:
+      - type: CHARGES
+        amount: 385
+  21:
+    Common:
+      - type: CHARGES
+        amount: 400
+    Premium:
+      - type: CHARGES
+        amount: 200
+    Supreme:
+      - type: CHARGES
+        amount: 400
+  22:
+    Common:
+      - type: CHARGES
+        amount: 415
+    Premium:
+      - type: CHARGES
+        amount: 205
+    Supreme:
+      - type: CHARGES
+        amount: 415
+  23:
+    Common:
+      - type: CHARGES
+        amount: 430
+    Premium:
+      - type: CHARGES
+        amount: 215
+    Supreme:
+      - type: CHARGES
+        amount: 430
+  24:
+    Common:
+      - type: CHARGES
+        amount: 445
+    Premium:
+      - type: CHARGES
+        amount: 220
+    Supreme:
+      - type: CHARGES
+        amount: 445
+  25:
+    Common:
+      - type: CHARGES
+        amount: 460
+    Premium:
+      - type: CHARGES
+        amount: 230
+    Supreme:
+      - type: CHARGES
+        amount: 460
+  26:
+    Common:
+      - type: CHARGES
+        amount: 475
+    Premium:
+      - type: CHARGES
+        amount: 235
+    Supreme:
+      - type: CHARGES
+        amount: 475
+  27:
+    Common:
+      - type: CHARGES
+        amount: 490
+    Premium:
+      - type: CHARGES
+        amount: 245
+    Supreme:
+      - type: CHARGES
+        amount: 490
+  28:
+    Common:
+      - type: CHARGES
+        amount: 505
+    Premium:
+      - type: CHARGES
+        amount: 250
+    Supreme:
+      - type: CHARGES
+        amount: 505
+  29:
+    Common:
+      - type: CHARGES
+        amount: 520
+    Premium:
+      - type: CHARGES
+        amount: 260
+    Supreme:
+      - type: CHARGES
+        amount: 520
+  30:
+    Common:
+      - type: CHARGES
+        amount: 2000
+    Premium:
+      - type: CHARGES
+        amount: 265
+    Supreme:
+      - type: CHARGES
+        amount: 535
+  31:
+    Common: []
+    Premium:
+      - type: CHARGES
+        amount: 290
+    Supreme:
+      - type: CHARGES
+        amount: 545
+  32:
+    Common: []
+    Premium:
+      - type: CHARGES
+        amount: 330
+    Supreme:
+      - type: CHARGES
+        amount: 555
+  33:
+    Common: []
+    Premium:
+      - type: CHARGES
+        amount: 405
+    Supreme:
+      - type: CHARGES
+        amount: 565
+  34:
+    Common: []
+    Premium:
+      - type: CHARGES
+        amount: 515
+    Supreme:
+      - type: CHARGES
+        amount: 575
+  35:
+    Common: []
+    Premium:
+      - type: CHARGES
+        amount: 660
+    Supreme:
+      - type: CHARGES
+        amount: 585
+  36:
+    Common: []
+    Premium:
+      - type: CHARGES
+        amount: 840
+    Supreme:
+      - type: CHARGES
+        amount: 595
+  37:
+    Common: []
+    Premium:
+      - type: CHARGES
+        amount: 1055
+    Supreme:
+      - type: CHARGES
+        amount: 605
+  38:
+    Common: []
+    Premium:
+      - type: CHARGES
+        amount: 1305
+    Supreme:
+      - type: CHARGES
+        amount: 615
+  39:
+    Common: []
+    Premium:
+      - type: CHARGES
+        amount: 1590
+    Supreme:
+      - type: CHARGES
+        amount: 625
+  40:
+    Common: []
+    Premium:
+      - type: CHARGES
+        amount: 2285
+    Supreme:
+      - type: CHARGES
+        amount: 635
+  41:
+    Common: []
+    Premium: []
+    Supreme:
+      - type: CHARGES
+        amount: 655
+  42:
+    Common: []
+    Premium: []
+    Supreme:
+      - type: CHARGES
+        amount: 685
+  43:
+    Common: []
+    Premium: []
+    Supreme:
+      - type: CHARGES
+        amount: 725
+  44:
+    Common: []
+    Premium: []
+    Supreme:
+      - type: CHARGES
+        amount: 775
+  45:
+    Common: []
+    Premium: []
+    Supreme:
+      - type: CHARGES
+        amount: 835
+  46:
+    Common: []
+    Premium: []
+    Supreme:
+      - type: CHARGES
+        amount: 905
+  47:
+    Common: []
+    Premium: []
+    Supreme:
+      - type: CHARGES
+        amount: 985
+  48:
+    Common: []
+    Premium: []
+    Supreme:
+      - type: CHARGES
+        amount: 1075
+  49:
+    Common: []
+    Premium: []
+    Supreme:
+      - type: CHARGES
+        amount: 1175
+  50:
+    Common: []
+    Premium: []
+    Supreme:
+      - type: CHARGES
+        amount: 1760

@@ -1,0 +1,395 @@
+size: 54
+title: <b>%bruhfunsettings_theme_primary_or_cc0000%⚔%bruhfunsettings_theme_accent_or_ff6600%
+  Дуэль:%bruhfunsettings_theme_primary_or_ff0000% ограничения
+items:
+  a:
+    slot: 0,1,7,8,9,17,18,26,27,35,36,44,45,46,52,53
+    action: item
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+    material: red_stained_glass_pane
+    color: ''
+  b:
+    slot: 4
+    action: back
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600%
+      Вернуться..'
+    lore: []
+    all_flags: true
+    material: tipped_arrow
+    color: ''
+  c:
+    slot: 22
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Чар. золотое яблоко'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    all_flags: true
+    material: enchanted_golden_apple
+    color: ''
+  ft-ftid-sheerdust:
+    slot: 12
+    action: item
+    name: <gradient:#55FFFF:#55FF82>[★] Явная пыль</gradient>
+    lore:
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Каст:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%Световая вспышка'
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Радиус:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%10 блоков'
+    - ''
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Эффекты для противников:'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Свечение (00:30)'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Слепота (00:01)'
+    - ''
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Чем ближе цель, тем дольше'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%длительность эффектов'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    material: sugar
+    color: ''
+    all_flags: false
+  d:
+    slot: 23
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Золотое яблоко'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    all_flags: true
+    material: golden_apple
+    color: ''
+  e:
+    slot: 24
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Золотая морковь'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    all_flags: true
+    material: golden_carrot
+    color: ''
+  f:
+    slot: 29
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Хорусы'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    all_flags: true
+    material: chorus_fruit
+    color: ''
+  g:
+    slot: 30
+    action: item
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Бутылочки опыта'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    all_flags: true
+    material: experience_bottle
+    color: ''
+  ft-ftid-stratum:
+    slot: 13
+    action: item
+    name: <gradient:#3D0072:#7E00FF>[★] Пласт</gradient>
+    lore:
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Каст:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%Нерушимая стена'
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Длительность:'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Вертикальный:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%20 секунд'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Горизонтальный:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%60 секунд'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    material: dried_kelp
+    color: ''
+    all_flags: false
+  ft-ftid-freezeball:
+    slot: 15
+    action: item
+    name: <gradient:#00FFC1:#01DDC3>[★] Снежок заморозка</gradient>
+    lore:
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Каст:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%Ледяная сфера'
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Радиус:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%7 блоков'
+    - ''
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Эффекты для противников:'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Заморозка (00:01)'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Слабость (00:05)'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Разрешить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_danger_or_ff0000% [Запрещено]'
+    material: snowball
+    color: ''
+    all_flags: false
+  h:
+    slot: 31
+    action: item
+    name: Заряд ветра
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    material: wind_charge
+    color: ''
+    all_flags: false
+  i:
+    slot: 32
+    action: group
+    max_stack_size: 64
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Зелья'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Запретить всё'
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ПКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Настроить'
+    color: '#00FF0000'
+    all_flags: true
+    material: potion
+  j:
+    slot: 33
+    action: group
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Стрелы'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Запретить всё'
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ПКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Настроить'
+    color: '#00FF6700'
+    all_flags: true
+    material: tipped_arrow
+  k:
+    slot: 39
+    action: group
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Талисманы'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Запретить всё'
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ПКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Настроить'
+    all_flags: true
+    material: totem_of_undying
+    color: ''
+  ft-ftid-godsaura:
+    slot: 21
+    action: item
+    name: <gradient:#FFFF55:#F98564>[★] Божья</gradient><#F57D6D> <gradient:#F17477:#E55B94>аура</gradient>
+    lore:
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Каст:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%Божественная аура'
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Радиус:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%2 блока'
+    - ''
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Эффекты для союзников:'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%Снятие всех эффектов'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%Невидимость (04:00)'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%Сила II (03:00)'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%Скорость II (03:00)'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    material: phantom_membrane
+    color: ''
+    all_flags: false
+  l:
+    slot: 40
+    action: item
+    damage: 0
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Булава'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    all_flags: true
+    material: mace
+    color: ''
+  m:
+    slot: 41
+    action: group
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Сферы'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Запретить всё'
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ПКМ]%bruhfunsettings_theme_text_or_ffffff%
+      Настроить'
+    all_flags: true
+    material: basehead-ewogICJ0aW1lc3RhbXAiIDogMTcxNzM2NTEwODQzNywKICAicHJvZmlsZUlkIiA6ICIzMjNiYjlkYzkwZWU0Nzk5YjUxYzE3NjRmZDRhNjI3OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOcGllIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQ0ZmZlM2YzNThmMjA5YmFkOGZmZjRkYzQ4MjQ1ZDliYWYwYTAzMWIzYzFlZTZiNzU4NDYwYTMzOWIxNTE5ZTIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==
+    color: ''
+  n:
+    slot: 49
+    action: ban_all
+    name: '%bruhfunsettings_theme_success_or_00ff00%[Разрешить все]'
+    lore: []
+    all_flags: true
+    material: lime_dye
+    color: ''
+  ft-ftid-fireball:
+    slot: 14
+    action: item
+    name: <gradient:#A50000:#FF0700>[★] Огнен</gradient><#FF1600>н<gradient:#FF2500:#FF7000>ый
+      шар</gradient>
+    lore:
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Каст:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%Огненный шар'
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Радиус взрыва:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%5 блоков'
+    - ''
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Эффекты для игроков:'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Поджог'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Слабость и медлительность'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Урон по прочности брони'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Отбрасывание'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Взрыв блоков'
+    - ''
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Чем ближе к эпицентру, тем сильнее'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%эффекты, поджог и отбрасывание'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    material: fire_charge
+    color: ''
+    all_flags: false
+  ft-ftid-trap:
+    slot: 20
+    action: item
+    name: <gradient:#5B0000:#FF0000>[★] Трапка</gradient>
+    lore:
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Каст:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%Нерушимая клетка'
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Длительность:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%15 секунд'
+    - ''
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Используйте скины:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%/tskins'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    material: netherite_scrap
+    color: ''
+    all_flags: false
+  ft-ftid-desorientation:
+    slot: 11
+    action: item
+    name: <gradient:#00E45D:#008AFF>[★] Дезор</gradient><#1479F7>и<gradient:#2868F0:#A100C2>ентация</gradient>
+    lore:
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Каст:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%Звуковая волна'
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Радиус:%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_accent_or_5555ff%10 блоков'
+    - ''
+    - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_muted_or_aaaaaa%Эффекты для противников:'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Иссушение III (00:10)'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Замедление V (00:05)'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Утомление V (00:05)'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Слепота (00:03)'
+    - '%bruhfunsettings_theme_muted_or_555555%-%bruhfunsettings_theme_text_or_ffffff%
+      %bruhfunsettings_theme_danger_or_ff5555%Тошнота (00:03)'
+    - ''
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Чем ближе цель, тем дольше'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%длительность эффектов'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    material: ender_eye
+    color: ''
+    all_flags: false

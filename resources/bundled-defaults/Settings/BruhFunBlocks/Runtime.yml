@@ -1,0 +1,32 @@
+ChunkLoaderConfig:
+  IdleScale: 1.0
+  MarkScale: 1.5
+FarmBlockService:
+  RenderPeriod: 10
+  FlushPeriod: 20
+ChunkLoaderRuntime:
+  SpawnerSweepPeriod: 12000
+  SweepChunksPerTick: 8
+  SpawnerBusyRetry: 20
+  AccessCheckPeriod: 20
+  BoundaryLift: 0.2
+DamagerRuntime:
+  ViewDistanceSquared: 1024.0
+  DeathCleanupPeriod: 200
+  DeathContextTicks: 20
+  FireAspectTicksPerLevel: 80
+  KnockbackBase: 0.4
+  KnockbackPerLevel: 0.5
+  KnockbackLift: 0.1
+  RayOvershoot: 1.0
+FarmBlockTracker:
+  PresencePeriod: 20
+  VisibilityPeriod: 10
+MobRewardUtil:
+  AnimalExperienceMin: 1
+  AnimalExperienceMax: 3
+SpawnerUtil:
+  NearbyRangeFactor: 2.0
+  VerticalSpread: 1
+WeaponUtil:
+  EnchantBonus: 2.5

@@ -1,0 +1,1408 @@
+Constants:
+  DisplayPresenter:
+    UPDATE_DELAY_TICKS: 1
+    UPDATE_PERIOD_TICKS: 5
+  DragonController:
+    DEATH_SOUND_VOLUME: 5.0
+    DEATH_SOUND_PITCH: 1.0
+    FLAP_VOLUME: 1.2
+    FLAP_PITCH: 0.7
+    CRYSTAL_OFFSET: 0.5
+  EggDropper:
+    PICKUP_DELAY: 20
+    TRAIL_PARTICLES: 8
+    TRAIL_SPREAD_X: 0.35
+    TRAIL_SPREAD_Y: 0.5
+    BREATH_INTERVAL: 3
+    BREATH_PARTICLES: 3
+    BREATH_SPREAD: 0.25
+    HALO_INTERVAL: 20
+    GROWL_VOLUME: 8.0
+    GROWL_PITCH: 0.8
+    THUNDER_VOLUME: 4.0
+    IMPACT_EXPLODE_VOLUME: 4.0
+    IMPACT_EXPLODE_PITCH: 0.7
+    IMPACT_GROWL_VOLUME: 6.0
+    IMPACT_GROWL_PITCH: 1.1
+    IMPACT_PORTAL_VOLUME: 5.0
+    IMPACT_DROP_HEIGHT: 0.2
+  BlockRestorer:
+    INTERVAL: 1
+  FireballGunner:
+    TRAIL_FLAME: 8
+    TRAIL_PORTAL: 4
+    TRAIL_SPREAD: 0.1
+    TRAIL_PORTAL_SPREAD: 0.2
+    TRAIL_SPEED: 0.02
+    IMPACT_PARTICLES: 60
+    IMPACT_SPREAD: 2.0
+    IMPACT_SPEED: 0.2
+    SHOOT_VOLUME: 1.5
+    SHOOT_PITCH: 0.6
+    EXPLODE_VOLUME: 2.0
+    EXPLODE_PITCH: 0.8
+  FlightPilot:
+    MIN_SPEED: 0.04
+    CLOSE_STEERING: 0.25
+    YAW_STEPS: 4
+    YAW_STEP_DEGREES: 90.0
+  AirdropSignal:
+    RED:
+      red: 255
+      green: 0
+      blue: 0
+      size: 1.5
+  AltarMobFlight:
+    AMBIENT:
+    - AMBIENT_CAVE
+    - ENTITY_GHAST_SCREAM
+Profiles:
+  DragonLifecycle:
+    playDeathSound:
+      entity_ender_dragon_death:
+        sound: ENTITY_ENDER_DRAGON_DEATH
+        category: HOSTILE
+  DragonMotion:
+    playFlap:
+      entity_ender_dragon_flap:
+        sound: ENTITY_ENDER_DRAGON_FLAP
+        category: MASTER
+  EggLanding:
+    animate:
+      portal:
+        particle: PORTAL
+      end_rod:
+        particle-variant-1: END_ROD
+        particle-variant-2: WITCH
+        count: 1
+        spread-x: 0
+        spread-y: 0
+        spread-z: 0
+        speed: 0
+      dragon_breath:
+        particle: DRAGON_BREATH
+        speed: 0
+      reverse_portal:
+        particle: REVERSE_PORTAL
+        count: 1
+        spread-x: 0
+        spread-y: 0
+        spread-z: 0
+        speed: 0
+    complete:
+      entity_generic_explode:
+        sound: ENTITY_GENERIC_EXPLODE
+        category: MASTER
+      entity_ender_dragon_growl:
+        sound: ENTITY_ENDER_DRAGON_GROWL
+        category: MASTER
+      block_end_portal_spawn:
+        sound: BLOCK_END_PORTAL_SPAWN
+        category: MASTER
+        pitch: 1.0
+    broadcastSound:
+      sound:
+        category: MASTER
+  BlockThrower:
+    animate:
+      block:
+        particle: BLOCK
+        speed: 0
+  FireballGunner:
+    shoot:
+      entity_ender_dragon_shoot:
+        sound: ENTITY_ENDER_DRAGON_SHOOT
+        category: MASTER
+    tickFireballs:
+      flame:
+        particle: FLAME
+      portal:
+        particle: PORTAL
+    detonate:
+      explosion_emitter:
+        particle: EXPLOSION_EMITTER
+        count: 1
+        spread-x: 0
+        spread-y: 0
+        spread-z: 0
+        speed: 1
+      flame:
+        particle: FLAME
+      entity_dragon_fireball_explode:
+        sound: ENTITY_DRAGON_FIREBALL_EXPLODE
+        category: MASTER
+  BounceMotion:
+    run:
+      dust:
+        position-offset:
+          x: 0
+          y: 0.2
+          z: 0
+        count: 1
+        spread-x: 0
+        spread-y: 0
+        spread-z: 0
+        speed: 1
+    remove:
+      cloud:
+        particle: CLOUD
+        position-offset:
+          x: 0
+          y: 0.3
+          z: 0
+        count: 6
+        spread-x: 0.15
+        spread-y: 0.15
+        spread-z: 0.15
+        speed: 0.02
+    bounce:
+      scheduler:
+        delay: 1
+        period: 1
+  ChestContents:
+    fill:
+      scheduler:
+        delay: 0
+    cooling:
+      scheduler:
+        delay: 1
+  ChestParticles:
+    start:
+      scheduler:
+        delay: 0
+      scheduler-2:
+        delay: 0
+      scheduler-3:
+        delay: 0
+        period: 20
+    burst:
+      sound:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+    run:
+      sound:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+  DebrisMotion:
+    run:
+      dust:
+        count: 1
+        spread-x: 0
+        spread-y: 0
+        spread-z: 0
+        speed: 1
+    debris:
+      scheduler:
+        delay: 1
+        period: 1
+  RewardTrail:
+    follow:
+      scheduler:
+        delay: 0
+  Adrez:
+    onActivate:
+      scheduler:
+        delay: 0
+        period: 20
+      scheduler-2:
+        delay: 10
+        period: 20
+  Airdrop:
+    onActivate:
+      scheduler:
+        delay: 20
+        period: 20
+    openChest:
+      block_chest_locked:
+        sound: BLOCK_CHEST_LOCKED
+        volume: 1
+        pitch: 1
+  AirdropBarrel:
+    launch:
+      item_elytra_flying:
+        sound: ITEM_ELYTRA_FLYING
+        volume: 0.8
+        pitch: 0.7
+      scheduler:
+        delay: 1
+        period: 1
+    land:
+      block:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+        count: 60
+        spread-x: 1
+        spread-y: 1
+        spread-z: 1
+        speed: 0
+      block_barrel_close:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+        sound: BLOCK_BARREL_CLOSE
+        volume: 1.0
+        pitch: 1.0
+    smoke:
+      smoke:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+        count:
+          base: 2
+          step: 3
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.02
+    hotItem:
+      smoke:
+        count: 60
+        spread-x: 1
+        spread-y: 1
+        spread-z: 1
+        speed: 0
+      block_fire_extinguish:
+        sound: BLOCK_FIRE_EXTINGUISH
+        volume: 1.0
+        pitch: 1.0
+  AirdropLanding:
+    landing:
+      scheduler:
+        delay: 20
+        period: 20
+      block_campfire_crackle:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+        sound: BLOCK_CAMPFIRE_CRACKLE
+        volume: 0.3
+        pitch:
+          min: 0.7
+          max: 0.96
+      scheduler-2:
+        delay: 20
+        period: 6
+  AirdropSignal:
+    start:
+      scheduler:
+        delay: 1
+        period: 1
+    detonate:
+      poof:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+        count: 50
+        spread-x: 4
+        spread-y: 4
+        spread-z: 4
+        speed: 0
+    trail:
+      flame:
+        particle: FLAME
+        count: 2
+        spread-x: 0.02
+        spread-y: 0.02
+        spread-z: 0.02
+        speed: 0.01
+      firework:
+        position-offset:
+          x: 0
+          y: 0.05
+          z: 0
+        count: 1
+        spread-x: 0.08
+        spread-y: 0.05
+        spread-z: 0.08
+        speed: 0.02
+      crit:
+        particle: CRIT
+        count: 1
+        spread-x: 0.05
+        spread-y: 0.02
+        spread-z: 0.05
+        speed: 0.1
+      large_smoke:
+        position-offset:
+          x: 0
+          y: 0.03
+          z: 0
+        count: 1
+        spread-x: 0.05
+        spread-y: 0
+        spread-z: 0.05
+        speed: 0
+      block_fire_extinguish:
+        sound: BLOCK_FIRE_EXTINGUISH
+        volume: 0.4
+        pitch:
+          min: 0.8
+          max: 1.21
+      entity_blaze_shoot:
+        sound: ENTITY_BLAZE_SHOOT
+        volume: 0.2
+        pitch:
+          base: 1.55
+          step: 0.025
+    column:
+      dust:
+        count: 1
+        spread-x: 0
+        spread-y: 0
+        spread-z: 0
+        speed: 1
+      block_fire_extinguish:
+        sound: BLOCK_FIRE_EXTINGUISH
+        volume: 0.3
+        pitch:
+          min: 0.8
+          max: 1.21
+      lava:
+        particle: LAVA
+        count: 15
+        spread-x: 0.2
+        spread-y: 0.2
+        spread-z: 0.2
+        speed: 0.1
+      block_fire_ambient:
+        sound: BLOCK_FIRE_AMBIENT
+        volume: 1.2
+        pitch: 1.0
+    flash:
+      dust:
+        position-offset:
+          value-1: 0
+          value-2: 0
+        spread-y: 0
+        speed: 1
+      block_fire_ambient:
+        sound: BLOCK_FIRE_AMBIENT
+        volume: 1.0
+  Altar:
+    onActivate:
+      scheduler:
+        delay: 20
+        period: 20
+  AltarMobFlight:
+    launch:
+      entity_ghast_warn:
+        sound: ENTITY_GHAST_WARN
+        volume: 0.72
+        pitch:
+          min: 0.58
+          max: 0.82
+      smoke:
+        position-offset:
+          x: 0
+          y: 0.5
+          z: 0
+        count: 3
+        spread-x: 0.2
+        spread-y: 0.1
+        spread-z: 0.2
+        speed: 0.02
+      scheduler:
+        delay: 1
+        period: 1
+    channel:
+      block:
+        position-offset:
+          x: 0
+          y: -1
+          z: 0
+        count: 10
+        spread-x: 0.3
+        spread-y: 0.3
+        spread-z: 0.3
+        speed: 0.1
+      block-2:
+        position-offset:
+          x: 0
+          y: 0.7
+          z: 0
+        count: 5
+        spread-x: 0.2
+        spread-y: 0.1
+        spread-z: 0.2
+        speed: 0.05
+      sound:
+        volume:
+          min: 0.32
+          max: 0.78
+        pitch:
+          min: 0.56
+          max: 0.9
+    doLand:
+      poof:
+        count: 10
+        spread-x: 0.5
+        spread-y: 0
+        spread-z: 0.5
+        speed: 0.1
+      block:
+        count: 30
+        spread-x: 0.5
+        spread-y: 0
+        spread-z: 0.5
+        speed: 0.1
+      entity_zombie_break_wooden_door:
+        sound: ENTITY_ZOMBIE_BREAK_WOODEN_DOOR
+        volume: 1.0
+        pitch: 0.5
+    trace:
+      particle:
+        count: 2
+        spread-x: 0.2
+        spread-y: 0.2
+        spread-z: 0.2
+        speed: 0.1
+      particle-2:
+        position-offset:
+          x: 0
+          y: 0.5
+          z: 0
+        count: 1
+        spread-x: 0.1
+        spread-y: 0
+        spread-z: 0.1
+        speed: 0.05
+      particle-3:
+        count: 5
+        spread-x: 0.3
+        spread-y: 0.3
+        spread-z: 0.3
+        speed: 0.5
+  Beacon:
+    onStart:
+      scheduler:
+        delay: 20
+        period: 20
+      scheduler-2:
+        delay: 20
+        period: 20
+  BeaconDust:
+    dust2:
+      particle:
+        count: 0
+        spread-y: 0
+      sound:
+        position-offset:
+          value-1: 0
+          value-2: 0
+  BeaconReward:
+    register:
+      scheduler:
+        delay: 0
+        period: 20
+  Cemetery:
+    onStart:
+      scheduler:
+        delay: 20
+        period: 4
+  CemeteryEffects:
+    ambient:
+      dust:
+        y: 0.8
+        count: 1
+        spread-x: 0.08
+        spread-y: 0.25
+        spread-z: 0.08
+        speed: 0
+        dust:
+          red: 181
+          green: 132
+          blue: 255
+          size: 0.65
+  CemeteryMobs:
+    graveRise:
+      scheduler-2:
+        delay: 12
+  GeyserVent:
+    steam:
+      scheduler:
+        delay: 0
+        period: 2
+  Meteorite:
+    onStart:
+      scheduler:
+        delay: 20
+        period: 20
+    spawnMeteor:
+      sound:
+        position-offset:
+          x: 0
+          y: 0.5
+          z: 0
+  MeteoriteFinale:
+    finale:
+      particle:
+        count: 1
+        spread-x: 0
+        spread-y: 0
+        spread-z: 0
+      scheduler:
+        delay: 1
+  MeteoriteFlight:
+    launch2:
+      scheduler:
+        delay: 0
+        period: 1
+  MeteoriteHit:
+    play:
+      sound:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+  MeteoriteImpact:
+    shatter:
+      particle:
+        count: 0
+        spread-y: 0.5
+    run:
+      sound:
+        position-offset:
+          x: 0.5
+          y: 1.5
+          z: 0.5
+    breakBlock:
+      scheduler:
+        delay: 0
+  MeteoriteShard:
+    magma:
+      sound:
+        position-offset:
+          x: 0.5
+          y: 1.5
+          z: 0.5
+      particle:
+        count: 1
+        spread-x: 0.1
+        spread-y: 0.1
+        spread-z: 0.1
+        speed: 0.01
+  ShardFlight:
+    run:
+      particle:
+        count: 1
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+        speed: 0
+      particle-2:
+        count: 1
+        spread-x: 0.1
+        spread-y: 0.1
+        spread-z: 0.1
+        speed: 0
+    burst:
+      block:
+        count: 6
+        spread-x: 0.1
+        spread-y: 0.1
+        spread-z: 0.1
+        speed: 0.1
+    fly:
+      scheduler:
+        delay: 1
+        period: 1
+  Volcano:
+    onStart:
+      scheduler:
+        delay: 0
+    onActivate:
+      sound:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+  VolcanoExplosion:
+    debris:
+      particle:
+        spread-x: 0
+        spread-y: 0
+        spread-z: 0
+    run:
+      particle:
+        count: 1
+        spread-x: 0
+        spread-y: 0
+        spread-z: 0
+        speed: 0
+    sparks:
+      scheduler:
+        delay: 0
+        period: 1
+  VolcanoFinale:
+    drop:
+      scheduler:
+        delay: 1
+        period: 1
+  VolcanoMood:
+    scheduleMood:
+      sound:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+        category: AMBIENT
+    startAmbient:
+      scheduler:
+        delay: 0
+      sound:
+        category: AMBIENT
+  EventTicker:
+    ensureTicker:
+      scheduler:
+        delay: 20
+        period: 20
+  Locations:
+    prepareDeathChests:
+      scheduler:
+        delay: 20
+  ListenerSupport:
+    rejectSound:
+      entity_villager_no:
+        sound: ENTITY_VILLAGER_NO
+        volume: 1.0
+        pitch: 1.0
+  AdrezPortal:
+    mark2:
+      scheduler:
+        delay: 20
+  LootListener:
+    onPickup:
+      entity_item_pickup:
+        sound: ENTITY_ITEM_PICKUP
+        category: PLAYERS
+        volume: 0.2
+        pitch:
+          min: 1.4
+          max: 2.0
+  AutoSchedule:
+    scheduleNext:
+      scheduler:
+        delay: 1
+  SchematicPlacement:
+    run:
+      sound:
+        volume: 0.4
+        pitch:
+          min: 0.9
+          max: 1.11
+      block:
+        count: 4
+        spread-x: 0.2
+        spread-y: 0.2
+        spread-z: 0.2
+        speed: 0.05
+      block_respawn_anchor_charge:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+        sound: BLOCK_RESPAWN_ANCHOR_CHARGE
+        volume: 0.75
+        pitch: 0.5
+  SchematicRollback:
+    playUndoEffects:
+      block:
+        speed: 0
+      sound:
+        category: MASTER
+  ColorUtil:
+    color:
+      color-2:
+        red: 0
+        green: 1
+        blue: 2
+  VoteUtil:
+    start:
+      scheduler:
+        delay: 20
+        period: 20
+    finish:
+      scheduler:
+        delay: 100
+Schema:
+  Integers:
+  - Constants.AirdropSignal.RED.blue
+  - Constants.AirdropSignal.RED.green
+  - Constants.AirdropSignal.RED.red
+  - Constants.EggDropper.BREATH_INTERVAL
+  - Constants.EggDropper.BREATH_PARTICLES
+  - Constants.EggDropper.HALO_INTERVAL
+  - Constants.EggDropper.PICKUP_DELAY
+  - Constants.EggDropper.TRAIL_PARTICLES
+  - Constants.FireballGunner.IMPACT_PARTICLES
+  - Constants.FireballGunner.TRAIL_FLAME
+  - Constants.FireballGunner.TRAIL_PORTAL
+  - Constants.FlightPilot.YAW_STEPS
+  - Profiles.Airdrop.openChest.block_chest_locked.pitch
+  - Profiles.Airdrop.openChest.block_chest_locked.volume
+  - Profiles.AirdropBarrel.hotItem.smoke.count
+  - Profiles.AirdropBarrel.hotItem.smoke.speed
+  - Profiles.AirdropBarrel.hotItem.smoke.spread-x
+  - Profiles.AirdropBarrel.hotItem.smoke.spread-y
+  - Profiles.AirdropBarrel.hotItem.smoke.spread-z
+  - Profiles.AirdropBarrel.land.block.count
+  - Profiles.AirdropBarrel.land.block.speed
+  - Profiles.AirdropBarrel.land.block.spread-x
+  - Profiles.AirdropBarrel.land.block.spread-y
+  - Profiles.AirdropBarrel.land.block.spread-z
+  - Profiles.AirdropBarrel.smoke.smoke.count.base
+  - Profiles.AirdropBarrel.smoke.smoke.count.step
+  - Profiles.AirdropSignal.column.dust.count
+  - Profiles.AirdropSignal.column.dust.speed
+  - Profiles.AirdropSignal.column.dust.spread-x
+  - Profiles.AirdropSignal.column.dust.spread-y
+  - Profiles.AirdropSignal.column.dust.spread-z
+  - Profiles.AirdropSignal.column.lava.count
+  - Profiles.AirdropSignal.detonate.poof.count
+  - Profiles.AirdropSignal.detonate.poof.speed
+  - Profiles.AirdropSignal.detonate.poof.spread-x
+  - Profiles.AirdropSignal.detonate.poof.spread-y
+  - Profiles.AirdropSignal.detonate.poof.spread-z
+  - Profiles.AirdropSignal.flash.dust.position-offset.value-1
+  - Profiles.AirdropSignal.flash.dust.position-offset.value-2
+  - Profiles.AirdropSignal.flash.dust.speed
+  - Profiles.AirdropSignal.flash.dust.spread-y
+  - Profiles.AirdropSignal.trail.crit.count
+  - Profiles.AirdropSignal.trail.firework.count
+  - Profiles.AirdropSignal.trail.firework.position-offset.x
+  - Profiles.AirdropSignal.trail.firework.position-offset.z
+  - Profiles.AirdropSignal.trail.flame.count
+  - Profiles.AirdropSignal.trail.large_smoke.count
+  - Profiles.AirdropSignal.trail.large_smoke.position-offset.x
+  - Profiles.AirdropSignal.trail.large_smoke.position-offset.z
+  - Profiles.AirdropSignal.trail.large_smoke.speed
+  - Profiles.AirdropSignal.trail.large_smoke.spread-y
+  - Profiles.AltarMobFlight.channel.block-2.count
+  - Profiles.AltarMobFlight.channel.block-2.position-offset.x
+  - Profiles.AltarMobFlight.channel.block-2.position-offset.z
+  - Profiles.AltarMobFlight.channel.block.count
+  - Profiles.AltarMobFlight.channel.block.position-offset.x
+  - Profiles.AltarMobFlight.channel.block.position-offset.y
+  - Profiles.AltarMobFlight.channel.block.position-offset.z
+  - Profiles.AltarMobFlight.doLand.block.count
+  - Profiles.AltarMobFlight.doLand.block.spread-y
+  - Profiles.AltarMobFlight.doLand.poof.count
+  - Profiles.AltarMobFlight.doLand.poof.spread-y
+  - Profiles.AltarMobFlight.launch.smoke.count
+  - Profiles.AltarMobFlight.launch.smoke.position-offset.x
+  - Profiles.AltarMobFlight.launch.smoke.position-offset.z
+  - Profiles.AltarMobFlight.trace.particle-2.count
+  - Profiles.AltarMobFlight.trace.particle-2.position-offset.x
+  - Profiles.AltarMobFlight.trace.particle-2.position-offset.z
+  - Profiles.AltarMobFlight.trace.particle-2.spread-y
+  - Profiles.AltarMobFlight.trace.particle-3.count
+  - Profiles.AltarMobFlight.trace.particle.count
+  - Profiles.BeaconDust.dust2.particle.count
+  - Profiles.BeaconDust.dust2.particle.spread-y
+  - Profiles.BeaconDust.dust2.sound.position-offset.value-1
+  - Profiles.BeaconDust.dust2.sound.position-offset.value-2
+  - Profiles.BlockThrower.animate.block.speed
+  - Profiles.BounceMotion.remove.cloud.count
+  - Profiles.BounceMotion.remove.cloud.position-offset.x
+  - Profiles.BounceMotion.remove.cloud.position-offset.z
+  - Profiles.BounceMotion.run.dust.count
+  - Profiles.BounceMotion.run.dust.position-offset.x
+  - Profiles.BounceMotion.run.dust.position-offset.z
+  - Profiles.BounceMotion.run.dust.speed
+  - Profiles.BounceMotion.run.dust.spread-x
+  - Profiles.BounceMotion.run.dust.spread-y
+  - Profiles.BounceMotion.run.dust.spread-z
+  - Profiles.CemeteryEffects.ambient.dust.count
+  - Profiles.CemeteryEffects.ambient.dust.dust.blue
+  - Profiles.CemeteryEffects.ambient.dust.dust.green
+  - Profiles.CemeteryEffects.ambient.dust.dust.red
+  - Profiles.CemeteryEffects.ambient.dust.speed
+  - Profiles.ChestContents.cooling.scheduler.delay
+  - Profiles.ColorUtil.color.color-2.blue
+  - Profiles.ColorUtil.color.color-2.green
+  - Profiles.ColorUtil.color.color-2.red
+  - Profiles.DebrisMotion.run.dust.count
+  - Profiles.DebrisMotion.run.dust.speed
+  - Profiles.DebrisMotion.run.dust.spread-x
+  - Profiles.DebrisMotion.run.dust.spread-y
+  - Profiles.DebrisMotion.run.dust.spread-z
+  - Profiles.EggLanding.animate.dragon_breath.speed
+  - Profiles.EggLanding.animate.end_rod.count
+  - Profiles.EggLanding.animate.end_rod.speed
+  - Profiles.EggLanding.animate.end_rod.spread-x
+  - Profiles.EggLanding.animate.end_rod.spread-y
+  - Profiles.EggLanding.animate.end_rod.spread-z
+  - Profiles.EggLanding.animate.reverse_portal.count
+  - Profiles.EggLanding.animate.reverse_portal.speed
+  - Profiles.EggLanding.animate.reverse_portal.spread-x
+  - Profiles.EggLanding.animate.reverse_portal.spread-y
+  - Profiles.EggLanding.animate.reverse_portal.spread-z
+  - Profiles.FireballGunner.detonate.explosion_emitter.count
+  - Profiles.FireballGunner.detonate.explosion_emitter.speed
+  - Profiles.FireballGunner.detonate.explosion_emitter.spread-x
+  - Profiles.FireballGunner.detonate.explosion_emitter.spread-y
+  - Profiles.FireballGunner.detonate.explosion_emitter.spread-z
+  - Profiles.Meteorite.spawnMeteor.sound.position-offset.x
+  - Profiles.Meteorite.spawnMeteor.sound.position-offset.z
+  - Profiles.MeteoriteFinale.finale.particle.count
+  - Profiles.MeteoriteFinale.finale.particle.spread-x
+  - Profiles.MeteoriteFinale.finale.particle.spread-y
+  - Profiles.MeteoriteFinale.finale.particle.spread-z
+  - Profiles.MeteoriteImpact.shatter.particle.count
+  - Profiles.MeteoriteShard.magma.particle.count
+  - Profiles.SchematicPlacement.run.block.count
+  - Profiles.SchematicRollback.playUndoEffects.block.speed
+  - Profiles.ShardFlight.burst.block.count
+  - Profiles.ShardFlight.run.particle-2.count
+  - Profiles.ShardFlight.run.particle-2.speed
+  - Profiles.ShardFlight.run.particle.count
+  - Profiles.ShardFlight.run.particle.speed
+  - Profiles.VolcanoExplosion.debris.particle.spread-x
+  - Profiles.VolcanoExplosion.debris.particle.spread-y
+  - Profiles.VolcanoExplosion.debris.particle.spread-z
+  - Profiles.VolcanoExplosion.run.particle.count
+  - Profiles.VolcanoExplosion.run.particle.speed
+  - Profiles.VolcanoExplosion.run.particle.spread-x
+  - Profiles.VolcanoExplosion.run.particle.spread-y
+  - Profiles.VolcanoExplosion.run.particle.spread-z
+  - Defaults.MeteoriteImpact.blastDust.repeat
+  - Defaults.VolcanoParticles.init.life-min
+  - Defaults.VolcanoParticles.init.life-max
+  - Defaults.VolcanoParticles.init.count
+  - Defaults.VolcanoVents.collectVents.radius
+  - Defaults.VolcanoVents.collectVents.down
+  - Defaults.VolcanoVents.collectVents.up
+  - Defaults.VolcanoVents.collectVents.fallback-radius
+  - Defaults.EventStages.destroy.Time.destroy
+  - Defaults.EventPresentation.PhaseTime
+  - Defaults.ChestParticles.start.circle-speed
+  - Defaults.ChestParticles.start.period
+  - Defaults.ChestParticles.circleJob.amount
+  - Defaults.ChestParticles.countJob.countdown-time
+  - Defaults.EventPresentation.phaseLifeTime.Time.Open
+  - Defaults.EventPresentation.phaseLifeTime.Time.destroy
+  - Defaults.ParticleSpec.parse.amount
+  Longs:
+  - Constants.BlockRestorer.INTERVAL
+  - Constants.DisplayPresenter.UPDATE_DELAY_TICKS
+  - Constants.DisplayPresenter.UPDATE_PERIOD_TICKS
+  - Profiles.Adrez.onActivate.scheduler-2.delay
+  - Profiles.Adrez.onActivate.scheduler-2.period
+  - Profiles.Adrez.onActivate.scheduler.delay
+  - Profiles.Adrez.onActivate.scheduler.period
+  - Profiles.AdrezPortal.mark2.scheduler.delay
+  - Profiles.Airdrop.onActivate.scheduler.delay
+  - Profiles.Airdrop.onActivate.scheduler.period
+  - Profiles.AirdropBarrel.launch.scheduler.delay
+  - Profiles.AirdropBarrel.launch.scheduler.period
+  - Profiles.AirdropLanding.landing.scheduler-2.delay
+  - Profiles.AirdropLanding.landing.scheduler-2.period
+  - Profiles.AirdropLanding.landing.scheduler.delay
+  - Profiles.AirdropLanding.landing.scheduler.period
+  - Profiles.AirdropSignal.start.scheduler.delay
+  - Profiles.AirdropSignal.start.scheduler.period
+  - Profiles.Altar.onActivate.scheduler.delay
+  - Profiles.Altar.onActivate.scheduler.period
+  - Profiles.AltarMobFlight.launch.scheduler.delay
+  - Profiles.AltarMobFlight.launch.scheduler.period
+  - Profiles.AutoSchedule.scheduleNext.scheduler.delay
+  - Profiles.Beacon.onStart.scheduler-2.delay
+  - Profiles.Beacon.onStart.scheduler-2.period
+  - Profiles.Beacon.onStart.scheduler.delay
+  - Profiles.Beacon.onStart.scheduler.period
+  - Profiles.BeaconReward.register.scheduler.delay
+  - Profiles.BeaconReward.register.scheduler.period
+  - Profiles.BounceMotion.bounce.scheduler.delay
+  - Profiles.BounceMotion.bounce.scheduler.period
+  - Profiles.Cemetery.onStart.scheduler.delay
+  - Profiles.Cemetery.onStart.scheduler.period
+  - Profiles.CemeteryMobs.graveRise.scheduler-2.delay
+  - Profiles.ChestContents.fill.scheduler.delay
+  - Profiles.ChestParticles.start.scheduler-2.delay
+  - Profiles.ChestParticles.start.scheduler-3.delay
+  - Profiles.ChestParticles.start.scheduler-3.period
+  - Profiles.ChestParticles.start.scheduler.delay
+  - Profiles.DebrisMotion.debris.scheduler.delay
+  - Profiles.DebrisMotion.debris.scheduler.period
+  - Profiles.EventTicker.ensureTicker.scheduler.delay
+  - Profiles.EventTicker.ensureTicker.scheduler.period
+  - Profiles.GeyserVent.steam.scheduler.delay
+  - Profiles.GeyserVent.steam.scheduler.period
+  - Profiles.Locations.prepareDeathChests.scheduler.delay
+  - Profiles.Meteorite.onStart.scheduler.delay
+  - Profiles.Meteorite.onStart.scheduler.period
+  - Profiles.MeteoriteFinale.finale.scheduler.delay
+  - Profiles.MeteoriteFlight.launch2.scheduler.delay
+  - Profiles.MeteoriteFlight.launch2.scheduler.period
+  - Profiles.MeteoriteImpact.breakBlock.scheduler.delay
+  - Profiles.RewardTrail.follow.scheduler.delay
+  - Profiles.ShardFlight.fly.scheduler.delay
+  - Profiles.ShardFlight.fly.scheduler.period
+  - Profiles.Volcano.onStart.scheduler.delay
+  - Profiles.VolcanoExplosion.sparks.scheduler.delay
+  - Profiles.VolcanoExplosion.sparks.scheduler.period
+  - Profiles.VolcanoFinale.drop.scheduler.delay
+  - Profiles.VolcanoFinale.drop.scheduler.period
+  - Profiles.VolcanoMood.startAmbient.scheduler.delay
+  - Profiles.VoteUtil.finish.scheduler.delay
+  - Profiles.VoteUtil.start.scheduler.delay
+  - Profiles.VoteUtil.start.scheduler.period
+  Decimals:
+  - Constants.AirdropSignal.RED.size
+  - Constants.DragonController.CRYSTAL_OFFSET
+  - Constants.DragonController.DEATH_SOUND_PITCH
+  - Constants.DragonController.DEATH_SOUND_VOLUME
+  - Constants.DragonController.FLAP_PITCH
+  - Constants.DragonController.FLAP_VOLUME
+  - Constants.EggDropper.BREATH_SPREAD
+  - Constants.EggDropper.GROWL_PITCH
+  - Constants.EggDropper.GROWL_VOLUME
+  - Constants.EggDropper.IMPACT_DROP_HEIGHT
+  - Constants.EggDropper.IMPACT_EXPLODE_PITCH
+  - Constants.EggDropper.IMPACT_EXPLODE_VOLUME
+  - Constants.EggDropper.IMPACT_GROWL_PITCH
+  - Constants.EggDropper.IMPACT_GROWL_VOLUME
+  - Constants.EggDropper.IMPACT_PORTAL_VOLUME
+  - Constants.EggDropper.THUNDER_VOLUME
+  - Constants.EggDropper.TRAIL_SPREAD_X
+  - Constants.EggDropper.TRAIL_SPREAD_Y
+  - Constants.FireballGunner.EXPLODE_PITCH
+  - Constants.FireballGunner.EXPLODE_VOLUME
+  - Constants.FireballGunner.IMPACT_SPEED
+  - Constants.FireballGunner.IMPACT_SPREAD
+  - Constants.FireballGunner.SHOOT_PITCH
+  - Constants.FireballGunner.SHOOT_VOLUME
+  - Constants.FireballGunner.TRAIL_PORTAL_SPREAD
+  - Constants.FireballGunner.TRAIL_SPEED
+  - Constants.FireballGunner.TRAIL_SPREAD
+  - Constants.FlightPilot.CLOSE_STEERING
+  - Constants.FlightPilot.MIN_SPEED
+  - Constants.FlightPilot.YAW_STEP_DEGREES
+  - Profiles.AirdropBarrel.hotItem.block_fire_extinguish.pitch
+  - Profiles.AirdropBarrel.hotItem.block_fire_extinguish.volume
+  - Profiles.AirdropBarrel.land.block.position-offset.x
+  - Profiles.AirdropBarrel.land.block.position-offset.y
+  - Profiles.AirdropBarrel.land.block.position-offset.z
+  - Profiles.AirdropBarrel.land.block_barrel_close.pitch
+  - Profiles.AirdropBarrel.land.block_barrel_close.position-offset.x
+  - Profiles.AirdropBarrel.land.block_barrel_close.position-offset.y
+  - Profiles.AirdropBarrel.land.block_barrel_close.position-offset.z
+  - Profiles.AirdropBarrel.land.block_barrel_close.volume
+  - Profiles.AirdropBarrel.launch.item_elytra_flying.pitch
+  - Profiles.AirdropBarrel.launch.item_elytra_flying.volume
+  - Profiles.AirdropBarrel.smoke.smoke.position-offset.x
+  - Profiles.AirdropBarrel.smoke.smoke.position-offset.y
+  - Profiles.AirdropBarrel.smoke.smoke.position-offset.z
+  - Profiles.AirdropBarrel.smoke.smoke.speed
+  - Profiles.AirdropBarrel.smoke.smoke.spread-x
+  - Profiles.AirdropBarrel.smoke.smoke.spread-y
+  - Profiles.AirdropBarrel.smoke.smoke.spread-z
+  - Profiles.AirdropLanding.landing.block_campfire_crackle.pitch.max
+  - Profiles.AirdropLanding.landing.block_campfire_crackle.pitch.min
+  - Profiles.AirdropLanding.landing.block_campfire_crackle.position-offset.x
+  - Profiles.AirdropLanding.landing.block_campfire_crackle.position-offset.y
+  - Profiles.AirdropLanding.landing.block_campfire_crackle.position-offset.z
+  - Profiles.AirdropLanding.landing.block_campfire_crackle.volume
+  - Profiles.AirdropSignal.column.block_fire_ambient.pitch
+  - Profiles.AirdropSignal.column.block_fire_ambient.volume
+  - Profiles.AirdropSignal.column.block_fire_extinguish.pitch.max
+  - Profiles.AirdropSignal.column.block_fire_extinguish.pitch.min
+  - Profiles.AirdropSignal.column.block_fire_extinguish.volume
+  - Profiles.AirdropSignal.column.lava.speed
+  - Profiles.AirdropSignal.column.lava.spread-x
+  - Profiles.AirdropSignal.column.lava.spread-y
+  - Profiles.AirdropSignal.column.lava.spread-z
+  - Profiles.AirdropSignal.detonate.poof.position-offset.x
+  - Profiles.AirdropSignal.detonate.poof.position-offset.y
+  - Profiles.AirdropSignal.detonate.poof.position-offset.z
+  - Profiles.AirdropSignal.flash.block_fire_ambient.volume
+  - Profiles.AirdropSignal.trail.block_fire_extinguish.pitch.max
+  - Profiles.AirdropSignal.trail.block_fire_extinguish.pitch.min
+  - Profiles.AirdropSignal.trail.block_fire_extinguish.volume
+  - Profiles.AirdropSignal.trail.crit.speed
+  - Profiles.AirdropSignal.trail.crit.spread-x
+  - Profiles.AirdropSignal.trail.crit.spread-y
+  - Profiles.AirdropSignal.trail.crit.spread-z
+  - Profiles.AirdropSignal.trail.entity_blaze_shoot.pitch.base
+  - Profiles.AirdropSignal.trail.entity_blaze_shoot.pitch.step
+  - Profiles.AirdropSignal.trail.entity_blaze_shoot.volume
+  - Profiles.AirdropSignal.trail.firework.position-offset.y
+  - Profiles.AirdropSignal.trail.firework.speed
+  - Profiles.AirdropSignal.trail.firework.spread-x
+  - Profiles.AirdropSignal.trail.firework.spread-y
+  - Profiles.AirdropSignal.trail.firework.spread-z
+  - Profiles.AirdropSignal.trail.flame.speed
+  - Profiles.AirdropSignal.trail.flame.spread-x
+  - Profiles.AirdropSignal.trail.flame.spread-y
+  - Profiles.AirdropSignal.trail.flame.spread-z
+  - Profiles.AirdropSignal.trail.large_smoke.position-offset.y
+  - Profiles.AirdropSignal.trail.large_smoke.spread-x
+  - Profiles.AirdropSignal.trail.large_smoke.spread-z
+  - Profiles.AltarMobFlight.channel.block-2.position-offset.y
+  - Profiles.AltarMobFlight.channel.block-2.speed
+  - Profiles.AltarMobFlight.channel.block-2.spread-x
+  - Profiles.AltarMobFlight.channel.block-2.spread-y
+  - Profiles.AltarMobFlight.channel.block-2.spread-z
+  - Profiles.AltarMobFlight.channel.block.speed
+  - Profiles.AltarMobFlight.channel.block.spread-x
+  - Profiles.AltarMobFlight.channel.block.spread-y
+  - Profiles.AltarMobFlight.channel.block.spread-z
+  - Profiles.AltarMobFlight.channel.sound.pitch.max
+  - Profiles.AltarMobFlight.channel.sound.pitch.min
+  - Profiles.AltarMobFlight.channel.sound.volume.max
+  - Profiles.AltarMobFlight.channel.sound.volume.min
+  - Profiles.AltarMobFlight.doLand.block.speed
+  - Profiles.AltarMobFlight.doLand.block.spread-x
+  - Profiles.AltarMobFlight.doLand.block.spread-z
+  - Profiles.AltarMobFlight.doLand.entity_zombie_break_wooden_door.pitch
+  - Profiles.AltarMobFlight.doLand.entity_zombie_break_wooden_door.volume
+  - Profiles.AltarMobFlight.doLand.poof.speed
+  - Profiles.AltarMobFlight.doLand.poof.spread-x
+  - Profiles.AltarMobFlight.doLand.poof.spread-z
+  - Profiles.AltarMobFlight.launch.entity_ghast_warn.pitch.max
+  - Profiles.AltarMobFlight.launch.entity_ghast_warn.pitch.min
+  - Profiles.AltarMobFlight.launch.entity_ghast_warn.volume
+  - Profiles.AltarMobFlight.launch.smoke.position-offset.y
+  - Profiles.AltarMobFlight.launch.smoke.speed
+  - Profiles.AltarMobFlight.launch.smoke.spread-x
+  - Profiles.AltarMobFlight.launch.smoke.spread-y
+  - Profiles.AltarMobFlight.launch.smoke.spread-z
+  - Profiles.AltarMobFlight.trace.particle-2.position-offset.y
+  - Profiles.AltarMobFlight.trace.particle-2.speed
+  - Profiles.AltarMobFlight.trace.particle-2.spread-x
+  - Profiles.AltarMobFlight.trace.particle-2.spread-z
+  - Profiles.AltarMobFlight.trace.particle-3.speed
+  - Profiles.AltarMobFlight.trace.particle-3.spread-x
+  - Profiles.AltarMobFlight.trace.particle-3.spread-y
+  - Profiles.AltarMobFlight.trace.particle-3.spread-z
+  - Profiles.AltarMobFlight.trace.particle.speed
+  - Profiles.AltarMobFlight.trace.particle.spread-x
+  - Profiles.AltarMobFlight.trace.particle.spread-y
+  - Profiles.AltarMobFlight.trace.particle.spread-z
+  - Profiles.BounceMotion.remove.cloud.position-offset.y
+  - Profiles.BounceMotion.remove.cloud.speed
+  - Profiles.BounceMotion.remove.cloud.spread-x
+  - Profiles.BounceMotion.remove.cloud.spread-y
+  - Profiles.BounceMotion.remove.cloud.spread-z
+  - Profiles.BounceMotion.run.dust.position-offset.y
+  - Profiles.CemeteryEffects.ambient.dust.dust.size
+  - Profiles.CemeteryEffects.ambient.dust.spread-x
+  - Profiles.CemeteryEffects.ambient.dust.spread-y
+  - Profiles.CemeteryEffects.ambient.dust.spread-z
+  - Profiles.CemeteryEffects.ambient.dust.y
+  - Profiles.ChestParticles.burst.sound.position-offset.x
+  - Profiles.ChestParticles.burst.sound.position-offset.y
+  - Profiles.ChestParticles.burst.sound.position-offset.z
+  - Profiles.ChestParticles.run.sound.position-offset.x
+  - Profiles.ChestParticles.run.sound.position-offset.y
+  - Profiles.ChestParticles.run.sound.position-offset.z
+  - Profiles.EggLanding.complete.block_end_portal_spawn.pitch
+  - Profiles.ListenerSupport.rejectSound.entity_villager_no.pitch
+  - Profiles.ListenerSupport.rejectSound.entity_villager_no.volume
+  - Profiles.LootListener.onPickup.entity_item_pickup.pitch.max
+  - Profiles.LootListener.onPickup.entity_item_pickup.pitch.min
+  - Profiles.LootListener.onPickup.entity_item_pickup.volume
+  - Profiles.Meteorite.spawnMeteor.sound.position-offset.y
+  - Profiles.MeteoriteHit.play.sound.position-offset.x
+  - Profiles.MeteoriteHit.play.sound.position-offset.y
+  - Profiles.MeteoriteHit.play.sound.position-offset.z
+  - Profiles.MeteoriteImpact.run.sound.position-offset.x
+  - Profiles.MeteoriteImpact.run.sound.position-offset.y
+  - Profiles.MeteoriteImpact.run.sound.position-offset.z
+  - Profiles.MeteoriteImpact.shatter.particle.spread-y
+  - Profiles.MeteoriteShard.magma.particle.speed
+  - Profiles.MeteoriteShard.magma.particle.spread-x
+  - Profiles.MeteoriteShard.magma.particle.spread-y
+  - Profiles.MeteoriteShard.magma.particle.spread-z
+  - Profiles.MeteoriteShard.magma.sound.position-offset.x
+  - Profiles.MeteoriteShard.magma.sound.position-offset.y
+  - Profiles.MeteoriteShard.magma.sound.position-offset.z
+  - Profiles.SchematicPlacement.run.block.speed
+  - Profiles.SchematicPlacement.run.block.spread-x
+  - Profiles.SchematicPlacement.run.block.spread-y
+  - Profiles.SchematicPlacement.run.block.spread-z
+  - Profiles.SchematicPlacement.run.block_respawn_anchor_charge.pitch
+  - Profiles.SchematicPlacement.run.block_respawn_anchor_charge.position-offset.x
+  - Profiles.SchematicPlacement.run.block_respawn_anchor_charge.position-offset.y
+  - Profiles.SchematicPlacement.run.block_respawn_anchor_charge.position-offset.z
+  - Profiles.SchematicPlacement.run.block_respawn_anchor_charge.volume
+  - Profiles.SchematicPlacement.run.sound.pitch.max
+  - Profiles.SchematicPlacement.run.sound.pitch.min
+  - Profiles.SchematicPlacement.run.sound.volume
+  - Profiles.ShardFlight.burst.block.speed
+  - Profiles.ShardFlight.burst.block.spread-x
+  - Profiles.ShardFlight.burst.block.spread-y
+  - Profiles.ShardFlight.burst.block.spread-z
+  - Profiles.ShardFlight.run.particle-2.spread-x
+  - Profiles.ShardFlight.run.particle-2.spread-y
+  - Profiles.ShardFlight.run.particle-2.spread-z
+  - Profiles.ShardFlight.run.particle.spread-x
+  - Profiles.ShardFlight.run.particle.spread-y
+  - Profiles.ShardFlight.run.particle.spread-z
+  - Profiles.Volcano.onActivate.sound.position-offset.x
+  - Profiles.Volcano.onActivate.sound.position-offset.y
+  - Profiles.Volcano.onActivate.sound.position-offset.z
+  - Profiles.VolcanoMood.scheduleMood.sound.position-offset.x
+  - Profiles.VolcanoMood.scheduleMood.sound.position-offset.y
+  - Profiles.VolcanoMood.scheduleMood.sound.position-offset.z
+  - Defaults.ChestParticles.circleJob.radius
+  - Defaults.EventUtil.holoOffsetY.Hologram.line-height
+  - Defaults.RewardTrail.follow.period
+  - Defaults.RewardTrail.follow.time
+  Flags:
+  - Defaults.VolcanoParticles.init.toggle
+  - Defaults.VolcanoParticles.init.toggle-variant-2
+  - Defaults.VolcanoVents.collectVents.only-surface
+  - Defaults.EventStages.destroy.Time.destroy-toggle
+  - Defaults.BruhFunEventsApi.activeMainEventLocation.Settings.EventRtpWork
+  - Defaults.RewardTrail.follow.toggle
+  - Defaults.RewardTrail.follow.fire
+  - Defaults.RewardTrail.follow.stop-on-ground
+  - Defaults.BeaconDust.skip.money.skip.non-survival
+  - Defaults.BeaconDust.skip.money.skip.flying
+  - Defaults.BeaconDust.skip.money.skip.allow-flight
+  - Defaults.BeaconDust.skip.money.skip.invulnerable
+  - Defaults.BeaconDust.skip.money.skip.vanished
+  - Defaults.BeaconReward.skip.Money.skip.non-survival
+  - Defaults.BeaconReward.skip.Money.skip.flying
+  - Defaults.BeaconReward.skip.Money.skip.allow-flight
+  - Defaults.BeaconReward.skip.Money.skip.invulnerable
+  - Defaults.BeaconReward.skip.Money.skip.vanished
+  Particles:
+  - Profiles.AirdropSignal.column.lava.particle
+  - Profiles.AirdropSignal.trail.crit.particle
+  - Profiles.AirdropSignal.trail.flame.particle
+  - Profiles.BlockThrower.animate.block.particle
+  - Profiles.BounceMotion.remove.cloud.particle
+  - Profiles.EggLanding.animate.dragon_breath.particle
+  - Profiles.EggLanding.animate.end_rod.particle-variant-1
+  - Profiles.EggLanding.animate.end_rod.particle-variant-2
+  - Profiles.EggLanding.animate.portal.particle
+  - Profiles.EggLanding.animate.reverse_portal.particle
+  - Profiles.FireballGunner.detonate.explosion_emitter.particle
+  - Profiles.FireballGunner.detonate.flame.particle
+  - Profiles.FireballGunner.tickFireballs.flame.particle
+  - Profiles.FireballGunner.tickFireballs.portal.particle
+  Sounds:
+  - Profiles.Airdrop.openChest.block_chest_locked.sound
+  - Profiles.AirdropBarrel.hotItem.block_fire_extinguish.sound
+  - Profiles.AirdropBarrel.land.block_barrel_close.sound
+  - Profiles.AirdropBarrel.launch.item_elytra_flying.sound
+  - Profiles.AirdropLanding.landing.block_campfire_crackle.sound
+  - Profiles.AirdropSignal.column.block_fire_ambient.sound
+  - Profiles.AirdropSignal.column.block_fire_extinguish.sound
+  - Profiles.AirdropSignal.flash.block_fire_ambient.sound
+  - Profiles.AirdropSignal.trail.block_fire_extinguish.sound
+  - Profiles.AirdropSignal.trail.entity_blaze_shoot.sound
+  - Profiles.AltarMobFlight.doLand.entity_zombie_break_wooden_door.sound
+  - Profiles.AltarMobFlight.launch.entity_ghast_warn.sound
+  - Profiles.DragonLifecycle.playDeathSound.entity_ender_dragon_death.sound
+  - Profiles.DragonMotion.playFlap.entity_ender_dragon_flap.sound
+  - Profiles.EggLanding.complete.block_end_portal_spawn.sound
+  - Profiles.EggLanding.complete.entity_ender_dragon_growl.sound
+  - Profiles.EggLanding.complete.entity_generic_explode.sound
+  - Profiles.FireballGunner.detonate.entity_dragon_fireball_explode.sound
+  - Profiles.FireballGunner.shoot.entity_ender_dragon_shoot.sound
+  - Profiles.ListenerSupport.rejectSound.entity_villager_no.sound
+  - Profiles.LootListener.onPickup.entity_item_pickup.sound
+  - Profiles.SchematicPlacement.run.block_respawn_anchor_charge.sound
+  Categories:
+  - Profiles.DragonLifecycle.playDeathSound.entity_ender_dragon_death.category
+  - Profiles.DragonMotion.playFlap.entity_ender_dragon_flap.category
+  - Profiles.EggLanding.broadcastSound.sound.category
+  - Profiles.EggLanding.complete.block_end_portal_spawn.category
+  - Profiles.EggLanding.complete.entity_ender_dragon_growl.category
+  - Profiles.EggLanding.complete.entity_generic_explode.category
+  - Profiles.FireballGunner.detonate.entity_dragon_fireball_explode.category
+  - Profiles.FireballGunner.shoot.entity_ender_dragon_shoot.category
+  - Profiles.LootListener.onPickup.entity_item_pickup.category
+  - Profiles.SchematicRollback.playUndoEffects.sound.category
+  - Profiles.VolcanoMood.scheduleMood.sound.category
+  - Profiles.VolcanoMood.startAmbient.sound.category
+  SoundLists:
+  - Constants.AltarMobFlight.AMBIENT
+  MaterialLists: []
+  Dust:
+  - Constants.AirdropSignal.RED
+  Strings:
+  - Defaults.DeathChestGeometry.scan.Generator.region
+  - Defaults.DeathChestGeometry.box.Generator.region
+  - Defaults.WorldGuardHook.create.Generator.region
+  - Defaults.WorldGuardHook.setFlags.dynamic-key
+  Nullables:
+  - Defaults.MeteoriteShard.magma.settings.sound.meteorite.shards.sound
+  - Defaults.Volcano.onActivate.settings.sound.eruption-start.sound
+  - Defaults.VolcanoExplosion.boom.settings.finale.sound
+  - Defaults.VolcanoMood.scheduleMood.settings.sound.mood.sound
+  - Defaults.VolcanoMood.startAmbient.settings.sound.ambient.sound
+  - Defaults.GeyserVent.erupt.settings.sound.eject.sound
+  - Defaults.GeyserVent.steam.settings.sound.bubble.sound
+  - Defaults.GeyserVent.spout.settings.sound.spout.sound
+  - Defaults.Meteorite.spawnMeteor.settings.sound.meteorite.launch.sound
+Defaults:
+  MeteoriteImpact:
+    blastDust:
+      repeat: 1
+  MeteoriteShard:
+    magma:
+      settings:
+        sound:
+          meteorite:
+            shards:
+              sound:
+                is-null: true
+                value: ''
+  Volcano:
+    onActivate:
+      settings:
+        sound:
+          eruption-start:
+            sound:
+              is-null: true
+              value: ''
+  VolcanoExplosion:
+    boom:
+      settings:
+        finale:
+          sound:
+            is-null: true
+            value: ''
+  VolcanoMood:
+    scheduleMood:
+      settings:
+        sound:
+          mood:
+            sound:
+              is-null: true
+              value: ''
+    startAmbient:
+      settings:
+        sound:
+          ambient:
+            sound:
+              is-null: true
+              value: ''
+  VolcanoParticles:
+    init:
+      toggle: true
+      toggle-variant-2: true
+      life-min: 20
+      life-max: 100
+      count: 21
+  VolcanoVents:
+    collectVents:
+      radius: 16
+      down: 16
+      up: 4
+      only-surface: true
+      fallback-radius: 1
+  DeathChestGeometry:
+    scan:
+      Generator:
+        region: arena
+    box:
+      Generator:
+        region: arena
+  EventStages:
+    destroy:
+      Time:
+        destroy-toggle: false
+        destroy: 0
+  WorldGuardHook:
+    create:
+      Generator:
+        region: arena
+    setFlags:
+      dynamic-key: deny
+  EventPresentation:
+    PhaseTime: 1
+    phaseLifeTime:
+      Time:
+        Open: 1
+        destroy: 1
+  BruhFunEventsApi:
+    activeMainEventLocation:
+      Settings:
+        EventRtpWork: false
+  ChestParticles:
+    start:
+      circle-speed: 4
+      period: 1
+    circleJob:
+      amount: 16
+      radius: 1.0
+    countJob:
+      countdown-time: 5
+  EventUtil:
+    holoOffsetY:
+      Hologram:
+        line-height: 0.25
+  ParticleSpec:
+    parse:
+      amount: 1
+  RewardTrail:
+    follow:
+      toggle: true
+      fire: true
+      period: 1.0
+      time: 30.0
+      stop-on-ground: true
+  BeaconDust:
+    skip:
+      money:
+        skip:
+          non-survival: true
+          flying: false
+          allow-flight: false
+          invulnerable: false
+          vanished: true
+  BeaconReward:
+    skip:
+      Money:
+        skip:
+          non-survival: true
+          flying: false
+          allow-flight: false
+          invulnerable: false
+          vanished: true
+  GeyserVent:
+    erupt:
+      settings:
+        sound:
+          eject:
+            sound:
+              is-null: true
+              value: ''
+    steam:
+      settings:
+        sound:
+          bubble:
+            sound:
+              is-null: true
+              value: ''
+    spout:
+      settings:
+        sound:
+          spout:
+            sound:
+              is-null: true
+              value: ''
+  Meteorite:
+    spawnMeteor:
+      settings:
+        sound:
+          meteorite:
+            launch:
+              sound:
+                is-null: true
+                value: ''

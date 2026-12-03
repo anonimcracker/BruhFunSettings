@@ -1,0 +1,171 @@
+Settings:
+  toggle: true
+  name: Алтарь нежити
+  ChanceDrop: 50
+  MobParticleFly: REDSTONE 0 0 0
+  MobParticleFinish: REDSTONE 255 255 255
+  MobCount: 30
+  MobFlyHeight: 3.0
+  radius: 10
+  EventGpsWork: false
+  EventRtpWork: false
+  AltarBlock: POLISHED_BLACKSTONE_BRICKS
+  AmbientChance: 7
+Spawn-Sound:
+  toggle: true
+  sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+Message:
+  spawn:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_event_altar_header%'
+    - '%bruhfunsettings_theme_border_or_096457% ║%bruhfunsettings_theme_text_or_ffffe6% Призван игроком%bruhfunsettings_theme_event_accent_or_3db485%
+      {player}'
+    - '%bruhfunsettings_theme_border_or_096457% ║%bruhfunsettings_theme_text_or_ffffe6% на координатах%bruhfunsettings_theme_event_accent_or_0099cc%
+      <hover:show_text:''%bruhfunsettings_theme_event_accent_or_0099cc%➥ Нажмите%bruhfunsettings_theme_text_or_white%, чтобы установить %bruhfunsettings_theme_event_accent_or_0099cc%GPS<newline>%bruhfunsettings_theme_text_or_white%Стрелка
+      компаса будет<newline>%bruhfunsettings_theme_text_or_white%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>%bruhfunsettings_theme_text_or_white%'
+    - '%bruhfunsettings_theme_event_altar_footer%'
+  errors:
+    minY: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Минимальная высота: {minY}'
+    maxY: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Максимальная высота: {maxY}'
+    world: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Установить можно только в обычном мире.'
+Item:
+  Material: end_portal_frame
+  Glow: true
+  Name: <gradient:#333333:#3db485>[★] Алтар</gradient><#36ad83>ь<gradient:#2ea681:#017d73> Нежити</gradient>
+  Lore:
+  - <#23a392>➥ Установите<#ffffe6>, чтобы появился
+  - <#ffffe6>портал в преисподнюю,
+  - <#ffffe6>призывающий <#3db485>Монстров
+Bossbar:
+  toggle: true
+  stroke:
+    Called: '%bruhfunsettings_theme_danger%Алтарь нежити %bruhfunsettings_theme_highlight%- открывает врата :%bruhfunsettings_theme_danger% {TimeOpen}
+      сек'
+    Open: '%bruhfunsettings_theme_danger%Алтарь нежити %bruhfunsettings_theme_highlight%- осталось мобов: %bruhfunsettings_theme_text%{CountMob}%bruhfunsettings_theme_danger%/%bruhfunsettings_theme_text%{MaxMob}
+      %bruhfunsettings_theme_muted%|%bruhfunsettings_theme_danger% {TimeEvent} сек'
+    destroy: '%bruhfunsettings_theme_danger%Алтарь нежити %bruhfunsettings_theme_highlight%- закрывается:%bruhfunsettings_theme_danger% {timer}
+      сек'
+  style: SEGMENTED_20
+  color: RED
+Sound:
+  Place: BLOCK_STONE_PLACE 1.0 1.0
+  Stop: ENTITY_GENERIC_EXPLODE 20 0.8
+Time:
+  Place: 5
+  Called: 30
+  Open: 600
+  MobSpawning: 10
+  StopAnimation: 5
+  MobFlyUp: 15
+  MobFlySide: 20
+  NoMobsTimeout: 30
+  destroy: 10
+  destroy-toggle: true
+Animation:
+  Particle:
+    particle: EXPLOSION_NORMAL
+    amount: 50
+    v1: 10
+    v2: 10
+    v3: 10
+    speed: 0
+    offset:
+      x: 0
+      y: -1
+      z: 0
+  Debris:
+    toggle: true
+    block: POLISHED_BLACKSTONE_BRICKS
+    count: 101
+    power: 1.3
+    spread-xz: 1.0
+    up-min: 0.2
+    up-max: 1.4
+Command:
+  enabled: true
+  place:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}: '
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Алтарь
+    нежити %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_accent_or_ffaa00%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  duration:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Призыв
+    нежити %bruhfunsettings_theme_highlight_or_ffff55%({timer_pretty})'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_accent_or_ffaa00%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  end:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    закончился, удаление через {timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_highlight_or_ffff55%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_highlight_or_ffff55%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/event gps''>[{cords}]</click></hover>'
+Mobs:
+- Type: WITHER_SKELETON
+  Health: 40
+  Damage: 8
+  Name: <#ffff00>{MobHealth}<gray>/%bruhfunsettings_theme_action_danger%{MobMaxHealth}
+- Type: ENDERMAN
+  Health: 50
+  Damage: 6
+  Name: <#ffff00>{MobHealth}<gray>/%bruhfunsettings_theme_action_danger%{MobMaxHealth}
+- Type: EVOKER
+  Health: 75
+  Damage: 10
+  Name: <#ffff00>{MobHealth}<gray>/%bruhfunsettings_theme_action_danger%{MobMaxHealth}
+- Type: VINDICATOR
+  Health: 75
+  Damage: 12
+  Name: <#ffff00>{MobHealth}<gray>/%bruhfunsettings_theme_action_danger%{MobMaxHealth}
+- Type: VEX
+  Health: 35
+  Damage: 12
+  Name: <#ffff00>{MobHealth}<gray>/%bruhfunsettings_theme_action_danger%{MobMaxHealth}
+Money:
+  Min: 300000
+  Max: 500000
+  Text: '%bruhfunsettings_theme_success_or_20c315%[$] %bruhfunsettings_theme_text_or_ffffe6%Вы получили %bruhfunsettings_theme_accent_or_ff8000%${count}
+    %bruhfunsettings_theme_text_or_ffffe6%с моба'
+Generation:
+  world: world
+  Schematic: AltarEvents.schem
+  maxY: 120
+  minY: 30
+  flags:
+    pvp: allow
+    bruhfunitems-use-schematics: deny
+    bruhfunitems-use-tntitems: deny
+    build: deny
+    block-break: deny
+    block-place: deny
+    tnt: deny
+    lighter: deny
+    creeper-explosion: deny
+    ghast-fireball: deny
+    other-explosion: deny
+    enderman-grief: deny
+    fire-spread: deny
+    snowman-trails: deny
+    ravager-grief: deny
+    lava-fire: deny
+    water-flow: deny
+    lava-flow: deny
+    ice-melt: deny
+    chest-access: deny
+    bruhfunweapons-use-schematics: deny
+  zone:
+    radius: 25
+    flags:
+      build: allow
+      block-break: deny
+      bruhfunitems-use-schematics: deny
+      bruhfunweapons-use-schematics: deny
+  fill-below: 2
+  clear-above-height: 6
+  ignore-air-blocks: true
+  clear-interior: true

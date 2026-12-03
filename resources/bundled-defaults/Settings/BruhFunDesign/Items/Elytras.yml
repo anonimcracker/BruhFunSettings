@@ -1,0 +1,542 @@
+items:
+  elytra_1:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 1"
+    plain: "Элитра 1"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 1
+  elytra_2:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 2"
+    plain: "Элитра 2"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 2
+  elytra_3:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 3"
+    plain: "Элитра 3"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 3
+  elytra_4:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 4"
+    plain: "Элитра 4"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 4
+  elytra_5:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 5"
+    plain: "Элитра 5"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 5
+  elytra_6:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 6"
+    plain: "Элитра 6"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 6
+  elytra_7:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 7"
+    plain: "Элитра 7"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 7
+  elytra_8:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 8"
+    plain: "Элитра 8"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 8
+  elytra_9:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 9"
+    plain: "Элитра 9"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 9
+  elytra_10:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 10"
+    plain: "Элитра 10"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 10
+  elytra_11:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 11"
+    plain: "Элитра 11"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 11
+  elytra_12:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 12"
+    plain: "Элитра 12"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 12
+  elytra_13:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 13"
+    plain: "Элитра 13"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 13
+  elytra_14:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 14"
+    plain: "Элитра 14"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 14
+  elytra_15:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 15"
+    plain: "Элитра 15"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 15
+  elytra_16:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 16"
+    plain: "Элитра 16"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 16
+  elytra_17:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 17"
+    plain: "Элитра 17"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 17
+  elytra_18:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 18"
+    plain: "Элитра 18"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 18
+  elytra_19:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 19"
+    plain: "Элитра 19"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 19
+  elytra_20:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 20"
+    plain: "Элитра 20"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 20
+  elytra_21:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 21"
+    plain: "Элитра 21"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 21
+  elytra_22:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 22"
+    plain: "Элитра 22"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 22
+  elytra_23:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 23"
+    plain: "Элитра 23"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 23
+  elytra_24:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 24"
+    plain: "Элитра 24"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 24
+  elytra_25:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 25"
+    plain: "Элитра 25"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 25
+  elytra_26:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 26"
+    plain: "Элитра 26"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 26
+  elytra_27:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 27"
+    plain: "Элитра 27"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 27
+  elytra_28:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 28"
+    plain: "Элитра 28"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 28
+  elytra_29:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 29"
+    plain: "Элитра 29"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 29
+  elytra_30:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 30"
+    plain: "Элитра 30"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 30
+  elytra_31:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 31"
+    plain: "Элитра 31"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 31
+  elytra_32:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 32"
+    plain: "Элитра 32"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 32
+  elytra_33:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 33"
+    plain: "Элитра 33"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 33
+  elytra_34:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 34"
+    plain: "Элитра 34"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 34
+  elytra_35:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 35"
+    plain: "Элитра 35"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 35
+  elytra_36:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 36"
+    plain: "Элитра 36"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 36
+  elytra_37:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 37"
+    plain: "Элитра 37"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 37
+  elytra_38:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 38"
+    plain: "Элитра 38"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 38
+  elytra_39:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 39"
+    plain: "Элитра 39"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 39
+  elytra_40:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 40"
+    plain: "Элитра 40"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 40
+  elytra_41:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 41"
+    plain: "Элитра 41"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 41
+  elytra_42:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 42"
+    plain: "Элитра 42"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 42
+  elytra_43:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 43"
+    plain: "Элитра 43"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 43
+  elytra_44:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Элитра 44"
+    plain: "Элитра 44"
+    rarity: "<gradient:#34D6FE:#00CFFF>Текстура</gradient>"
+    color: "<#34D6FE>"
+    material: elytra
+    price: 0
+    model_data: 44
+  oasis_slime:
+    name: "<gradient:#FFC800:#FF9600>[❖] Слизь</gradient>"
+    plain: "Слизь"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 19900
+    menu: lootbox_oasis
+    model_data: 36
+  oasis_red_sandstone:
+    name: "<gradient:#FFC800:#FF9600>[❖] Красный песчаник</gradient>"
+    plain: "Красный песчаник"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 19900
+    menu: lootbox_oasis
+    model_data: 40
+  oasis_swamp:
+    name: "<gradient:#FFC800:#FF9600>[❖] Болото</gradient>"
+    plain: "Болото"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 19900
+    menu: lootbox_oasis
+    model_data: 41
+  oasis_sandstone:
+    name: "<gradient:#FFC800:#FF9600>[❖] Песчаник</gradient>"
+    plain: "Песчаник"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 19900
+    menu: lootbox_oasis
+    model_data: 39
+  oasis_sea:
+    name: "<gradient:#FFC800:#FF9600>[❖] Морская вода</gradient>"
+    plain: "Морская вода"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 19900
+    menu: lootbox_oasis
+    model_data: 37
+  oasis_soil:
+    name: "<gradient:#FFC800:#FF9600>[❖] Почва</gradient>"
+    plain: "Почва"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 19900
+    menu: lootbox_oasis
+    model_data: 35
+  oasis_crimson_leaf:
+    name: "<gradient:#FFC800:#FF9600>[❖] Багровый лист</gradient>"
+    plain: "Багровый лист"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 19900
+    menu: lootbox_oasis
+    model_data: 34
+  oasis_lime:
+    name: "<gradient:#FFC800:#FF9600>[❖] Лайм</gradient>"
+    plain: "Лайм"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 19900
+    menu: lootbox_oasis
+    model_data: 28
+  oasis_azure:
+    name: "<gradient:#FFC800:#FF9600>[❖] Лазурь</gradient>"
+    plain: "Лазурь"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 19900
+    menu: lootbox_oasis
+    model_data: 29
+  oasis_sun:
+    name: "<gradient:#FFC800:#FF9600>[❖] Солнце</gradient>"
+    plain: "Солнце"
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 19900
+    menu: lootbox_oasis
+    model_data: 27
+  oasis_cockroach:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] Таракан</gradient>"
+    plain: "Таракан"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 41900
+    menu: lootbox_oasis
+    model_data: 1
+  oasis_leaves:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] Листья</gradient>"
+    plain: "Листья"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 41900
+    menu: lootbox_oasis
+    model_data: 7
+  oasis_netherite:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] Незерит</gradient>"
+    plain: "Незерит"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 41900
+    menu: lootbox_oasis
+    model_data: 2
+  oasis_gilded_blackstone:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] Позолоченный чернит</gradient>"
+    plain: "Позолоченный чернит"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 41900
+    menu: lootbox_oasis
+    model_data: 3
+  oasis_fly:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] Муха</gradient>"
+    plain: "Муха"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 41900
+    menu: lootbox_oasis
+    model_data: 5
+  oasis_stone:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] Камень</gradient>"
+    plain: "Камень"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 41900
+    menu: lootbox_oasis
+    model_data: 8
+  oasis_sandy:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] Песочные</gradient>"
+    plain: "Песочные"
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 41900
+    menu: lootbox_oasis
+    model_data: 24
+  oasis_pikmi:
+    name: "<gradient:#FF007B:#FF0F71>[❖] Пикми</gradient>"
+    plain: "Пикми"
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 65900
+    menu: lootbox_oasis
+    model_data: 11
+  oasis_dragonfly:
+    name: "<gradient:#FF007B:#FF0F71>[❖] Стрекоза</gradient>"
+    plain: "Стрекоза"
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 65900
+    menu: lootbox_oasis
+    model_data: 14
+  oasis_jellyfish:
+    name: "<gradient:#FF007B:#FF0F71>[❖] Медуза</gradient>"
+    plain: "Медуза"
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 65900
+    menu: lootbox_oasis
+    model_data: 19
+  oasis_elf:
+    name: "<gradient:#FF00FF:#FF408C>[❖] Эльфийские</gradient>"
+    plain: "Эльфийские"
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    color: "<#FFC800>"
+    material: elytra
+    price: 0
+    menu: lootbox_oasis
+    model_data: 4

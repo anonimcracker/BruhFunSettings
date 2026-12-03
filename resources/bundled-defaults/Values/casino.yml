@@ -1,0 +1,44 @@
+glass:
+  outer_name: '&#FF0000%triton_brand.variant.e75dbfefbe%'
+  inner_name: '&#FF5B00%triton_brand.variant.7134b522ec%'
+  outer_material: red_stained_glass_pane
+  inner_material: orange_stained_glass_pane
+wallet:
+  money: 'Монеты'
+  diamond: 'Алмазы'
+  nether: 'Незерит'
+  iron: 'Серебро'
+hub:
+  title: '{primary|ff0000}&l● {accent|ff6600}&lМини-игры'
+  click: ' {accent|ff6600}➥ Нажмите{text|ffffe6}, чтобы играть'
+  harvest:
+    name: '{primary|ff0000}[⚘]{accent|ff6600} Урожай'
+    lore: "{text|ffffe6}Засейте грядки и узнайте,\n{text|ffffe6}какой урожай взойдёт: он может\n{text|ffffe6}приумножить Вашу ставку\n{text|ffffe6}или засохнуть на корню!"
+  treasure:
+    name: '{primary|ff0000}[$]{accent|ff6600} Кладоискатель'
+    lore: "{text|ffffe6}Мы спрятали от Вас различные\n{text|ffffe6}ценные ресурсы, найдя которые,\n{text|ffffe6}Вы сможете разбогатеть, но,\n{text|ffffe6}если наткнетесь на динамит,\n{text|ffffe6}в миг все потеряете!"
+  racing:
+    name: '{primary|ff0000}[$]{accent|ff6600} Конные скачки'
+    lore: "{text|ffffe6}Захватывающая игра с лошадками:\n{text|ffffe6}угадайте, какая из них придёт\n{text|ffffe6}к финишу первой!"
+racing:
+  title: '{primary|ff0000}&l＄ {accent|ff6600}&lСкачки:{primary|ff0000}&l выберите коня'
+  horse_names: "Белый\nСветло-серый\nСерый\nЧёрный\nКоричневый\nКрасный\nОранжевый\nЖёлтый\nЛаймовый\nЗелёный\nГолубой\nСветло-синий\nСиний\nФиолетовый\nПурпурный\nРозовый"
+  horse_default: 'Конь'
+  horse_name: '{primary|ff0000}[★]{accent|ff6600} Конь: %horse%'
+  horse_path: '{accent|ff6600}%horse%'
+  your_horse: '{accent|ff6600}●{text|ffffe6} Ваш конь'
+  finish: '{accent|ff6600}●{text|ffffe6} Финиш: {highlight|ffff00}%place% место'
+  select_click: ' {accent|ff6600}➥ Нажмите{text|ffffe6}, чтобы поставить на этого коня'
+  select_bet: '{accent|ff6600}●{text|ffffe6} Ставка: {highlight|ffff00}%currentBet% {text|ffffe6}%wallet%'
+  select_place: '{accent|ff6600}●{text|ffffe6} %place% место: {highlight|ffff00} x%multiplier%'
+  select_burn: '{accent|ff6600}●{text|ffffe6} 4 место: {primary|ff0000}ставка сгорает'
+treasure:
+  dynamite: '{primary|ff0000}[✶]{accent|ff6600} Динамит'
+  blast: '{primary|ff0000}[✶]{accent|ff6600} Взрыв'
+  chest: '{primary|ff0000}[★]{accent|ff6600} Клад'
+  multiplier: '{accent|ff6600}●{text|ffffe6} Множитель: {highlight|ffff00}%multiplier%'
+harvest:
+  crop: '{primary|ff0000}[⚘]{accent|ff6600} %crop%'
+  result: '{primary|ff0000}[★]{accent|ff6600} Ваш урожай: %crop%'
+  multiplier: '{accent|ff6600}●{text|ffffe6} Множитель: {highlight|ffff00}x%multiplier%'
+  field_line: ' {accent|ff6600}●{text|ffffe6} %crop%: {highlight|ffff00}x%multiplier%'

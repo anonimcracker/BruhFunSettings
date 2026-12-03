@@ -1,0 +1,125 @@
+
+id: bees
+type: bees
+name: 'Пчёлы'
+
+auto-open: default
+
+settings:
+  title:
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Ударь пчёлку!'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+    delay: 3000
+
+  hide-block: false
+  hide-hologram: true
+
+  bar-lead: 4300
+  hit-sound: NONE
+
+  bee:
+    count: 8
+    health: 10.0
+    no-ai: true
+    silent: true
+    on-ground: false
+    angry: false
+    look-at: MOVEMENT
+    pitch-follow: true
+    anger-ticks: 0
+
+  spawn:
+    delay: 400
+    position: { x: 0, y: 1, z: 0 }
+    sound: 'BLOCK_BEEHIVE_EXIT MASTER 1 0.8 at=0,1,0'
+    particle: 'END_ROD 10 speed=0.3 at=0,1.225,0'
+
+  flight:
+    period: 3
+    radius-step: 0.12
+    angle-step: 16.757
+    start-radius: 0.06
+    start-angle: -5.57
+    radius: 3.0
+    height: 4.0
+    rise-time: 3750
+    fly-time: 6906
+    stop-ease-ticks: 8.122
+    hover-bob: 0.04
+    hover-from: RADIUS_CLAMP
+
+  select:
+    settle-delay: 100
+    timeout: 30000
+    particle: 'ITEM 100 item=HONEY_BLOCK offset=0.1,0.1,0.1 speed=0.3'
+    sound: 'BLOCK_HONEY_BLOCK_PLACE MASTER 1 0.7'
+
+  winner-death:
+    delay: 3250
+    corpse-ticks: 19
+    corpse-poof: true
+    particle: 'EXPLOSION 20 offset=1.2,1.2,1.2 speed=0'
+    sounds:
+      - 'ENTITY_GENERIC_EXPLODE MASTER 1 1'
+      - 'ENTITY_BEE_DEATH MASTER 1 1'
+
+  prize:
+    winner-offset: { x: 0, y: 0, z: 0 }
+    fake-offset: { x: 0, y: 0.5, z: 0 }
+    no-motion: true
+    name-visible: true
+
+  skeleton:
+    delay: 950
+    position: { x: 0, y: 1, z: 0 }
+    hand: BOW
+    fall:
+      first: { delay: 50, y: 0.9216 }
+      second: { delay: 150, y: 0.8125 }
+    helmet: { delay: 150, item: GOLDEN_HELMET }
+    turn: { delay: 4050, yaw: -45 }
+    ambient:
+      sound: 'ENTITY_SKELETON_AMBIENT HOSTILE 1 0.8-1.2 at=0,0.75,0'
+      interval: 80
+      chance: 1000
+    eye-height: 1.74
+    look:
+      first: { delay: 0, fraction: 0.111 }
+      second: { delay: 250, fraction: 0.444 }
+      third: { delay: 300, fraction: 0.778 }
+      fourth: { delay: 450, fraction: 0.952 }
+      fifth: { delay: 1050, fraction: 1.0 }
+    aim:
+      draw: 1150
+      body-turn: 1000
+      body-yaw: 45
+      release: 50
+      target-height: 0.3
+    arrow:
+      shot-lead: 150
+      speed: 1.6
+      lift: 0.2
+      spawn-offset: -0.1
+      target-height: 0.2
+      sound: 'ENTITY_SKELETON_SHOOT HOSTILE 1 0.83-1.25 at=0,0.75,0'
+
+  outline:
+    enabled: true
+    only-chosen: true
+    particle: FLAME
+    mode: RANDOM_EDGES
+    points-per-tick: 4
+    period: 1
+    size: 1.0
+    y: 0
+    delay: 750
+    until-end: true
+
+  finish:
+    driven-by-subclass: false
+    idle: 2050
+    sound: 'ENTITY_BEE_DEATH MASTER 1 1 at=0,1,0'
+    before-end: 3900

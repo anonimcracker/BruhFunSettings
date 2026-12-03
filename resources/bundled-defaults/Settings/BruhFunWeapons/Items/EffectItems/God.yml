@@ -1,0 +1,74 @@
+Effect: God
+Enabled: true
+GodMode: true
+RequireTargets: false
+
+Sounds: ENTITY_ENDER_DRAGON_AMBIENT 1.0 1.0
+Cooldown: 15s
+Radius: 2
+ClearEffects: true
+ClearEffectsAdd: ME
+
+Item:
+  Material: PHANTOM_MEMBRANE
+  Name: <gradient:#ffff55:#f98564>[★] Божья</gradient><#f57d6d> <gradient:#f17477:#e55b94>аура</gradient>
+  Lore:
+  - <#555555>●<#ffffff> <#aaaaaa>Каст:<#ffffff> <#5555ff>Божественная аура
+  - <#555555>●<#ffffff> <#aaaaaa>Радиус:<#ffffff> <#5555ff>2 блока
+  - ''
+  - '<#555555>●<#ffffff> <#aaaaaa>Эффекты для союзников:'
+  - <#555555>-<#ffffff> <#5555ff>Снятие всех эффектов
+  - <#555555>-<#ffffff> <#5555ff>Невидимость (04:00)
+  - <#555555>-<#ffffff> <#5555ff>Сила II (03:00)
+  - <#555555>-<#ffffff> <#5555ff>Скорость II (03:00)
+  glow: false
+  custom_model_data: 0
+  enchantments: {}
+  flags: []
+
+AllyRadius: 2.0
+
+Particles:
+- type: END_ROD
+  Count: 360
+  Shape: CIRCLE
+  Radius: 1.0
+  Speed: 0.2
+  Y: 0.5
+  extra: 0
+  size: 0
+  offset:
+  - 0
+  - 0
+  - 0
+  locations: &id001 []
+- type: HAPPY_VILLAGER
+  Count: 200
+  Offset:
+  - 1.0
+  - 2.0
+  - 1.0
+  Extra: 0.0
+  Shape: CLOUD
+  speed: 0
+  radius: 0
+  y: 0
+  size: 0
+  locations: *id001
+
+PotionEffects:
+- type: SPEED
+  Add: ME
+  Duration: 3m
+  Amplifier: 1
+- type: INVISIBILITY
+  Add: ME
+  Duration: 4m
+  Amplifier: 0
+- type: INCREASE_DAMAGE
+  Add: ME
+  Duration: 3m
+  Amplifier: 1
+Fire: false
+BackInvisible: false
+FireTime: 0

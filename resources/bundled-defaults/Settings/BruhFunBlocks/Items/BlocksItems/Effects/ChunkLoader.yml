@@ -1,0 +1,40 @@
+length: 288
+loop: true
+parts:
+  pulse:
+    type: SWEEP
+    particle: dust
+    shape: sphere
+    at: 0
+    until: 288
+    every: 1
+    count: 1
+    speed: 1.0
+    pos:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    radius: 2.2
+    clamp: 1.2701706
+    levels: 20
+    density: 6.2831853
+    size: 1.0
+    colors:
+    - D9FA02
+    - DFEC02
+    - E6DE02
+    - ECD002
+    - F3C202
+    - FAB402
+    - C9A403
+    - '989405'
+    - '688506'
+    - '377508'
+    - 07660A
+    extra: 0
+    y: 0
+    offset:
+    - 0
+    - 0
+    - 0
+    locations: []

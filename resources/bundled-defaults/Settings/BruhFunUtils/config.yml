@@ -1,0 +1,28 @@
+integrations:
+  antirelog-plugin-name: AntiRelog
+modules:
+  afklock: true
+  arenarestore: true
+  armorutils: true
+  autorespawn: true
+  autoshulker: true
+  backcooldown: true
+  bottleexp: true
+  creeperutil: true
+  deathdrop: true
+  delayaddon: true
+  enchantlimit: true
+  filter: true
+  itembans: true
+  mobcoins: true
+  near: true
+  nostack: true
+  potions: false
+  shulkerutil: true
+  spawnersmob: true
+  spec: true
+  stacker: true
+  utils: true
+  voidcheck: true
+  windcharge: true
+  villagers: true

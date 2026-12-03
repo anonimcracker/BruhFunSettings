@@ -1,0 +1,6 @@
+enabled: true
+scan-interval-ticks: 40
+materials:
+  - SPAWNER
+name-contains:
+  - 'Сфера'

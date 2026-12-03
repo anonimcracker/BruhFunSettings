@@ -1,0 +1,176 @@
+extends:
+  - './_KitBaseGui.yml'
+
+id: 'bruhfunstashfortune:kit_asp_pvp'
+provider: 'bruhfunstashfortune:kit'
+type: chest
+size: 54
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%❖ %bruhfunsettings_theme_accent_or_ff6600%Набор Аспида: ПВП"
+
+items:
+  i1:
+    slot: 0
+    damage: 0
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Алмазный шлем</gradient>"
+    lore: []
+    enchantments:
+      protection: 3
+      thorns: 1
+    all_flags: true
+    material: diamond_helmet
+  i2:
+    slot: 1
+    damage: 0
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Алмазный нагрудник</gradient>"
+    lore: []
+    enchantments:
+      protection: 3
+      thorns: 1
+    all_flags: true
+    material: diamond_chestplate
+  i3:
+    slot: 2
+    damage: 0
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Алмазные поножи</gradient>"
+    lore: []
+    enchantments:
+      protection: 3
+      thorns: 1
+    all_flags: true
+    material: diamond_leggings
+  i4:
+    slot: 3
+    damage: 0
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Алмазные ботинки</gradient>"
+    lore: []
+    enchantments:
+      protection: 3
+      thorns: 1
+    all_flags: true
+    material: diamond_boots
+  i5:
+    slot: 4
+    damage: 0
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Алмазный меч</gradient>"
+    lore: []
+    enchantments:
+      sharpness: 4
+      unbreaking: 3
+      fire_aspect: 1
+    all_flags: true
+    material: diamond_sword
+  i6:
+    slot: 5
+    max_stack_size: 64
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Зелье</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x3"
+    lore: []
+    all_flags: true
+    amount: 3
+    material: potion
+  i7:
+    slot: 6
+    max_stack_size: 64
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Зелье</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x3"
+    lore: []
+    all_flags: true
+    amount: 3
+    material: potion
+  i8:
+    slot: 7
+    max_stack_size: 64
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Зелье</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x8"
+    lore: []
+    all_flags: true
+    amount: 8
+    material: potion
+  i9:
+    slot: 8
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Жареная баранина</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x16"
+    lore: []
+    all_flags: true
+    amount: 16
+    material: cooked_mutton
+  i10:
+    slot: 9
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Золотое яблоко</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x4"
+    lore: []
+    all_flags: true
+    amount: 4
+    material: golden_apple
+  i11:
+    slot: 10
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Зачарованное золотое яблоко</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x2"
+    lore: []
+    all_flags: true
+    amount: 2
+    material: enchanted_golden_apple
+  i12:
+    slot: 11
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Эндер-жемчуг</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x8"
+    lore: []
+    all_flags: true
+    amount: 8
+    material: ender_pearl
+  i13:
+    slot: 12
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Плод хоруса</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x16"
+    lore: []
+    all_flags: true
+    amount: 16
+    material: chorus_fruit
+  i14:
+    slot: 13
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Тотем бессмертия</gradient>"
+    lore: []
+    all_flags: true
+    material: totem_of_undying
+  i15:
+    slot: 14
+    damage: 0
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Алмазная кирка</gradient>"
+    lore: []
+    enchantments:
+      fortune: 2
+      efficiency: 3
+      unbreaking: 2
+    all_flags: true
+    material: diamond_pickaxe
+  i16:
+    slot: 15
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Камень</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x64"
+    lore: []
+    all_flags: true
+    amount: 64
+    material: stone
+  i17:
+    slot: 16
+    name: "%bruhfunsettings_theme_primary_or_a50000%[★] %bruhfunsettings_theme_gradient_accent_a50000_da0000_ff1400_ff7000%Огненный шар</gradient>"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_muted_or_8c8c8c% %bruhfunsettings_theme_muted_or_aaaaaa%Каст: %bruhfunsettings_theme_highlight_or_5555ff%Огненный шар"
+      - "%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_muted_or_8c8c8c% %bruhfunsettings_theme_muted_or_aaaaaa%Радиус взрыва: %bruhfunsettings_theme_highlight_or_5555ff%5 блоков"
+      - ""
+      - "%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_muted_or_8c8c8c% %bruhfunsettings_theme_muted_or_aaaaaa%Эффекты для игроков:"
+      - " %bruhfunsettings_theme_muted_or_8c8c8c%- %bruhfunsettings_theme_danger_or_ff5555%Поджог"
+      - " %bruhfunsettings_theme_muted_or_8c8c8c%- %bruhfunsettings_theme_danger_or_ff5555%Слабость и медлительность"
+      - " %bruhfunsettings_theme_muted_or_8c8c8c%- %bruhfunsettings_theme_danger_or_ff5555%Урон по прочности брони"
+      - " %bruhfunsettings_theme_muted_or_8c8c8c%- %bruhfunsettings_theme_danger_or_ff5555%Отбрасывание"
+      - " %bruhfunsettings_theme_muted_or_8c8c8c%- %bruhfunsettings_theme_danger_or_ff5555%Взрыв блоков"
+    all_flags: true
+    material: fire_charge
+  i18:
+    slot: 17
+    damage: 0
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Лук</gradient>"
+    lore: []
+    enchantments:
+      power: 4
+      unbreaking: 2
+    all_flags: true
+    material: bow
+  i19:
+    slot: 18
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Стрела</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x48"
+    lore: []
+    all_flags: true
+    amount: 48
+    material: arrow

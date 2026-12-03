@@ -1,0 +1,39 @@
+﻿enabled: true
+charged-radius: 5
+charged-max-damage: 16.0
+charge-from-egg: true
+charge-from-spawner: true
+disable-normal-block-damage: true
+
+ignore-blocks:
+  - OBSIDIAN
+  - CRYING_OBSIDIAN
+  - REINFORCED_DEEPSLATE
+  - END_PORTAL_FRAME
+  - END_PORTAL
+  - BEDROCK
+  - TRIAL_SPAWNER
+  - VAULT
+
+animation:
+  particles:
+    enabled: true
+    layers:
+      - type: LAVA
+        count: 30
+        offsetX: 2.0
+        offsetY: 1.5
+        offsetZ: 2.0
+        speed: 0.01
+        delayTicks: 0
+    ribbon:
+      enabled: true
+      count: 6
+      minVisible: 12
+      maxVisible: 22
+      minLifeSeconds: 3
+      maxLifeSeconds: 5
+      minApexDistance: 1.0
+      maxApexDistance: 1.8
+      minApexHeight: 1.3
+      maxApexHeight: 2.4

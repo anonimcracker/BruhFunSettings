@@ -1,0 +1,61 @@
+id: MainGui
+type: CHEST
+size: 45
+title: '%bruhfunsettings_theme_primary_or_ffff55%&l★ %bruhfunsettings_theme_accent_or_ffaa00%&lКейсы'
+
+crate-slots: 10-16,19-25,28-34
+
+crate-template:
+  display_name: '%bruhfunsettings_theme_accent_or_ff6600%{case_name}'
+  material: '{case_icon}'
+  lore:
+  - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+  - '{take_hint}'
+  - ''
+  - '%bruhfunsettings_theme_text_or_ffffe6%Получен: %bruhfunsettings_theme_accent_or_ff6600%{issue_date}'
+  - '%bruhfunsettings_theme_text_or_ffffe6%Закончится через: %bruhfunsettings_theme_accent_or_ff6600%{removal_date}'
+  take-hint:
+  - ''
+  - '%bruhfunsettings_theme_accent_or_ff6600%[ПКМ] %bruhfunsettings_theme_text_or_ffffff%Забрать ключ предметом'
+  tick-speed: 20
+  on_right_click:
+  - '[GIVE_KEY_AS_ITEM]'
+  - '[REFRESH]'
+  on_left_click:
+  - '[TAKE_KEY]'
+  - '[PLAY] {case_id}'
+  - '[CLOSE]'
+
+expired:
+  display_name: '%bruhfunsettings_theme_primary_or_ff5555%Этот ключ просрочен :('
+  material: barrier
+
+pages:
+  prev:
+    slot: 1
+    material: SPECTRAL_ARROW
+    display_name: '%bruhfunsettings_theme_accent_or_ffaa00%[«]%bruhfunsettings_theme_highlight_or_ffff55% Предыдущая страница'
+    lore: []
+  next:
+    slot: 7
+    material: SPECTRAL_ARROW
+    display_name: '%bruhfunsettings_theme_accent_or_ffaa00%[»]%bruhfunsettings_theme_highlight_or_ffff55% Следующая страница'
+    lore: []
+
+items:
+  filler:
+    display_name: '%bruhfunsettings_theme_outer_name%'
+    material: '%bruhfunsettings_theme_outer_material%'
+    model_data: 0
+    slots: 0-9,17,18,26,27,35-39,41-44
+
+  shop:
+    slot: 40
+    display_name: '%bruhfunsettings_theme_primary_or_55ff55%[$] %bruhfunsettings_theme_accent_or_ffff55%Магазин кейсов'
+    material: ENDER_CHEST
+    model_data: 0
+    lore:
+    - '%bruhfunsettings_theme_text_or_ffffe6%За %bruhfunsettings_theme_success_or_00ff00%Токены %bruhfunsettings_theme_text_or_ffffe6%можно быстро'
+    - '%bruhfunsettings_theme_text_or_ffffe6%и легко купить %bruhfunsettings_theme_accent_or_ff6600%кейсы%bruhfunsettings_theme_text_or_ffffe6%!'
+    on_left_click:
+    - '[CONSOLE] bruhfunmenu open case:main %player_name%'

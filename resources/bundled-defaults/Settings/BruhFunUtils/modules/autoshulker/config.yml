@@ -1,0 +1,96 @@
+enabled: true
+sound:
+  pickup: "ITEM_ARMOR_EQUIP_LEATHER:0.3:1.0"
+  combat: "BLOCK_NOTE_BLOCK_BASS:1.0:1.0"
+  open: "BLOCK_SHULKER_BOX_OPEN:1.0:1.0"
+  close: "BLOCK_SHULKER_BOX_CLOSE:1.0:1.0"
+
+shulker-inventory:
+  enabled: true
+  permission: bruhfun.loot.shulker
+  bundle-permission: bruhfun.loot.bags
+  open-shulker-on-right-click: true
+  open-right-click-in-inventory: true
+  whitelist-shulker:
+    - SHULKER_BOX
+    - WHITE_SHULKER_BOX
+    - LIGHT_GRAY_SHULKER_BOX
+    - GRAY_SHULKER_BOX
+    - BLACK_SHULKER_BOX
+    - BROWN_SHULKER_BOX
+    - RED_SHULKER_BOX
+    - ORANGE_SHULKER_BOX
+    - YELLOW_SHULKER_BOX
+    - LIME_SHULKER_BOX
+    - GREEN_SHULKER_BOX
+    - CYAN_SHULKER_BOX
+    - LIGHT_BLUE_SHULKER_BOX
+    - BLUE_SHULKER_BOX
+    - PURPLE_SHULKER_BOX
+    - MAGENTA_SHULKER_BOX
+    - PINK_SHULKER_BOX
+  blacklist-items:
+    - SHULKER_BOX
+    - WHITE_SHULKER_BOX
+    - LIGHT_GRAY_SHULKER_BOX
+    - GRAY_SHULKER_BOX
+    - BLACK_SHULKER_BOX
+    - BROWN_SHULKER_BOX
+    - RED_SHULKER_BOX
+    - ORANGE_SHULKER_BOX
+    - YELLOW_SHULKER_BOX
+    - LIME_SHULKER_BOX
+    - GREEN_SHULKER_BOX
+    - CYAN_SHULKER_BOX
+    - LIGHT_BLUE_SHULKER_BOX
+    - BLUE_SHULKER_BOX
+    - PURPLE_SHULKER_BOX
+    - MAGENTA_SHULKER_BOX
+    - PINK_SHULKER_BOX
+  auto-shulker-items:
+    - DIAMOND_HELMET
+    - DIAMOND_CHESTPLATE
+    - DIAMOND_LEGGINGS
+    - DIAMOND_BOOTS
+    - NETHERITE_HELMET
+    - NETHERITE_CHESTPLATE
+    - NETHERITE_LEGGINGS
+    - NETHERITE_BOOTS
+    - POTION
+    - SPLASH_POTION
+    - ENCHANTED_GOLDEN_APPLE
+    - GOLDEN_APPLE
+    - GOLDEN_CARROT
+    - NETHERITE_SCRAP
+    - DIAMOND_SWORD
+    - NETHERITE_SWORD
+    - DIAMOND_PICKAXE
+    - NETHERITE_PICKAXE
+    - DIAMOND_AXE
+    - NETHERITE_AXE
+    - TRIDENT
+    - CROSSBOW
+
+shulker-open:
+  enabled: true
+  enable-in-combat: false
+  combat-message: "#0EC8E2[✘] &7| &fВы не можете открыть шалкер, пока вы в бою"
+
+shulker-limit:
+  max-amount: 3
+  message: "&c[✘] &fВы не можете подбирать больше {limit}-ёх заполненных шалкеров!"
+
+extract:
+  no-extract-while-pvp: true
+  message: "&f[&c✘&f] &aВы &cне можете &fизвлекать ресурсы во время &cPvP!"
+
+dupe-guard:
+  block-dispenser-shulker: true
+  max-clicks-per-tick: 12
+  max-bundle-clicks-per-tick: 3
+  close-on-quit: true
+
+bundles:
+  enabled: true
+  max-stacks: 4
+  max-items: 0

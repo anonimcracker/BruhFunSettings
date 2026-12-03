@@ -1,0 +1,41 @@
+wrongUsage:
+  Text:
+    - "%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Команда введена%bruhfunsettings_theme_highlight_or_ffff00% Неверно%bruhfunsettings_theme_text_or_ffffe6%!"
+    - '%bruhfunsettings_theme_accent_or_ff6600%[#]%bruhfunsettings_theme_text_or_ffffe6% Структура команды:%bruhfunsettings_theme_highlight_or_ffff00% /profile <Ник игрока>'
+  Sound: 'minecraft:entity.creeper.hurt 1 1'
+
+profileClosed:
+  Text: "%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Профиль игрока%bruhfunsettings_theme_highlight_or_ffff00% Недоступен%bruhfunsettings_theme_text_or_ffffe6%!"
+  Sound: 'minecraft:entity.creeper.hurt 1 1'
+
+noRank:
+  Text: "%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Доступно от%bruhfunsettings_theme_highlight_or_ffff00% {rank_genitive}%bruhfunsettings_theme_text_or_ffffe6%!"
+  Sound: 'minecraft:entity.creeper.hurt 1 1'
+
+privacyNoRank:
+  Text: "%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Закрытие профиля доступно от%bruhfunsettings_theme_highlight_or_ffff00% {rank_genitive}%bruhfunsettings_theme_text_or_ffffe6%!"
+  Sound: 'minecraft:entity.creeper.hurt 1 1'
+
+experienceSent:
+  Text: "%bruhfunsettings_theme_success_or_00ff00%[✔] %bruhfunsettings_theme_accent_or_ff6600%[🧪]%bruhfunsettings_theme_text_or_ffffe6% Вы успешно отправили свой %bruhfunsettings_theme_highlight_or_ffff00%Опыт%bruhfunsettings_theme_text_or_ffffe6%!"
+  Sound: 'minecraft:entity.player.levelup 0.125 1'
+
+experienceReceived:
+  Text: "%bruhfunsettings_theme_success_or_00ff00%[✔] %bruhfunsettings_theme_accent_or_ff6600%[🧪]%bruhfunsettings_theme_text_or_ffffe6% Игрок%bruhfunsettings_theme_highlight_or_ffff00% {viewer}%bruhfunsettings_theme_text_or_ffffe6% отправил вам%bruhfunsettings_theme_highlight_or_ffff00% {amount} ур.%bruhfunsettings_theme_text_or_ffffe6% опыта!"
+  Sound: 'minecraft:entity.player.levelup 0.125 1'
+
+experienceNotEnough:
+  Text: "%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Недостаточно%bruhfunsettings_theme_highlight_or_ffff00% Опыта%bruhfunsettings_theme_text_or_ffffe6%!"
+  Sound: 'minecraft:entity.creeper.hurt 1 1'
+
+experienceDisabled:
+  Text: "%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Игрок%bruhfunsettings_theme_highlight_or_ffff00% {player}%bruhfunsettings_theme_text_or_ffffe6% отключил получение опыта!"
+  Sound: 'minecraft:entity.creeper.hurt 1 1'
+
+coverBought: '%bruhfunsettings_theme_primary_or_00ff00%[✔] %bruhfunsettings_theme_primary_or_00ff00%Успешная покупка!'
+
+coverNoTokens:
+  Text:
+    - '%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffff% У Вас не хватает %bruhfunsettings_theme_success_or_00ff00%Токенов%bruhfunsettings_theme_text_or_ffffff%!'
+    - '%bruhfunsettings_theme_text_or_ffffff% Не беда, их можно купить на %bruhfunsettings_theme_highlight_or_ffff55%%triton_site.domain%'
+  Sound: 'minecraft:entity.villager.no 1 0.7'

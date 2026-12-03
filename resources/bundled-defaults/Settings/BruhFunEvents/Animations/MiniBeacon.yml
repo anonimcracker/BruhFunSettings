@@ -1,0 +1,15 @@
+timing:
+  delay: 19
+  period: 1
+terrain:
+  spacing: 0.6
+  vertical-spacing: 0.5
+  hang-jitter: 0.15
+  yaw-jitter: 6.28
+  ground-search:
+    up: 2
+    down: 2
+materials:
+  root: FIRE_CORAL_BLOCK
+  flash: HORN_CORAL_BLOCK
+  hidden: BLACK_CONCRETE_POWDER

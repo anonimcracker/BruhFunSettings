@@ -1,0 +1,17 @@
+repaired:
+  text: "%bruhfunsettings_theme_success_or_00ff00%[✔] Починка выполнена!%bruhfunsettings_theme_text_or_ffffe6% Починено: %bruhfunsettings_theme_highlight_or_ffff00%{count}%bruhfunsettings_theme_text_or_ffffe6% шт."
+  sound: "minecraft:block.anvil.use 1 1"
+nextInMenu: "%bruhfunsettings_theme_highlight_or_ffff00%[⚠] %bruhfunsettings_theme_text_or_ffffe6%Следующая починка через: %bruhfunsettings_theme_highlight_or_ffff00%{time}"
+next: "%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%Починка будет доступна через %bruhfunsettings_theme_highlight_or_ffff00%{time}"
+paymentFailed: "%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Платёж не прошёл."
+noPoints:
+  text:
+    - "%bruhfunsettings_theme_primary_or_ff5555%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffff% У Вас не хватает %bruhfunsettings_theme_success_or_55ff55%Токенов%bruhfunsettings_theme_text_or_ffffff%!"
+    - "%bruhfunsettings_theme_text_or_ffffff% Не беда, их можно купить на %bruhfunsettings_theme_highlight_or_ffff55%%triton_site.domain%"
+  sound: "minecraft:entity.villager.trade 1 1"
+noItems: "%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%Положите сломанные предметы в слоты!"
+onlyPlayer: "Команда только для игроков."
+noPermission: "%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%Недостаточно прав."
+reloaded: "%bruhfunsettings_theme_primary_or_00ff00%[✔] %bruhfunsettings_theme_text_or_ffffe6%Конфиги перезагружены."
+timeHours: "{count}ч"
+timeMinutes: "{count}м"

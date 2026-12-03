@@ -1,0 +1,47 @@
+Enabled: true
+Worlds:
+- world
+Radius: 1.5
+AttackPeriodTicks: 13
+CriticalMultiplier: 1.5
+ExperiencePerBottle: 315
+BottleLevels: 15
+DefaultExperience: 5
+ExperienceByMob:
+  BLAZE: 10
+  ELDER_GUARDIAN: 10
+  EVOKER: 10
+  GUARDIAN: 10
+  PIGLIN_BRUTE: 20
+  RAVAGER: 20
+  VEX: 3
+  IRON_GOLEM: 0
+  VILLAGER: 0
+  WANDERING_TRADER: 0
+Limits:
+  PerChunk:
+    Enabled: true
+    Max: 4
+  PerPlayer:
+    Enabled: true
+    Max: 16
+  Server:
+    Enabled: true
+    Max: 500
+
+Item:
+  Material: JIGSAW
+  Name: <gradient:#FF4800:#FF8600>[★] Блок дамагер</gradient>
+  Lore:
+  - <#555555>●<#ffffff> <#aaaaaa>Каст:<#ffffff> <#5555ff>Нанесение урона
+  - <#555555>●<#ffffff> <#aaaaaa>Радиус:<#ffffff> <#5555ff>1,5 блока
+  glow: false
+  custom_model_data: 0
+  enchantments: {}
+  flags: []
+
+Particles:
+  Type: CRIT
+  Count: 12
+  Offset: 0.35
+  Speed: 0.15

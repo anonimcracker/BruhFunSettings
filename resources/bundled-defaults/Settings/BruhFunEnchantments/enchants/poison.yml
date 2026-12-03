@@ -1,0 +1,44 @@
+name: Яд
+item_types:
+- sword
+- trident
+onlyPlayers: false
+effect-enable: true
+sound-enable: true
+sounds:
+- ENTITY_WITHER_AMBIENT:0.6:2
+cooldown: 0
+effects:
+  '1':
+    chance: 15
+    effects:
+    - WITHER:1:1
+    - SLOW:1.25:2
+  '2':
+    chance: 30
+    effects:
+    - WITHER:2:1
+    - SLOW:2.5:2
+  '3':
+    chance: 50
+    effects:
+    - WITHER:3:1
+    - SLOW:3.75:2
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+
+require-crit: true
+block-regions: []
+block-world: []
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

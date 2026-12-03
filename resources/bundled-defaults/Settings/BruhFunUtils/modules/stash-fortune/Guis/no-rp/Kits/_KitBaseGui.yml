@@ -1,0 +1,68 @@
+id: 'bruhfunstashfortune:kit_base'
+provider: 'bruhfunstashfortune:kit'
+type: chest
+size: 54
+only-open-from:
+  - 'bruhfunstashfortune:stash_rewards'
+
+items:
+  b:
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+  c:
+    material: '%bruhfunsettings_theme_inner_material%'
+    name: '%bruhfunsettings_theme_inner_name%'
+  back:
+    material: tipped_arrow
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться..."
+    color: '#00FF0000'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+        - '[BACK]'
+
+animation:
+  - tick: 0
+    opcodes:
+      - set: back 49
+      - set: c 39,40,41
+      - sound: block.glass.place 0.3 1.0
+      - sound: block.glass.place 0.3 1.0
+      - sound: block.glass.place 0.3 1.0
+  - tick: 1
+    opcodes:
+      - set: c 38,42
+      - sound: block.glass.place 0.3 1.0
+  - tick: 2
+    opcodes:
+      - sound: block.glass.place 0.3 1.0
+  - tick: 3
+    opcodes:
+      - set: c 37,43
+      - sound: block.glass.place 0.3 1.0
+  - tick: 4
+    opcodes:
+      - set: c 36,44
+  - tick: 5
+    opcodes:
+      - set: b 40
+      - sound: block.glass.place 0.3 1.2
+  - tick: 6
+    opcodes:
+      - sound: block.glass.place 0.3 1.2
+  - tick: 7
+    opcodes:
+      - set: b 39,41
+  - tick: 8
+    opcodes:
+      - set: b 38,42
+      - sound: block.glass.place 0.3 1.2
+  - tick: 10
+    opcodes:
+      - set: b 37,43
+      - sound: block.glass.place 0.3 1.2
+  - tick: 11
+    opcodes:
+      - set: b 36,44
+      - sound: block.glass.place 0.3 1.2

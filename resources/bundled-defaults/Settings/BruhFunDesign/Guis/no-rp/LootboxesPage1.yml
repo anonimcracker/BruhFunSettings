@@ -1,0 +1,176 @@
+id: bruhfundesign:no_rp_lootboxes_page_1
+provider: bruhfundesign:design_menu
+type: chest
+size: 54
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%❖ %bruhfunsettings_theme_accent_or_ff6600%Лутбоксы"
+items:
+  b:
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  c:
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  d:
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Мистика"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Скобки: ༺%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%༻"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Скобки: 〘%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%〙"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Скобки: ⋐%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%⋑"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 1110.0
+      flags: []
+      colors: []
+      strings: []
+    material: vault
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuClick lootboxes_page_1 d'
+  e:
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Роскошь"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Скобки: ⫷ %bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6% ⫸"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Скобки: ⦅%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%⦆"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Скобки: ⊰%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%⊱"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 1109.0
+      flags: []
+      colors: []
+      strings: []
+    material: vault
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuClick lootboxes_page_1 e'
+  f:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться..."
+    lore: []
+    all_flags: true
+    material: tipped_arrow
+    color: "#00FF0000"
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] OpenBackMenu previous'
+  g:
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Древние знаки"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Скобки: ◀%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%▶"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Скобки: 【%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%】"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Скобки: ❴%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%❵"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 1111.0
+      flags: []
+      colors: []
+      strings: []
+    material: vault
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuClick lootboxes_page_1 g'
+  h:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Хранилище Скобок"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Откроем меню"
+    - "%bruhfunsettings_theme_text_or_ffffe6%с вашими Скобками"
+    material: chest
+
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:no_rp_bracket_storage'
+animation:
+- tick: 0
+  opcodes:
+  - set: c 22
+- tick: 1
+  opcodes:
+  - sound: minecraft:entity.firework_rocket.blast 0.55 1.65
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 2
+  opcodes:
+  - sound: minecraft:entity.firework_rocket.blast 0.55 1.65
+  - set: b 13,21,23,31,45,53
+- tick: 3
+  opcodes:
+  - set: b 0,8,36,44
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 4
+  opcodes:
+  - sound: minecraft:ui.toast.in 0.55 1.35
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 5
+  opcodes:
+  - remove: 13,21,23,31
+  - set: b 46,52
+  - set: d 22
+  - sound: minecraft:block.glass.place 0.9 1.15
+  - sound: minecraft:ui.toast.in 0.55 1.35
+- tick: 6
+  opcodes:
+  - set: c 27,35
+  - set: b 9,17
+  - set: e 21
+  - sound: minecraft:block.glass.place 0.9 1.15
+  - sound: minecraft:ui.toast.in 0.55 1.35
+- tick: 7
+  opcodes:
+  - set: c 18,26
+  - set: f 4
+  - set: g 20
+  - sound: minecraft:block.glass.place 0.9 1.15
+  - sound: minecraft:ui.toast.in 0.55 1.35
+- tick: 8
+  opcodes:
+  - set: c 37,43,47,51
+  - set: b 1,7
+  - set: h 49
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 9
+  opcodes:
+  - set: c 10,16
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 11
+  opcodes:
+  - set: c 2,6
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 12
+  opcodes:
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 13
+  opcodes:
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 15
+  opcodes:
+  - sound: minecraft:block.glass.place 0.9 1.15

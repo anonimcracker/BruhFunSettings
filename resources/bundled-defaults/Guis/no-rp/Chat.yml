@@ -1,0 +1,347 @@
+id: bruhfunsettings:chat
+provider: bruhfunsettings:settings
+type: chest
+size: 54
+title: <b>%bruhfunsettings_theme_primary%❖ %bruhfunsettings_theme_accent%Настройки
+items:
+  chat:
+    slot: 0
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Чат'
+    lore: '%bruhfunsettings_theme_success%[✔ Раздел открыт]'
+    material: writable_book
+  border_red:
+    slot: 1,2,3,4,5,6,7,8,10,17,19,26,28,35,37,44,46,47,48,49,50,51,52,53
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  social:
+    slot: 9
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Соц. взаимодействия'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы
+      открыть'
+    material: bell
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:social'
+  border_orange:
+    slot: 11,12,13,14,15,16,38,39,40,41,42,43
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  sound:
+    slot: 18
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Звуки'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы
+      открыть'
+    material: music_disc_ward
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:sound'
+  censorship:
+    slot: 24
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Цензура в чате'
+    lore:
+    - '%bruhfunsettings_theme_highlight_or_ffff00% ⚠%bruhfunsettings_theme_text% В разработке'
+    - ''
+    - '%bruhfunsettings_theme_muted%Скрытие/отображение матов'
+    - '%bruhfunsettings_theme_muted%и нецензурных слов в чате'
+    material: gray_dye
+  loot:
+    slot: 27
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Сервер'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы
+      открыть'
+    material: hopper
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:loot'
+  visual:
+    slot: 36
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Визуал'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы
+      открыть'
+    material: dragon_breath
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:visual'
+  time:
+    slot: 45
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Погода и время'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы
+      открыть'
+    material: clock
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:time'
+  donate_chat:
+    default: 1
+    slot: 30
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Отображение
+      донат-чата'
+    lore:
+    - '%bruhfunsettings_theme_highlight_or_ffff00% ⚠%bruhfunsettings_theme_text% В разработке'
+    - ''
+    - '%bruhfunsettings_theme_muted%Сообщения, отправленные в чат'
+    - '%bruhfunsettings_theme_muted%через команду /dchat [сообщение]'
+    material: gray_dye
+SettingsItem:
+  global_chat:
+    default: 1
+    slot: 20
+    binding: perm:chatty.chat.global.read
+    '1':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сообщения
+        глобального чата'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_primary%[Включено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Сообщения от любых'
+      - '%bruhfunsettings_theme_muted%игроков на сервере'
+    '2':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сообщения
+        глобального чата'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_muted%[Отключено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Сообщения от любых'
+      - '%bruhfunsettings_theme_muted%игроков на сервере'
+  local_chat:
+    default: 1
+    slot: 21
+    binding: perm:chatty.chat.local.read
+    '1':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сообщения
+        локального чата'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_primary%[Включено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Сообщений от игроков'
+      - '%bruhfunsettings_theme_muted%в радиусе 100 блоков от Вас'
+    '2':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сообщения
+        локального чата'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_muted%[Отключено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Сообщений от игроков'
+      - '%bruhfunsettings_theme_muted%в радиусе 100 блоков от Вас'
+  color_messages:
+    default: 2
+    slot: 32
+    binding: chatty_colors
+    '0':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Цветные сообщения
+        чата'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Отображение цветов:
+        %bruhfunsettings_theme_danger%[Минимум]'
+      - ''
+      - '%bruhfunsettings_theme_highlight%Минимум: %bruhfunsettings_theme_text%без цветов
+        и декораций'
+      - '%bruhfunsettings_theme_highlight%Средне: %bruhfunsettings_theme_text%только цвета'
+      - '%bruhfunsettings_theme_highlight%Максимум: %bruhfunsettings_theme_text%все цвета
+        и декорации'
+      - ''
+      - '%bruhfunsettings_theme_muted%Декорации: <b>жирный &%bruhfunsettings_theme_muted%l,
+        <em>курсив &%bruhfunsettings_theme_muted%o'
+      - <u>%bruhfunsettings_theme_muted%подчеркивание &%bruhfunsettings_theme_muted%n,
+        <st>зачеркивание &%bruhfunsettings_theme_muted%m
+    '1':
+      material: orange_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Цветные сообщения
+        чата'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Отображение цветов:
+        %bruhfunsettings_theme_accent%[Среднее]'
+      - ''
+      - '%bruhfunsettings_theme_highlight%Минимум: %bruhfunsettings_theme_text%без цветов
+        и декораций'
+      - '%bruhfunsettings_theme_highlight%Средне: %bruhfunsettings_theme_text%только цвета'
+      - '%bruhfunsettings_theme_highlight%Максимум: %bruhfunsettings_theme_text%все цвета
+        и декорации'
+      - ''
+      - '%bruhfunsettings_theme_muted%Декорации: <b>жирный &%bruhfunsettings_theme_muted%l,
+        <em>курсив &%bruhfunsettings_theme_muted%o'
+      - <u>%bruhfunsettings_theme_muted%подчеркивание &%bruhfunsettings_theme_muted%n,
+        <st>зачеркивание &%bruhfunsettings_theme_muted%m
+    '2':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Цветные сообщения
+        чата'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Отображение цветов:
+        %bruhfunsettings_theme_success%[Максимум]'
+      - ''
+      - '%bruhfunsettings_theme_highlight%Минимум: %bruhfunsettings_theme_text%без цветов
+        и декораций'
+      - '%bruhfunsettings_theme_highlight%Средне: %bruhfunsettings_theme_text%только цвета'
+      - '%bruhfunsettings_theme_highlight%Максимум: %bruhfunsettings_theme_text%все цвета
+        и декорации'
+      - ''
+      - '%bruhfunsettings_theme_muted%Декорации: <b>жирный &%bruhfunsettings_theme_muted%l,
+        <em>курсив &%bruhfunsettings_theme_muted%o'
+      - <u>%bruhfunsettings_theme_muted%подчеркивание &%bruhfunsettings_theme_muted%n,
+        <st>зачеркивание &%bruhfunsettings_theme_muted%m
+  server_events:
+    default: 1
+    slot: 22
+    binding: bruhfunevents_server_msg
+    '0':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сообщения
+        от серверных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Уведомления о появлении'
+      - '%bruhfunsettings_theme_muted%регулярных ивентов от сервера'
+    '1':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сообщения
+        от серверных ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_primary%[Включено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Уведомления о появлении'
+      - '%bruhfunsettings_theme_muted%регулярных ивентов от сервера'
+  summoned_events:
+    default: 1
+    slot: 23
+    binding: bruhfunevents_summoned_msg
+    '0':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сообщения
+        от призываемых ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Уведомления о появлении'
+      - '%bruhfunsettings_theme_muted%ивентов, призванных игроками'
+    '1':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сообщения
+        от призываемых ивентов'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_primary%[Включено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Уведомления о появлении'
+      - '%bruhfunsettings_theme_muted%ивентов, призванных игроками'
+  personal_messages:
+    default: 2
+    slot: 29
+    binding: scope_msg
+    '0':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Отображение
+        личных сообщений'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_danger%[Никого]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Сообщения, отправленные Вам'
+      - '%bruhfunsettings_theme_muted%через команду /m [ник] [сообщение]'
+    '1':
+      material: orange_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Отображение
+        личных сообщений'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_accent%[Соклановцев]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Сообщения, отправленные Вам'
+      - '%bruhfunsettings_theme_muted%через команду /m [ник] [сообщение]'
+    '2':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Отображение
+        личных сообщений'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_success%[Всех]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Сообщения, отправленные Вам'
+      - '%bruhfunsettings_theme_muted%через команду /m [ник] [сообщение]'
+  ad_chat:
+    default: 1
+    slot: 31
+    binding: perm:chatty.notification.chat.default
+    '1':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Отображение
+        рекламных авто-сообщений'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_primary%[Включено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Регулярные сообщения в чате'
+      - '%bruhfunsettings_theme_muted%про функции и услуги сервера'
+    '2':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Отображение
+        рекламных авто-сообщений'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_muted%[Отключено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Регулярные сообщения в чате'
+      - '%bruhfunsettings_theme_muted%про функции и услуги сервера'
+  clan_chat:
+    default: 0
+    slot: 25
+    '0':
+      material: red_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Клановый чат
+        через <!>'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Включено: ! и <!> отправляют в клан.'
+      - '%bruhfunsettings_theme_muted%Выключено: ! остаётся глобальным.'
+      - '%bruhfunsettings_theme_muted%Настройка также управляет /cc'
+      - '%bruhfunsettings_theme_muted%и получением клановых сообщений.'
+    '1':
+      material: lime_dye
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Клановый чат
+        через <!>'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_accent% ★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_success%[Включено]'
+      - ''
+      - '%bruhfunsettings_theme_muted%Включено: ! и <!> отправляют в клан.'
+      - '%bruhfunsettings_theme_muted%Выключено: ! остаётся глобальным.'
+      - '%bruhfunsettings_theme_muted%Настройка также управляет /cc'
+      - '%bruhfunsettings_theme_muted%и получением клановых сообщений.'

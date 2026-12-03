@@ -1,0 +1,9 @@
+enabled: true
+cancel-damage-to-others: true
+cancel-knockback-to-others: true
+regions:
+  blocked:
+    - spawn
+    - mine
+  allowed:
+    - pvp

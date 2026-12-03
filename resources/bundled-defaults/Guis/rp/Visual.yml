@@ -1,0 +1,160 @@
+id: bruhfunsettings:visual
+provider: bruhfunsettings:settings
+type: chest
+size: 54
+title: <font:minecraft:settings>%bruhfunsettings_theme_title%0A<white>1F1{scoreboard}1{animations}2z2b</white></font>
+items:
+  filler:
+    slot: 36,37,38
+    name: ' '
+    lore: []
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+  nav_chat:
+    slot: 0,1,2
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Чат'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:chat'
+  nav_social:
+    slot: 9,10,11
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Соц. взаимодействия'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:social'
+  nav_sound:
+    slot: 18,19,20
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Звуки'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:sound'
+  nav_loot:
+    slot: 27,28,29
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Сервер'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:loot'
+  nav_time:
+    slot: 45,46,47,48,49,50,51,52,53
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Погода и время'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:time'
+  theme:
+    slot: 31,32,33,34
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Тема оформления'
+    lore:
+    - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    - ''
+    - '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Текущая: %bruhfunsettings_theme_name_display%'
+    material: paper
+    model_data:
+      floats: 1.0
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:theme'
+SettingsItem:
+  scoreboard:
+    default: 1
+    slot: 16,17
+    '1':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: K
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_success%[Включено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_danger%отключить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Отображение информационного'
+      - '%bruhfunsettings_theme_muted%табло в правой части экрана'
+      click:
+      - '[CONSOLE] tab scoreboard on %player_name%'
+    '2':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: J
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_success%включить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Отображение информационного'
+      - '%bruhfunsettings_theme_muted%табло в правой части экрана'
+      click:
+      - '[CONSOLE] tab scoreboard toggle %player_name%'
+  animations:
+    default: 1
+    slot: 25,26
+    binding: menu_animations
+    '1':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: M
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_success%[Включено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_danger%отключить'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00% ⚠%bruhfunsettings_theme_text% Только при выключенных%bruhfunsettings_theme_highlight_or_ffff00% РП-меню%bruhfunsettings_theme_text%!'
+    '2':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: L
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_success%включить'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00% ⚠%bruhfunsettings_theme_text% Только при выключенных%bruhfunsettings_theme_highlight_or_ffff00% РП-меню%bruhfunsettings_theme_text%!'

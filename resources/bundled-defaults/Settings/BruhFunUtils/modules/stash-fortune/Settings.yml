@@ -1,0 +1,340 @@
+Password: FunTime
+QuestCount: 5
+RerollPrice: 4790
+OpenOnStart: false
+NeedPlay: 1h
+Error: entity.villager.no 1.0 1.0
+RewardDelay: 10s
+Announce:
+  enabled: true
+  interval: 30m
+TabComplete: Введите пароль
+Firework:
+  enabled: true
+  shape: STAR
+  flicker: true
+  trail: false
+  power: 0
+  height: 1.0
+  detonate_after: 2
+  colors:
+  - '#FF0000'
+  - '#FF6600'
+  - '#FFFF00'
+  - '#00FF00'
+  - '#00FFFF'
+  - '#FF00FF'
+  fades:
+  - '#FFFFE6'
+Sounds:
+  QuestDone: block.note_block.pling 1.0 1.0
+  Submit: entity.player.levelup 1.0 1.0
+  AllQuestsDone: entity.player.levelup 1.0 1.0
+  Opened: block.note_block.bell 1.0 1.0
+  Reward: block.note_block.bell 1.0 1.0
+  Announce: block.note_block.bell 1.0 0.7
+Database:
+  managed-by: sql-settings.yml
+Quests:
+  turf:
+    type: ITEM
+    material: grass_block
+    name: Дёрн
+    target: 160
+    weight: 10.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Добыча: Шёлковое касание.'
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Без чара выпадает земля.'
+  brown_mushroom:
+    type: ITEM
+    material: brown_mushroom_block
+    name: Блок коричневого гриба
+    target: 160
+    weight: 10.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Костн. мука = гигантский гриб.'
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Добыча: Шёлковое касание.'
+  mushroom_stem:
+    type: ITEM
+    material: mushroom_stem
+    name: Грибной стебель
+    target: 160
+    weight: 10.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Костн. мука = гигантский гриб.'
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Добыча: Шёлковое касание.'
+  podzol:
+    type: ITEM
+    material: podzol
+    name: Подзол
+    target: 160
+    weight: 10.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Добыча: Шёлковое касание.'
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Растёт под елями в тайге.'
+  crimson_fungus:
+    type: ITEM
+    material: crimson_fungus
+    name: Багровый гриб
+    target: 64
+    weight: 8.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Растёт в багровом лесу.'
+  dispenser:
+    type: ITEM
+    material: dispenser
+    name: Раздатчик
+    target: 64
+    weight: 8.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Крафт: булыжник, лук, редстоун.'
+  porkchop:
+    type: ITEM
+    material: porkchop
+    name: Свинина
+    target: 128
+    weight: 8.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Выпадает со свиней.'
+  end_stone_bricks:
+    type: ITEM
+    material: end_stone_bricks
+    name: Эндернячные кирпичи
+    target: 160
+    weight: 8.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Крафт из камня Края.'
+  smooth_stone:
+    type: ITEM
+    material: smooth_stone
+    name: Гладкий камень
+    target: 256
+    weight: 8.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Переплавка обычного камня.'
+  lime_wool:
+    type: ITEM
+    material: lime_wool
+    name: Лаймовая шерсть
+    target: 128
+    weight: 8.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Шерсть + лаймовый краситель.'
+  daylight_detector:
+    type: ITEM
+    material: daylight_detector
+    name: Датчик дневного света
+    target: 32
+    weight: 6.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Крафт: стекло, кварц, плиты.'
+  red_nether_bricks:
+    type: ITEM
+    material: red_nether_bricks
+    name: Красный адский кирпич
+    target: 160
+    weight: 6.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Крафт: адский нарост и кирпич.'
+  sheer_dust:
+    type: ITEM
+    material: sugar
+    item_id: ft-ftid-sheerdust
+    name: <aqua>[<#55FFF5>★<#55FFEC>]<#55FFE2> <#55FFD9>Я<#55FFCF>в<#55FFC5>н<#55FFBC>а<#55FFB2>я<#55FFA8>
+      <#55FF9F>п<#55FF95>ы<#55FF8C>л<#55FF82>ь
+    target: 32
+    weight: 4.0
+    lore:
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Можно купить в <u>/donshop'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%⚒%bruhfunsettings_theme_text_or_ffffe6%
+      Крафт:'
+    - '%bruhfunsettings_theme_muted_or_8c8c8c% %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6%
+      Сахар %bruhfunsettings_theme_highlight_or_ffff00%x4'
+    - '%bruhfunsettings_theme_muted_or_8c8c8c% %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6%
+      Порох %bruhfunsettings_theme_highlight_or_ffff00%x4'
+    - '%bruhfunsettings_theme_muted_or_8c8c8c% %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6%
+      Око Эндера %bruhfunsettings_theme_highlight_or_ffff00%x1'
+  kill_spider:
+    type: KILL
+    entity: SPIDER
+    material: iron_sword
+    name: Паук
+    target: 20
+    weight: 10.0
+  kill_creeper:
+    type: KILL
+    entity: CREEPER
+    material: iron_sword
+    name: Крипер
+    target: 15
+    weight: 10.0
+  kill_zombie:
+    type: KILL
+    entity: ZOMBIE
+    material: iron_sword
+    name: Зомби
+    target: 30
+    weight: 10.0
+  kill_skeleton:
+    type: KILL
+    entity: SKELETON
+    material: iron_sword
+    name: Скелет
+    target: 25
+    weight: 10.0
+  kill_drowned:
+    type: KILL
+    entity: DROWNED
+    material: iron_sword
+    name: Утопленник
+    target: 20
+    weight: 8.0
+  kill_enderman:
+    type: KILL
+    entity: ENDERMAN
+    material: iron_sword
+    name: Странник Края
+    target: 15
+    weight: 6.0
+  kill_witch:
+    type: KILL
+    entity: WITCH
+    material: iron_sword
+    name: Ведьма
+    target: 10
+    weight: 4.0
+  kill_blaze:
+    type: KILL
+    entity: BLAZE
+    material: iron_sword
+    name: Ифрит
+    target: 15
+    weight: 4.0
+Rewards:
+  starter:
+    name: Стартовый набор
+    material: leather_chestplate
+    menu: bruhfunstashfortune:kit_starter
+    weight: 14.0
+    commands:
+    - givekit start {player}
+  event:
+    name: Ивентовый набор
+    material: chainmail_chestplate
+    menu: bruhfunstashfortune:kit_event
+    weight: 12.0
+    commands:
+    - givekit player_event {player}
+  guardian:
+    name: 'Набор Стража: Драгоценности'
+    material: leather_chestplate
+    menu: bruhfunstashfortune:kit_guardian
+    weight: 12.0
+    commands:
+    - givekit strazh_gems {player}
+  hero_raid:
+    name: 'Набор Героя: Рейд'
+    material: iron_chestplate
+    menu: bruhfunstashfortune:kit_hero_raid
+    weight: 10.0
+    commands:
+    - givekit hero_raid {player}
+  asp_pvp:
+    name: 'Набор Аспида: ПВП'
+    material: iron_chestplate
+    menu: bruhfunstashfortune:kit_asp_pvp
+    weight: 10.0
+    commands:
+    - givekit aspid_pvp {player}
+  chief_pvp:
+    name: 'Набор Главы: ПВП'
+    material: golden_chestplate
+    menu: bruhfunstashfortune:kit_chief_pvp
+    weight: 8.0
+    commands:
+    - givekit glava_pvp {player}
+  swordsman:
+    name: Набор Мечника
+    material: iron_sword
+    menu: bruhfunstashfortune:kit_swordsman
+    weight: 8.0
+    commands:
+    - givekit swordsman {player}
+  elite_pvp:
+    name: 'Набор Элиты: ПВП'
+    material: golden_chestplate
+    menu: bruhfunstashfortune:kit_elite_pvp
+    weight: 7.0
+    commands:
+    - givekit elite_pvp {player}
+  prince_pvp:
+    name: 'Набор Принца: ПВП'
+    material: diamond_chestplate
+    menu: bruhfunstashfortune:kit_prince_pvp
+    weight: 6.0
+    commands:
+    - givekit princ_pvp {player}
+  knyaz_pvp:
+    name: 'Набор Князя: ПВП'
+    material: netherite_chestplate
+    menu: bruhfunstashfortune:kit_knyaz_pvp
+    weight: 4.0
+    commands:
+    - givekit knyaz_pvp {player}
+  duke_pvp:
+    name: 'Набор Герцога: ПВП'
+    material: netherite_chestplate
+    menu: bruhfunstashfortune:kit_duke_pvp
+    weight: 4.0
+    commands:
+    - givekit gercog_pvp {player}
+  armorer:
+    name: Набор Латника
+    material: iron_ingot
+    menu: bruhfunstashfortune:kit_armorer
+    weight: 10.0
+    commands:
+    - givekit armorer {player}
+  oracle:
+    name: Набор Оракула
+    material: ender_eye
+    menu: bruhfunstashfortune:kit_oracle
+    weight: 8.0
+    commands:
+    - givekit oracle {player}
+  beastslayer:
+    name: Набор Зверобоя
+    material: crossbow
+    menu: bruhfunstashfortune:kit_beastslayer
+    weight: 8.0
+    commands:
+    - givekit beastslayer {player}
+  soulcatcher:
+    name: Набор Душелова
+    material: soul_lantern
+    menu: bruhfunstashfortune:kit_soulcatcher
+    weight: 6.0
+    commands:
+    - givekit soulcatcher {player}
+  hermit:
+    name: Набор Отшельника
+    material: amethyst_cluster
+    menu: bruhfunstashfortune:kit_hermit
+    weight: 6.0
+    commands:
+    - givekit hermit {player}
+  milkman:
+    name: Набор молочника
+    material: milk_bucket
+    menu: bruhfunstashfortune:kit_milkman
+    weight: 6.0
+    commands:
+    - givekit milkman {player}
+  crusher:
+    name: Набор Крушителя
+    material: netherite_chestplate
+    menu: bruhfunstashfortune:kit_crusher
+    weight: 4.0
+    commands:
+    - givekit КрушительБезШипов {player}

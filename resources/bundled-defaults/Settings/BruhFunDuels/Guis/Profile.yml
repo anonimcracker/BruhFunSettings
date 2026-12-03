@@ -1,0 +1,111 @@
+size: 45
+title: <b>%bruhfunsettings_theme_primary_or_cc0000%⚔%bruhfunsettings_theme_accent_or_ff6600%
+  Ваша статистика
+items:
+  a:
+    slot: 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+    material: red_stained_glass_pane
+    color: ''
+    action: ''
+  b:
+    slot: 2,3,5,6,10,11,15,16,19,25,28,29,33,34,38,39,40,41,42
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    all_flags: true
+    material: orange_stained_glass_pane
+    color: ''
+    action: ''
+  c:
+    slot: 4
+    action: back_main
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600%
+      Вернуться..'
+    lore: []
+    all_flags: true
+    material: tipped_arrow
+    color: ''
+  d:
+    slot: 13
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[☠]%bruhfunsettings_theme_accent_or_ff6600%
+      Ваша статистика'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Рейтинг:%bruhfunsettings_theme_highlight_or_ffff00% {rating}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Убийства:%bruhfunsettings_theme_highlight_or_ffff00% {kills}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Смертей:%bruhfunsettings_theme_highlight_or_ffff00% {deaths}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Сыгранно дуэлей:%bruhfunsettings_theme_highlight_or_ffff00% {games}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Побед:%bruhfunsettings_theme_highlight_or_ffff00% 0%bruhfunsettings_theme_accent_or_ff6600%
+      (0%)'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Поражений:%bruhfunsettings_theme_highlight_or_ffff00% {losses}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Ничьи:%bruhfunsettings_theme_highlight_or_ffff00% {draws}'
+    all_flags: true
+    material: player_head
+    color: ''
+    action: ''
+  e:
+    slot: 21
+    action: none
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      История Сражений'
+    lore: '%bruhfunsettings_theme_danger_or_ff0000%Пусто'
+    all_flags: true
+    material: dark_oak_sign
+    color: ''
+  f:
+    slot: 22
+    action: reset
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600%
+      Сбросить статистику'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы сбросить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%◎%bruhfunsettings_theme_text_or_ffffff%
+      Цена:%bruhfunsettings_theme_danger_or_ff0000% 24,900 ТК'
+    - '%bruhfunsettings_theme_success_or_00cc00%⛁%bruhfunsettings_theme_text_or_ffffff%
+      Баланс:%bruhfunsettings_theme_accent_or_ff6600% 0 ТК'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_cc0000%⚠%bruhfunsettings_theme_accent_or_ff6600%Недостаточно
+      токенов для оплаты'
+    all_flags: true
+    material: barrier
+    color: ''
+  g:
+    slot: 23
+    action: none
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Ваш рейтинг: {rating}'
+    lore:
+    - '%bruhfunsettings_theme_text_or_ffffff%ТОП игроков:'
+    - '%bruhfunsettings_theme_accent_or_ff6600%(1)%bruhfunsettings_theme_highlight_or_ffff00%
+      KorolNoKilled%bruhfunsettings_theme_success_or_00ff00% 202'
+    - '%bruhfunsettings_theme_accent_or_ff6600%(2)%bruhfunsettings_theme_highlight_or_ffff00%
+      Daymond28848%bruhfunsettings_theme_success_or_00ff00% 184'
+    - '%bruhfunsettings_theme_accent_or_ff6600%(3)%bruhfunsettings_theme_highlight_or_ffff00%
+      Day_Siy111%bruhfunsettings_theme_success_or_00ff00% 159'
+    - '%bruhfunsettings_theme_accent_or_ff6600%(4)%bruhfunsettings_theme_highlight_or_ffff00%
+      Measora%bruhfunsettings_theme_success_or_00ff00% 158'
+    - '%bruhfunsettings_theme_accent_or_ff6600%(5)%bruhfunsettings_theme_highlight_or_ffff00%
+      geekextasy%bruhfunsettings_theme_success_or_00ff00% 154'
+    - '%bruhfunsettings_theme_accent_or_ff6600%(6)%bruhfunsettings_theme_highlight_or_ffff00%
+      ch4rme%bruhfunsettings_theme_success_or_00ff00% 146'
+    - '%bruhfunsettings_theme_accent_or_ff6600%(7)%bruhfunsettings_theme_highlight_or_ffff00%
+      wasd_w1%bruhfunsettings_theme_success_or_00ff00% 143'
+    - '%bruhfunsettings_theme_accent_or_ff6600%(8)%bruhfunsettings_theme_highlight_or_ffff00%
+      sxm%bruhfunsettings_theme_success_or_00ff00% 141'
+    - '%bruhfunsettings_theme_accent_or_ff6600%(9)%bruhfunsettings_theme_highlight_or_ffff00%
+      saransha23%bruhfunsettings_theme_success_or_00ff00% 133'
+    - '%bruhfunsettings_theme_accent_or_ff6600%(10)%bruhfunsettings_theme_highlight_or_ffff00%
+      nonam102%bruhfunsettings_theme_success_or_00ff00% 131'
+    all_flags: true
+    material: totem_of_undying
+    color: ''

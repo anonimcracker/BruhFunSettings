@@ -1,0 +1,4 @@
+﻿enabled: true
+world: spawn
+height: 10
+command: "rtp small {player}"

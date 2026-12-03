@@ -1,0 +1,143 @@
+id: bruhfundesign:no_rp_lootbox_band_offnikov_buy
+provider: bruhfundesign:design_menu
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_accent_or_ff6600%Лутбокс: <#FF00FF>Банда оффников"
+items:
+  b:
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  c:
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  d:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться..."
+    lore: []
+    color: "#00FF6600"
+    all_flags: true
+    material: tipped_arrow
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] OpenBackMenu previous'
+  e:
+    name: "%bruhfunsettings_theme_primary_or_6600ff%[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс «<#FF00FF>Банда оффников%bruhfunsettings_theme_text_or_ffffe6%» x2"
+    lore:
+      - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+      - ""
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_ff0000%<st>9,800 ТК</st>%bruhfunsettings_theme_primary_or_00ff00%7,900 ТК"
+      - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_accent_or_ff6600%⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во: %bruhfunsettings_theme_accent_or_ff6600%2"
+    amount: 2
+    material: vault
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] MenuClick lootbox_band_offnikov_buy e'
+  f:
+    name: "%bruhfunsettings_theme_primary_or_6600ff%[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс «<#FF00FF>Банда оффников%bruhfunsettings_theme_text_or_ffffe6%» x1"
+    lore:
+      - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+      - ""
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+      - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_accent_or_ff6600%⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во: %bruhfunsettings_theme_accent_or_ff6600%1"
+    material: vault
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] MenuClick lootbox_band_offnikov_buy f'
+  g:
+    name: "%bruhfunsettings_theme_primary_or_6600ff%[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс «<#FF00FF>Банда оффников%bruhfunsettings_theme_text_or_ffffe6%» x3"
+    lore:
+      - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+      - ""
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_ff0000%<st>14,700 ТК</st>%bruhfunsettings_theme_primary_or_00ff00%12,900 ТК"
+      - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_accent_or_ff6600%⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во: %bruhfunsettings_theme_accent_or_ff6600%3"
+    amount: 3
+    material: vault
+
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] MenuClick lootbox_band_offnikov_buy g'
+animation:
+  - tick: 0
+    opcodes:
+      - sound: minecraft:block.glass.place 0.8 1.1
+  - tick: 0
+    opcodes:
+      - set: b 0
+      - sound: minecraft:block.glass.place 0.8 1.1
+  - tick: 1
+    opcodes:
+      - set: b 1,9
+  - tick: 2
+    opcodes:
+      - set: c 2,10,18
+      - set: d 4
+      - set: e 22
+      - sound: minecraft:ui.toast.in 0.5 1.3
+      - sound: minecraft:block.glass.place 0.8 1.1
+      - sound: minecraft:block.glass.place 0.8 1.1
+      - sound: minecraft:ui.toast.in 0.5 1.3
+  - tick: 3
+    opcodes:
+      - set: b 27
+      - set: f 21
+      - set: g 23
+  - tick: 5
+    opcodes:
+      - set: b 36
+      - set: c 28
+      - sound: minecraft:block.glass.place 0.8 1.1
+      - sound: minecraft:block.glass.place 0.8 1.1
+  - tick: 5
+    opcodes:
+      - set: b 37
+      - sound: minecraft:block.glass.place 0.8 1.1
+      - sound: minecraft:block.glass.place 0.8 1.1
+  - tick: 7
+    opcodes:
+      - set: c 6,38
+  - tick: 9
+    opcodes:
+      - set: b 7
+      - sound: minecraft:block.glass.place 0.8 1.1
+      - sound: minecraft:block.glass.place 0.8 1.1
+  - tick: 9
+    opcodes:
+      - set: b 8
+      - set: c 16
+      - sound: minecraft:block.glass.place 0.8 1.1
+      - sound: minecraft:block.glass.place 0.8 1.1
+  - tick: 11
+    opcodes:
+      - set: b 17
+      - sound: minecraft:block.glass.place 0.8 1.1
+  - tick: 13
+    opcodes:
+      - set: c 26,34,42
+      - sound: minecraft:block.glass.place 0.8 1.1
+  - tick: 14
+    opcodes:
+      - set: b 35,43
+      - sound: minecraft:block.glass.place 0.8 1.1
+  - tick: 15
+    opcodes:
+      - set: b 44
+  - tick: 6
+    opcodes:
+      - sound: minecraft:block.glass.place 0.8 1.1
+  - tick: 12
+    opcodes:
+      - sound: minecraft:block.glass.place 0.8 1.1

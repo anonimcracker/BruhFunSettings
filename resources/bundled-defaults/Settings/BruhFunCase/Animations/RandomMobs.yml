@@ -1,0 +1,108 @@
+
+id: randmobs
+type: randmobs
+name: 'Случайные мобы'
+
+auto-open: default
+
+settings:
+  title:
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Ударь моба!'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+    delay: 0
+
+  hide-block: false
+  hide-hologram: true
+  bar-lead: 0
+
+  hit-sound: 'ENTITY_PLAYER_ATTACK_NODAMAGE PLAYERS 1 1'
+
+  mobs:
+    - ZOMBIE
+    - ZOMBIE_VILLAGER
+    - DROWNED
+    - SKELETON
+    - STRAY
+    - PILLAGER
+
+  native-sounds:
+    ZOMBIE:
+      ambient: 'ENTITY_ZOMBIE_AMBIENT HOSTILE 1 0.85-1.18'
+      death: 'ENTITY_ZOMBIE_DEATH HOSTILE 1 0.85-1.18'
+    ZOMBIE_VILLAGER:
+      ambient: 'ENTITY_ZOMBIE_VILLAGER_AMBIENT HOSTILE 1 0.85-1.18'
+      death: 'ENTITY_ZOMBIE_VILLAGER_DEATH HOSTILE 1 0.85-1.18'
+    DROWNED:
+      ambient: 'ENTITY_DROWNED_AMBIENT HOSTILE 1 0.85-1.18'
+      death: 'ENTITY_DROWNED_DEATH HOSTILE 1 0.85-1.18'
+    SKELETON:
+      ambient: 'ENTITY_SKELETON_AMBIENT HOSTILE 1 0.85-1.18'
+      death: 'ENTITY_SKELETON_DEATH HOSTILE 1 0.85-1.18'
+    STRAY:
+      ambient: 'ENTITY_STRAY_AMBIENT HOSTILE 1 0.85-1.18'
+      death: 'ENTITY_STRAY_DEATH HOSTILE 1 0.85-1.18'
+    PILLAGER:
+      ambient: 'ENTITY_PILLAGER_AMBIENT HOSTILE 1 0.85-1.18'
+      death: 'ENTITY_PILLAGER_DEATH HOSTILE 1 0.85-1.18'
+
+  positions:
+    - { x: 1, y: 0, z: 3 }
+    - { x: -1, y: 0, z: 3 }
+    - { x: -3, y: 0, z: 1 }
+    - { x: -3, y: 0, z: -1 }
+    - { x: -1, y: 0, z: -3 }
+    - { x: 1, y: 0, z: -3 }
+    - { x: 3, y: 0, z: -1 }
+    - { x: 3, y: 0, z: 1 }
+
+  mob:
+    no-ai: true
+    look-at: CASE_CENTER
+    look-update: ONCE_ON_SPAWN
+    look-period: 1
+    look-radius: 8
+    eye-height: 1.74
+    look-pitch: false
+    helmet: GOLDEN_HELMET
+    helmet-delay: 150
+    helmet-skip: [ PILLAGER ]
+    ambient: NATIVE
+    ambient-delay: 500
+    ambient-period: 500
+
+  spawn:
+    delay: 185
+    sound: 'BLOCK_GILDED_BLACKSTONE_FALL MASTER 1 0.5 at=BLOCK_CORNER'
+
+  select:
+    timeout: 10000
+    particle: 'FLAME 50 speed=0.4 offset-y=0.5'
+
+  death:
+    sound: NATIVE
+    meta-delay: 1
+    corpse-ticks: 20
+
+  prize:
+    offset: { x: 0, y: 0.5, z: 0 }
+    no-motion: true
+    name-visible: true
+
+  outline:
+    enabled: true
+    only-chosen: true
+    particle: FLAME
+    mode: RANDOM_EDGES
+    points-per-tick: 4
+    period: 1
+    y: 0
+    delay: 50
+    until-end: true
+
+  finish:
+    driven-by-subclass: false
+    idle: 2500
+    before-end: 3500

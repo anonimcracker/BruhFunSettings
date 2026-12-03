@@ -1,0 +1,213 @@
+id: bruhfunsettings:chat2
+provider: bruhfunsettings:settings
+type: chest
+size: 54
+title: <font:minecraft:settings>%bruhfunsettings_theme_title%0A<white>1c1{summoned_events}1{server_events}1{ad_chat}1N2z2b</white></font>
+items:
+  filler:
+    slot: 0,1,2
+    name: ' '
+    lore: []
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+  nav_social:
+    slot: 9,10,11
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Соц. взаимодействия'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:social'
+  nav_sound:
+    slot: 18,19,20
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Звуки'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:sound'
+  nav_loot:
+    slot: 27,28,29
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Сервер'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:loot'
+  nav_visual:
+    slot: 36,37,38
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Визуал'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:visual'
+  nav_time:
+    slot: 45,46,47,48,49,50,51,52,53
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Погода и время'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:time'
+  prev_page:
+    slot: 39,40
+    priority: 10
+    name: '%bruhfunsettings_theme_primary%[←]%bruhfunsettings_theme_accent% Предыдущая страница'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы перейти'
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:chat'
+  censorship:
+    slot: 34,35
+    name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+    lore:
+    - '%bruhfunsettings_theme_highlight_or_ffff00% ⚠%bruhfunsettings_theme_text% В разработке'
+    - ''
+    - '%bruhfunsettings_theme_muted%Скрытие/отображение матов'
+    - '%bruhfunsettings_theme_muted%и нецензурных слов в чате'
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+  next_page:
+    slot: 43,44
+    priority: 10
+    name: '%bruhfunsettings_theme_primary%[→]%bruhfunsettings_theme_accent% Следующая страница'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы перейти'
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:chat3'
+SettingsItem:
+  summoned_events:
+    default: 1
+    slot: 7,8
+    binding: bruhfunevents_summoned_msg
+    '0':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: H
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_success%включить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Уведомления о появлении'
+      - '%bruhfunsettings_theme_muted%ивентов, призванных игроками'
+    '1':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: I
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_success%[Включено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_danger%отключить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Уведомления о появлении'
+      - '%bruhfunsettings_theme_muted%ивентов, призванных игроками'
+  server_events:
+    default: 1
+    slot: 16,17
+    binding: bruhfunevents_server_msg
+    '0':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: J
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_success%включить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Уведомления о появлении'
+      - '%bruhfunsettings_theme_muted%регулярных ивентов от сервера'
+    '1':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: K
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_success%[Включено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_danger%отключить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Уведомления о появлении'
+      - '%bruhfunsettings_theme_muted%регулярных ивентов от сервера'
+  ad_chat:
+    default: 1
+    slot: 25,26
+    binding: perm:chatty.notification.chat.default
+    '1':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: M
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_success%[Включено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_danger%отключить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Регулярные сообщения'
+      - '%bruhfunsettings_theme_muted%про функции и услуги сервера'
+    '2':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: L
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_success%включить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Регулярные сообщения'
+      - '%bruhfunsettings_theme_muted%про функции и услуги сервера'

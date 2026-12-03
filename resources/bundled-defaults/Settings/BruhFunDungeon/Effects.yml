@@ -1,0 +1,362 @@
+Constants:
+  FlySlowListener:
+    MIN_SPEED: 0.0001
+    SPEED_EPSILON: 0.0005
+  MysticChestListener:
+    SCAN_RADIUS: 1
+  TrialSpawnerListener:
+    SOUND_STOP_RANGE: 24.0
+  EnderDungeonManager:
+    RELEASE_GRACE_TICKS: 8
+    COMPLETE_LOCK_TICKS: 100
+Profiles:
+  DungeonEffects:
+    vault:
+      flash:
+        particle: FLASH
+        count: 1
+        spread-x: 0.0
+        spread-y: 0.0
+        spread-z: 0.0
+        speed: 0.0
+        red: 255
+        green: 255
+        blue: 255
+      happy_villager:
+        particle: HAPPY_VILLAGER
+        count: 8
+        spread-x: 0.3
+        spread-y: 0.35
+        spread-z: 0.3
+        speed: 0.0
+      end_rod:
+        particle: END_ROD
+        count: 0
+        spread-x: 0
+        spread-y: 1
+        spread-z: 2
+        speed: 0.2
+    chest:
+      happy_villager:
+        particle: HAPPY_VILLAGER
+        position-offset:
+          x: 0.5
+          y: 0.8
+          z: 0.5
+        count: 12
+        spread-x: 0.3
+        spread-y: 0.4
+        spread-z: 0.3
+        speed: 0.0
+      block_vault_open_shutter:
+        position-offset:
+          x: 0.5
+          y: 0.5
+          z: 0.5
+        sound: BLOCK_VAULT_OPEN_SHUTTER
+        category: MASTER
+        volume: 1.0
+        pitch: 1.0
+    activate:
+      trial_spawner_detection:
+        particle: TRIAL_SPAWNER_DETECTION
+        count: 30
+        spread-x: 0.4
+        spread-y: 0.5
+        spread-z: 0.4
+        speed: 0.02
+      end_rod:
+        particle: END_ROD
+        count: 20
+        spread-x: 0.3
+        spread-y: 0.5
+        spread-z: 0.3
+        speed: 0.05
+      block_trial_spawner_detect_player:
+        sound: BLOCK_TRIAL_SPAWNER_DETECT_PLAYER
+        category: MASTER
+        volume: 1.0
+        pitch: 1.0
+      block_trial_spawner_open_shutter:
+        sound: BLOCK_TRIAL_SPAWNER_OPEN_SHUTTER
+        category: MASTER
+        volume: 1.0
+        pitch: 1.0
+    active:
+      witch:
+        particle: WITCH
+        count: 4
+        spread-x: 0.3
+        spread-y: 0.4
+        spread-z: 0.3
+        speed: 0.0
+      trial_spawner_detection:
+        particle: TRIAL_SPAWNER_DETECTION
+        count: 6
+        spread-x: 0.35
+        spread-y: 0.4
+        spread-z: 0.35
+        speed: 0.01
+      block_trial_spawner_ambient:
+        sound: BLOCK_TRIAL_SPAWNER_AMBIENT
+        category: MASTER
+        volume: 0.6
+        pitch: 1.0
+    trajectory:
+      end_rod:
+        particle: END_ROD
+        y:
+          base: 8.0
+          step: 1.0
+        count: 1
+        spread-x: 0.0
+        spread-y: 0.0
+        spread-z: 0.0
+        speed: 0.0
+  EnderBrushPacketListener:
+    onInteract:
+      scheduler:
+        delay: 1
+        period: 1
+  MysticChestListener:
+    onInteract:
+      block_chest_locked:
+        sound: BLOCK_CHEST_LOCKED
+        category: MASTER
+        volume: 1.0
+        pitch: 1.0
+  TrialMobDeaths:
+    startRewards:
+      block_trial_spawner_eject_item:
+        sound: BLOCK_TRIAL_SPAWNER_EJECT_ITEM
+        volume: 0.9
+        pitch: 1.0
+  TrialSpawnAnimation:
+    start:
+      scheduler:
+        delay: 1
+        period: 1
+  TrialSpawnerListener:
+    onHit:
+      scheduler:
+        delay: 20
+        period: 20
+  TrialViewHold:
+    startViewHold:
+      scheduler:
+        delay: 1
+        period: 1
+    forceCooldown:
+      scheduler:
+        delay: 1
+    playSound:
+      sound:
+        position-offset:
+          x: 0.5
+          y: 0.8
+          z: 0.5
+        category: BLOCKS
+  DungeonTickDriver:
+    start:
+      scheduler:
+        delay: 20
+        period: 1
+  EnderDungeonManager:
+    startSessionTask:
+      scheduler:
+        delay: 1
+        period: 1
+    startRecoveryTask:
+      scheduler:
+        delay: 20
+        period: 20
+  EnderSessionTicks:
+    animate:
+      item_brush_brushing_sand:
+        sound: ITEM_BRUSH_BRUSHING_SAND
+        volume: 0.8
+        pitch: 1.0
+      block:
+        particle: BLOCK
+        count: 8
+        spread-x: 0.3
+        spread-y: 0.15
+        spread-z: 0.3
+        speed: 0.02
+    complete:
+      item_brush_brushing_sand_complete:
+        sound: ITEM_BRUSH_BRUSHING_SAND_COMPLETE
+        volume: 1.0
+        pitch: 1.0
+  RecoveryManager:
+    onBreak:
+      scheduler:
+        delay: 1
+  DungeonVerification:
+    schedule:
+      scheduler:
+        delay: 1
+  Paster:
+    driveOperation:
+      scheduler:
+        delay: 1
+        period: 1
+Schema:
+  Integers:
+  - Constants.MysticChestListener.SCAN_RADIUS
+  - Profiles.DungeonEffects.activate.end_rod.count
+  - Profiles.DungeonEffects.activate.trial_spawner_detection.count
+  - Profiles.DungeonEffects.active.trial_spawner_detection.count
+  - Profiles.DungeonEffects.active.witch.count
+  - Profiles.DungeonEffects.chest.happy_villager.count
+  - Profiles.DungeonEffects.trajectory.end_rod.count
+  - Profiles.DungeonEffects.vault.end_rod.count
+  - Profiles.DungeonEffects.vault.end_rod.spread-x
+  - Profiles.DungeonEffects.vault.end_rod.spread-y
+  - Profiles.DungeonEffects.vault.end_rod.spread-z
+  - Profiles.DungeonEffects.vault.flash.count
+  - Profiles.DungeonEffects.vault.happy_villager.count
+  - Profiles.EnderSessionTicks.animate.block.count
+  Longs:
+  - Constants.EnderDungeonManager.COMPLETE_LOCK_TICKS
+  - Constants.EnderDungeonManager.RELEASE_GRACE_TICKS
+  - Profiles.DungeonTickDriver.start.scheduler.delay
+  - Profiles.DungeonTickDriver.start.scheduler.period
+  - Profiles.DungeonVerification.schedule.scheduler.delay
+  - Profiles.EnderBrushPacketListener.onInteract.scheduler.delay
+  - Profiles.EnderBrushPacketListener.onInteract.scheduler.period
+  - Profiles.EnderDungeonManager.startRecoveryTask.scheduler.delay
+  - Profiles.EnderDungeonManager.startRecoveryTask.scheduler.period
+  - Profiles.EnderDungeonManager.startSessionTask.scheduler.delay
+  - Profiles.EnderDungeonManager.startSessionTask.scheduler.period
+  - Profiles.Paster.driveOperation.scheduler.delay
+  - Profiles.Paster.driveOperation.scheduler.period
+  - Profiles.RecoveryManager.onBreak.scheduler.delay
+  - Profiles.TrialSpawnAnimation.start.scheduler.delay
+  - Profiles.TrialSpawnAnimation.start.scheduler.period
+  - Profiles.TrialSpawnerListener.onHit.scheduler.delay
+  - Profiles.TrialSpawnerListener.onHit.scheduler.period
+  - Profiles.TrialViewHold.forceCooldown.scheduler.delay
+  - Profiles.TrialViewHold.startViewHold.scheduler.delay
+  - Profiles.TrialViewHold.startViewHold.scheduler.period
+  - Defaults.MysticChestListener.onInteract.MysticChest.NormalOpenSeconds
+  - Defaults.TrialSpawnerListener.onHit.TrialSettings.DurationSeconds
+  Decimals:
+  - Constants.FlySlowListener.MIN_SPEED
+  - Constants.FlySlowListener.SPEED_EPSILON
+  - Constants.TrialSpawnerListener.SOUND_STOP_RANGE
+  - Profiles.DungeonEffects.activate.block_trial_spawner_detect_player.pitch
+  - Profiles.DungeonEffects.activate.block_trial_spawner_detect_player.volume
+  - Profiles.DungeonEffects.activate.block_trial_spawner_open_shutter.pitch
+  - Profiles.DungeonEffects.activate.block_trial_spawner_open_shutter.volume
+  - Profiles.DungeonEffects.activate.end_rod.speed
+  - Profiles.DungeonEffects.activate.end_rod.spread-x
+  - Profiles.DungeonEffects.activate.end_rod.spread-y
+  - Profiles.DungeonEffects.activate.end_rod.spread-z
+  - Profiles.DungeonEffects.activate.trial_spawner_detection.speed
+  - Profiles.DungeonEffects.activate.trial_spawner_detection.spread-x
+  - Profiles.DungeonEffects.activate.trial_spawner_detection.spread-y
+  - Profiles.DungeonEffects.activate.trial_spawner_detection.spread-z
+  - Profiles.DungeonEffects.active.block_trial_spawner_ambient.pitch
+  - Profiles.DungeonEffects.active.block_trial_spawner_ambient.volume
+  - Profiles.DungeonEffects.active.trial_spawner_detection.speed
+  - Profiles.DungeonEffects.active.trial_spawner_detection.spread-x
+  - Profiles.DungeonEffects.active.trial_spawner_detection.spread-y
+  - Profiles.DungeonEffects.active.trial_spawner_detection.spread-z
+  - Profiles.DungeonEffects.active.witch.speed
+  - Profiles.DungeonEffects.active.witch.spread-x
+  - Profiles.DungeonEffects.active.witch.spread-y
+  - Profiles.DungeonEffects.active.witch.spread-z
+  - Profiles.DungeonEffects.chest.block_vault_open_shutter.pitch
+  - Profiles.DungeonEffects.chest.block_vault_open_shutter.position-offset.x
+  - Profiles.DungeonEffects.chest.block_vault_open_shutter.position-offset.y
+  - Profiles.DungeonEffects.chest.block_vault_open_shutter.position-offset.z
+  - Profiles.DungeonEffects.chest.block_vault_open_shutter.volume
+  - Profiles.DungeonEffects.chest.happy_villager.position-offset.x
+  - Profiles.DungeonEffects.chest.happy_villager.position-offset.y
+  - Profiles.DungeonEffects.chest.happy_villager.position-offset.z
+  - Profiles.DungeonEffects.chest.happy_villager.speed
+  - Profiles.DungeonEffects.chest.happy_villager.spread-x
+  - Profiles.DungeonEffects.chest.happy_villager.spread-y
+  - Profiles.DungeonEffects.chest.happy_villager.spread-z
+  - Profiles.DungeonEffects.trajectory.end_rod.speed
+  - Profiles.DungeonEffects.trajectory.end_rod.spread-x
+  - Profiles.DungeonEffects.trajectory.end_rod.spread-y
+  - Profiles.DungeonEffects.trajectory.end_rod.spread-z
+  - Profiles.DungeonEffects.trajectory.end_rod.y.base
+  - Profiles.DungeonEffects.trajectory.end_rod.y.step
+  - Profiles.DungeonEffects.vault.end_rod.speed
+  - Profiles.DungeonEffects.vault.flash.speed
+  - Profiles.DungeonEffects.vault.flash.spread-x
+  - Profiles.DungeonEffects.vault.flash.spread-y
+  - Profiles.DungeonEffects.vault.flash.spread-z
+  - Profiles.DungeonEffects.vault.happy_villager.speed
+  - Profiles.DungeonEffects.vault.happy_villager.spread-x
+  - Profiles.DungeonEffects.vault.happy_villager.spread-y
+  - Profiles.DungeonEffects.vault.happy_villager.spread-z
+  - Profiles.EnderSessionTicks.animate.block.speed
+  - Profiles.EnderSessionTicks.animate.block.spread-x
+  - Profiles.EnderSessionTicks.animate.block.spread-y
+  - Profiles.EnderSessionTicks.animate.block.spread-z
+  - Profiles.EnderSessionTicks.animate.item_brush_brushing_sand.pitch
+  - Profiles.EnderSessionTicks.animate.item_brush_brushing_sand.volume
+  - Profiles.EnderSessionTicks.complete.item_brush_brushing_sand_complete.pitch
+  - Profiles.EnderSessionTicks.complete.item_brush_brushing_sand_complete.volume
+  - Profiles.MysticChestListener.onInteract.block_chest_locked.pitch
+  - Profiles.MysticChestListener.onInteract.block_chest_locked.volume
+  - Profiles.TrialMobDeaths.startRewards.block_trial_spawner_eject_item.pitch
+  - Profiles.TrialMobDeaths.startRewards.block_trial_spawner_eject_item.volume
+  - Profiles.TrialViewHold.playSound.sound.position-offset.x
+  - Profiles.TrialViewHold.playSound.sound.position-offset.y
+  - Profiles.TrialViewHold.playSound.sound.position-offset.z
+  - Defaults.MysticChestView.tick.MysticChest.OpenHologramHeight
+  Flags:
+  - Defaults.Placement.regenerateOnEnable.dynamic-key
+  Particles:
+  - Profiles.DungeonEffects.activate.end_rod.particle
+  - Profiles.DungeonEffects.activate.trial_spawner_detection.particle
+  - Profiles.DungeonEffects.active.trial_spawner_detection.particle
+  - Profiles.DungeonEffects.active.witch.particle
+  - Profiles.DungeonEffects.chest.happy_villager.particle
+  - Profiles.DungeonEffects.trajectory.end_rod.particle
+  - Profiles.DungeonEffects.vault.end_rod.particle
+  - Profiles.DungeonEffects.vault.flash.particle
+  - Profiles.DungeonEffects.vault.happy_villager.particle
+  - Profiles.EnderSessionTicks.animate.block.particle
+  Sounds:
+  - Profiles.DungeonEffects.activate.block_trial_spawner_detect_player.sound
+  - Profiles.DungeonEffects.activate.block_trial_spawner_open_shutter.sound
+  - Profiles.DungeonEffects.active.block_trial_spawner_ambient.sound
+  - Profiles.DungeonEffects.chest.block_vault_open_shutter.sound
+  - Profiles.EnderSessionTicks.animate.item_brush_brushing_sand.sound
+  - Profiles.EnderSessionTicks.complete.item_brush_brushing_sand_complete.sound
+  - Profiles.MysticChestListener.onInteract.block_chest_locked.sound
+  - Profiles.TrialMobDeaths.startRewards.block_trial_spawner_eject_item.sound
+  Categories:
+  - Profiles.DungeonEffects.activate.block_trial_spawner_detect_player.category
+  - Profiles.DungeonEffects.activate.block_trial_spawner_open_shutter.category
+  - Profiles.DungeonEffects.active.block_trial_spawner_ambient.category
+  - Profiles.DungeonEffects.chest.block_vault_open_shutter.category
+  - Profiles.MysticChestListener.onInteract.block_chest_locked.category
+  - Profiles.TrialViewHold.playSound.sound.category
+  SoundLists: []
+  MaterialLists: []
+  Dust: []
+  Strings: []
+  Nullables: []
+Defaults:
+  MysticChestListener:
+    onInteract:
+      MysticChest:
+        NormalOpenSeconds: 1800
+  MysticChestView:
+    tick:
+      MysticChest:
+        OpenHologramHeight: 1.0
+  TrialSpawnerListener:
+    onHit:
+      TrialSettings:
+        DurationSeconds: 200
+  Placement:
+    regenerateOnEnable:
+      dynamic-key: false

@@ -1,0 +1,189 @@
+items:
+  lazurit:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#174AD3>Лазурит"
+    plain: Лазурит
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#174AD3>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_tropical_jungle
+    button: ac
+  rostok:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#99FF99>Росток"
+    plain: Росток
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#99FF99>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_tropical_jungle
+    button: e
+  klever:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#00CC00>Клевер"
+    plain: Клевер
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#00CC00>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_tropical_jungle
+    button: g
+  hvoia:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#26733D>Хвоя"
+    plain: Хвоя
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#26733D>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_tropical_jungle
+    button: h
+  neon:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#33FF33>Неон"
+    plain: Неон
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#33FF33>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_tropical_jungle
+    button: i
+  myata:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#99FFD6>Мята"
+    plain: Мята
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#99FFD6>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_tropical_jungle
+    button: k
+  briz:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#B3F0FF>Бриз"
+    plain: Бриз
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#B3F0FF>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_tropical_jungle
+    button: l
+  zhadeit:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#1AFFA3>Жадеит"
+    plain: Жадеит
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#1AFFA3>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_tropical_jungle
+    button: m
+  laguna:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#00CC7A>Лагуна"
+    plain: Лагуна
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#00CC7A>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_tropical_jungle
+    button: n
+  akvamarin:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#00B8E6>Аквамарин"
+    plain: Аквамарин
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#00B8E6>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_tropical_jungle
+    button: o
+  salatovyy:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#66FF33>Салатовый"
+    plain: Салатовый
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#66FF33>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_tropical_jungle
+    button: p
+  fistashka:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#B3FF99>Фисташка"
+    plain: Фисташка
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#B3FF99>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_tropical_jungle
+    button: q
+  tiffani:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#009999>Тиффани"
+    plain: Тиффани
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#009999>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_tropical_jungle
+    button: r
+  malahit:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#39E600>Малахит"
+    plain: Малахит
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#39E600>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_tropical_jungle
+    button: s
+  mojito:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Цвет: <gradient:#C3E320:#8CFF61>Мохито</gradient>"
+    plain: Мохито
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#C3E320:#8CFF61>"
+    material: amethyst_shard
+    price: 43900
+    menu: lootbox_tropical_jungle
+    button: t
+  cian:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#00CCFF>Циан"
+    plain: Циан
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#00CCFF>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_tropical_jungle
+    button: v
+  sorrel:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Цвет: <gradient:#83FF00:#19E500>Щавель</gradient>"
+    plain: Щавель
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#83FF00:#19E500>"
+    material: amethyst_shard
+    price: 43900
+    menu: lootbox_tropical_jungle
+    button: w
+  morskaya_volna:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Цвет: <#31B997>Морская волна"
+    plain: Морская волна
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<#31B997>"
+    material: amethyst_shard
+    price: 27900
+    menu: lootbox_tropical_jungle
+    button: x
+  lazurnyy:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Цвет: <gradient:#20CEE3:#3476FF>Лазурный</gradient>"
+    plain: Лазурный
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#20CEE3:#3476FF>"
+    material: amethyst_shard
+    price: 43900
+    menu: lootbox_tropical_jungle
+    button: y
+  flora:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient><#FFFFE6>Цвет: <gradient:#90FF2C:#CFFFD4>Фло</gradient><#87DDEA>р<#3EBBFF>а"
+    plain: Флора
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    color: "<gradient:#90FF2C:#CFFFD4>"
+    material: amethyst_shard
+    menu: lootbox_tropical_jungle
+    button: z
+  sapphire:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Цвет: <#2A9CF4>Сапфир"
+    plain: Сапфир
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<#2A9CF4>"
+    material: amethyst_shard
+    price: 12900
+    menu: lootbox_tropical_jungle
+    button: u

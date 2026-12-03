@@ -1,0 +1,89 @@
+id: bruhfundesign:my_lootboxes
+provider: bruhfundesign:design_menu
+type: chest
+size: 54
+title: "<font:minecraft:design>%bruhfunsettings_theme_title%0A<white>1W2z2O</white></font>"
+dynamic:
+  source: owned_lootboxes
+  onlyOwned: false
+  slots:
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+  template:
+    name: "{lootboxName}"
+    lore:
+      - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть"
+      - ""
+      - "%bruhfunsettings_theme_accent_or_ff6600%[Шифт+ЛКМ]%bruhfunsettings_theme_text_or_ffffe6% Посмотреть содержимое"
+      - ""
+      - "%bruhfunsettings_theme_accent_or_ff6600%[ПКМ]%bruhfunsettings_theme_text_or_ffffe6% Забрать билет предметом"
+      - ""
+      - "%bruhfunsettings_theme_accent_or_ff6600%⚕ %bruhfunsettings_theme_text_or_ffffe6% Ключей: %bruhfunsettings_theme_highlight_or_ffff00%{keys}"
+    model_data:
+      floats: 149.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] OpenCase {lootboxId}'
+    on_shift_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] PreviewCase {lootboxId}'
+    on_right_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] TakeKey {lootboxId}'
+items:
+  shop:
+    slot: 48,49,50
+    name: "%bruhfunsettings_theme_primary_or_00ff00%[Магазин лутбоксов]"
+    lore:
+      - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+      - ""
+      - "%bruhfunsettings_theme_text_or_ffffe6%За %bruhfunsettings_theme_highlight_or_ffff00%Токены%bruhfunsettings_theme_text_or_ffffe6% можно купить"
+      - "%bruhfunsettings_theme_highlight_or_ffff00%лутбоксы%bruhfunsettings_theme_text_or_ffffe6%."
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[OPEN] bruhfundesign:customization'
+
+menu-events:
+  on_open:
+  - sound: minecraft:ui.button.click 1.0 1.0

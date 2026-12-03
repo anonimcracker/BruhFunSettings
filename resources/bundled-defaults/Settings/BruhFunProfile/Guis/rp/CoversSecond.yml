@@ -1,0 +1,160 @@
+id: 'bruhfunprofile:covers_second'
+provider: 'bruhfunprofile:covers_second'
+type: chest
+size: 45
+title: "<font:minecraft:profile>%bruhfunsettings_theme_title%0A<white>1E2z2I</white></font>"
+
+defaults:
+  cover: &cover
+    material: paper
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[✦]%bruhfunsettings_theme_accent_or_ff6600% {ОбложкаНазвание}'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы {ОбложкаДействие}'
+      - '{ОбложкаЛор}'
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+    all_flags: true
+    on_left_click:
+      commands:
+        - '[PLUGIN] Cover {ID}'
+    on_shift_left_click:
+      commands:
+        - '[PLUGIN] CoverFast {ID}'
+
+items:
+  chill:
+    slot: 1
+    args: { ID: chill }
+    <<+: *cover
+
+  storm:
+    slot: 2
+    args: { ID: storm }
+    <<+: *cover
+
+  full_moon:
+    slot: 3
+    args: { ID: full_moon }
+    <<+: *cover
+
+  forgotten_gundam:
+    slot: 4
+    args: { ID: forgotten_gundam }
+    <<+: *cover
+
+  stardust:
+    slot: 5
+    args: { ID: stardust }
+    <<+: *cover
+
+  nostalgia:
+    slot: 6
+    args: { ID: nostalgia }
+    <<+: *cover
+
+  caramel:
+    slot: 7
+    args: { ID: caramel }
+    <<+: *cover
+
+  silk:
+    slot: 10
+    args: { ID: silk }
+    <<+: *cover
+
+  retro_waves:
+    slot: 11
+    args: { ID: retro_waves }
+    <<+: *cover
+
+  northern_lights:
+    slot: 12
+    args: { ID: northern_lights }
+    <<+: *cover
+
+  fox_glade:
+    slot: 13
+    args: { ID: fox_glade }
+    <<+: *cover
+
+  cat_and_ramen:
+    slot: 14
+    args: { ID: cat_and_ramen }
+    <<+: *cover
+
+  star_whale:
+    slot: 15
+    args: { ID: star_whale }
+    <<+: *cover
+
+  sky_turtle:
+    slot: 16
+    args: { ID: sky_turtle }
+    <<+: *cover
+
+  fujiko:
+    slot: 19
+    args: { ID: fujiko }
+    <<+: *cover
+
+  hikari:
+    slot: 20
+    args: { ID: hikari }
+    <<+: *cover
+
+  ginko:
+    slot: 21
+    args: { ID: ginko }
+    <<+: *cover
+
+  snow_leopard_sunset:
+    slot: 22
+    args: { ID: snow_leopard_sunset }
+    <<+: *cover
+
+  prev:
+    slot: 38
+    material: paper
+    model_data: {floats: 59.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[<]%bruhfunsettings_theme_accent_or_ff6600% Предыдущая страница'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚕%bruhfunsettings_theme_text_or_ffffe6% Страница: %bruhfunsettings_theme_highlight_or_ffff00%2%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%2'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Page 1'
+
+  next:
+    slot: 42
+    material: paper
+    model_data: {floats: 21.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[>]%bruhfunsettings_theme_accent_or_ff6600% Следующая страница'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚕%bruhfunsettings_theme_text_or_ffffe6% Страница: %bruhfunsettings_theme_highlight_or_ffff00%2%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%2'
+    all_flags: true
+
+  back:
+    slot: 40
+    material: paper
+    model_data: {floats: 173.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы вернуться'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Back'
+
+menu-events:
+  on_open:
+    commands:
+      - sound: 'minecraft:ui.button.click 1.0 1.0'

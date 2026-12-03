@@ -1,0 +1,34 @@
+Vote:
+  Started:
+  - ' %bruhfunsettings_theme_border_or_6b00c1%╔%bruhfunsettings_theme_border_or_7700c0%═%bruhfunsettings_theme_border_or_8300bf%═%bruhfunsettings_theme_border_or_8f00be%╦%bruhfunsettings_theme_border_or_9b00bd%═%bruhfunsettings_theme_border_or_a700bc%═%bruhfunsettings_theme_border_or_b300bb%╦%bruhfunsettings_theme_border_or_bf00ba%═%bruhfunsettings_theme_border_or_cb00b9%═%bruhfunsettings_theme_border_or_d700b8%╦%bruhfunsettings_theme_border_or_e300b7%═%bruhfunsettings_theme_border_or_ef00b6%═%bruhfunsettings_theme_border_or_fb00b5%╦%bruhfunsettings_theme_border_or_ef00b6%═%bruhfunsettings_theme_border_or_e300b7%═%bruhfunsettings_theme_border_or_d700b8%╦%bruhfunsettings_theme_border_or_cb00b9%═%bruhfunsettings_theme_border_or_bf00ba%═%bruhfunsettings_theme_border_or_b300bb%╦%bruhfunsettings_theme_border_or_a700bc%═%bruhfunsettings_theme_border_or_9b00bd%═%bruhfunsettings_theme_border_or_8f00be%╦%bruhfunsettings_theme_border_or_8300bf%═%bruhfunsettings_theme_border_or_7700c0%═%bruhfunsettings_theme_border_or_6b00c1%╗'
+  - ' %bruhfunsettings_theme_border_or_6b00c1%║'
+  - ' %bruhfunsettings_theme_border_or_6b00c1%║%bruhfunsettings_theme_text_or_ffffe6%     %bruhfunsettings_theme_accent_or_fd00ff%<obf>|||</obf>%bruhfunsettings_theme_accent_or_fd00ff%  [Голосование]   %bruhfunsettings_theme_accent_or_fd00ff%<obf>|||</obf>'
+  - ' %bruhfunsettings_theme_border_or_6b00c1%║%bruhfunsettings_theme_text_or_ffffe6%   Голосование за следующий ивент'
+  - ' %bruhfunsettings_theme_border_or_6b00c1%║%bruhfunsettings_theme_text_or_ffffe6%   Нажми и голосуй: %bruhfunsettings_theme_accent_or_fd00ff%<hover:show_text:''%bruhfunsettings_theme_primary_or_red%Нажмите,
+    %bruhfunsettings_theme_highlight_or_gold%чтобы открыть меню.''><click:run_command:''/event vote''>[Голосовать]</click></hover>'
+  - ' %bruhfunsettings_theme_border_or_6b00c1%║'
+  - ' %bruhfunsettings_theme_border_or_6b00c1%╚%bruhfunsettings_theme_border_or_7700c0%═%bruhfunsettings_theme_border_or_8300bf%═%bruhfunsettings_theme_border_or_8f00be%╩%bruhfunsettings_theme_border_or_9b00bd%═%bruhfunsettings_theme_border_or_a700bc%═%bruhfunsettings_theme_border_or_b300bb%╩%bruhfunsettings_theme_border_or_bf00ba%═%bruhfunsettings_theme_border_or_cb00b9%═%bruhfunsettings_theme_border_or_d700b8%╩%bruhfunsettings_theme_border_or_e300b7%═%bruhfunsettings_theme_border_or_ef00b6%═%bruhfunsettings_theme_border_or_fb00b5%╩%bruhfunsettings_theme_border_or_ef00b6%═%bruhfunsettings_theme_border_or_e300b7%═%bruhfunsettings_theme_border_or_d700b8%╩%bruhfunsettings_theme_border_or_cb00b9%═%bruhfunsettings_theme_border_or_bf00ba%═%bruhfunsettings_theme_border_or_b300bb%╩%bruhfunsettings_theme_border_or_a700bc%═%bruhfunsettings_theme_border_or_9b00bd%═%bruhfunsettings_theme_border_or_8f00be%╩%bruhfunsettings_theme_border_or_8300bf%═%bruhfunsettings_theme_border_or_7700c0%═%bruhfunsettings_theme_border_or_6b00c1%╝'
+  Not: '%bruhfunsettings_theme_primary_or_red%Нет голосований'
+  Results:
+    Header:
+    - '%bruhfunsettings_theme_primary%[Голосование завершено]'
+    - '%bruhfunsettings_theme_text%Шансы выбора следующего ивента:'
+    Line: '%bruhfunsettings_theme_muted%#{Place} %bruhfunsettings_theme_text%{Name} %bruhfunsettings_theme_accent%— {Percent}%'
+    Order:
+    - Deathchest
+    - Meteorite
+    - Beacon
+    - Volcano
+    - Geyser
+    - Adrez
+Adrez:
+  PointSaved: <#6b00c1>точка {key} сохранена
+  PointSaveFailed: '<#6b00c1>не удалось сохранить точку: {error}'
+EndAdmin:
+  AlreadyRunning: эндер-ивент уже запущен
+  StartFailed: не удалось запустить эндер-ивент
+  NotRunning: эндер-ивент сейчас не идёт
+  OnlinePlayer: укажи игрока онлайн
+  NoEggLocation: точка падения яйца недоступна
+  Unavailable: эндер-ивент недоступен
+  Usage: /bruhfunevents start {event}

@@ -1,0 +1,22 @@
+enabled: true
+messages:
+  no-permission: "&cУ вас нет прав на эту команду."
+  usage-command: "&8[#fa7e01Слежки&8]\n#fa7e01/spec go [Игрок] [Причина] #fafae2- Начать слежку\n#fa7e01/spec off #fafae2- Закончить слежку"
+  usage-start: "&8[#fa7e01Слежки&8] #fafae2Вы не ввели никнейм или причину."
+  started-spectating: "&8[#fa7e01{time}&8] #fafae2Начата слежка за игроком #fa7e01{offender}#fafae2. #33fa32Включите #fafae2запись экрана!"
+  finished-spectating: "&8[#fa7e01{time}&8] #fafae2Окончена слежка за игроком #fa7e01{offender}#fafae2. #fa0001Отключите #fafae2запись экрана!"
+  not-too-far: "&8[#fa7e01Слежки&8] #fafae2Нельзя отлететь слишком далеко."
+  no-spectating-now: "&8[#fa7e01Слежки&8] #fafae2Вы не можете следить, когда уже следите."
+  no-self-spectate: "&8[#fa7e01Слежки&8] #fafae2Вы не можете следить за собой."
+  player-not-online: "&8[#fa7e01Слежки&8] #fafae2Игрок не в сети."
+  cannot-spectate-spectator: "&8[#fa7e01Слежки&8] #fafae2Вы не можете следить за следящим."
+  not-spectating-anyone: "&8[#fa7e01Слежки&8] #fafae2Вы ни за кем не следите."
+  offender-left-during-spec: "&8[#fa7e01Слежки&8] #fafae2Игрок #fa7e01{offender}#fafae2, за которым вы следили, вышел.."
+
+settings:
+  distance: 30
+
+bossbar:
+  title: "&6Слежка за игроком {offender}"
+  color: WHITE
+  style: SOLID

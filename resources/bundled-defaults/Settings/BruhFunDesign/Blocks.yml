@@ -1,0 +1,25 @@
+
+blocks:
+  main:
+    world: spawn
+    x: 0
+    y: 87
+    z: 46
+    block: vault
+    vault-effect: true
+    model-data: 1
+    menu: bruhfundesign:my_lootboxes
+    hologram:
+      x: 0.5
+      y: 2.246
+      z: 0.5
+      update-every: 20
+      colors:
+        - "&c"
+        - "&a"
+        - "&b"
+        - "&6"
+      lines:
+        - "%bruhfundesign_holo_title%"
+        - "%bruhfundesign_holo_hint%"
+        - "{tickets}"

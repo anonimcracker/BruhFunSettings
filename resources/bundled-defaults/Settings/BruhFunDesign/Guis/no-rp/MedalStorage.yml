@@ -1,0 +1,115 @@
+id: bruhfundesign:no_rp_medal_storage
+provider: bruhfundesign:design_menu
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Хранилище Медалей"
+dynamic:
+  source: medals
+  onlyOwned: false
+  slots:
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 20
+  - 21
+  - 22
+  - 23
+  - 24
+  - 29
+  - 30
+  - 31
+  - 32
+  - 33
+  status:
+    owned: "%bruhfunsettings_theme_highlight_or_ffff00%[Получено]"
+    active: "%bruhfunsettings_theme_primary_or_00ff00%[Установлено]"
+  template:
+    name: "{itemName}"
+    lore:
+    - "{itemAction}"
+    - ""
+    - "<#FFC800>★ %bruhfunsettings_theme_text_or_ffffe6%Редкость: {itemRarity}"
+    - "{itemStatusLine}"
+    - "%bruhfunsettings_theme_primary_or_6600ff%✦ %bruhfunsettings_theme_text_or_ffffe6%Получено: %bruhfunsettings_theme_highlight_or_ffff00%{owned}%bruhfunsettings_theme_accent_or_ff6600%/{total} ({percent}%)"
+    all_flags: true
+    material: sunflower
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] SelectMedal {itemId}'
+items:
+  outer:
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  inner:
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  back:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться..."
+    lore: []
+    color: "#00FF6600"
+    all_flags: true
+    material: tipped_arrow
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] OpenBackMenu previous'
+  filter:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★] %bruhfunsettings_theme_accent_or_ff6600%Фильтр медалей"
+    lore:
+    - ""
+    - "{medalFilterAll}"
+    - "{medalFilterAvailable}"
+    - "{medalFilterSelected}"
+    - ""
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы переключить"
+    material: chest
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MedalFilter'
+  clear:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_accent_or_ff6600%Убрать медали из профиля"
+    lore: " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы снять установленные"
+    material: barrier
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] ClearMedals'
+animation:
+- tick: 0
+  opcodes:
+  - set: back 4
+  - set: outer 18,26,38,40,42
+  - set: inner 36,37,43,44
+  - set: filter 39
+  - set: clear 41
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 1
+  opcodes:
+  - set: outer 28,34
+  - set: inner 27,35
+  - commands:
+    - '[PLUGIN] RevealSlots 20,21,22,23,24'
+- tick: 2
+  opcodes:
+  - commands:
+    - '[PLUGIN] RevealSlots 11,12,13,14,15'
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 3
+  opcodes:
+  - set: outer 19,25
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 4
+  opcodes:
+  - set: outer 10,16
+  - set: inner 9,17
+  - sound: minecraft:block.glass.place 1.0 1.0
+- tick: 6
+  opcodes:
+  - set: outer 2,3,5,6
+  - set: inner 0,1,7,8

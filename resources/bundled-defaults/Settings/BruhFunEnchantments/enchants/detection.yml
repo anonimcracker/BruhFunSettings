@@ -1,0 +1,41 @@
+name: Детекция
+item_types:
+- sword
+- trident
+effect-enable: true
+sound-enable: false
+onlyPlayers: false
+sounds:
+- ENTITY_EXPERIENCE_ORB_PICKUP:1.0:1.0
+cooldown: 3
+effects:
+  '1':
+    chance: 30
+    effects:
+    - GLOWING:3:1
+  '2':
+    chance: 50
+    effects:
+    - GLOWING:5:1
+  '3':
+    chance: 70
+    effects:
+    - GLOWING:8:1
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+
+require-crit: true
+block-regions: []
+block-world: []
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

@@ -1,0 +1,45 @@
+Name: 'Обычный'
+Price: 0
+Radius: 5
+MenuMaterial: NETHERITE_SCRAP
+MenuActiveMaterial: NETHERITE_SCRAP
+MenuGlow: false
+MenuActiveGlow: false
+
+MenuLore: []
+
+Effects: []
+Cooldown: []
+
+ActionOnStartTrap:
+  - '[SOUND] BLOCK_PISTON_EXTEND 1.0 1.0'
+ActionOnStopTrap:
+  - '[SOUND] BLOCK_PISTON_EXTEND 1.0 1.0'
+
+Schematic:
+  Trap: ''
+  Plast:
+    DOWN: 'plast_down'
+    UP: 'plast_up'
+    NORTH: 'plast_north'
+    SOUTH: 'plast_south'
+    EAST: 'plast_east'
+    WEST: 'plast_west'
+    NORTH_EAST: 'plast_northeast'
+    NORTH_WEST: 'plast_northwest'
+    SOUTH_EAST: 'plast_southeast'
+    SOUTH_WEST: 'plast_southwest'
+
+Timer:
+  TimeTrap: 15s
+  Schem:
+    DOWN: 1m
+    UP: 1m
+    NORTH: 30s
+    SOUTH: 30s
+    EAST: 30s
+    WEST: 30s
+    NORTH_EAST: 30s
+    NORTH_WEST: 30s
+    SOUTH_EAST: 30s
+    SOUTH_WEST: 30s

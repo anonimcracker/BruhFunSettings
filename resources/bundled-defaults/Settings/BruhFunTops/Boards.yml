@@ -1,0 +1,454 @@
+world: spawn
+boards:
+  kills:
+    type: KILLS
+    periods: true
+    center: [46.4, 80.3, 87.5]
+    interaction: { pos: [46.9, 77.3, 87.5], width: 4.4, height: 4.6 }
+    displays:
+      - role: bg
+        pos: [46.43, 78.925, 87.5]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '{"text":"","extra":[{"text":"§c§f§e§f","extra":[{"text":"󏿿","font":"minecraft:tops"},{"text":"ꈐ󏿿ꈕ󏿿ꈓ󏿿ꈒ󏿿ꈑ󏿿󏿬","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈐ󏿿ꈘ󏿿ꈖ󏿿ꈕ󏿿ꈔ󏿿ꈑ󏿿󏾛","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈐ󏿿ꈖ󏿿ꈕ󏿿ꈓ󏿿ꈑ󏿿󏿝","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈇ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊑ󏿿","color":"#FFFF00","font":"minecraft:tops"}]},"\n",{"text":"󏿿","extra":[{"text":"ꈠ󏿿ꈥ󏿿ꈣ󏿿ꈢ󏿿ꈡ󏿿󏿬","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈠ󏿿ꈨ󏿿ꈦ󏿿ꈥ󏿿ꈤ󏿿ꈡ󏿿󏾛","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈠ󏿿ꈦ󏿿ꈥ󏿿ꈣ󏿿ꈡ󏿿󏿝","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈇ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}],"font":"minecraft:tops"},"\n",{"text":"󏿿","extra":[{"text":"ꈰ󏿿ꈵ󏿿ꈳ󏿿ꈲ󏿿ꈱ󏿿󏿬","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈰ󏿿ꈸ󏿿ꈶ󏿿ꈵ󏿿ꈴ󏿿ꈱ󏿿󏾛","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈰ󏿿ꈶ󏿿ꈵ󏿿ꈳ󏿿ꈱ󏿿󏿝","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈇ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}],"font":"minecraft:tops"},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈇ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈇ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈇ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈇ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈇ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈇ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈇ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]}]}'
+      - role: static
+        pos: [46.43, 81.575, 87.5]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '{"text":"§c§f§e§f","extra":[{"text":"ꉐ󏿿ꉙ󏿿ꉓ󏿿ꉒ󏿿ꉑ󏿿","color":"black","font":"minecraft:tops"}]}'
+      - role: static
+        pos: [46.43, 78.075, 87.5]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '{"text":"","extra":[{"text":"§c§f§e§f","extra":[{"text":"ꉠ󏿿ꉩ󏿿ꉧ󏿿ꉥ󏿿ꉢ󏿿ꉡ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"ꉰ󏿿ꉹ󏿿ꉷ󏿿ꉵ󏿿ꉲ󏿿ꉱ󏿿","color":"black","font":"minecraft:tops"},"\n",{"text":"ꊀ󏿿ꊉ󏿿ꊇ󏿿ꊅ󏿿ꊂ󏿿ꊁ󏿿","color":"black","font":"minecraft:tops"}]}'
+      - role: static
+        pos: [46.43, 77.975, 85.575]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [46.42, 77.975, 85.575]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [46.43, 77.975, 87.5]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [46.42, 77.975, 87.5]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [46.43, 77.975, 89.425]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [46.42, 77.975, 89.425]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: index
+        pos: [46.42, 78.925, 85.7]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: names
+        pos: [46.42, 78.925, 87.338]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        align: LEFT
+      - role: values
+        pos: [46.42, 78.925, 89.013]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: title
+        pos: [46.42, 81.575, 87.5]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: footer
+        pos: [46.42, 78.075, 87.5]
+        yaw: 90
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: podium-1
+        pos: [47.5, 83.3, 87.5]
+        yaw: 0
+        billboard: CENTER
+        line-width: 1000
+      - role: podium-2
+        pos: [47.5, 82.3, 93.5]
+        yaw: 0
+        billboard: CENTER
+        line-width: 1000
+      - role: podium-3
+        pos: [47.5, 81.3, 81.5]
+        yaw: 0
+        billboard: CENTER
+        line-width: 1000
+    figures:
+      - place: 1
+        pos: [47.54, 81.992, 87.482]
+        yaw: 108.734
+        flags: 13
+        head: [0, 334.4, 333.41]
+        left-arm: [302.74, 345.3, 329.22]
+        left-leg: [323.18, 0, -1]
+        right-leg: [16.16, 0, 1]
+      - place: 2
+        pos: [47.606, 80.898, 93.57]
+        yaw: 116.065
+        flags: 13
+        head: [0, 21.54, 30.65]
+        left-arm: [294.73, 0, -10]
+        right-arm: [24.43, 0, 10]
+        left-leg: [320.73, 0, -1]
+      - place: 3
+        pos: [47.491, 79.973, 81.545]
+        yaw: 73.824
+        flags: 13
+        head: [0, 309.87, 329.76]
+        left-arm: [282.06, 301.22, 319.55]
+        right-arm: [329.22, 91.37, 10]
+        left-leg: [324.85, 0, -1]
+        right-leg: [21.8, 0, 1]
+  online:
+    type: ONLINE
+    periods: true
+    center: [-33.5, 80.3, 73.6]
+    interaction: { pos: [-33.5, 77.3, 74.1], width: 4.4, height: 4.6 }
+    displays:
+      - role: bg
+        pos: [-33.5, 78.925, 73.57]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '{"text":"","extra":[{"text":"§c§f§e§f","extra":[{"text":"󏿿","font":"minecraft:tops"},{"text":"ꈐ󏿿ꈕ󏿿ꈓ󏿿ꈒ󏿿ꈑ󏿿󏿬","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈐ󏿿ꈘ󏿿ꈖ󏿿ꈕ󏿿ꈔ󏿿ꈑ󏿿󏾛","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈐ󏿿ꈗ󏿿ꈖ󏿿ꈕ󏿿ꈔ󏿿ꈓ󏿿ꈑ󏿿󏾹","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊑ󏿿","color":"#FFFF00","font":"minecraft:tops"}]},"\n",{"text":"󏿿","extra":[{"text":"ꈠ󏿿ꈥ󏿿ꈣ󏿿ꈢ󏿿ꈡ󏿿󏿬","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈠ󏿿ꈨ󏿿ꈦ󏿿ꈥ󏿿ꈤ󏿿ꈡ󏿿󏾛","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈠ󏿿ꈧ󏿿ꈦ󏿿ꈥ󏿿ꈤ󏿿ꈣ󏿿ꈡ󏿿󏾹","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}],"font":"minecraft:tops"},"\n",{"text":"󏿿","extra":[{"text":"ꈰ󏿿ꈵ󏿿ꈳ󏿿ꈲ󏿿ꈱ󏿿󏿬","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈰ󏿿ꈸ󏿿ꈶ󏿿ꈵ󏿿ꈴ󏿿ꈱ󏿿󏾛","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈰ󏿿ꈷ󏿿ꈶ󏿿ꈵ󏿿ꈴ󏿿ꈳ󏿿ꈱ󏿿󏾹","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}],"font":"minecraft:tops"},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈃ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]}]}'
+      - role: static
+        pos: [-33.5, 81.575, 73.57]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '{"text":"§c§f§e§f","extra":[{"text":"ꉐ󏿿ꉙ󏿿ꉗ󏿿ꉔ󏿿ꉓ󏿿ꉒ󏿿ꉑ󏿿","color":"black","font":"minecraft:tops"}]}'
+      - role: static
+        pos: [-33.5, 78.075, 73.57]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '{"text":"","extra":[{"text":"§c§f§e§f","extra":[{"text":"ꉠ󏿿ꉩ󏿿ꉨ󏿿ꉥ󏿿ꉤ󏿿ꉢ󏿿ꉡ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"ꉰ󏿿ꉹ󏿿ꉸ󏿿ꉵ󏿿ꉴ󏿿ꉲ󏿿ꉱ󏿿","color":"black","font":"minecraft:tops"},"\n",{"text":"ꊀ󏿿ꊉ󏿿ꊈ󏿿ꊅ󏿿ꊄ󏿿ꊂ󏿿ꊁ󏿿","color":"black","font":"minecraft:tops"}]}'
+      - role: static
+        pos: [-35.875, 77.975, 73.57]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [-35.875, 77.975, 73.58]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [-33.5, 77.975, 73.57]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [-33.5, 77.975, 73.58]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [-31.125, 77.975, 73.57]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [-31.125, 77.975, 73.58]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: index
+        pos: [-35.75, 78.925, 73.58]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: names
+        pos: [-34.112, 78.925, 73.58]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        align: LEFT
+      - role: values
+        pos: [-31.987, 78.925, 73.58]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: title
+        pos: [-33.5, 81.575, 73.58]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: footer
+        pos: [-33.5, 78.075, 73.58]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: podium-1
+        pos: [-33.5, 83.3, 71.5]
+        yaw: 0
+        billboard: CENTER
+        line-width: 1000
+      - role: podium-2
+        pos: [-30.5, 82.3, 72.5]
+        yaw: 0
+        billboard: CENTER
+        line-width: 1000
+      - role: podium-3
+        pos: [-36.5, 81.3, 72.5]
+        yaw: 0
+        billboard: CENTER
+        line-width: 1000
+    figures:
+      - place: 1
+        pos: [-33.462, 82.043, 71.511]
+        yaw: 0.383
+        flags: 13
+        head: [0, 334.4, 333.41]
+        left-arm: [302.74, 345.3, 329.22]
+        left-leg: [323.18, 0, -1]
+        right-leg: [16.16, 0, 1]
+      - place: 2
+        pos: [-30.51, 80.952, 72.411]
+        yaw: 7.101
+        flags: 13
+        head: [0, 21.54, 30.65]
+        left-arm: [294.73, 0, -10]
+        right-arm: [24.43, 0, 10]
+        left-leg: [320.73, 0, -1]
+      - place: 3
+        pos: [-36.456, 80.035, 72.671]
+        yaw: -11.641
+        flags: 13
+        head: [0, 309.87, 329.76]
+        left-arm: [282.06, 301.22, 319.55]
+        right-arm: [329.22, 91.37, 10]
+        left-leg: [324.85, 0, -1]
+        right-leg: [21.8, 0, 1]
+  clans:
+    interaction:
+      pos: [-25.5, 86.0, 16.1]
+      width: 4.4
+      height: 4.6
+    type: CLANS
+    periods: false
+    center: [-25.5, 89, 15.6]
+    displays:
+      - role: bg
+        pos: [-25.5, 87.425, 15.563]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '{"text":"","extra":[{"text":"§c§f§e§f","extra":[{"text":"󏿿","font":"minecraft:tops"},{"text":"ꈐ󏿿ꈕ󏿿ꈓ󏿿ꈒ󏿿ꈑ󏿿󏿬","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈐ󏿿ꈘ󏿿ꈗ󏿿ꈔ󏿿ꈓ󏿿ꈑ󏿿󏾑","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈅ󏿿ꈄ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈐ󏿿ꈘ󏿿ꈕ󏿿ꈔ󏿿ꈓ󏿿ꈑ󏿿󏾩","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈆ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊑ󏿿","color":"#FFFF00","font":"minecraft:tops"}]},"\n",{"text":"󏿿","extra":[{"text":"ꈠ󏿿ꈥ󏿿ꈣ󏿿ꈢ󏿿ꈡ󏿿󏿬","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈠ󏿿ꈨ󏿿ꈧ󏿿ꈤ󏿿ꈣ󏿿ꈡ󏿿󏾑","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈅ󏿿ꈄ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈠ󏿿ꈨ󏿿ꈥ󏿿ꈤ󏿿ꈣ󏿿ꈡ󏿿󏾩","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈆ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊑ󏿿","color":"#FFFF00","font":"minecraft:tops"}],"font":"minecraft:tops"},"\n",{"text":"󏿿","extra":[{"text":"ꈰ󏿿ꈵ󏿿ꈳ󏿿ꈲ󏿿ꈱ󏿿󏿬","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈰ󏿿ꈸ󏿿ꈷ󏿿ꈴ󏿿ꈳ󏿿ꈱ󏿿󏾑","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈅ󏿿ꈄ󏿿ꈁ󏿿󐀃󏿿","color":"black","font":"minecraft:tops"},{"text":"ꈰ󏿿ꈸ󏿿ꈵ󏿿ꈴ󏿿ꈳ󏿿ꈱ󏿿󏾩","color":"white","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈆ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊑ󏿿","color":"#FFFF00","font":"minecraft:tops"}],"font":"minecraft:tops"},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈅ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈆ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊑ󏿿","color":"#FFFF00","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈅ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈆ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊑ󏿿","color":"#FFFF00","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈅ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈆ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊑ󏿿","color":"#FFFF00","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈅ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈆ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈅ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈆ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈅ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈆ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]},"\n",{"text":"","extra":[{"text":"ꈀ󏿿ꈆ󏿿ꈂ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈇ󏿿ꈅ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꈀ󏿿ꈈ󏿿ꈆ󏿿ꈄ󏿿ꈁ󏿿󐀃","color":"black","font":"minecraft:tops"},{"text":"ꊐ󏿿","color":"black","font":"minecraft:tops"}]}]}'
+      - role: static
+        pos: [-25.5, 90.075, 15.563]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '{"text":"§c§f§e§f","extra":[{"text":"ꉐ󏿿ꉙ󏿿ꉘ󏿿ꉒ󏿿ꉑ󏿿","color":"black","font":"minecraft:tops"}]}'
+      - role: static
+        pos: [-25.5, 87.075, 15.563]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '{"text":"§c§f§e§f","extra":[{"text":"ꉐ󏿿ꉙ󏿿ꉘ󏿿ꉗ󏿿ꉔ󏿿ꉓ󏿿ꉒ󏿿ꉑ󏿿","color":"black","font":"minecraft:tops"}]}'
+      - role: static
+        pos: [-28.2, 87.075, 15.563]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [-28.2, 87.075, 15.573]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [-22.8, 87.075, 15.563]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: static
+        pos: [-22.8, 87.075, 15.573]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        json: '"§c§f§e§f"'
+      - role: index
+        pos: [-28.075, 87.425, 15.573]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: names
+        pos: [-26.287, 87.425, 15.573]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+        align: LEFT
+      - role: values
+        pos: [-23.862, 87.425, 15.573]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: title
+        pos: [-25.5, 90.075, 15.573]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: footer
+        pos: [-25.5, 87.075, 15.573]
+        yaw: 0
+        billboard: FIXED
+        line-width: 1000
+        full-bright: true
+        transparent: true
+      - role: podium-1
+        pos: [-25.5, 92.2, 14.5]
+        yaw: 0
+        billboard: CENTER
+        line-width: 1000
+      - role: podium-2
+        pos: [-19.5, 91.2, 14.5]
+        yaw: 0
+        billboard: CENTER
+        line-width: 1000
+      - role: podium-3
+        pos: [-31.5, 90.2, 14.5]
+        yaw: 0
+        billboard: CENTER
+        line-width: 1000
+    figures:
+      - place: 1
+        pos: [-25.528, 90.914, 14.483]
+        yaw: -32.04
+        flags: 13
+        head: [0, 334.4, 333.41]
+        left-arm: [302.74, 345.3, 329.22]
+        left-leg: [323.18, 0, -1]
+        right-leg: [16.16, 0, 1]
+      - place: 2
+        pos: [-19.43, 89.898, 14.394]
+        yaw: 26.441
+        flags: 13
+        head: [0, 21.54, 30.65]
+        left-arm: [294.73, 0, -10]
+        right-arm: [24.43, 0, 10]
+        left-leg: [320.73, 0, -1]
+      - place: 3
+        pos: [-31.53, 88.876, 14.602]
+        yaw: -37.343
+        flags: 13
+        head: [0, 309.87, 329.76]
+        left-arm: [282.06, 301.22, 319.55]
+        right-arm: [329.22, 91.37, 10]
+        left-leg: [324.85, 0, -1]
+        right-leg: [21.8, 0, 1]

@@ -1,0 +1,59 @@
+id: bruhfundesign:no_rp_confirm_lootbox
+provider: bruhfundesign:design_menu
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_accent_or_009900%＄ %bruhfunsettings_theme_text_or_4d4d4d%Подтверждение покупки"
+items:
+  b:
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: black_stained_glass_pane
+  c:
+    name: "%bruhfunsettings_theme_primary_or_00ff00%[Купить]"
+    lore: " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить"
+    material: lime_stained_glass_pane
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] ConfirmPurchase"
+  d:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[Отменить]"
+    lore: " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отменить"
+    material: red_stained_glass_pane
+    on_left_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - "[PLUGIN] OpenBackMenu previous"
+  e:
+    name: "%bruhfunsettings_theme_primary_or_6600ff%[❖] %bruhfunsettings_theme_text_or_ffffe6%{buyName}"
+    lore:
+      - ""
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Цена: %bruhfunsettings_theme_primary_or_00ff00%{buyPrice} ТК"
+      - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+      - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+      - "%bruhfunsettings_theme_accent_or_ff6600%⚕ %bruhfunsettings_theme_text_or_ffffe6%Кол-во: %bruhfunsettings_theme_accent_or_ff6600%{count}"
+    material: vault
+animation:
+- tick: 0
+  opcodes:
+  - set: b 27,31,35,36,37,39,40,41,43,44
+  - set: c 28,29,30,38
+  - set: d 32,33,34,42
+  - sound: minecraft:block.glass.place 0.7 0.7
+- tick: 2
+  opcodes:
+  - set: c 18,19,20,21
+  - set: d 23,24,25,26
+  - set: e 22
+- tick: 3
+  opcodes:
+  - sound: minecraft:block.glass.place 0.7 0.7
+- tick: 4
+  opcodes:
+  - set: b 0,1,3,4,5,7,9,13,17
+  - set: c 2,10,11,12
+  - set: d 6,14,15,16
+- tick: 5
+  opcodes:
+  - set: b 8

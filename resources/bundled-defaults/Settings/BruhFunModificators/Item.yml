@@ -1,0 +1,225 @@
+EnderChest:
+  Material: ender_eye
+  CustomModelData: 1
+  Name: "<#7120ff>[⚡] <gradient:#7120ff:#4d59d4:#2499a5:#00d27a>Модификатор эндер-сундука</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/ec"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 3 часа"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 3h
+  cmd: "lp user {player} permission settemp essentials.enderchest true {time}"
+Broadcast:
+  Material: goat_horn
+  CustomModelData: 1
+  Name: "<#ff4120>[⚡] <gradient:#ff4120:#e42c59:#c51599:#aa00d2>Модификатор вещания</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к:"
+    - "<#555555>  -<#5555ff> /ad<#aaaaaa>, <#5555ff>/buy<#aaaaaa>, <#5555ff>/sell"
+    - "<#555555>  -<#5555ff> /bc<#aaaaaa>, <#5555ff>/me<#aaaaaa>, <#5555ff>/dchat"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 24 часа"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 24h
+  cmd: "lp user {player} permission settemp admess.all true {time}"
+Feed:
+  Material: cooked_beef
+  CustomModelData: 1
+  Name: "<#ffa500>[⚡] <gradient:#ffa500:#ffba1b:#ffd036:#ffe551>Модификатор насыщения</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/feed"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 24 часа"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 24h
+  cmd: "lp user {player} permission settemp essentials.feed true {time}"
+Heal:
+  Material: golden_apple
+  CustomModelData: 1
+  Name: "<#ff5151>[⚡] <gradient:#ff5151:#ff7676:#ff9c9c:#ffc1c1>Модификатор исцеления</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/heal"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 6 часов"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 6h
+  cmd: "lp user {player} permission settemp essentials.heal true {time}"
+Clear:
+  Material: bucket
+  CustomModelData: 1
+  Name: "<#ff6b6b>[⚡] <gradient:#ff6b6b:#d36e6e:#a17272:#757575>Модификатор очистки</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/clear"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 6 часов"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 6h
+  cmd: "lp user {player} permission settemp essentials.clearinventory true {time}"
+Back:
+  Material: compass
+  CustomModelData: 1
+  Name: "<#51a8ff>[⚡] <gradient:#51a8ff:#7a8fff:#9f7aff:#c861ff>Модификатор возврата</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/back"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 3 часа"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 3h
+  cmd: "lp user {player} permission settemp essentials.back true {time}"
+Name:
+  Material: name_tag
+  CustomModelData: 1
+  Name: "<#51ffe5>[⚡] <gradient:#51ffe5:#51c3ee:#518df6:#5151ff>Модификатор переименования</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/name"
+    - "<#555555> ●<#aaaaaa> Переименование предметов"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 1 час"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 1h
+  cmd: "lp user {player} permission settemp group.squid true {time}"
+Fix:
+  Material: amethyst_shard
+  CustomModelData: 1
+  Name: "<#ffaf67>[⚡] <gradient:#ffaf67:#cfb097:#99b1cf:#69b2ff>Модификатор починки</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/fix"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 1 час"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 1h
+  cmd: "lp user {player} permission settemp bruhfunextrarepair.free true {time}"
+Anvil:
+  Material: raw_iron
+  CustomModelData: 1
+  Name: "<#575757>[⚡] <gradient:#575757:#848484:#b8b8b8:#e5e5e5>Модификатор наковальни</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/anvil"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 3 часа"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 3h
+  cmd: "lp user {player} permission settemp essentials.anvil true {time}"
+Jump:
+  Material: slime_ball
+  CustomModelData: 1
+  Name: "<#ffe351>[⚡] <gradient:#ffe351:#dcec4e:#baf64b:#97ff48>Модификатор прыжка</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/jump"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 24 часа"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 24h
+  cmd: "lp user {player} permission settemp essentials.jump true {time}"
+Top:
+  Material: ladder
+  CustomModelData: 1
+  Name: "<#51e1ff>[⚡] <gradient:#51e1ff:#88ebff:#c8f5ff:#ffffff>Модификатор подъёма</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/top"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 24 часа"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 24h
+  cmd: "lp user {player} permission settemp essentials.top true {time}"
+Warps:
+  Material: popped_chorus_fruit
+  CustomModelData: 1
+  Name: "<#712eff>[⚡] <gradient:#712eff:#5547ff:#3a60ff:#1e79ff>Модификатор варпов</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/setwarp"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 3 дня"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 3d
+  cmd: "lp user {player} permission settemp essentials.setwarp true {time}"
+Fly:
+  Material: feather
+  CustomModelData: 1
+  Name: "<#77ff67>[⚡] <gradient:#77ff67:#64d99a:#51b2cc:#3e8cff>Модификатор полёта</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/fly"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 3 часа"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 3h
+  cmd: "lp user {player} permission settemp bruhfunutils.fly.use true {time}"
+Workbench:
+  Material: crafting_table
+  CustomModelData: 1
+  Name: "<#c68642>[⚡] <gradient:#c68642:#deb887>Модификатор верстака</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Доступ к <#5555ff>/wb"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 6 часов"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 6h
+  cmd: "lp user {player} permission settemp essentials.workbench true {time}"
+Coins:
+  Material: gold_ingot
+  CustomModelData: 14
+  Name: "<#ffe259>[⚡] <gradient:#ffe259:#ffa751>Модификатор монет</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Множитель монет с мобов:<#5555ff> x1.25"
+    - "<#555555> ●<#aaaaaa> Не суммируется с бустом привилегии"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 24 часа"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 24h
+  cmd: "lp user {player} permission settemp bruhfunutils.mobcoins.boost true {time}"
+Auction5:
+  Material: gold_ingot
+  CustomModelData: 13
+  Name: "<#ffd700>[⚡] <gradient:#ffd700:#ffa500>Модификатор аукциона</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> +5 слотов на <#5555ff>аукционе"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 3 часа"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 3h
+  cmd: "lp user {player} permission settemp auc.boost.rent5 true {time}"
+CooldownTeleport:
+  Material: ender_pearl
+  CustomModelData: 1
+  Name: "<#8b5cf6>[✦] <gradient:#8b5cf6:#c084fc>Модификатор телепортации</gradient>"
+  lore:
+    - "<#aaaaaa>После активации:"
+    - "<#555555> ●<#aaaaaa> Убирает задержку при <#5555ff>телепортации"
+    - "<#555555> ●<#aaaaaa> Длительность:<#5555ff> 24 часа"
+    - ""
+    - "<#ff4500>[ПКМ]<#ffffff> Активировать модификатор"
+    - "<#ff4500>[SHIFT+ПКМ]<#ffffff> Без подтверждения"
+  time: 24h
+  cmd: "lp user {player} permission settemp bruhfunutils.delayaddon.bypass true {time}"

@@ -1,0 +1,20 @@
+enabled: true
+worlds:
+- spawn
+dungeon-delay: 30
+suppress-drops: true
+capture-radius: 2
+capture-ticks: 12
+capture-up: 8
+capture-down: 3
+restore-period-ticks: 10
+restore-batch: 400
+regions:
+  pvp:
+    delay: 30
+  arena:
+    delay: 30
+  yama:
+    delay: 30
+ignore-materials: []
+prevent-fluid-solidification: true

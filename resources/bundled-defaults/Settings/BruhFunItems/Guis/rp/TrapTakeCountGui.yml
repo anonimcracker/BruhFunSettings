@@ -1,0 +1,171 @@
+id: bruhfunitems:trap_take_count
+provider: bruhfunitems:trap_take_count
+type: chest
+size: 36
+args:
+  count: '1'
+title: <font:minecraft:ts><white>0A1D2z2K</font>
+
+items:
+  skin_icon:
+    slot: 13
+    display_name: '%bruhfunsettings_theme_primary_or_ff6c00%[★] {SkinName} скин'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы вернуться к скинам'
+    - ''
+    - '{SkinMenuLore}'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ff0000%⚕%bruhfunsettings_theme_text_or_ffffe6%
+      Кол-во: %bruhfunsettings_theme_highlight_or_ffff00%{SkinCount} шт.'
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] OpenMenu bruhfunitems:trap_main'
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  ask:
+    slot: 28
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[⚕]%bruhfunsettings_theme_accent_or_ff6600%
+      Ввести количество'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы ввести своё количество'
+    on_click:
+      commands:
+      - '[PLUGIN] MenuAskTake {skin}'
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  qty1:
+    slot: 29
+    amount: 1
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[⚕]%bruhfunsettings_theme_accent_or_ff6600%
+      Количество: %bruhfunsettings_theme_highlight_or_ffff00%1 шт.'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы взять предметом'
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuTake {skin} 1'
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  qty8:
+    slot: 30
+    amount: 8
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[⚕]%bruhfunsettings_theme_accent_or_ff6600%
+      Количество: %bruhfunsettings_theme_highlight_or_ffff00%8 шт.'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы взять предметом'
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuTake {skin} 8'
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  qty16:
+    slot: 31
+    amount: 16
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[⚕]%bruhfunsettings_theme_accent_or_ff6600%
+      Количество: %bruhfunsettings_theme_highlight_or_ffff00%16 шт.'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы взять предметом'
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuTake {skin} 16'
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  qty48:
+    slot: 32
+    amount: 48
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[⚕]%bruhfunsettings_theme_accent_or_ff6600%
+      Количество: %bruhfunsettings_theme_highlight_or_ffff00%48 шт.'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы взять предметом'
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuTake {skin} 48'
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  qty64:
+    slot: 33
+    amount: 64
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[⚕]%bruhfunsettings_theme_accent_or_ff6600%
+      Количество: %bruhfunsettings_theme_highlight_or_ffff00%64 шт.'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы взять предметом'
+    on_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuTake {skin} 64'
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    material: paper
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []

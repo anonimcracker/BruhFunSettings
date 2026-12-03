@@ -1,0 +1,73 @@
+enabled: true
+enforced: true
+bypass-permission: essentials.enchant.bypass
+
+cooldown:
+  permission: enchant.cooldown
+  grant-command: lp user {player} permission settemp enchant.cooldown true 12h
+
+enchantments:
+  efficiency:
+    max-level: 4
+    permission: group.knyaz
+    items: (?i)^(WOODEN|STONE|IRON|GOLDEN|DIAMOND|NETHERITE)_(PICKAXE|AXE|SHOVEL|HOE)$|^SHEARS$
+  unbreaking:
+    max-level: 2
+    permission: group.knyaz
+    items: (?i)^(WOODEN|STONE|IRON|GOLDEN|DIAMOND|NETHERITE)_(SWORD|PICKAXE|AXE|SHOVEL|HOE)$|^(LEATHER|CHAINMAIL|IRON|GOLDEN|DIAMOND|NETHERITE)_(HELMET|CHESTPLATE|LEGGINGS|BOOTS)$|^(TURTLE_HELMET|ELYTRA|BOW|CROSSBOW|TRIDENT|FISHING_ROD|SHEARS|FLINT_AND_STEEL|SHIELD|CARROT_ON_A_STICK|WARPED_FUNGUS_ON_A_STICK|MACE)$
+  protection:
+    max-level: 3
+    permission: group.knyaz
+    items: (?i)^(LEATHER|CHAINMAIL|IRON|GOLDEN|DIAMOND|NETHERITE)_(HELMET|CHESTPLATE|LEGGINGS|BOOTS)$|^TURTLE_HELMET$
+  fortune:
+    max-level: 2
+    permission: group.knyaz
+    items: (?i)^(WOODEN|STONE|IRON|GOLDEN|DIAMOND|NETHERITE)_(PICKAXE|AXE|SHOVEL|HOE)$
+  thorns:
+    max-level: 2
+    permission: group.knyaz
+    items: (?i)^(LEATHER|CHAINMAIL|IRON|GOLDEN|DIAMOND|NETHERITE)_(HELMET|CHESTPLATE|LEGGINGS|BOOTS)$|^TURTLE_HELMET$
+  sharpness:
+    max-level: 4
+    permission: group.knyaz
+    items: (?i)^(WOODEN|STONE|IRON|GOLDEN|DIAMOND|NETHERITE)_(SWORD|AXE)$|^MACE$
+  vanishing_curse:
+    max-level: 1
+    permission: group.knyaz
+    items: (?i)^(WOODEN|STONE|IRON|GOLDEN|DIAMOND|NETHERITE)_(SWORD|PICKAXE|AXE|SHOVEL|HOE)$|^(LEATHER|CHAINMAIL|IRON|GOLDEN|DIAMOND|NETHERITE)_(HELMET|CHESTPLATE|LEGGINGS|BOOTS)$|^(TURTLE_HELMET|ELYTRA|BOW|CROSSBOW|TRIDENT|FISHING_ROD|SHEARS|FLINT_AND_STEEL|SHIELD|CARROT_ON_A_STICK|WARPED_FUNGUS_ON_A_STICK|MACE)$
+  respiration:
+    max-level: 1
+    permission: group.knyaz
+    items: (?i)^(LEATHER|CHAINMAIL|IRON|GOLDEN|DIAMOND|NETHERITE)_HELMET$|^TURTLE_HELMET$
+  looting:
+    max-level: 3
+    permission: group.knyaz
+    items: (?i)^(WOODEN|STONE|IRON|GOLDEN|DIAMOND|NETHERITE)_SWORD$
+  luck_of_the_sea:
+    max-level: 3
+    permission: group.knyaz
+    items: (?i)^FISHING_ROD$
+  feather_falling:
+    max-level: 3
+    permission: group.knyaz
+    items: (?i)^(LEATHER|CHAINMAIL|IRON|GOLDEN|DIAMOND|NETHERITE)_BOOTS$
+  sweeping_edge:
+    max-level: 2
+    permission: group.knyaz
+    items: (?i)^(WOODEN|STONE|IRON|GOLDEN|DIAMOND|NETHERITE)_SWORD$
+  depth_strider:
+    max-level: 2
+    permission: group.knyaz
+    items: (?i)^(LEATHER|CHAINMAIL|IRON|GOLDEN|DIAMOND|NETHERITE)_BOOTS$
+  loyalty:
+    max-level: 3
+    permission: group.knyaz
+    items: (?i)^TRIDENT$
+  multishot:
+    max-level: 1
+    permission: group.knyaz
+    items: (?i)^CROSSBOW$
+  power:
+    max-level: 4
+    permission: group.knyaz
+    items: (?i)^BOW$

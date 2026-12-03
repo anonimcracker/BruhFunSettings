@@ -1,0 +1,218 @@
+id: 'bruhfunprofile:covers'
+provider: 'bruhfunprofile:covers'
+type: chest
+size: 45
+title: "<font:minecraft:profile>%bruhfunsettings_theme_title%0A<white>1E2z2I</white></font>"
+
+defaults:
+  cover: &cover
+    material: paper
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[✦]%bruhfunsettings_theme_accent_or_ff6600% {ОбложкаНазвание}'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы {ОбложкаДействие}'
+      - '{ОбложкаЛор}'
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+      - ''
+    all_flags: true
+    on_left_click:
+      commands:
+        - '[PLUGIN] Cover {ID}'
+    on_shift_left_click:
+      commands:
+        - '[PLUGIN] CoverFast {ID}'
+
+items:
+  standard:
+    slot: 1
+    material: paper
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[✦]%bruhfunsettings_theme_accent_or_ff6600% {ОбложкаНазвание}'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы {ОбложкаДействие}'
+      - ''
+      - '{ОбложкаСтатус}'
+    all_flags: true
+    on_left_click:
+      commands:
+        - '[PLUGIN] Cover standard'
+
+  skulls:
+    slot: 2
+    args: { ID: skulls }
+    <<+: *cover
+
+  volcano:
+    slot: 3
+    args: { ID: volcano }
+    <<+: *cover
+
+  castle:
+    slot: 4
+    args: { ID: castle }
+    <<+: *cover
+
+  devil:
+    slot: 5
+    args: { ID: devil }
+    <<+: *cover
+
+  sixseven:
+    slot: 6
+    args: { ID: sixseven }
+    <<+: *cover
+
+  skibidi:
+    slot: 7
+    args: { ID: skibidi }
+    <<+: *cover
+
+  lagoon:
+    slot: 10
+    args: { ID: lagoon }
+    <<+: *cover
+
+  death:
+    slot: 11
+    args: { ID: death }
+    <<+: *cover
+
+  tyanka:
+    slot: 12
+    args: { ID: tyanka }
+    <<+: *cover
+
+  vivi:
+    slot: 13
+    args: { ID: vivi }
+    <<+: *cover
+
+  panorama:
+    slot: 14
+    args: { ID: panorama }
+    <<+: *cover
+
+  fairy_tale:
+    slot: 15
+    args: { ID: fairy_tale }
+    <<+: *cover
+
+  midori:
+    slot: 16
+    args: { ID: midori }
+    <<+: *cover
+
+  desert_temple:
+    slot: 19
+    args: { ID: desert_temple }
+    <<+: *cover
+
+  megapolis:
+    slot: 20
+    args: { ID: megapolis }
+    <<+: *cover
+
+  neon:
+    slot: 21
+    args: { ID: neon }
+    <<+: *cover
+
+  emerald:
+    slot: 22
+    args: { ID: emerald }
+    <<+: *cover
+
+  blue_flame:
+    slot: 23
+    args: { ID: blue_flame }
+    <<+: *cover
+
+  graffiti:
+    slot: 24
+    args: { ID: graffiti }
+    <<+: *cover
+
+  inferno:
+    slot: 25
+    args: { ID: inferno }
+    <<+: *cover
+
+  space:
+    slot: 28
+    args: { ID: space }
+    <<+: *cover
+
+  kit_kawaii:
+    slot: 29
+    args: { ID: kit_kawaii }
+    <<+: *cover
+
+  kit_yami:
+    slot: 30
+    args: { ID: kit_yami }
+    <<+: *cover
+
+  kit_yokai:
+    slot: 31
+    args: { ID: kit_yokai }
+    <<+: *cover
+
+  rabbit_hole:
+    slot: 32
+    args: { ID: rabbit_hole }
+    <<+: *cover
+
+  forest_stop:
+    slot: 33
+    args: { ID: forest_stop }
+    <<+: *cover
+
+  vae_victis:
+    slot: 34
+    args: { ID: vae_victis }
+    <<+: *cover
+
+  prev:
+    slot: 38
+    material: paper
+    model_data: {floats: 20.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[<]%bruhfunsettings_theme_accent_or_ff6600% Предыдущая страница'
+    lore:
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚕%bruhfunsettings_theme_text_or_ffffe6% Страница: %bruhfunsettings_theme_highlight_or_ffff00%1%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%2'
+    all_flags: true
+
+  next:
+    slot: 42
+    material: paper
+    model_data: {floats: 60.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[>]%bruhfunsettings_theme_accent_or_ff6600% Следующая страница'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%⚕%bruhfunsettings_theme_text_or_ffffe6% Страница: %bruhfunsettings_theme_highlight_or_ffff00%1%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%2'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Page 2'
+
+  back:
+    slot: 40
+    material: paper
+    model_data: {floats: 173.0, flags: [], colors: [], strings: []}
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы вернуться'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] Back'
+
+menu-events:
+  on_open:
+    commands:
+      - sound: 'minecraft:ui.button.click 1.0 1.0'

@@ -1,0 +1,156 @@
+Name: 'Кейсы'
+Title: 'Кейсы'
+Type: SIMPLE
+Order: 3
+Icon:
+  Slot: 21
+  Material: ender_chest
+  Name: '%bruhfunsettings_theme_primary_or_ff0000%[$]%bruhfunsettings_theme_accent_or_ff6600% Кейсы'
+Slots: 12,13,14,20,21,23,24,30,31,32
+Empty: 22
+
+Items:
+  Кейс со Всем:
+    Display: 'Кейс со Всем'
+    Material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWZlNDU5YTVmMzQ2Y2M0N2JlZWQ3MDdjMDZmMDk4ODU5YTkwMjhlNThjNWZkNDMyNGFmMjI4NDU0N2Y2MTIzZiJ9fX0='
+    Amount: 1
+    Price: 10
+    Money: 250000
+    Target: false
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%Кейс для тех, кто не'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%может определиться'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%и им нужно всё'
+    Commands:
+      - 'bruhfuncase giveCase {player} default 1'
+
+  Кейс с Ресурсами:
+    Display: 'Кейс c Ресурсами'
+    Material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzNiMzNkODMxNDg1ODc0NDU0MmQ4MTQ4ZTlhZGEyN2MzMmRmNTZlNWFjMjQxZDQ2OGJkYTViNmRkZWY5ZjYwMiJ9fX0='
+    Amount: 1
+    Price: 15
+    Money: 250000
+    Target: false
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%В этом Кейсе выпадают'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%все основные ресурсы'
+    Commands:
+      - 'bruhfuncase giveCase {player} resurses 1'
+
+  Кейс с Монетами:
+    Display: 'Кейс c Монетами'
+    Material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWY1OTgzMTMyMDkzNTlkNGJhNDc4ZjdiMDdkOTQ2NzlhZGU0Y2Q3NDU1ZjA3Nzc3YzIxODhmN2NjNzQ5MTlhNiJ9fX0='
+    Amount: 1
+    Price: 10
+    Money: 250000
+    Target: false
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%В этом Кейсе выпадают'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%монеты игрового баланса'
+    Commands:
+      - 'bruhfuncase giveCase {player} money 1'
+
+  Кейс с Токенами:
+    Display: 'Кейс c Токенами'
+    Material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU5MGEwZTU1YzA0NTk1YzM3NmU0MDRjNDFlZWNhMmZlN2FiZWQ5YjRhMjk4YzQ1MmE1OGY2YTNjMTU4YmE4ZSJ9fX0='
+    Amount: 1
+    Price: 18
+    Money: 450000
+    Target: false
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%В этом Кейсе выпадает'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%только донат валюта'
+    Commands:
+      - 'bruhfuncase giveCase {player} tokens 1'
+
+  Кейс с Привилегиями:
+    Display: 'Кейс c Привилегиями'
+    Material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzRhOTI5NzY0NWQ1OWY5MDBmNTg5NWQwYTc4ZmFlN2M0NDRkNDdmMThmMDNmMWRjYWRhZjY4YTc3YjM5ZTAyMSJ9fX0='
+    Amount: 1
+    Price: 139
+    Money: 2475000
+    Target: false
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%В этом Кейсе выпадают'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%донат привилегии'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%на различный срок'
+    Commands:
+      - 'bruhfuncase giveCase {player} donate 1'
+
+  Кейс с Талисманами:
+    Display: 'Кейс c Талисманами'
+    Material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmY2NGZmNmY1ZTk2YmQxM2VlYTE5YzQ5MGU3NjFiYzIxZmQ3ZGZhNWMxNjhkNWM0YjkxMjJjMzkzNTkxMTFmYyJ9fX0='
+    Amount: 1
+    Price: 38
+    Money: 950000
+    Target: false
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%В этом Кейсе выпадают'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%почти все виды Талисманов'
+    Commands:
+      - 'bruhfuncase giveCase {player} talismans 1'
+
+  Кейс со Сферами:
+    Display: 'Кейс cо Сферами'
+    Material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmZkMzgyNzE5MjA5MzkwYzMxYWIzZWIyOWFkZWNjYTQ5NTc2YjRlNzRiYjFkYmIwODlmOGFhMzgzODU4NzA5OCJ9fX0='
+    Amount: 1
+    Price: 38
+    Money: 950000
+    Target: false
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%В этом Кейсе выпадают'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%почти все виды Сфер'
+    Commands:
+      - 'bruhfuncase giveCase {player} spheres 1'
+
+  Кейс с Инструментами:
+    Display: 'Кейс c Инструментами'
+    Material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGFiZDVkODY4MTMxY2I5OTlmNzg2NTQ5OWY2ZGZiNGQzMWVmZDliMDcxNGU1MGFlZDIyOTQ2OWY1N2U1ZmQ3MiJ9fX0='
+    Amount: 1
+    Price: 18
+    Money: 450000
+    Target: false
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%В этом Кейсе выпадают'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%инструменты с ТОП чарами'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%на любой вкус'
+    Commands:
+      - 'bruhfuncase giveCase {player} tools 1'
+
+  Кейс с Броней:
+    Display: 'Кейс c Броней'
+    Material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTgzNThlMDUzMzYxZGQxMWYzMmYwOTFkYjRlMDdlODQ3OTYzZGQ2ZmRiODc4NmYzZTBkZDBkNTE4NTVmZjc4YiJ9fX0='
+    Amount: 1
+    Price: 18
+    Money: 450000
+    Target: false
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%В этом Кейсе выпадает'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%броня с ТОП чарами'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%на любой вкус'
+    Commands:
+      - 'bruhfuncase giveCase {player} armor 1'
+
+  Кейс с Оружием:
+    Display: 'Кейс с Оружием'
+    Material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODczYzZhZDZmMjE4NjYxMjBhMWZlNGE2OWQ5MGIwNDUzMWZjZGUxNmM5NDY0ODgxMmVmODhiYjdhNWE4Y2ZjZCJ9fX0='
+    Amount: 1
+    Price: 18
+    Money: 450000
+    Target: false
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%В этом Кейсе выпадает'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%оружие с ТОП чарами'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%на любой вкус'
+    Commands:
+      - 'bruhfuncase giveCase {player} weapons 1'

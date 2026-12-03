@@ -1,0 +1,4 @@
+slotPrice: 1890
+cooldown: 10h
+database:
+  managed-by: sql-settings.yml

@@ -1,0 +1,41 @@
+name: Ступор
+item_types:
+- mace
+maxLevel: 1
+
+period: 2
+min-fall-distance: 1.0
+players-only: true
+
+radius:
+  base: 3.0
+  per-fall-block: 0.25
+  per-speed: 6.0
+  max: 12.0
+  vertical: 32.0
+
+effect:
+  type: SLOWNESS
+  level: 2
+
+sound:
+  enabled: false
+  sounds: []
+
+block-world: []
+block-regions: []
+block-world-message:
+- '&cЭто зачарование отключено в этом мире!'
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

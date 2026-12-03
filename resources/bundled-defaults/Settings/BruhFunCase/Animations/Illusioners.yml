@@ -1,0 +1,163 @@
+
+id: illusioners
+type: illusioners
+name: 'Иллюзионисты'
+
+auto-open: default
+
+settings:
+  title:
+    delay: 0
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Ударь иллюзиониста!'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+
+  hide-block: false
+  hide-hologram: true
+  bar-lead: 0
+  hit-sound: NONE
+
+  positions:
+    - { x: 1, y: 0, z: 3 }
+    - { x: -1, y: 0, z: 3 }
+    - { x: -3, y: 0, z: 1 }
+    - { x: -3, y: 0, z: -1 }
+    - { x: -1, y: 0, z: -3 }
+    - { x: 1, y: 0, z: -3 }
+    - { x: 3, y: 0, z: -1 }
+    - { x: 3, y: 0, z: 1 }
+
+  center: { x: 0, y: 1, z: 0 }
+
+  mob:
+    type: ILLUSIONER
+    health: 32
+    no-ai: true
+    silent: true
+    main-hand: BOW
+    look-at: { x: 0, y: 1, z: 0 }
+    look-delay: 100
+    ambient: 'ENTITY_ILLUSIONER_AMBIENT HOSTILE 1 0.834-1.178'
+    ambient-delay: 1600
+    ambient-period: 700
+
+  summoner:
+    type: ILLUSIONER
+    health: 32
+    no-ai: true
+    silent: true
+    main-hand: BOW
+    spawn-delay: 0
+    first-summon-delay: 700
+    summon-delay: 300
+    look-at-point: true
+    spell: DISAPPEAR
+    spell-ticks: 0
+    swing: true
+    despawn-delay: 950
+    particle: 'WITCH 20 offset=0.2,0.2,0.2 speed=0.05 y=+2.66'
+    sound: 'ENTITY_EVOKER_PREPARE_SUMMON MASTER 1 1 at=0,1.6,0'
+    ambient: 'ENTITY_ILLUSIONER_AMBIENT HOSTILE 1 0.834-1.178 at=0,0.75,0'
+    ambient-delay: 2200
+    ambient-period: 3800
+    spell-sounds:
+      chance: 0.375
+      delay: [0, 100]
+      pool:
+        - 'ENTITY_ILLUSIONER_PREPARE_MIRROR HOSTILE 1 1 at=0,0.75,0'
+        - 'ENTITY_ILLUSIONER_CAST_SPELL HOSTILE 1 1 at=0,0.75,0'
+        - 'ENTITY_ILLUSIONER_PREPARE_BLINDNESS HOSTILE 1 1 at=0,0.75,0'
+
+  select:
+    timeout: 9350
+
+  mirror:
+    spell: DISAPPEAR
+    spell-ticks: 0
+    particle: 'WITCH 30 offset=0.2,0.2,0.2 speed=0.05 y=1.0'
+    sound: 'ENTITY_ILLUSIONER_PREPARE_MIRROR HOSTILE 1 1'
+
+  archer:
+    type: SKELETON
+    health: 20
+    no-ai: true
+    silent: true
+    main-hand: BOW
+    helmet: GOLDEN_HELMET
+    helmet-delay: 150
+    main-hand-glint: true
+    aim-on-spawn: true
+    eye-height: 1.74
+    spawn-look-height: 0.0
+    draw-look-height: 1.7
+    ambient: 'ENTITY_SKELETON_AMBIENT HOSTILE 1 1'
+    ambient-delay: 1800
+    aggressive: true
+    draw-delay: 1200
+    draw-ticks: 17
+    release-delay: 50
+    shoot-sound: 'ENTITY_SKELETON_SHOOT HOSTILE 1 0.95'
+    arrow-speed: 1.6
+    arrow-no-gravity: true
+    arrow-eye: 1.64
+    aim-height: 0.65
+    aim-arc: 0.2
+    despawn-delay: 2100
+    summon:
+      particle: DUST
+      color: '#8E5FBF'
+      count: 10
+      bursts: 3
+      period: 2
+      lead: 100
+      sound-each: true
+      spread-xz: 0.6
+      size: [4.0, 1.8]
+      y: [-2.0, 3.8]
+      y-end: [0.7, 2.1]
+      entity-delay: 200
+
+  winner:
+    kill-by-arrow: true
+    particle: 'POOF 20 offset=0.2,0.2,0.2 speed=0.1 y=1.0'
+    sound: 'ENTITY_SKELETON_SHOOT MASTER 1 1'
+    death-sound: 'ENTITY_ILLUSIONER_DEATH HOSTILE 1 1.04'
+    meta-delay: 50
+    corpse-delay: 1250
+    prize-offset: { x: 0, y: 1.0, z: 0 }
+
+  outline:
+    enabled: true
+    only-chosen: true
+    particle: FLAME
+    points-per-tick: 4
+    period: 1
+    size: 1.0
+    y: 0.0
+    delay: 50
+
+  dissolve:
+    particle: DUST
+    color: '#8E5FBF'
+    count: 10
+    bursts: 5
+    period: 2
+    lead: 100
+    sound-each: false
+    spread-xz: 0.5
+    size: 2.5
+    y: [0.0, 2.0]
+    y-end: [0.0, 2.0]
+    entity-delay: 500
+    sound: 'BLOCK_LAVA_EXTINGUISH MASTER 0.7 0.5 at=0,0.8,0'
+
+  finish:
+    driven-by-subclass: false
+    idle: 3150
+    reveal-delay: 180
+    reveal-random-order: true
+    reveal-sound: 'BLOCK_LAVA_EXTINGUISH MASTER 0.7 0.5 at=0,1.0,0'
+    fake-prize-offset: { x: 0, y: 0.5, z: 0 }
+    before-end: 5150

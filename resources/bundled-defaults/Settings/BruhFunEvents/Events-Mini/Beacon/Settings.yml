@@ -1,0 +1,135 @@
+Settings:
+  toggle: true
+  name: Загадочный маяк
+  radius: 2
+  max-active: 10
+  EventGpsWork: false
+  EventRtpWork: false
+Spawn-Sound:
+  toggle: true
+  sound: BLOCK_RESPAWN_ANCHOR_CHARGE 0.75 0.5
+Message:
+  spawn:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_event_beacon_header%'
+    - '%bruhfunsettings_theme_border_or_131313% ║%bruhfunsettings_theme_text_or_white% Призван игроком%bruhfunsettings_theme_event_highlight_or_yellow%
+      {player}'
+    - '%bruhfunsettings_theme_border_or_131313% ║%bruhfunsettings_theme_text_or_white% на координатах %bruhfunsettings_theme_event_highlight_or_gold%<hover:show_text:''%bruhfunsettings_theme_event_highlight_or_gold%➥
+      Нажмите%bruhfunsettings_theme_text_or_white%, чтобы установить %bruhfunsettings_theme_event_highlight_or_gold%GPS<newline>%bruhfunsettings_theme_text_or_white%Стрелка
+      компаса будет<newline>%bruhfunsettings_theme_text_or_white%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+    - '%bruhfunsettings_theme_event_gradient_border_392a10_f79c00% ╚═══════════</gradient>%bruhfunsettings_theme_border_or_e49102%═%bruhfunsettings_theme_event_gradient_border_d18503_131313%══════════╝</gradient>'
+  errors:
+    surface: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Маяк можно поставить только на ровной поверхности'
+    otherbeacon: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Здесь уже есть ивент!'
+    minY: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Минимальная высота: {minY}'
+    maxY: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Максимальная высота: {maxY}'
+    world: '%bruhfunsettings_theme_primary_or_ff0000%[!] %bruhfunsettings_theme_text_or_white%Установить можно только в обычном мире.'
+Hologram:
+  toggle: true
+  offset:
+    x: 0.5
+    y: 4.05
+    z: 0.5
+  lines:
+    Place:
+    - '%bruhfunsettings_theme_primary%[Загадочный маяк]'
+    - '%bruhfunsettings_theme_primary%<obf>|||</obf> %bruhfunsettings_theme_primary%Идёт активация. %bruhfunsettings_theme_primary%<obf>|||</obf>'
+    - '%bruhfunsettings_theme_primary%До открытия: %bruhfunsettings_theme_primary%{time} сек'
+    Active:
+    - '%bruhfunsettings_theme_accent%[Загадочный маяк]'
+    - '%bruhfunsettings_theme_primary%До закрытия: %bruhfunsettings_theme_highlight%{time} сек'
+    Destroy:
+    - '%bruhfunsettings_theme_accent%[Загадочный маяк]'
+    - '%bruhfunsettings_theme_primary%Ивент завершён'
+Sound:
+  Place: BLOCK_STONE_PLACE 1.0 1.0
+  Stop: ENTITY_GENERIC_EXPLODE 1.0 0.8
+Time:
+  Place: 60
+  Active: 120
+  destroy-toggle: false
+  destroy: 1
+Money:
+  period: 2
+  per-online: 200
+  max: 20000
+  distance-power: 3
+  radius: 25
+  skip:
+    non-survival: true
+    flying: false
+    allow-flight: false
+    invulnerable: false
+    vanished: true
+  Text: '%bruhfunsettings_theme_primary_or_00aa00%[$] %bruhfunsettings_theme_text_or_ffffe6%Вы получили %bruhfunsettings_theme_highlight%{money}$
+    %bruhfunsettings_theme_text_or_ffffe6%от %bruhfunsettings_theme_accent_or_55ffff%Загадочного маяка%bruhfunsettings_theme_text_or_ffffe6%!'
+  online:
+    '0': 2000
+    '10': 4000
+    '30': 6000
+    '60': 8000
+    '100': 10000
+  FlightWarning:
+    enabled: true
+    interval-seconds: 10
+    blocked: '%bruhfunsettings_theme_danger%[Маяк] %bruhfunsettings_theme_text%Отключите полёт и приземлитесь, чтобы получать награды.'
+    allowed: '%bruhfunsettings_theme_accent%[Маяк] %bruhfunsettings_theme_text%Вы летите в зоне маяка. Награда зависит от расстояния до него.'
+Command:
+  enabled: false
+  place:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}: '
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Активация,
+    до начала %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_accent_or_ffaa00%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  duration:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Активировался,
+    до окончания %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_accent_or_ffaa00%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>{cords}</click></hover>'
+  end:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    закончился, удаление через {timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_highlight_or_ffff55%➥
+    Нажмите%bruhfunsettings_theme_text_or_ffffff%, чтобы установить %bruhfunsettings_theme_highlight_or_ffff55%GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка
+    компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать на место ивента.''><click:run_command:''/event gps''>[{cords}]</click></hover>'
+Explosion:
+  end-radius: 2
+Generation:
+  world: world
+  maxY: 120
+  minY: 30
+  flags:
+    pvp: allow
+    bruhfunitems-use-schematics: deny
+    bruhfunitems-use-tntitems: deny
+    build: deny
+    block-break: deny
+    block-place: deny
+    lighter: deny
+    enderman-grief: deny
+    fire-spread: deny
+    snowman-trails: deny
+    ravager-grief: deny
+    lava-fire: deny
+    water-flow: deny
+    lava-flow: deny
+    ice-melt: deny
+    chest-access: deny
+    tnt: deny
+    creeper-explosion: deny
+    ghast-fireball: deny
+    other-explosion: deny
+    bruhfunweapons-use-schematics: deny
+  zone:
+    radius: 25
+    flags:
+      build: allow
+      block-break: deny
+      bruhfunitems-use-schematics: deny
+      bruhfunweapons-use-schematics: deny

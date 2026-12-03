@@ -1,0 +1,154 @@
+
+id: skeletons
+type: skeletons
+name: 'Скелеты'
+
+auto-open: default
+
+settings:
+  title:
+    delay: 0
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Ударь по Скелету!'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+
+  hide-block: false
+  hide-hologram: true
+  bar-lead: 0
+  hit-sound: NONE
+
+  positions:
+    - { x: 1, y: 0, z: 3 }
+    - { x: -1, y: 0, z: 3 }
+    - { x: -3, y: 0, z: 1 }
+    - { x: -3, y: 0, z: -1 }
+    - { x: -1, y: 0, z: -3 }
+    - { x: 1, y: 0, z: -3 }
+    - { x: 3, y: 0, z: -1 }
+    - { x: 3, y: 0, z: 1 }
+
+  mob:
+    type: SKELETON
+    no-ai: true
+    look-at: CASE_CENTER
+    look-update: ONCE_ON_SPAWN
+    look-period: 1
+    look-radius: 8
+    eye-height: 1.74
+    look-pitch: false
+    pitch: -18.3
+    idle-look:
+      enabled: true
+      period: 1
+      chance: 0.0556
+      pitch: [-40.8, 39.4]
+      amplitude: [0.0, 1.0]
+      amplitude-bias: 3
+    equipment:
+      delay: 150
+      main-hand: GOLDEN_SWORD
+      helmet: GOLDEN_HELMET
+    ambient: 'ENTITY_SKELETON_AMBIENT HOSTILE 1 0.880-1.119'
+    ambient-delay: 800
+    ambient-period: 700
+
+  spawn:
+    delay: 200
+    sound: NONE
+    particles: []
+
+  select:
+    timeout: 10000
+    sound: 'BLOCK_BEACON_POWER_SELECT MASTER 1 0.6 at=0,1,0'
+    particles:
+      - 'SQUID_INK 10 offset=0.2,0.2,0.2 speed=0 at=0,1,0'
+      - 'LARGE_SMOKE 10 offset=0.2,0.2,0.2 speed=0.1 at=0,1,0'
+
+  skull:
+    entity: ARMOR_STAND
+    invisible: true
+    marker: true
+    no-baseplate: true
+    silent: true
+    no-gravity: true
+    head-item: WITHER_SKELETON_SKULL
+    from: { x: 0, y: -0.1, z: 0 }
+    to-y: 0.1
+    ticks: 50
+    trail: 'SOUL 5 offset=0.1,0.1,0.1 speed=0.05 y=+1.6 per-tick=1'
+
+  boss:
+    type: WITHER_SKELETON
+    replace-chosen: SILENT
+    aggressive: true
+    equipment:
+      main-hand: STONE_SWORD
+      helmet: STONE_BUTTON
+      helmet-delay: 150
+    sound: 'ENTITY_VEX_AMBIENT MASTER 3 0.7'
+    ambient: 'ENTITY_WITHER_SKELETON_AMBIENT HOSTILE 1 0.976-0.992'
+    ambient-delay: 700
+    ambient-period: 4150
+    walk:
+      speed: 0.216
+      direction: CLOCKWISE
+      radius-min: 2.05
+      radius-max: 2.89
+      lap-ticks: 106
+      start-delay: 200
+    attack:
+      cooldown: 20
+      reach: 2.3
+      target: NEAREST_ALIVE
+      swing: true
+      give-up: 15000
+      corpse-ticks: 1050
+      kill-sound: 'ENTITY_SKELETON_DEATH HOSTILE 1 0.907-1.102'
+    trail: 'SOUL 2 offset=0.1,0.3,0.1 speed=0.05 y=+1.0 per-tick=1'
+
+  fake-prize:
+    on-kill: true
+    offset: { x: 0, y: 0, z: 0 }
+    no-motion: true
+    name-visible: true
+
+  boss-death:
+    delay: 1400
+    stop-after: 300
+    sound: 'ENTITY_GENERIC_EXPLODE MASTER 0.5 0.5'
+    vanilla-sound: 'ENTITY_WITHER_SKELETON_DEATH HOSTILE 1 0.888'
+    particles:
+      - 'EXPLOSION 30 offset=2,2,2 speed=0'
+      - 'CLOUD 20 speed=0.5'
+    gibs:
+      y: 1.0
+      motion-x: [-0.5, 0.5]
+      motion-y: [0.0, 0.5]
+      motion-z: [-0.5, 0.5]
+      items:
+        - { item: RED_DYE, amount: 10 }
+        - { item: NETHER_WART, amount: 10 }
+        - { item: BONE, amount: 10 }
+    prize:
+      no-motion: true
+      name-visible: true
+
+  outline:
+    enabled: true
+    only-chosen: true
+    particle: FLAME
+    points-per-tick: 4
+    period: 1
+    y: 0
+    radius: 0.5
+    delay: 50
+    until-end: false
+    duration: 4950
+
+  finish:
+    driven-by-subclass: true
+    idle: 20000
+    before-end: 5050
+    sound: NONE

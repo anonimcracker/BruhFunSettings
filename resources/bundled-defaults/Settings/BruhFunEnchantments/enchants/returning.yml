@@ -1,0 +1,24 @@
+name: Возвращение
+item_types:
+- trident
+sound-enable: true
+sounds:
+- ENTITY_CREEPER_PRIMED:1.0:1.0
+cooldown: 5
+chance: 30
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+block-regions: []
+block-world: []
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

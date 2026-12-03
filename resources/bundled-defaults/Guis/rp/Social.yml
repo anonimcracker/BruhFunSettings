@@ -1,0 +1,211 @@
+id: bruhfunsettings:social
+provider: bruhfunsettings:settings
+type: chest
+size: 54
+title: <font:minecraft:settings>%bruhfunsettings_theme_title%0A<white>1C1{teleport_requests}1{auto_teleport}1M2z2b</white></font>
+items:
+  filler:
+    slot: 9,10,11
+    name: ' '
+    lore: []
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+  nav_chat:
+    slot: 0,1,2
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Чат'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:chat'
+  nav_sound:
+    slot: 18,19,20
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Звуки'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:sound'
+  nav_loot:
+    slot: 27,28,29
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Сервер'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:loot'
+  nav_visual:
+    slot: 36,37,38
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Визуал'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:visual'
+  nav_time:
+    slot: 45,46,47,48,49,50,51,52,53
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Погода и время'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:time'
+  no_prev_page:
+    slot: 39,40
+    priority: 10
+    name: ' '
+    lore: []
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+  next_page:
+    slot: 43,44
+    priority: 10
+    name: '%bruhfunsettings_theme_primary%[→]%bruhfunsettings_theme_accent% Следующая страница'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы перейти'
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:social2'
+  raids:
+    slot: 25,26
+    name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_success%[ВК и ТГ]'
+    lore:
+    - '%bruhfunsettings_theme_highlight_or_ffff00% ⚠%bruhfunsettings_theme_text% В разработке'
+    - ''
+    - '%bruhfunsettings_theme_muted%При взрывах на ваших базах'
+    - '%bruhfunsettings_theme_muted%будет приходить уведомление'
+    - '%bruhfunsettings_theme_muted%в соц сети.'
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+  near:
+    slot: 31,32,33,34,35
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Поиск ближайших игроков'
+    lore:
+    - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы начать поиск'
+    - ''
+    - '%bruhfunsettings_theme_muted%Отображение ников игроков'
+    - '%bruhfunsettings_theme_muted%в определенном радиусе от Вас'
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[close]'
+      - '[player] near max'
+SettingsItem:
+  teleport_requests:
+    default: 2
+    slot: 7,8
+    binding: scope_tp
+    '0':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: H
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_danger%[Никого]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Запросы на телепорт'
+    '1':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: k
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_accent%[Соклановцев]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Запросы на телепорт'
+    '2':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: I
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Получение от: %bruhfunsettings_theme_success%[Всех]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Запросы на телепорт'
+  auto_teleport:
+    default: 1
+    slot: 16,17
+    binding: essentials_auto_tp
+    '0':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: J
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_success%включить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Автоматическое принятие запросов'
+      - '%bruhfunsettings_theme_muted%на телепорт от соклановцев'
+    '1':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: K
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_success%[Включено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_danger%отключить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Автоматическое принятие запросов'
+      - '%bruhfunsettings_theme_muted%на телепорт от соклановцев'

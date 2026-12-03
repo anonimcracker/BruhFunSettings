@@ -1,0 +1,3 @@
+﻿enabled: true
+cooldown-seconds: 8
+message: "<#FF0000>[✘] Ошибка!<#FFFFE6> Вы недавно были в бою, вы <#FFFF00>не можете<#FFFFE6> использовать эту команду!\n<#FFFFE6> Подождите еще <#FFFF00>{time} сек.<#FFFFE6> до конца задержки!"

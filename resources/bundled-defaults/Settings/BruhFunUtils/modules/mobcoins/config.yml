@@ -1,0 +1,11 @@
+enabled: true
+
+ignore-spawner-mobs: true
+
+message: ''
+
+rewards: {}
+
+boosts:
+  utilsfork.mobcoins.boost: 1.25
+  bruhfunutils.mobcoins.boost: 1.25

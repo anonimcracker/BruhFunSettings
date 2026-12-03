@@ -1,0 +1,177 @@
+id: bruhfundesign:lootboxes_page_1
+provider: bruhfundesign:design_menu
+type: chest
+size: 54
+title: "<font:minecraft:design>%bruhfunsettings_theme_title%0A<white>1R2z2O</white></font>"
+items:
+  a:
+    slot: 20
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Банда оффников"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF00FF:#FF408C>«Хулиган»</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF007B:#FF0F71>«Гопник»</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF007B:#FF0F71>«Драчун»</gradient>"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 149.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuClick lootboxes_main_page_1 a'
+    all_flags: true
+  b:
+    slot: 21
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Честный бизнес"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF00FF:#FF408C>«Мафия»</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF007B:#FF0F71>«Инвестор»</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF007B:#FF0F71>«Аферист»</gradient>"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 149.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuClick lootboxes_main_page_1 b'
+    all_flags: true
+  c:
+    slot: 22
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Цирк уехал"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF00FF:#FF408C>«Клоун»</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF007B:#FF0F71>«Шутник»</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF007B:#FF0F71>«Комик»</gradient>"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 149.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuClick lootboxes_main_page_1 c'
+    all_flags: true
+  d:
+    slot: 23
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Адское поместье"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF00FF:#FF408C>«Люцифер»</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF007B:#FF0F71>«Сатана»</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF007B:#FF0F71>«Демон»</gradient>"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 149.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuClick lootboxes_main_page_1 d'
+    all_flags: true
+  e:
+    slot: 24
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Мать называла"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%4,900 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF00FF:#FF408C>«Ублюдок»</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF007B:#FF0F71>«Сволочь»</gradient>"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Титул <gradient:#FF007B:#FF0F71>«Выродок»</gradient>"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 149.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] MenuClick lootboxes_main_page_1 e'
+    all_flags: true
+  f:
+    slot: 45
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы вернуться"
+    all_flags: true
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] OpenBackMenu previous'
+  g:
+    slot: 53
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Хранилище Титулов"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Откроем меню"
+    - "%bruhfunsettings_theme_text_or_ffffe6%с вашими Титулами"
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    material: paper
+
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:title_storage'
+    all_flags: true

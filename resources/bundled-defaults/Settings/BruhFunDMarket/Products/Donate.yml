@@ -1,0 +1,242 @@
+Name: 'Привилегии'
+Title: 'Привилегии'
+Type: RANK
+Order: 1
+Icon:
+  Slot: 13
+  Material: totem_of_undying
+  Name: '%bruhfunsettings_theme_primary_or_ff0000%[$]%bruhfunsettings_theme_accent_or_ff6600% Привилегии'
+Slots: 11,12,13,14,15,20,21,22,23,24,31
+Empty: 29,30,32,33
+
+Items:
+  Барон:
+    Group: baron
+    Color: '#5CFFE5'
+    Material: leather_chestplate
+    Durations:
+      30 дней:
+        Price: 49
+        Money: 588000
+        Commands:
+          - 'lp user {player} parent addtemp baron 30d accumulate'
+      90 дней:
+        Price: 89
+        Money: 1068000
+        Commands:
+          - 'lp user {player} parent addtemp baron 90d accumulate'
+      навсегда:
+        Price: 139
+        Money: 1668000
+        Commands:
+          - 'lp user {player} parent add baron'
+
+  Страж:
+    Group: strazh
+    Color: '#CDFF00'
+    Material: leather_chestplate
+    Durations:
+      30 дней:
+        Price: 89
+        Money: 1068000
+        Commands:
+          - 'lp user {player} parent addtemp strazh 30d accumulate'
+      90 дней:
+        Price: 149
+        Money: 1788000
+        Commands:
+          - 'lp user {player} parent addtemp strazh 90d accumulate'
+      навсегда:
+        Price: 239
+        Money: 2868000
+        Commands:
+          - 'lp user {player} parent add strazh'
+
+  Герой:
+    Group: hero
+    Color: '#00FF66'
+    Material: leather_chestplate
+    Durations:
+      30 дней:
+        Price: 139
+        Money: 1668000
+        Commands:
+          - 'lp user {player} parent addtemp hero 30d accumulate'
+      90 дней:
+        Price: 179
+        Money: 2148000
+        Commands:
+          - 'lp user {player} parent addtemp hero 90d accumulate'
+      навсегда:
+        Price: 299
+        Money: 3588000
+        Commands:
+          - 'lp user {player} parent add hero'
+
+  Аспид:
+    Group: aspid
+    Color: '#00CDFF'
+    Material: leather_chestplate
+    Durations:
+      30 дней:
+        Price: 179
+        Money: 2148000
+        Commands:
+          - 'lp user {player} parent addtemp aspid 30d accumulate'
+      90 дней:
+        Price: 299
+        Money: 3588000
+        Commands:
+          - 'lp user {player} parent addtemp aspid 90d accumulate'
+      навсегда:
+        Price: 499
+        Money: 5988000
+        Commands:
+          - 'lp user {player} parent add aspid'
+
+  Сквид:
+    Group: squid
+    Color: '#00FFF7'
+    Material: leather_chestplate
+    Durations:
+      30 дней:
+        Price: 279
+        Money: 3348000
+        Commands:
+          - 'lp user {player} parent addtemp squid 30d accumulate'
+      90 дней:
+        Price: 499
+        Money: 5988000
+        Commands:
+          - 'lp user {player} parent addtemp squid 90d accumulate'
+      навсегда:
+        Price: 899
+        Money: 10788000
+        Commands:
+          - 'lp user {player} parent add squid'
+
+  Глава:
+    Group: glava
+    Color: '#FF7800'
+    Material: leather_chestplate
+    Durations:
+      30 дней:
+        Price: 379
+        Money: 4548000
+        Commands:
+          - 'lp user {player} parent addtemp glava 30d accumulate'
+      90 дней:
+        Price: 699
+        Money: 8388000
+        Commands:
+          - 'lp user {player} parent addtemp glava 90d accumulate'
+      навсегда:
+        Price: 1299
+        Money: 15588000
+        Commands:
+          - 'lp user {player} parent add glava'
+
+  Элита:
+    Group: elite
+    Color: '#CD00FF'
+    Material: leather_chestplate
+    Durations:
+      30 дней:
+        Price: 579
+        Money: 6948000
+        Commands:
+          - 'lp user {player} parent addtemp elite 30d accumulate'
+      90 дней:
+        Price: 979
+        Money: 11748000
+        Commands:
+          - 'lp user {player} parent addtemp elite 90d accumulate'
+      навсегда:
+        Price: 1799
+        Money: 21588000
+        Commands:
+          - 'lp user {player} parent add elite'
+
+  Титан:
+    Group: titan
+    Color: '#FF4600'
+    Material: leather_chestplate
+    Durations:
+      30 дней:
+        Price: 779
+        Money: 9348000
+        Commands:
+          - 'lp user {player} parent addtemp titan 30d accumulate'
+      90 дней:
+        Price: 1399
+        Money: 16788000
+        Commands:
+          - 'lp user {player} parent addtemp titan 90d accumulate'
+      навсегда:
+        Price: 2399
+        Money: 28788000
+        Commands:
+          - 'lp user {player} parent add titan'
+
+  Принц:
+    Group: princ
+    Color: '#FF2300'
+    Material: golden_chestplate
+    Durations:
+      30 дней:
+        Price: 979
+        Money: 11748000
+        Commands:
+          - 'lp user {player} parent addtemp princ 30d accumulate'
+      90 дней:
+        Price: 1799
+        Money: 21588000
+        Commands:
+          - 'lp user {player} parent addtemp princ 90d accumulate'
+      навсегда:
+        Price: 3299
+        Money: 39588000
+        Commands:
+          - 'lp user {player} parent add princ'
+
+  Князь:
+    Group: knyaz
+    Color: '#FF0000'
+    Material: diamond_chestplate
+    Durations:
+      30 дней:
+        Price: 1299
+        Money: 15588000
+        Commands:
+          - 'lp user {player} parent addtemp knyaz 30d accumulate'
+      90 дней:
+        Price: 2399
+        Money: 28788000
+        Commands:
+          - 'lp user {player} parent addtemp knyaz 90d accumulate'
+      навсегда:
+        Price: 4399
+        Money: 52788000
+        Commands:
+          - 'lp user {player} parent add knyaz'
+
+  Герцог:
+    Group: gercog
+    Color: '#CB0000'
+    Material: netherite_chestplate
+    Durations:
+      30 дней:
+        Price: 2799
+        Money: 33588000
+        Commands:
+          - 'lp user {player} parent addtemp gercog 30d accumulate'
+      90 дней:
+        Price: 4799
+        Money: 57588000
+        Commands:
+          - 'lp user {player} parent addtemp gercog 90d accumulate'
+      навсегда:
+        Price: 8799
+        Money: 105588000
+        Commands:
+          - 'lp user {player} parent add gercog'

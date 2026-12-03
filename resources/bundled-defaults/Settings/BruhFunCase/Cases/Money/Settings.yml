@@ -1,0 +1,19 @@
+id: money
+name: 'Кейс с Монетами'
+
+icon:
+  material: basehead-e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWY1OTgzMTMyMDkzNTlkNGJhNDc4ZjdiMDdkOTQ2NzlhZGU0Y2Q3NDU1ZjA3Nzc3YzIxODhmN2NjNzQ5MTlhNiJ9fX0=
+
+key:
+  material: trial_key
+  model_data: 7
+  glow: false
+  name: "%bruhfunsettings_theme_accent_or_ff6600%[★]%bruhfunsettings_theme_text_or_ffffe6% Ключ от кейса с<#FFC155> Монетами"
+  lore:
+    - "<dark_gray>●%bruhfunsettings_theme_text_or_ffffff% %bruhfunsettings_theme_muted_or_aaaaaa%Открывает:%bruhfunsettings_theme_text_or_ffffff% <blue>Кейс с Монетами"
+    - "<dark_gray>●%bruhfunsettings_theme_text_or_ffffff% %bruhfunsettings_theme_muted_or_aaaaaa%Место:%bruhfunsettings_theme_text_or_ffffff% <blue>/warp case"
+    - ""
+    - "<#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044> предмет</gradient>"
+
+animations:
+  - $random

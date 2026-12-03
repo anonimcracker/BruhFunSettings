@@ -1,0 +1,23 @@
+Common:
+  Name: '<gray>Обычный статус'
+  Short: '<gray>Обычный'
+  Quests: 2
+  MaxLevel: 30
+
+Premium:
+  Name: '<aqua>Премиум статус'
+  Short: '<aqua>Премиум'
+  Quests: 4
+  MaxLevel: 40
+
+Supreme:
+  Name: '<light_purple>Суприм статус'
+  Short: '<light_purple>Суприм'
+  Quests: 6
+  MaxLevel: 50
+
+Elite:
+  Name: '<gold>Элит статус'
+  Short: '<gold>Элит'
+  Quests: 8
+  MaxLevel: 50

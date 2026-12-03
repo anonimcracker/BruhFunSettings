@@ -1,0 +1,277 @@
+id: bruhfunextrarepair:main
+provider: bruhfunextrarepair:main
+type: chest
+size: 54
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%⚒ %bruhfunsettings_theme_accent_or_ff6600%Экстра починка"
+
+input-slots: 9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,37,38,39,40,41,42,43
+
+items:
+  b:
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+  c:
+    material: writable_book
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[●]%bruhfunsettings_theme_accent_or_ff6600% Чтобы починить:"
+    lore:
+      - "  %bruhfunsettings_theme_text_or_ff6600%1.%bruhfunsettings_theme_text_or_ffffe6% Заполните пустые %bruhfunsettings_theme_highlight_or_ffff00%слоты"
+      - "  %bruhfunsettings_theme_text_or_ff6600%2.%bruhfunsettings_theme_text_or_ffffe6% Нажмите на %bruhfunsettings_theme_text_or_00ff00%зелёную%bruhfunsettings_theme_text_or_ffffe6% кнопку"
+      - ""
+      - "%bruhfunsettings_theme_text_or_ffffe6%Покупайте %bruhfunsettings_theme_highlight_or_ffff00%дополнительные"
+      - "%bruhfunsettings_theme_text_or_ffffe6%слоты, чтобы чинить"
+      - "%bruhfunsettings_theme_text_or_ffffe6%больше вещей за раз"
+  d:
+    local_args:
+      type: paid
+      price: 1890
+    material: item_frame
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[＄]%bruhfunsettings_theme_accent_or_ff6600% Дополнительный слот"
+    lore:
+      - "<st>%bruhfunsettings_theme_primary_or_ff0000%                         "
+      - "%bruhfunsettings_theme_primary_or_00ff00%＄%bruhfunsettings_theme_text_or_ffffe6% Стоимость: %bruhfunsettings_theme_accent_or_00ff00%{price} ТК"
+      - "%bruhfunsettings_theme_primary_or_009933%⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_accent_or_009933%{balance} ТК"
+      - "<st>%bruhfunsettings_theme_primary_or_ff0000%                         "
+      - "%bruhfunsettings_theme_accent_or_ff6600%➥ Положите%bruhfunsettings_theme_text_or_ffffe6% предмет, чтобы"
+      - "%bruhfunsettings_theme_text_or_ffffe6%использовать"
+  e:
+    local_args:
+      type: free
+      permission: bruhfunextrarepair.free
+    material: lime_dye
+    name: "%bruhfunsettings_theme_success_or_00ff00%[✔] Бесплатный слот"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_text_or_ffffe6%Слот доступен бесплатно,"
+      - "%bruhfunsettings_theme_text_or_ffffe6%пока активен модификатор %bruhfunsettings_theme_highlight_or_ffff00%/fix"
+      - ""
+      - "%bruhfunsettings_theme_accent_or_ff6600%➥ Положите%bruhfunsettings_theme_text_or_ffffe6% предмет, чтобы"
+      - "%bruhfunsettings_theme_text_or_ffffe6%использовать"
+  f:
+    material: lime_dye
+    local_args:
+      type: repair
+  g:
+    material: '%bruhfunsettings_theme_inner_material%'
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+  h:
+    local_args:
+      type: group
+      group: gercog
+    material: black_dye
+    name: "%bruhfunsettings_theme_action_danger%[✘] %bruhfunsettings_theme_action_danger%Слот заблокирован!"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Доступен для:"
+      - "  %bruhfunsettings_theme_text_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Привилегия от %bruhfunsettings_theme_highlight_or_ffff00%Герцога"
+  i:
+    local_args:
+      type: group
+      group: knyaz
+    material: red_dye
+    name: "%bruhfunsettings_theme_action_danger%[✘] %bruhfunsettings_theme_action_danger%Слот заблокирован!"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Доступен для:"
+      - "  %bruhfunsettings_theme_text_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Привилегия от %bruhfunsettings_theme_highlight_or_ffff00%Князя"
+  j:
+    local_args:
+      type: group
+      group: glava
+    material: orange_dye
+    name: "%bruhfunsettings_theme_action_danger%[✘] %bruhfunsettings_theme_action_danger%Слот заблокирован!"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Доступен для:"
+      - "  %bruhfunsettings_theme_text_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Привилегия от %bruhfunsettings_theme_highlight_or_ffff00%Главы"
+  k:
+    local_args:
+      type: group
+      group: elite
+    material: purple_dye
+    name: "%bruhfunsettings_theme_action_danger%[✘] %bruhfunsettings_theme_action_danger%Слот заблокирован!"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Доступен для:"
+      - "  %bruhfunsettings_theme_text_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Привилегия от %bruhfunsettings_theme_highlight_or_ffff00%Элиты"
+  l:
+    local_args:
+      type: group
+      group: titan
+    material: cyan_dye
+    name: "%bruhfunsettings_theme_action_danger%[✘] %bruhfunsettings_theme_action_danger%Слот заблокирован!"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Доступен для:"
+      - "  %bruhfunsettings_theme_text_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Привилегия от %bruhfunsettings_theme_highlight_or_ffff00%Титана"
+  m:
+    local_args:
+      type: group
+      group: princ
+    material: yellow_dye
+    name: "%bruhfunsettings_theme_action_danger%[✘] %bruhfunsettings_theme_action_danger%Слот заблокирован!"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Доступен для:"
+      - "  %bruhfunsettings_theme_text_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Привилегия от %bruhfunsettings_theme_highlight_or_ffff00%Принца"
+
+  done:
+    material: lime_dye
+    name: "%bruhfunsettings_theme_success_or_00ff00%[✔]%bruhfunsettings_theme_text_or_ffffe6% Починка выполнена!"
+    lore: []
+  pochinka:
+    material: lime_dye
+    name: "%bruhfunsettings_theme_highlight_or_ffff00%Идёт починка..."
+    lore: []
+  gray:
+    material: gray_stained_glass_pane
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+  yellowg:
+    material: yellow_stained_glass_pane
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+
+  button_default:
+    material: gray_dye
+    name: "%bruhfunsettings_theme_accent_or_ff6600%[⚒]%bruhfunsettings_theme_text_or_ffffe6% Починить предметы"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_text_or_ffffe6%Положите сломанные"
+      - "%bruhfunsettings_theme_text_or_ffffe6%предметы в слоты"
+  button_ready:
+    material: lime_dye
+    name: "%bruhfunsettings_theme_success_or_00ff00%[Починить предметы]"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы починить"
+  button_paid:
+    material: emerald
+    name: "%bruhfunsettings_theme_success_or_00ff00%[Починить предметы]"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы починить"
+      - ""
+      - "<st>%bruhfunsettings_theme_primary_or_ff0000%                         "
+      - "%bruhfunsettings_theme_success_or_00ff00%＄%bruhfunsettings_theme_text_or_ffffe6% Стоимость: %bruhfunsettings_theme_success_or_00ff00%{price} ТК"
+      - "%bruhfunsettings_theme_primary_or_009933%⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_accent_or_009933%{balance} ТК"
+      - "<st>%bruhfunsettings_theme_primary_or_ff0000%                         "
+      - ""
+      - "%bruhfunsettings_theme_text_or_ffffe6%Починка платная, потому что"
+      - "%bruhfunsettings_theme_text_or_ffffe6%Вы использовали доп. слоты"
+  button_done:
+    material: lime_dye
+    name: "%bruhfunsettings_theme_success_or_00ff00%[✔]%bruhfunsettings_theme_text_or_ffffe6% Починка выполнена!"
+    lore: []
+  marker_free:
+    material: paper
+    name: " "
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_success_or_00ff00%✔%bruhfunsettings_theme_text_or_ffffe6% Использован %bruhfunsettings_theme_success_or_00ff00%бесплатный%bruhfunsettings_theme_text_or_ffffe6% слот"
+      - "%bruhfunsettings_theme_text_or_ffffe6%(модификатор %bruhfunsettings_theme_highlight_or_ffff00%fix%bruhfunsettings_theme_text_or_ffffe6%)"
+  marker_paid:
+    material: paper
+    name: " "
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Использован %bruhfunsettings_theme_highlight_or_ffff00%платный"
+      - "%bruhfunsettings_theme_text_or_ffffe6%дополнительный слот"
+      - "%bruhfunsettings_theme_accent_or_ff6600%＄%bruhfunsettings_theme_text_or_ffffe6% Стоимость: %bruhfunsettings_theme_highlight_or_ffff00%{price} ТК"
+
+animation:
+  - tick: 0
+    opcodes:
+      - sound: minecraft:ui.button.click 1.0 1.0
+      - sound: minecraft:block.glass.place 1.0 1.0
+  - tick: 0
+    opcodes:
+      - set: b 0,1,7,8,9,17,18,26,27,35,36,44,45,46,52,53
+      - set: c 4
+      - set: d 37,38,42,43
+      - set: e 39,40,41
+      - set: f 49
+      - sound: minecraft:ui.button.click 1.0 1.0
+      - sound: minecraft:block.glass.place 1.0 1.0
+  - tick: 1
+    opcodes:
+      - set: g 47,48,50,51
+      - sound: minecraft:block.glass.place 1.0 1.0
+  - tick: 4
+    opcodes:
+      - set: g 28,29,30,31,32,33,34
+  - tick: 5
+    opcodes:
+      - set: g 19,20,21,22,23,24,25
+      - sound: minecraft:block.glass.place 1.0 1.0
+  - tick: 6
+    opcodes:
+      - set: g 10,11,12,13,14,15,16
+      - sound: minecraft:block.glass.place 1.0 1.0
+  - tick: 8
+    opcodes:
+      - set: g 2,3,5,6
+  - tick: 9
+    opcodes:
+      - set: h 27,28
+  - tick: 9
+    opcodes:
+      - set: h 29,30,31,32,33,34,35
+  - tick: 11
+    opcodes:
+      - set: i 18,19,20,21,22,23,24,25,26
+  - tick: 12
+    opcodes:
+      - set: j 9
+      - set: k 10,11
+      - set: l 12,13
+      - set: m 14,15,16,17
+  - tick: 2
+    opcodes:
+      - sound: minecraft:block.glass.place 1.0 1.0
+  - tick: 3
+    opcodes:
+      - sound: minecraft:block.glass.place 1.0 1.0
+
+animations:
+  repair:
+    - tick: 0
+      opcodes:
+        - set: pochinka 49
+        - sound: minecraft:ui.button.click 1.0 1.0
+    - tick: 1
+      opcodes:
+        - set: gray 0,9,18,27,36,45,8,17,26,35,44,53
+        - sound: minecraft:block.glass.place 1.0 1.0
+    - tick: 2
+      opcodes:
+        - set: gray 1,10,19,28,37,46,7,16,25,34,43,52
+        - sound: minecraft:block.glass.place 1.0 1.0
+    - tick: 3
+      opcodes:
+        - set: gray 2,11,20,29,38,47,6,15,24,33,42,51
+        - sound: minecraft:block.glass.place 1.0 1.0
+    - tick: 4
+      opcodes:
+        - set: gray 3,12,21,30,39,48,5,14,23,32,41,50
+        - sound: minecraft:block.glass.place 1.0 1.0
+    - tick: 5
+      opcodes:
+        - set: yellowg 4,13,22,31,40,49
+        - sound: minecraft:block.anvil.use 1.0 1.2
+    - tick: 9
+      opcodes:
+        - remove: 4,13,22,31,40
+        - set: done 49
+        - sound: minecraft:item.trident.return 10.0 1.0
+    - tick: 10
+      opcodes:
+        - remove: 3,12,21,30,39,48,5,14,23,32,41,50
+    - tick: 11
+      opcodes:
+        - remove: 2,11,20,29,38,47,6,15,24,33,42,51
+    - tick: 12
+      opcodes:
+        - remove: 1,10,19,28,37,46,7,16,25,34,43,52
+    - tick: 13
+      opcodes:
+        - remove: 0,9,18,27,36,45,8,17,26,35,44,53

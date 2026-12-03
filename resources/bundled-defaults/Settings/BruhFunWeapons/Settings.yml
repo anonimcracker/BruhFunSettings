@@ -1,0 +1,179 @@
+VisualOffset: 0.5
+ProtectedBlocks:
+- BEDROCK
+- BARRIER
+- COMMAND_BLOCK
+- CHAIN_COMMAND_BLOCK
+- REPEATING_COMMAND_BLOCK
+- STRUCTURE_BLOCK
+- STRUCTURE_VOID
+- END_PORTAL_FRAME
+- END_PORTAL
+- NETHER_PORTAL
+Displays:
+  count: 14
+  lifetimeMin: 50
+  lifetimeMax: 99
+  fadeTicks: 16
+  step: 1
+  startDelay: 1
+  friction: 0.72
+  gravity: 0.045
+  bounce: 0.5
+  horizontalSpeed: 0.6
+  verticalMin: 0.0
+  verticalMax: 0.8
+Trail:
+  step: 2
+  ticks: 80
+Rays:
+  countMin: 8
+  countMax: 9
+  stepsMin: 16
+  stepsMax: 26
+Rings:
+  rays: 40
+Embers:
+  count: 6
+  step: 2
+  lifetimeMin: 30
+  lifetimeMax: 90
+  drag: 0.8
+  gravity: 0.2
+  terminalY: -0.08
+Visuals:
+  Displays.ScaleMin: 0.22
+  Displays.ScaleRange: 0.47
+  Displays.RotationRange: 3.1415927
+  Displays.AngularVelocityRange: 0.32
+  Displays.BlockLight: 15
+  Displays.SkyLight: 15
+  Rays.HorizontalSpeed: 0.28
+  Rays.CurvatureMin: 0.005
+  Rays.CurvatureMax: 0.05
+  Rays.FlatMaxVerticalSpeed: 0.15
+  Rays.MaxVerticalSpeed: 0.95
+  Rays.CurvatureHeightFactor: 30.0
+  Rays.MinVerticalSpeed: -0.25
+  Rays.DustSizeMin: 1.3
+  Rays.DustSizeVariants: 3
+  Rays.DustSizeStep: 0.1
+  Rays.RandomDenominator: 5
+  Rays.FlameStep: 4
+  Helix.Steps: 28
+  Helix.Radius: 1.75
+  Helix.RadiusFalloff: 1.225
+  Helix.AngleStep: 20.0
+  Helix.VerticalDivisor: 6.0
+  Helix.DustSize: 1.5
+  Helix.FlameStep: 3
+  Corkscrew.AngularVelocity: 1.15
+  Corkscrew.Steps: 17
+  Corkscrew.RadiusMin: 0.55
+  Corkscrew.RadiusMax: 1.8
+  Corkscrew.DustSize: 1.0
+  Corkscrew.AngularDrag: 0.91
+  Corkscrew.VerticalStepMax: 0.55
+  Rings.LowerHeight: 0.2
+  Rings.UpperHeight: 1.75
+  Rings.VerticalVelocity: 0.02
+  Rings.LowerSpeed: 0.5
+  Rings.UpperSpeed: 0.3
+  Embers.RadiusMin: 0.55
+  Embers.RadiusMax: 1.7
+  Embers.SpawnHeightMin: 1.0
+  Embers.SpawnHeightMax: 1.65
+  Embers.HorizontalSpeed: 0.95
+  Embers.VerticalSpeedMin: 0.85
+  Embers.VerticalSpeedMax: 1.25
+  Trail.Height: 0.42
+  Trail.DustSpread: 0.08
+  Trail.FlameSpread: 0.05
+  Trail.DustSize: 1.2
+  Trail.Red: 255
+  Trail.GreenA: 80
+  Trail.GreenB: 150
+  Trail.Blue: 0
+  Burst.ImpactExplosion.Count: 3
+  Burst.ImpactExplosion.SpreadX: 1.25
+  Burst.ImpactExplosion.SpreadY: 1.25
+  Burst.ImpactExplosion.SpreadZ: 1.25
+  Burst.ImpactExplosion.Speed: 0.0
+  Burst.ImpactPoof.Count: 12
+  Burst.ImpactPoof.SpreadX: 1.6666666
+  Burst.ImpactPoof.SpreadY: 1.6666666
+  Burst.ImpactPoof.SpreadZ: 1.6666666
+  Burst.ImpactPoof.Speed: 0.15
+  Burst.ImpactFlame.Count: 20
+  Burst.ImpactFlame.SpreadX: 1.6666666
+  Burst.ImpactFlame.SpreadY: 1.6666666
+  Burst.ImpactFlame.SpreadZ: 1.6666666
+  Burst.ImpactFlame.Speed: 0.02
+  Burst.ImpactLargeSmoke.Count: 8
+  Burst.ImpactLargeSmoke.SpreadX: 1.4285714
+  Burst.ImpactLargeSmoke.SpreadY: 1.4285714
+  Burst.ImpactLargeSmoke.SpreadZ: 1.4285714
+  Burst.ImpactLargeSmoke.Speed: 0.02
+  Burst.ImpactLava.Count: 5
+  Burst.ImpactLava.SpreadX: 1.25
+  Burst.ImpactLava.SpreadY: 1.25
+  Burst.ImpactLava.SpreadZ: 1.25
+  Burst.ImpactLava.Speed: 0.0
+  Burst.AftermathLargeSmoke.Count: 50
+  Burst.AftermathLargeSmoke.SpreadX: 4.0
+  Burst.AftermathLargeSmoke.SpreadY: 4.0
+  Burst.AftermathLargeSmoke.SpreadZ: 4.0
+  Burst.AftermathLargeSmoke.Speed: 0.0
+  Burst.AftermathLava.Count: 40
+  Burst.AftermathLava.SpreadX: 4.0
+  Burst.AftermathLava.SpreadY: 4.0
+  Burst.AftermathLava.SpreadZ: 4.0
+  Burst.AftermathLava.Speed: 0.0
+  Trail.Dust.Count: 1
+  Trail.Dust.Speed: 1.0
+  Trail.Flame.Count: 2
+  Trail.Flame.Speed: 0.0
+  Trail.Lava.Count: 1
+  Trail.Lava.Speed: 0.0
+  Rays.Dust.Count: 1
+  Rays.Dust.Speed: 1.0
+  Rays.Flame.Count: 1
+  Rays.Flame.Speed: 0.0
+  Spirals.HelixDust.Count: 1
+  Spirals.HelixDust.Speed: 1.0
+  Spirals.HelixFlame.Count: 1
+  Spirals.HelixFlame.Speed: 0.0
+  Spirals.CorkscrewDust.Count: 1
+  Spirals.CorkscrewDust.Speed: 1.0
+  Spirals.CorkscrewFlame.Count: 1
+  Spirals.CorkscrewFlame.Speed: 1.0
+  Rings.Flame.Count: 0
+  Rings.FlameUpper.Count: 0
+  Embers.Flame.Count: 1
+  Embers.Flame.Speed: 0.0
+BurstParticles:
+  Burst.ImpactExplosion: EXPLOSION
+  Burst.ImpactPoof: POOF
+  Burst.ImpactFlame: FLAME
+  Burst.ImpactLargeSmoke: LARGE_SMOKE
+  Burst.ImpactLava: LAVA
+  Burst.AftermathLargeSmoke: LARGE_SMOKE
+  Burst.AftermathLava: LAVA
+Palette:
+- 255,200,70
+- 255,112,0
+- 255,40,0
+- 165,0,0
+EmissionParticles:
+  Trail.Dust: DUST
+  Trail.Flame: FLAME
+  Trail.Lava: LAVA
+  Rays.Dust: DUST
+  Rays.Flame: FLAME
+  Spirals.HelixDust: DUST
+  Spirals.HelixFlame: FLAME
+  Spirals.CorkscrewDust: DUST
+  Spirals.CorkscrewFlame: FLAME
+  Rings.Flame: FLAME
+  Rings.FlameUpper: FLAME
+  Embers.Flame: FLAME

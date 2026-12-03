@@ -1,0 +1,47 @@
+Name: 'Разбан/Размут'
+Type: SIMPLE
+Order: 4
+Icon:
+  Slot: 31
+  Material: nether_star
+  Name: '%bruhfunsettings_theme_primary_or_ff0000%[$]%bruhfunsettings_theme_accent_or_ff6600% Разное'
+Title: 'Разное'
+Slots: 21,23
+Empty: 12,13,14,20,22,24,30,31,32
+
+Items:
+  Размут:
+    Display: 'Размут'
+    Material: structure_void
+    Amount: 1
+    Price: 49
+    Money: 735000
+    Target: true
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%Снимите блокировку на чат'
+      - '%bruhfunsettings_theme_text_or_ffffe6%себе или другу, чтобы'
+      - '%bruhfunsettings_theme_text_or_ffffe6%общаться с игроками вновь!'
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%⚠%bruhfunsettings_theme_accent_or_ff6600% Не размутит, если'
+      - '%bruhfunsettings_theme_accent_or_ff6600%   много нарушали!'
+    Commands:
+      - 'unmute {target}'
+
+  Разбан:
+    Display: 'Разбан'
+    Material: barrier
+    Amount: 1
+    Price: 249
+    Money: 3735000
+    Target: true
+    Description:
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%Снимите блокировку аккаунта'
+      - '%bruhfunsettings_theme_text_or_ffffe6%себе или другу, чтобы '
+      - '%bruhfunsettings_theme_text_or_ffffe6%вновь играть на сервере!'
+      - ''
+      - '%bruhfunsettings_theme_primary_or_ff0000%⚠%bruhfunsettings_theme_accent_or_ff6600% Не разбанит, если'
+      - '%bruhfunsettings_theme_accent_or_ff6600%   много нарушали!'
+    Commands:
+      - 'unban {target}'

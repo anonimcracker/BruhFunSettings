@@ -1,0 +1,53 @@
+size: 45
+title: <b>%bruhfunsettings_theme_primary_or_cc0000%⚔%bruhfunsettings_theme_accent_or_ff6600%Статистика
+  {name}
+items:
+  a:
+    slot: 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+    material: red_stained_glass_pane
+    color: ''
+    action: ''
+  b:
+    slot: 2,3,4,5,6,10,11,15,16,19,25,28,29,33,34,38,39,40,41,42
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    all_flags: true
+    material: orange_stained_glass_pane
+    color: ''
+    action: ''
+  c:
+    slot: 13
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[☠]%bruhfunsettings_theme_accent_or_ff6600%
+      Статистика'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Рейтинг:%bruhfunsettings_theme_highlight_or_ffff00% {rating}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Убийства:%bruhfunsettings_theme_highlight_or_ffff00% {kills}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Смертей:%bruhfunsettings_theme_highlight_or_ffff00% {deaths}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Сыгранно дуэлей:%bruhfunsettings_theme_highlight_or_ffff00% {games}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Побед:%bruhfunsettings_theme_highlight_or_ffff00% 0%bruhfunsettings_theme_accent_or_ff6600%
+      (0%)'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Поражений:%bruhfunsettings_theme_highlight_or_ffff00% {losses}'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ●%bruhfunsettings_theme_text_or_ffffff%
+      Ничьи:%bruhfunsettings_theme_highlight_or_ffff00% {draws}'
+    all_flags: true
+    material: player_head
+    color: ''
+    action: ''
+  d:
+    slot: 22
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      История Сражений'
+    lore: '%bruhfunsettings_theme_danger_or_ff0000%Пусто'
+    all_flags: true
+    material: dark_oak_sign
+    color: ''
+    action: ''

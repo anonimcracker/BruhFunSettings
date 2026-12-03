@@ -1,0 +1,126 @@
+
+id: cauldrons
+type: cauldrons
+name: 'Котлы'
+
+auto-open: default
+
+settings:
+  title:
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Выбери котел'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+    delay: 1000
+
+  hide-block: false
+  hide-hologram: true
+  bar-lead: 0
+  hit-sound: NONE
+
+  positions:
+    - { x: 1, y: 0, z: 3 }
+    - { x: -1, y: 0, z: 3 }
+    - { x: -3, y: 0, z: 1 }
+    - { x: -3, y: 0, z: -1 }
+    - { x: -1, y: 0, z: -3 }
+    - { x: 1, y: 0, z: -3 }
+    - { x: 3, y: 0, z: -1 }
+    - { x: 3, y: 0, z: 1 }
+
+  block: 'minecraft:water_cauldron[level=3]'
+
+  spawn:
+    delay: 200
+    sound: 'BLOCK_STONE_PLACE MASTER 0.7 0.5 at=0,0.5,0'
+    steam:
+      particle: 'DUST 10 color=DCDCDC size=1.5 offset=0.5,0.8,0.5 y=0.5'
+      bursts: 2
+      delay: 100
+      burst-interval: 100
+
+  fish:
+    offset: { x: 0, y: 0.5, z: 0 }
+    variants: [118161664, 67108865, 117899265, 117441025, 16778497, 67764993, 234882305, 50660352]
+    gravity: 0.08
+    drag: 0.98
+    ambient: 'ENTITY_TROPICAL_FISH_AMBIENT NEUTRAL 1 0.833-1.162 at=0,0.5,0'
+    ambient-delay: 1350
+    ambient-period: 1000
+
+  idle-splash:
+    period: 14
+    chance: 0.22
+    min-interval: 13
+    fish-velocity: { x: 0, y: 0.4, z: 0 }
+    fish-turn-on-land: true
+    fish-landing-yaw: [-180, 180]
+    particle: 'SPLASH 10 offset=0.3,0.3,0.3 speed=1.0 y=0.9'
+    sound: 'ENTITY_FISHING_BOBBER_SPLASH MASTER 0.1 0.80-1.50 at=0,0.875,0'
+
+  select:
+    timeout: 30000
+    delay: 650
+
+  boil:
+    duration: 110
+    initial-pause: 19
+    bubble:
+      chance: [0.05, 0.35]
+      particle: 'SPLASH 10 offset=0.1,0.3,0.1 speed=1.0 y=0.9'
+      sound: 'BLOCK_BUBBLE_COLUMN_UPWARDS_AMBIENT MASTER 0.7 0.5 at=0,0.875,0'
+    steam:
+      chance: [0.10, 0.70]
+      particle: 'DUST 10 color=DCDCDC y=0.88'
+      spread-xz: 0.5
+      spread-y: [0.11, 0.78]
+      size: [0.58, 1.30]
+      size-step: 0.02
+      size-step-ticks: 3
+      overrun: 3
+      initial:
+        bursts: 2
+        delay: 50
+        burst-interval: 100
+
+  burst:
+    particles:
+      - 'BLOCK 64 block=WATER_CAULDRON offset=0.3,0.3,0.3 speed=0 y=0.5'
+      - 'POOF 10 offset=0.3,0.3,0.3 speed=1.0 y=0.5'
+    sound: 'ENTITY_GENERIC_EXPLODE MASTER 0.05 1 at=0,0.5,0'
+    fish-velocity: { x: 0, y: 1.0, z: 0 }
+    fish-landing-y: 0
+    flop-sound: 'ENTITY_TROPICAL_FISH_FLOP NEUTRAL 1 0.862-1.073 at=0,0,0'
+    flop-period: 450
+
+  prize:
+    color-burst-delay: 1100
+    color-burst: 'BLOCK 110 block=RED_WOOL speed=0.15 y=0'
+    delay: 200
+    winner-offset: { x: 0, y: 1.2, z: 0 }
+    fake-offset: { x: 0, y: 0.5, z: 0 }
+    name-visible: true
+    sound: NONE
+    kill-fish: true
+    fish-death-sound: 'ENTITY_TROPICAL_FISH_DEATH NEUTRAL 1 1.002 at=0,1.125,0'
+    corpse-delay: 900
+    corpse-poof: true
+
+  outline:
+    enabled: true
+    only-chosen: true
+    particle: FLAME
+    points-per-tick: 4
+    period: 1
+    y: 0
+    delay: 7450
+
+  finish:
+    driven-by-subclass: false
+    idle: 3000
+    reveal-delay: 200
+    reveal-random-order: true
+    reveal-particle: 'BLOCK 64 block=WATER_CAULDRON offset=0.3,0.3,0.3 speed=0 y=0.5'
+    reveal-sound: NONE
+    before-end: 5000

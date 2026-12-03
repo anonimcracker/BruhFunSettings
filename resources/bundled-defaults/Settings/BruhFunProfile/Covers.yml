@@ -1,0 +1,595 @@
+Default: standard
+Spacer: 'E350'
+
+List:
+  standard:
+    Name: 'Стандартная'
+    Price: 0
+    Char: 'B'
+    Preview: ''
+    Model: 0
+    Require: ''
+    Parent: ''
+    Kit: []
+  skulls:
+    Name: 'Черепа'
+    Price: 27900
+    Char: 'G'
+    Preview: 'G'
+    Model: 171
+    Require: ''
+    Parent: ''
+    Kit: []
+  castle:
+    Name: 'Замок'
+    Price: 27900
+    Char: 'M'
+    Preview: 'M'
+    Model: 284
+    Require: ''
+    Parent: ''
+    Kit: []
+  death:
+    Name: 'Смерть'
+    Price: 27900
+    Char: 'R'
+    Preview: 'R'
+    Model: 289
+    Require: ''
+    Parent: ''
+    Kit: []
+  tyanka:
+    Name: 'Тян'
+    Price: 27900
+    Char: 'S'
+    Preview: 'S'
+    Model: 290
+    Require: ''
+    Parent: ''
+    Kit: []
+  skibidi:
+    Name: 'Скибиди'
+    Price: 27900
+    Char: 'P'
+    Preview: 'P'
+    Model: 287
+    Require: ''
+    Parent: ''
+    Kit: []
+  lagoon:
+    Name: 'Лагуна'
+    Price: 27900
+    Char: 'Q'
+    Preview: 'Q'
+    Model: 288
+    Require: ''
+    Parent: ''
+    Kit: []
+  vivi:
+    Name: 'Виви'
+    Price: 27900
+    Char: 'T'
+    Preview: 'T'
+    Model: 291
+    Require: ''
+    Parent: ''
+    Kit: []
+  panorama:
+    Name: 'Панорама'
+    Price: 27900
+    Char: 'U'
+    Preview: 'U'
+    Model: 292
+    Require: ''
+    Parent: ''
+    Kit: []
+  sixseven:
+    Name: 'Сиксевен'
+    Price: 27900
+    Char: 'O'
+    Preview: 'O'
+    Model: 286
+    Require: ''
+    Parent: ''
+    Kit: []
+  fairy_tale:
+    Name: 'Сказка'
+    Price: 27900
+    Char: 'V'
+    Preview: 'V'
+    Model: 293
+    Require: ''
+    Parent: ''
+    Kit: []
+  devil:
+    Name: 'Дьявол'
+    Price: 27900
+    Char: 'N'
+    Preview: 'N'
+    Model: 285
+    Require: ''
+    Parent: ''
+    Kit: []
+  volcano:
+    Name: 'Вулкан'
+    Price: 27900
+    Char: 'H'
+    Preview: 'H'
+    Model: 172
+    Require: ''
+    Parent: ''
+    Kit: []
+
+  midori:
+    Name: 'Мидори'
+    Price: 27900
+    Char: 'W'
+    Preview: 'W'
+    Model: 294
+    Require: ''
+    Parent: ''
+    Kit: []
+  desert_temple:
+    Name: 'Храм пустыни'
+    Price: 27900
+    Char: 'X'
+    Preview: 'X'
+    Model: 295
+    Require: ''
+    Parent: ''
+    Kit: []
+  megapolis:
+    Name: 'Мегаполис'
+    Price: 27900
+    Char: 'Y'
+    Preview: 'Y'
+    Model: 296
+    Require: ''
+    Parent: ''
+    Kit: []
+  neon:
+    Name: 'Неон'
+    Price: 27900
+    Char: 'Z'
+    Preview: 'Z'
+    Model: 297
+    Require: ''
+    Parent: ''
+    Kit: []
+  emerald:
+    Name: 'Изумруд'
+    Price: 27900
+    Char: 'b'
+    Preview: 'b'
+    Model: 298
+    Require: ''
+    Parent: ''
+    Kit: []
+  blue_flame:
+    Name: 'Синее пламя'
+    Price: 27900
+    Char: 'c'
+    Preview: 'c'
+    Model: 299
+    Require: ''
+    Parent: ''
+    Kit: []
+  graffiti:
+    Name: 'Граффити'
+    Price: 27900
+    Char: 'd'
+    Preview: 'd'
+    Model: 300
+    Require: ''
+    Parent: ''
+    Kit: []
+  inferno:
+    Name: 'Инферно'
+    Price: 27900
+    Char: 'e'
+    Preview: 'e'
+    Model: 301
+    Require: ''
+    Parent: ''
+    Kit: []
+  space:
+    Name: 'Космос'
+    Price: 27900
+    Char: 'f'
+    Preview: 'f'
+    Model: 302
+    Require: ''
+    Parent: ''
+    Kit: []
+  kit_kawaii:
+    Name: 'Комплект «Кавай»'
+    Price: 66960
+    Char: ''
+    Preview: 'gno'
+    Model: 312
+    Require: ''
+    Parent: ''
+    Kit: [minato_aqua, natsumi, kohaku]
+  kit_yami:
+    Name: 'Комплект «Ями»'
+    Price: 66960
+    Char: ''
+    Preview: 'hjm'
+    Model: 313
+    Require: ''
+    Parent: ''
+    Kit: [ryuko, shizuka, makima]
+  kit_yokai:
+    Name: 'Комплект «Ёкай»'
+    Price: 66960
+    Char: ''
+    Preview: 'ikl'
+    Model: 314
+    Require: ''
+    Parent: ''
+    Kit: [reina, sakura, yuki]
+  minato_aqua:
+    Name: 'Минато Аква'
+    Price: 22320
+    Char: 'g'
+    Preview: 'g'
+    Model: 312
+    Require: ''
+    Parent: 'kit_kawaii'
+    Kit: []
+  natsumi:
+    Name: 'Нацуми'
+    Price: 22320
+    Char: 'n'
+    Preview: 'n'
+    Model: 312
+    Require: ''
+    Parent: 'kit_kawaii'
+    Kit: []
+  kohaku:
+    Name: 'Кохаку'
+    Price: 22320
+    Char: 'o'
+    Preview: 'o'
+    Model: 312
+    Require: ''
+    Parent: 'kit_kawaii'
+    Kit: []
+  ryuko:
+    Name: 'Рюко'
+    Price: 22320
+    Char: 'h'
+    Preview: 'h'
+    Model: 313
+    Require: ''
+    Parent: 'kit_yami'
+    Kit: []
+  shizuka:
+    Name: 'Сидзука'
+    Price: 22320
+    Char: 'j'
+    Preview: 'j'
+    Model: 313
+    Require: ''
+    Parent: 'kit_yami'
+    Kit: []
+  makima:
+    Name: 'Макима'
+    Price: 22320
+    Char: 'm'
+    Preview: 'm'
+    Model: 313
+    Require: ''
+    Parent: 'kit_yami'
+    Kit: []
+  reina:
+    Name: 'Рэйна'
+    Price: 22320
+    Char: 'i'
+    Preview: 'i'
+    Model: 314
+    Require: ''
+    Parent: 'kit_yokai'
+    Kit: []
+  sakura:
+    Name: 'Сакура'
+    Price: 22320
+    Char: 'k'
+    Preview: 'k'
+    Model: 314
+    Require: ''
+    Parent: 'kit_yokai'
+    Kit: []
+  yuki:
+    Name: 'Юки'
+    Price: 22320
+    Char: 'l'
+    Preview: 'l'
+    Model: 314
+    Require: ''
+    Parent: 'kit_yokai'
+    Kit: []
+  rabbit_hole:
+    Name: 'Rabbit Hole'
+    Price: 66960
+    Char: 'p'
+    Preview: 'p'
+    Model: 404
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 1
+    Frames: 17
+    Tag: 'FEA6'
+    Start: 'E400'
+  forest_stop:
+    Name: 'Лесная остановка'
+    Price: 66960
+    Char: 'q'
+    Preview: 'q'
+    Model: 405
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 1
+    Frames: 40
+    Tag: 'FEA7'
+    Start: 'E500'
+  vae_victis:
+    Name: 'Vae Victis'
+    Price: 66960
+    Char: 'r'
+    Preview: 'r'
+    Model: 406
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 1
+    Frames: 7
+    Tag: 'FEA8'
+    Start: 'E600'
+  chill:
+    Name: 'Чилл'
+    Price: 27900
+    Char: 's'
+    Preview: 's'
+    Model: 407
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  storm:
+    Name: 'Буря'
+    Price: 27900
+    Char: 't'
+    Preview: 't'
+    Model: 408
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  full_moon:
+    Name: 'Полнолуние'
+    Price: 27900
+    Char: 'u'
+    Preview: 'u'
+    Model: 409
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  forgotten_gundam:
+    Name: 'Забытый гандам'
+    Price: 27900
+    Char: 'v'
+    Preview: 'v'
+    Model: 410
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  stardust:
+    Name: 'Звездопад'
+    Price: 27900
+    Char: 'w'
+    Preview: 'w'
+    Model: 411
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  nostalgia:
+    Name: 'Ностальгия'
+    Price: 27900
+    Char: 'x'
+    Preview: 'x'
+    Model: 412
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  caramel:
+    Name: 'Карамелька'
+    Price: 66960
+    Char: 'y'
+    Preview: 'y'
+    Model: 413
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+    Frames: 5
+    Tag: 'FEA9'
+    Start: 'E700'
+
+  silk:
+    Name: Шёлк
+    Price: 27900
+    Char: 
+    Preview: 
+    Model: 473
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  retro_waves:
+    Name: Ретро-волны
+    Price: 27900
+    Char: 
+    Preview: 
+    Model: 474
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  northern_lights:
+    Name: Северное сияние
+    Price: 27900
+    Char: 
+    Preview: 
+    Model: 475
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  fox_glade:
+    Name: Лисья опушка
+    Price: 27900
+    Char: 
+    Preview: 
+    Model: 476
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  cat_and_ramen:
+    Name: Котик и рамен
+    Price: 27900
+    Char: 
+    Preview: 
+    Model: 477
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  star_whale:
+    Name: Звёздный кит
+    Price: 27900
+    Char: 
+    Preview: 
+    Model: 478
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  sky_turtle:
+    Name: Небесная черепаха
+    Price: 27900
+    Char: 
+    Preview: 
+    Model: 479
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  fujiko:
+    Name: Фудзико
+    Price: 27900
+    Char: 
+    Preview: 
+    Model: 480
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  hikari:
+    Name: Хикари
+    Price: 27900
+    Char: 
+    Preview: 
+    Model: 481
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  ginko:
+    Name: Гинко
+    Price: 27900
+    Char: 
+    Preview: 
+    Model: 482
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+  snow_leopard_sunset:
+    Name: Закат с барсом
+    Price: 27900
+    Char: 
+    Preview: 
+    Model: 504
+    Require: ''
+    Parent: ''
+    Kit: []
+    Page: 2
+
+Actions:
+  Active: 'снять'
+  Owned: 'установить'
+  Buy: 'купить'
+
+Status:
+  Active: '%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_success_or_00ff00%[Установлена]'
+  Owned: '%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_highlight_or_ffff00%[Получена]'
+  Buy: ''
+
+Lore:
+  Active:
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_success_or_00ff00%[Установлена]'
+    - '{ОбложкаПревью}'
+  Owned:
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_highlight_or_ffff00%[Получена]'
+    - '{ОбложкаПревью}'
+  Buy:
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '%bruhfunsettings_theme_success_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6% Цена: %bruhfunsettings_theme_success_or_00ff00%{price} ТК'
+    - '%bruhfunsettings_theme_success_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_success_or_009900%{balance} ТК'
+    - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+    - '{ОбложкаПревью}'
+
+Kit:
+  Entry: ' %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% {name}'
+  Actions:
+    Active: 'выбрать обложку'
+    Owned: 'выбрать обложку'
+    Buy: 'купить'
+  Status:
+    Active: '%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_success_or_00ff00%[Установлена]'
+    Owned: '%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_highlight_or_ffff00%[Получен]'
+    Buy: ''
+  Lore:
+    Active:
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_success_or_00ff00%[Установлена]'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%ℹ%bruhfunsettings_theme_text_or_ffffe6% Обложки в комплекте:'
+      - '{ОбложкаСостав}'
+      - '{ОбложкаПревью}'
+    Owned:
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_highlight_or_ffff00%[Получен]'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%ℹ%bruhfunsettings_theme_text_or_ffffe6% Обложки в комплекте:'
+      - '{ОбложкаСостав}'
+      - '{ОбложкаПревью}'
+    Buy:
+      - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+      - '%bruhfunsettings_theme_success_or_00ff00% $%bruhfunsettings_theme_text_or_ffffe6% Цена: %bruhfunsettings_theme_success_or_00ff00%{price} ТК'
+      - '%bruhfunsettings_theme_success_or_009900% ⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_success_or_009900%{balance} ТК'
+      - '<st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%ℹ%bruhfunsettings_theme_text_or_ffffe6% Обложки в комплекте:'
+      - '{ОбложкаСостав}'
+      - '{ОбложкаПревью}'

@@ -1,0 +1,120 @@
+
+id: silverfish
+type: silverfish
+name: 'Чешуйницы'
+
+auto-open: default
+
+settings:
+  title:
+    delay: 0
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Ударь чешуйницу!'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+
+  hide-block: false
+  hide-hologram: true
+  bar-lead: 0
+  hit-sound: NONE
+
+  positions:
+    - { x: 1, y: 0, z: 3 }
+    - { x: -1, y: 0, z: 3 }
+    - { x: -3, y: 0, z: 1 }
+    - { x: -3, y: 0, z: -1 }
+    - { x: -1, y: 0, z: -3 }
+    - { x: 1, y: 0, z: -3 }
+    - { x: 3, y: 0, z: -1 }
+    - { x: 3, y: 0, z: 1 }
+
+  blocks:
+    - CRACKED_STONE_BRICKS
+    - STONE
+    - COBBLESTONE
+    - ANDESITE
+
+  spawn:
+    delay: 250
+    sound: 'BLOCK_STONE_PLACE MASTER 0.7 0.5'
+
+  mob:
+    type: SILVERFISH
+    health: 8.0
+    no-ai: true
+    no-gravity: true
+    ambient: 'ENTITY_SILVERFISH_AMBIENT HOSTILE 1 0.849-1.16'
+    ambient-chance: 0.0076
+
+  emerge:
+    inward-offset: 0.2
+    start-y: -0.526
+    steps: 10
+    step-delay: 100
+    step-height: 0.0526
+    sound: 'BLOCK_GRAVEL_BREAK MASTER 0.7 1'
+    particle: 'BLOCK_CRACK 4 speed=1.0 y=0.5'
+
+  dust:
+    particle: DUST
+    size: 1.5
+    color: '#9E9E9E'
+    count: 10
+    spread-xz: 0.21
+    spread-y: 0.84
+    bursts-on-spawn: 2
+    bursts-on-break: 5
+    burst-delay: 100
+
+  select:
+    timeout: 10000
+
+  swarm:
+    release-delay: 2750
+    release-spread: 950
+    walk-speed: 0.124
+    jump-period: 10
+    jump-height: 0.4
+    climb-speed: 0.2
+
+  bite:
+    start-delay: 3250
+    period: 350
+    stages: 9
+    loser-period: 600
+    sound: 'BLOCK_STONE_BREAK MASTER 0.7 1'
+    particle: 'BLOCK_CRACK 20 speed=1.0'
+    random-inside-block: true
+    break-delay: 1450
+
+  break:
+    particle: 'BLOCK_CRACK 100 offset=0.5,0.5,0.5 speed=1.0'
+    sound: 'ENTITY_GENERIC_EXPLODE MASTER 0.1 2.0'
+
+  prize:
+    offset: { x: 0, y: 1.2, z: 0 }
+    no-motion: true
+    name-visible: true
+
+  outline:
+    enabled: true
+    only-chosen: true
+    particle: FLAME
+    mode: RANDOM_EDGES
+    points-per-tick: 4
+    period: 1
+    y: 0
+    delay: 7500
+    until-end: true
+
+  finish:
+    driven-by-subclass: false
+    return-home-delay: 2150
+    idle: 5150
+    reveal-spread: 700
+    before-end: 3800
+    sound: NONE
+
+  marker-entities: false
+  marker-type: ENDERMITE

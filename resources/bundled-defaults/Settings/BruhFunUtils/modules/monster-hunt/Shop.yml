@@ -1,0 +1,105 @@
+Products:
+  fw_cotton_candy:
+    price: 20
+    slot: 12
+    item: Rewards/fw_cotton_candy.snbt
+  midnight_sword:
+    price: 200
+    slot: 28
+    item: Rewards/midnight_sword.snbt
+  elven_axe:
+    price: 250
+    slot: 29
+    item: Rewards/elven_axe.snbt
+  elven_pickaxe:
+    price: 200
+    slot: 30
+    item: Rewards/elven_pickaxe.snbt
+  zveroboy-potion-hunt:
+    price: 60
+    slot: 16
+    item: Rewards/zveroboy-potion-hunt.snbt
+  ghost-unthorns-leggings:
+    price: 250
+    slot: 21
+    item: Rewards/ghost-unthorns-leggings.snbt
+  explosive_tangerine:
+    price: 25
+    slot: 14
+    item: Rewards/explosive_tangerine.snbt
+  ghost-unthorns-chestplate:
+    price: 250
+    slot: 20
+    item: Rewards/ghost-unthorns-chestplate.snbt
+  extra-potion-buff:
+    price: 100
+    slot: 40
+    item: Rewards/extra-potion-buff.snbt
+  extra-potion-levitation:
+    price: 60
+    slot: 38
+    item: Rewards/extra-potion-levitation.snbt
+  ghost-boots:
+    price: 250
+    slot: 22
+    item: Rewards/ghost-boots.snbt
+  fw_pine:
+    price: 20
+    slot: 11
+    item: Rewards/fw_pine.snbt
+  sf-asgard-pickaxe:
+    price: 250
+    slot: 37
+    item: Rewards/sf-asgard-pickaxe.snbt
+  freezing_infusion:
+    price: 25
+    slot: 15
+    item: Rewards/freezing_infusion.snbt
+  fw_magic:
+    price: 20
+    slot: 10
+    item: Rewards/fw_magic.snbt
+  ghost-trident:
+    price: 250
+    slot: 32
+    item: Rewards/ghost-trident.snbt
+  tal-devil:
+    price: 330
+    slot: 25
+    item: Rewards/tal-devil.snbt
+  ghost-helmet:
+    price: 250
+    slot: 19
+    item: Rewards/ghost-helmet.snbt
+  sf-asgard-crossbow:
+    price: 250
+    slot: 34
+    item: Rewards/sf-asgard-crossbow.snbt
+  tal-grinch:
+    price: 200
+    slot: 23
+    item: Rewards/tal-grinch.snbt
+  elven_arrow:
+    price: 25
+    slot: 13
+    item: Rewards/elven_arrow.snbt
+  sf-asgard-sword:
+    price: 250
+    slot: 33
+    item: Rewards/sf-asgard-sword.snbt
+  pancakes:
+    price: 100
+    slot: 39
+    item: Rewards/pancakes.snbt
+  extra-boots-jump:
+    price: 200
+    slot: 41
+    item: Rewards/extra-boots-jump.snbt
+  elven_bow:
+    price: 200
+    slot: 31
+    item: Rewards/elven_bow.snbt
+  sphere-dracula:
+    price: 250
+    slot: 24
+    item: Rewards/sphere-dracula.snbt

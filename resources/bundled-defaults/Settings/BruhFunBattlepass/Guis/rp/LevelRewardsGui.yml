@@ -1,0 +1,73 @@
+id: 'bruhfunbattlepass:level_rewards'
+provider: 'bruhfunbattlepass:level_rewards'
+type: chest
+size: 54
+title: "<font:minecraft:battlepass><white>0B<white>1L2z2M</white></font>"
+
+items:
+  close:
+    slot: 17
+    material: paper
+    model_data:
+      floats: 1
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[✘]%bruhfunsettings_theme_accent_or_ff6600% Закрыть'
+    lore: []
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[BACK]'
+
+  Common:
+    slot: 30
+    material: paper
+    model_data:
+      floats: 454
+      flags: []
+      colors: []
+      strings: []
+    name: '<gray>Обычный статус'
+    lore:
+      - '{Блок}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelClaim {Уровень} {status}'
+
+  Premium:
+    slot: 31
+    material: paper
+    model_data:
+      floats: 455
+      flags: []
+      colors: []
+      strings: []
+    name: '<aqua>Премиум статус'
+    lore:
+      - '{Блок}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelClaim {Уровень} {status}'
+
+  Supreme:
+    slot: 32
+    material: paper
+    model_data:
+      floats: 456
+      flags: []
+      colors: []
+      strings: []
+    name: '<light_purple>Суприм статус'
+    lore:
+      - '{Блок}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] LevelClaim {Уровень} {status}'

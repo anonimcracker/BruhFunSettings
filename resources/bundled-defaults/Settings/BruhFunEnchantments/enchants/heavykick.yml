@@ -1,0 +1,27 @@
+name: Мощный удар
+item_types:
+- pickaxe
+sound-enable: true
+sounds:
+- ENTITY_PHANTOM_DEATH:1.0:1.0
+min-y: 1
+particle: LAVA
+amount: 10
+speed: 0.1
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+block-regions: []
+block-world: []
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false
+deny-message: '&cЭтим инструментом можно разрушать только бедрок.'

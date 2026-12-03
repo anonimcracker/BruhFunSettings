@@ -1,0 +1,23 @@
+
+blocks:
+  - world: spawn
+    pos: { x: -24, y: 87, z: 31 }
+    block: 'minecraft:end_portal_frame[eye=false,facing=east]'
+    menu: MainGui
+    hologram:
+      offset: { x: 0.5, y: 0.75, z: 0.5 }
+      lines:
+        - '%bruhfuncase_holo_title%'
+        - '%bruhfuncase_holo_hint%'
+        - '%bruhfuncase_holo_keys%'
+
+  - world: spawn
+    pos: { x: -24, y: 87, z: 39 }
+    block: 'minecraft:end_portal_frame[eye=false,facing=east]'
+    menu: MainGui
+    hologram:
+      offset: { x: 0.5, y: 0.75, z: 0.5 }
+      lines:
+        - '%bruhfuncase_holo_title%'
+        - '%bruhfuncase_holo_hint%'
+        - '%bruhfuncase_holo_keys%'

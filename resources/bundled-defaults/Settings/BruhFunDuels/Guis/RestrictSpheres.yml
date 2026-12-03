@@ -1,0 +1,205 @@
+size: 36
+title: <b>%bruhfunsettings_theme_primary_or_cc0000%⚔%bruhfunsettings_theme_accent_or_ff6600%
+  Дуэль:%bruhfunsettings_theme_primary_or_ff0000% ограничения
+items:
+  ft-ftid-sphere-aresa:
+    slot: 13
+    action: item
+    max_stack_size: 1
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Сфера Ареса'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Дух Ареса пылает внутри,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Даруя мощь в атаке,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Но требуя жертв.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    enchantments:
+      vanishing_curse: 1
+    all_flags: true
+    material: basehead-ewogICJ0aW1lc3RhbXAiIDogMTc1MDM0Mzc3NDI1NSwKICAicHJvZmlsZUlkIiA6ICJhYWMxYjA2OWNkMjE0NWE2ODNlNzQxNzE4MDcxMGU4MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJqdXNhbXUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzE2YWRjNmJhZmNiNTdmZDcwN2RlZTdkZDZhNzM2ZmUxMjY3MTFkNTNhMWZkNmNlNzg5ZGE0MWIzYmUxM2YyYSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9
+    color: ''
+  a:
+    slot: 0,1,7,8,9,17,18,26,27,28,34,35
+    action: item
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+    material: red_stained_glass_pane
+    color: ''
+  b:
+    slot: 4
+    action: back
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600%
+      Вернуться..'
+    lore: []
+    all_flags: true
+    material: tipped_arrow
+    color: ''
+  c:
+    slot: 31
+    action: ban_all
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[Запретить всё]'
+    lore: []
+    all_flags: true
+    material: barrier
+    color: ''
+  ft-ftid-sphere-ikara:
+    slot: 12
+    action: item
+    max_stack_size: 1
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Сфера Икара'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Хранит волю Икара,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Превращая риск в силу,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%А ярость — в удар.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    enchantments:
+      vanishing_curse: 1
+    all_flags: true
+    material: basehead-ewogICJ0aW1lc3RhbXAiIDogMTc1MDI3ODU4MjQ5MSwKICAicHJvZmlsZUlkIiA6ICJhZWNkODIxZTQyYzE0ZDJlOThmNTA1OTg1MWI5OWMzNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJSb2RyaVgyMDc1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M2ODAzZTZkNTY2N2EyZDYxMDYyOGJjM2IzMmY4NjNjZGE0OTVjNDY1NjE2ZGU2NTVjYjMyOTkzM2I2MWFmNzciLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==
+    color: ''
+  ft-ftid-sphere-titana:
+    slot: 14
+    action: item
+    max_stack_size: 1
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Сфера Титана'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Мощь Титанов крепка,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Дарует стойкость стали,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Но тяжелит шаг.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    enchantments:
+      vanishing_curse: 1
+    all_flags: true
+    material: basehead-ewogICJ0aW1lc3RhbXAiIDogMTc1MDM1NDQ1NTE5MiwKICAicHJvZmlsZUlkIiA6ICJkOTcwYzEzZTM4YWI0NzlhOTY1OGM1ZDQ1MjZkMTM0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDcmltcHlMYWNlODUxMjciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODFlOTY5ODQ1OGI3ODQxYzk2YWU0ZjI0ZWM4NGFlMDE3MjQxMDA2NDFjNTY0ZTJhN2IxODVmNDA2ZThlZDIzIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=
+    color: ''
+  ft-ftid-sphere-haosa:
+    slot: 20
+    action: item
+    max_stack_size: 1
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Сфера Хаоса'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Хаос искажает реальность,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Усиливая ваш натиск,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Ценой жизненных сил.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    enchantments:
+      vanishing_curse: 1
+    all_flags: true
+    material: basehead-ewogICJ0aW1lc3RhbXAiIDogMTc1MDI3ODY0MTkwMCwKICAicHJvZmlsZUlkIiA6ICIxNzRjZmRiNGEzY2I0M2I1YmZjZGU0MjRjM2JiMmM2ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJtYXJhZWwxOCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lN2E3YWU3Y2RjZjYxNmU4YjdhNDIyMWE2MjFiMjQzNTc1M2M2MGVkNmEyNThlYTA2MGRhZTMwMDJmZmU5ZTI4IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=
+    color: ''
+  ft-ftid-sphere-erida:
+    slot: 11
+    action: item
+    max_stack_size: 1
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Сфера Эрида'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Холод Эриды вечен,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Приносит удачу в бою,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Укрепляя дух и тело.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    enchantments:
+      vanishing_curse: 1
+    all_flags: true
+    material: basehead-ewogICJ0aW1lc3RhbXAiIDogMTc1MDM0Mzg2MTE4NywKICAicHJvZmlsZUlkIiA6ICJlZGUyYzdhMGFjNjM0MTNiYjA5ZDNmMGJlZTllYzhlYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0aGVEZXZKYWRlIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzZlNGUyZjEwNDdmM2VjNmU5ZTQ1OTE4NDczOWUzM2I3YzFmYzYzYWQ4MjAyYmRhYjlmMDI0NTA4YWRkMjNlNWIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==
+    color: ''
+  ft-ftid-sphere-gidra:
+    slot: 15
+    action: item
+    max_stack_size: 1
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Сфера Гидры'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Живучесть темных глубин'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Оберегает хозяина,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Даруя силы в воде.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    enchantments:
+      vanishing_curse: 1
+    all_flags: true
+    material: basehead-ewogICJ0aW1lc3RhbXAiIDogMTc1MDI3ODUzMjE4MywKICAicHJvZmlsZUlkIiA6ICI1OGZmZWI5NTMxNGQ0ODcwYTQwYjVjYjQyZDRlYTU5OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTa2luREJuZXQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2UzYzExOGQ2OTZkOTEwZTU0ZGUwMmNhNGQ4MDc1NDNmOWIxOGMwMDhjOTgzOGQyZmY2OTM3NzYyMmZiMWQzMiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9
+    color: ''
+  ft-ftid-sphere-satira:
+    slot: 21
+    action: item
+    max_stack_size: 1
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Сфера Сатира'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Шёпот Сатира звучит,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Ускоряя расправу,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Но сковывая прыжок.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    enchantments:
+      vanishing_curse: 1
+    all_flags: true
+    material: basehead-ewogICJ0aW1lc3RhbXAiIDogMTc1MDI3ODYwODUyOCwKICAicHJvZmlsZUlkIiA6ICJkMTQ4NjFiM2UwZmM0Njk5OTFlMTcyNTllMzdiZjZhZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJyYXhpdG9jbCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83NzFhOWE0OThiNGZhNWVjNDkzNjJmOWJjODhlZGE0ZjUyYjA0ZGU0OWQ3NWFhM2NhMzMyYTFmZWExYWEwZTU3IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=
+    color: ''
+  ft-ftid-sphere-bestia:
+    slot: 23
+    action: item
+    max_stack_size: 1
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600%
+      Сфера Бестии'
+    lore:
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Звериная дикая мощь'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Обостряет реакции,'
+    - '%bruhfunsettings_theme_muted_or_aaaaaa%Укрепляя ваше тело.'
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    enchantments:
+      vanishing_curse: 1
+    all_flags: true
+    material: basehead-ewogICJ0aW1lc3RhbXAiIDogMTc1MDM0MzgzNDkzMCwKICAicHJvZmlsZUlkIiA6ICI1MzUzNWIxN2M0ZDY0NWQ0YWUwY2U2ZjM4Zjk0NTFjYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJVYml2aXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTQxMWFjMTczODFiOWZjZTliYWIzYzcyYWZkYjdmMTk4NTcwZGFmNDczMmJkODExZDMxYzIyN2Q4MGZhMzliMSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9
+    color: ''
+  ft-ftid-sphere-athena:
+    slot: 24
+    action: item
+    max_stack_size: 1
+    name: <#9B00FF>[★] С<gradient:#871FFF:#3699FF>фера </gradient><#36ADDF>А<gradient:#36C2BF:#36FF60>фины</gradient>
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_highlight_or_ffff00%Запретить'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600% ⭐%bruhfunsettings_theme_text_or_ffffff%
+      Статус:%bruhfunsettings_theme_success_or_00ff00% [Разрешено]'
+    enchantments:
+      vanishing_curse: 1
+    all_flags: true
+    material: basehead-ewogICJ0aW1lc3RhbXAiIDogMTc1MDM0Mzg2MTE4NywKICAicHJvZmlsZUlkIiA6ICJlZGUyYzdhMGFjNjM0MTNiYjA5ZDNmMGJlZTllYzhlYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJTcGhlcmVBdGhlbmEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTNmOWVlZGEzYmEyM2ZlMTQyM2M0MDM2ZTdkZDBhNzQ0NjFkZmY5NmJhZGM1YjJmMmI5ZmFhN2NjMTZmMzgyZiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9
+    color: ''

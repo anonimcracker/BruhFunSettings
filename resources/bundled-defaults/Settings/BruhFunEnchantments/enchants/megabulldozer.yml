@@ -1,0 +1,30 @@
+name: Мега-бульдозер
+durability-per-block: 3
+item_types:
+- pickaxe
+blocked-blocks:
+- FURNACE
+block-world: spawn
+block-world-message:
+- '&cМега бульдозер отключен в этом мире!'
+enable-particles: true
+particle: FLAME
+count: 2
+speed: 0.3
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+
+radius: 4
+
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: true
+block-regions: []

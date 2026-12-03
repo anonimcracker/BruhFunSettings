@@ -1,0 +1,95 @@
+id: bruhfunevents:votemenu
+provider: bruhfunevents:votemenu
+type: chest
+size: 45
+title: "%bruhfunsettings_theme_primary_or_ff5555%[{timer}] %bruhfunsettings_theme_accent_or_ffaa00%Голосование за ивент"
+
+items:
+  border:
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+    slot: 0-8, 9, 17-18, 26-27, 35-44
+  geyser:
+    slot: 31
+    material: magma_block
+    name: "{VoteColor}Гейзер"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Голосов: %bruhfunsettings_theme_accent_or_ffaa00%{votes}"
+      - ""
+      - "{vote_status}"
+    on_left_click:
+      commands:
+        - '[PLUGIN] Vote MainGeyser'
+    on_right_click:
+      commands:
+        - '[PLUGIN] Vote MainGeyser'
+  volcano:
+    slot: 23
+    material: BLAZE_POWDER
+    name: "{VoteColor}Вулкан"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Голосов: %bruhfunsettings_theme_accent_or_ffaa00%{votes}"
+      - ""
+      - "{vote_status}"
+    on_left_click:
+      commands:
+        - '[PLUGIN] Vote MainVolcano'
+    on_right_click:
+      commands:
+        - '[PLUGIN] Vote MainVolcano'
+  beacon:
+    slot: 20
+    material: BEACON
+    name: "{VoteColor}Маяк убийца"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Голосов: %bruhfunsettings_theme_accent_or_ffaa00%{votes}"
+      - ""
+      - "{vote_status}"
+    on_left_click:
+      commands:
+        - '[PLUGIN] Vote MainBeacon'
+    on_right_click:
+      commands:
+        - '[PLUGIN] Vote MainBeacon'
+  meteorite:
+    slot: 21
+    material: FIRE_CHARGE
+    name: "{VoteColor}Метеоритный дождь"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Голосов: %bruhfunsettings_theme_accent_or_ffaa00%{votes}"
+      - ""
+      - "{vote_status}"
+    on_left_click:
+      commands:
+        - '[PLUGIN] Vote MainMeteorite'
+    on_right_click:
+      commands:
+        - '[PLUGIN] Vote MainMeteorite'
+  deathchest:
+    slot: 24
+    material: ENDER_CHEST
+    name: "{VoteColor}Сундук смерти"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Голосов: %bruhfunsettings_theme_accent_or_ffaa00%{votes}"
+      - ""
+      - "{vote_status}"
+    on_left_click:
+      commands:
+        - '[PLUGIN] Vote MainDeathchest'
+    on_right_click:
+      commands:
+        - '[PLUGIN] Vote MainDeathchest'
+  adrez:
+    slot: 13
+    material: SOUL_LANTERN
+    name: "{VoteColor}Адская резня"
+    lore:
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Голосов: %bruhfunsettings_theme_accent_or_ffaa00%{votes}"
+      - ""
+      - "{vote_status}"
+    on_left_click:
+      commands:
+        - '[PLUGIN] Vote MainAdrez'
+    on_right_click:
+      commands:
+        - '[PLUGIN] Vote MainAdrez'

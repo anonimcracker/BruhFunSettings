@@ -1,0 +1,68 @@
+time: 180s
+start: [89, 76, -9]
+end: [69, 84, 11]
+world: "spawn"
+y-teleport: 85
+teleport-mode: top
+blocks-per-tick: 4000
+
+schedule:
+  enabled: true
+  timezone: "Europe/Moscow"
+  ranges:
+    - "00:00-08:00=1h"
+    - "08:00-24:00=30m"
+
+mines:
+  mine1:
+    name: "&6Обычная"
+    chance: 70
+    chances:
+      - "COBBLESTONE:16"
+      - "STONE:16"
+      - "GRANITE:8"
+      - "IRON_ORE:3"
+      - "COAL_ORE:3"
+      - "REDSTONE_ORE:3"
+      - "LAPIS_ORE:3"
+      - "GOLD_ORE:2"
+      - "DIAMOND_ORE:1"
+  mine2:
+    name: "&dМифическая"
+    chance: 25
+    chances:
+      - "COBBLESTONE:12"
+      - "STONE:12"
+      - "GRANITE:4"
+      - "IRON_ORE:4"
+      - "COAL_ORE:4"
+      - "REDSTONE_ORE:4"
+      - "LAPIS_ORE:4"
+      - "GOLD_ORE:3"
+      - "DIAMOND_ORE:2"
+  mine3:
+    name: "&bЛегендарная"
+    chance: 5
+    chances:
+      - "COBBLESTONE:10"
+      - "STONE:10"
+      - "GRANITE:3"
+      - "IRON_ORE:5"
+      - "COAL_ORE:5"
+      - "REDSTONE_ORE:5"
+      - "LAPIS_ORE:5"
+      - "GOLD_ORE:4"
+      - "DIAMOND_ORE:3"
+      - "ANCIENT_DEBRIS:1"
+
+msg:
+  noPerms: "&cНет прав"
+  updated: "&aОбновление шахты запущено"
+  nextUpdated: "&aСледующая шахта обновлена"
+  noSuchMine: "&cНе найдена шахта с таким тегом"
+  notReady: "&cШахта пока недоступна"
+  nextTimeSet: "&aСледующее обновление через &e%time% &7(шахта: %mine%)"
+  invalidTime: "&cНеверный формат времени. Примеры: 30s, 10m, 1h, 1d"
+  reloaded: "&aКонфиг перезагружен"
+  reloadFailed: "&cОшибка в конфиге, перезагрузка отменена. Подробности в консоли"
+  usage: "&e/bruhfunmine update [шахта] &7— обновить &8| &e/bruhfunmine nextupdate <шахта> [время] &7— следующая шахта + интервал &8| &e/bruhfunmine reload"

@@ -1,0 +1,65 @@
+enabled: true
+bossbar:
+  title: '%bruhfunsettings_theme_accent_or_ff6600%[⌛]%bruhfunsettings_theme_text_or_ffffe6% Телепортация через: %bruhfunsettings_theme_highlight_or_ffff00%{delay} {seconds-word}%bruhfunsettings_theme_text_or_ffffe6%.'
+  style: SOLID
+  extra-ticks: 0
+  extra-ticks-groups:
+  - default
+bypass-permission: bruhfunutils.delayaddon.bypass
+groups:
+  default: 7
+  baron: 7
+  strazh: 6
+  hero: 6
+  aspid: 5
+  squid: 5
+  glava: 4
+  elite: 4
+  titan: 3
+  princ: 3
+  knyaz: 2
+  gercog: 0
+  sponsor: 0
+  tiktok: 1
+  youtube: 0
+  start: 0
+  mlmoder: 0
+  moder: 0
+  stmoder: 0
+  glmoder: 0
+  mlsotrudnik: 0
+  sotrudnik: 0
+  stsotrudnik: 0
+  zamkyrva: 0
+  kyrva: 0
+  mladmin: 0
+  event: 0
+  admin: 0
+  staff: 0
+  tehadmin: 0
+  zamowner: 0
+  owner: 0
+commands:
+- /spawn
+- /espawn
+- /home
+- /ehome
+- /homes
+- /ehomes
+- /warp
+- /ewarp
+- /ewarps
+- /back
+- /eback
+- /return
+- /ereturn
+- /clan home
+messages:
+  delay-stop: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Телепортация %bruhfunsettings_theme_primary_or_ff0000%отменена%bruhfunsettings_theme_text_or_ffffe6%!'
+  not-teleporting: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% У вас нет %bruhfunsettings_theme_highlight_or_ffff00%активных телепортаций%bruhfunsettings_theme_text_or_ffffe6%!'
+  delay-start: '%bruhfunsettings_theme_accent_or_ff6600%[⌛] Телепортация!%bruhfunsettings_theme_text_or_ffffe6% Перемещение через %bruhfunsettings_theme_highlight_or_ffff00%{delay} сек.<br>%bruhfunsettings_theme_primary_or_ff0000%[⚔] Внимание!%bruhfunsettings_theme_text_or_ffffe6% Не получайте %bruhfunsettings_theme_highlight_or_ffff00%урон%bruhfunsettings_theme_text_or_ffffe6% от игроков!<br>         <click:run_command:''/delay-stop''>%bruhfunsettings_theme_primary_or_ff0000%[Отменить телепорт]</click>'
+  delay-damage-stop: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Телепортация %bruhfunsettings_theme_primary_or_ff0000%отменена%bruhfunsettings_theme_text_or_ffffe6%: вы получили урон!'
+seconds-words:
+- секунду
+- секунды
+- секунд

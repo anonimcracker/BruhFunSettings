@@ -1,0 +1,8 @@
+Main:
+  CleanupPeriodTicks: 1200
+RaidBlockService:
+  MoveCheckInterval: 200
+  MoveCheckTtl: 60000
+  TickPeriod: 20
+RaidCycleScheduler:
+  DefaultMultiplier: 1

@@ -1,0 +1,100 @@
+id: 'bruhfunbattlepass:quests'
+provider: 'bruhfunbattlepass:quests'
+type: chest
+size: 54
+title: "<font:minecraft:battlepass><white>0G<white>2z3I</white></font>"
+
+items:
+  tab_levels:
+    slot: 1,2,3
+    material: paper
+    model_data:
+      floats: 1
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Награды'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[open] bruhfunbattlepass:levels'
+
+  tab_quests:
+    slot: 5,6,7
+    material: paper
+    model_data:
+      floats: 1
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚑]%bruhfunsettings_theme_accent_or_ff6600% Задания'
+    lore: []
+    all_flags: true
+
+  info:
+    slot: 17
+    material: paper
+    model_data:
+      floats: 1
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_highlight_or_ffff00%ИНФОРМАЦИЯ'
+    lore:
+      - '%bruhfunsettings_theme_highlight_or_ffff00%🔥%bruhfunsettings_theme_text_or_ffffe6% Уровень:%bruhfunsettings_theme_highlight_or_ffff00% {УровеньИгрока} (%bruhfunsettings_theme_accent_or_ff6600%{ОпытИгрока}/{ОпытИгрокаНужно} опыта%bruhfunsettings_theme_highlight_or_ffff00%)'
+      - '%bruhfunsettings_theme_accent_or_ff6600%[Боевой Статус]:%bruhfunsettings_theme_muted_or_8c8c8c% {Статус}'
+      - '%bruhfunsettings_theme_accent_or_ff6600%[Выполнено заданий]:%bruhfunsettings_theme_highlight_or_ffff00% {Выполнено}'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%Выполняй задания, получай'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c%уровни и крутые награды!'
+    all_flags: true
+
+  pool_h12:
+    slot: 30
+    material: globe_banner_pattern
+    name: '%bruhfunsettings_theme_highlight_or_ffff00%12-часовые задания'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%Эти задания обновляются'
+      - '%bruhfunsettings_theme_text_or_ffffe6%каждые%bruhfunsettings_theme_highlight_or_ffff00% 12 часов%bruhfunsettings_theme_text_or_ffffe6%.'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%До обновления:%bruhfunsettings_theme_highlight_or_ffff00% {Обновление}'
+      - '%bruhfunsettings_theme_text_or_ffffe6%Доступно заданий:%bruhfunsettings_theme_highlight_or_ffff00% {Доступно}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Всего}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] PoolOpen H12'
+
+  pool_h24:
+    slot: 31
+    material: mojang_banner_pattern
+    name: '%bruhfunsettings_theme_highlight_or_ffff00%24-часовые задания'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%Эти задания обновляются'
+      - '%bruhfunsettings_theme_text_or_ffffe6%каждые%bruhfunsettings_theme_highlight_or_ffff00% 24 часа%bruhfunsettings_theme_text_or_ffffe6%.'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%До обновления:%bruhfunsettings_theme_highlight_or_ffff00% {Обновление}'
+      - '%bruhfunsettings_theme_text_or_ffffe6%Доступно заданий:%bruhfunsettings_theme_highlight_or_ffff00% {Доступно}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Всего}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] PoolOpen H24'
+
+  pool_d3:
+    slot: 32
+    material: flower_banner_pattern
+    name: '%bruhfunsettings_theme_highlight_or_ffff00%3-дневные задания'
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%Эти задания обновляются'
+      - '%bruhfunsettings_theme_text_or_ffffe6%каждые%bruhfunsettings_theme_highlight_or_ffff00% 3 дня%bruhfunsettings_theme_text_or_ffffe6%.'
+      - ''
+      - '%bruhfunsettings_theme_text_or_ffffe6%До обновления:%bruhfunsettings_theme_highlight_or_ffff00% {Обновление}'
+      - '%bruhfunsettings_theme_text_or_ffffe6%Доступно заданий:%bruhfunsettings_theme_highlight_or_ffff00% {Доступно}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ff6600%{Всего}'
+    all_flags: true
+    on_click:
+      commands:
+        - '[SOUND] minecraft:ui.button.click 1 1'
+        - '[PLUGIN] PoolOpen D3'

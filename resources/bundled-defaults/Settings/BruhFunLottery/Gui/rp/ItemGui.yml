@@ -1,0 +1,113 @@
+id: 'bruhfunlottery:item'
+provider: 'bruhfunlottery:item'
+type: chest
+size: 45
+title: "<font:minecraft:lottery>%bruhfunsettings_theme_title%0B<white>1D2z2F</white></font>󏾚<font:minecraft:title_4>%bruhfunsettings_theme_accent_or_white%{BuyCount}"
+
+items:
+  minus10:
+    slot: 2
+    material: paper
+    model_data:
+      floats: 64.0
+      flags: []
+      colors: []
+      strings: []
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[-10]%bruhfunsettings_theme_accent_or_ff6600% Уменьшить"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⭐%bruhfunsettings_theme_text_or_ffffe6% Билетов к покупке: %bruhfunsettings_theme_text_or_ff6600%{BuyCount} шт."
+      - "%bruhfunsettings_theme_primary_or_ff6600%$%bruhfunsettings_theme_text_or_ffffe6% Стоимость: %bruhfunsettings_theme_accent_or_ffff00%{Price}"
+      - "%bruhfunsettings_theme_primary_or_00ff00%⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_accent_or_00ff00%{PlayerMoney}"
+    on_click:
+      - '[PLUGIN] minus {round_id} 10'
+  add10:
+    slot: 6
+    material: paper
+    model_data:
+      floats: 66.0
+      flags: []
+      colors: []
+      strings: []
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[+10]%bruhfunsettings_theme_accent_or_ff6600% Увеличить"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⭐%bruhfunsettings_theme_text_or_ffffe6% Билетов к покупке: %bruhfunsettings_theme_text_or_ff6600%{BuyCount} шт."
+      - "%bruhfunsettings_theme_primary_or_ff6600%$%bruhfunsettings_theme_text_or_ffffe6% Стоимость: %bruhfunsettings_theme_accent_or_ffff00%{Price}"
+      - "%bruhfunsettings_theme_primary_or_00ff00%⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_accent_or_00ff00%{PlayerMoney}"
+    on_click:
+      - '[PLUGIN] add {round_id} 10'
+  item:
+    slot: 13
+    name: "{ItemName}"
+    lore:
+      - "{ItemLore}"
+      - ""
+      - "%bruhfunsettings_theme_primary_or_ff6600%$%bruhfunsettings_theme_text_or_ffffe6% Стоимость: %bruhfunsettings_theme_accent_or_ffff00%{ItemPrice}"
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⭐%bruhfunsettings_theme_text_or_ffffe6% Ваши билеты: %bruhfunsettings_theme_text_or_ff6600%{TicketCount} шт."
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⚕%bruhfunsettings_theme_text_or_ffffe6% Раскуплено: %bruhfunsettings_theme_text_or_ff6600%{SoldOut}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{SoldMax}"
+      - "%bruhfunsettings_theme_text_or_ff0066%⌛%bruhfunsettings_theme_text_or_ffffe6% До розыгрыша: %bruhfunsettings_theme_text_or_ff0066%{time}"
+  minus1:
+    slot: 20
+    material: paper
+    model_data:
+      floats: 63.0
+      flags: []
+      colors: []
+      strings: []
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[-1]%bruhfunsettings_theme_accent_or_ff6600% Уменьшить"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⭐%bruhfunsettings_theme_text_or_ffffe6% Билетов к покупке: %bruhfunsettings_theme_text_or_ff6600%{BuyCount} шт."
+      - "%bruhfunsettings_theme_primary_or_ff6600%$%bruhfunsettings_theme_text_or_ffffe6% Стоимость: %bruhfunsettings_theme_accent_or_ffff00%{Price}"
+      - "%bruhfunsettings_theme_primary_or_00ff00%⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_accent_or_00ff00%{PlayerMoney}"
+    on_click:
+      - '[PLUGIN] minus {round_id} 1'
+  add1:
+    slot: 24
+    material: paper
+    model_data:
+      floats: 65.0
+      flags: []
+      colors: []
+      strings: []
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[+1]%bruhfunsettings_theme_accent_or_ff6600% Увеличить"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⭐%bruhfunsettings_theme_text_or_ffffe6% Билетов к покупке: %bruhfunsettings_theme_text_or_ff6600%{BuyCount} шт."
+      - "%bruhfunsettings_theme_primary_or_ff6600%$%bruhfunsettings_theme_text_or_ffffe6% Стоимость: %bruhfunsettings_theme_accent_or_ffff00%{Price}"
+      - "%bruhfunsettings_theme_primary_or_00ff00%⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_accent_or_00ff00%{PlayerMoney}"
+    on_click:
+      - '[PLUGIN] add {round_id} 1'
+  cancel:
+    slot: 36,37,38,39
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: "%bruhfunsettings_theme_action_danger%[Отменить]"
+    on_click:
+      - '[PLUGIN] back'
+  buy:
+    slot: 41,42,43,44
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: "%bruhfunsettings_theme_primary_or_00ff00%[Купить]"
+    lore:
+      - ""
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⭐%bruhfunsettings_theme_text_or_ffffe6% Билетов к покупке: %bruhfunsettings_theme_text_or_ff6600%{BuyCount} шт."
+      - "%bruhfunsettings_theme_primary_or_ff6600%$%bruhfunsettings_theme_text_or_ffffe6% Стоимость: %bruhfunsettings_theme_accent_or_ffff00%{Price}"
+      - "%bruhfunsettings_theme_primary_or_00ff00%⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_accent_or_00ff00%{PlayerMoney}"
+      - "%bruhfunsettings_theme_highlight_or_ffff00%⚕%bruhfunsettings_theme_text_or_ffffe6% Раскуплено: %bruhfunsettings_theme_text_or_ff6600%{SoldOut}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{SoldMax}"
+    on_click:
+      - '[PLUGIN] buy {round_id}'
+
+menu-events:
+  on_open:
+    - sound: minecraft:ui.button.click 1.0 1.0

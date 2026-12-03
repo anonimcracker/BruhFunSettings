@@ -1,0 +1,91 @@
+levelNotCompleted:
+  Text: '%bruhfunsettings_theme_primary%[✘] Уровень не завершён.'
+  Sound: 'minecraft:entity.villager.no 1 1'
+
+questCompleted:
+  Sound: 'minecraft:block.note_block.pling 1 0.8'
+
+rewardClaimed:
+  Sound: 'minecraft:entity.player.levelup 1 1'
+
+levelUp:
+  Text:
+    - "%bruhfunsettings_theme_accent_or_ffaa00%╔"
+    - '%bruhfunsettings_theme_accent_or_ffaa00%╠ [Боевой Пропуск]%bruhfunsettings_theme_highlight_or_ffff55% Уровень повышен!'
+    - '%bruhfunsettings_theme_accent_or_ffaa00%╠ %bruhfunsettings_theme_success_or_55ff55%Поздравляем!%bruhfunsettings_theme_highlight_or_ffff55% Теперь Ваш Уровень:%bruhfunsettings_theme_accent_or_ffaa00% {Уровень}'
+    - "%bruhfunsettings_theme_accent_or_ffaa00%╚"
+  Sound: 'minecraft:entity.player.levelup 1 0.8'
+
+noPass:
+  Text: '%bruhfunsettings_theme_primary%[✘] Для этой награды нужна подписка. Подробнее в /sub.'
+  Sound: 'minecraft:entity.villager.no 1 1'
+
+questLocked:
+  Text: '%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text% Задание доступно с%bruhfunsettings_theme_highlight_or_ffff00% {Статус}%bruhfunsettings_theme_text% статуса.'
+  Sound: 'minecraft:entity.villager.no 1 1'
+
+questMissing:
+  Text: '%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text% Не хватает предмета:%bruhfunsettings_theme_highlight_or_ffff00% {Предмет}'
+  Sound: 'minecraft:entity.villager.no 1 1'
+
+noBalance:
+  Text: '%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text% Для покупки недостаточно%bruhfunsettings_theme_highlight_or_ffff00% Средств%bruhfunsettings_theme_text%!'
+  Sound: 'minecraft:entity.creeper.hurt 1 1'
+
+noSpace:
+  Text: '%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text% Освободите место в инвентаре!'
+  Sound: 'minecraft:entity.villager.no 1 1'
+
+onlyPlayer:
+  Text: '%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text% Команда доступна только%bruhfunsettings_theme_highlight_or_ffff00% Игроку%bruhfunsettings_theme_text%!'
+
+playerNotFound:
+  Text: '%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text% Игрок%bruhfunsettings_theme_highlight_or_ffff00% {Игрок}%bruhfunsettings_theme_text% не найден!'
+
+adminUsage:
+  Text:
+    - '%bruhfunsettings_theme_accent%[⚡]%bruhfunsettings_theme_text% /bpa giveBalance %bruhfunsettings_theme_accent%\<ник> \<кол-во>'
+    - '%bruhfunsettings_theme_accent%[⚡]%bruhfunsettings_theme_text% /bpa giveExp %bruhfunsettings_theme_accent%\<ник> \<кол-во>'
+    - '%bruhfunsettings_theme_accent%[⚡]%bruhfunsettings_theme_text% /bpa resetBalance %bruhfunsettings_theme_accent%\<ник>'
+    - '%bruhfunsettings_theme_accent%[⚡]%bruhfunsettings_theme_text% /bpa resetExp %bruhfunsettings_theme_accent%\<ник>'
+    - '%bruhfunsettings_theme_accent%[⚡]%bruhfunsettings_theme_text% /bpa resetQuest %bruhfunsettings_theme_accent%\<H12|H24|D3|all> \<ник>'
+    - '%bruhfunsettings_theme_accent%[⚡]%bruhfunsettings_theme_text% /bpa reload'
+
+adminGranted:
+  Text: '%bruhfunsettings_theme_success%[✔] выдано {Количество} ({Тип}) игроку {Игрок}'
+
+adminBadNumber:
+  Text: '%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text% Значение%bruhfunsettings_theme_highlight_or_ffff00% {Значение}%bruhfunsettings_theme_text% должно быть числом!'
+
+adminNoProfile:
+  Text: '%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text% Профиль игрока%bruhfunsettings_theme_highlight_or_ffff00% {Игрок}%bruhfunsettings_theme_text% ещё не загружен!'
+
+adminInfo:
+  Text:
+    - '%bruhfunsettings_theme_accent%▬▬▬▬▬▬▬▬ %bruhfunsettings_theme_highlight_or_ffff00%{Игрок} %bruhfunsettings_theme_accent%▬▬▬▬▬▬▬▬'
+    - '%bruhfunsettings_theme_text%Уровень:%bruhfunsettings_theme_highlight_or_ffff00% {Уровень}%bruhfunsettings_theme_text% (%bruhfunsettings_theme_accent%{Опыт}/{ОпытНужно} опыта%bruhfunsettings_theme_text%)'
+    - '%bruhfunsettings_theme_text%Боевой баланс:%bruhfunsettings_theme_highlight_or_ffff00% {Баланс} ✇%bruhfunsettings_theme_muted_or_8c8c8c% | токены:%bruhfunsettings_theme_highlight_or_ffff00% {Токены}'
+    - '%bruhfunsettings_theme_text%Статус:%bruhfunsettings_theme_highlight_or_ffff00% {Статус}%bruhfunsettings_theme_text%, осталось:%bruhfunsettings_theme_highlight_or_ffff00% {Срок}'
+    - '%bruhfunsettings_theme_text%Всего выполнено:%bruhfunsettings_theme_highlight_or_ffff00% {Выполнено}'
+
+adminInfoFailed:
+  Text: '%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text% Не удалось прочитать профиль игрока%bruhfunsettings_theme_highlight_or_ffff00% {Игрок}%bruhfunsettings_theme_text%!'
+
+menuUnavailable:
+  Text: '%bruhfunsettings_theme_primary%[✘] Меню временно недоступно, попробуйте позже.'
+  Sound: 'minecraft:entity.villager.no 1 1'
+
+adminInfoPermanent:
+  Text: 'бессрочно'
+
+adminInfoExpired:
+  Text: 'истёк'
+
+adminReset:
+  Text: '%bruhfunsettings_theme_success%[✔] задания сброшены игроку {Игрок}: {Тип}'
+
+adminReloaded:
+  Text: '%bruhfunsettings_theme_success%[✔] конфиги перезагружены'
+
+adminReloadFailed:
+  Text: '%bruhfunsettings_theme_primary%[✘] Ошибка!%bruhfunsettings_theme_text% Перезагрузка%bruhfunsettings_theme_highlight_or_ffff00% не выполнена%bruhfunsettings_theme_text%!'

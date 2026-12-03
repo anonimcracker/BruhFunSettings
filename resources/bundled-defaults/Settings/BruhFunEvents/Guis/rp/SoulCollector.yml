@@ -1,0 +1,66 @@
+id: bruhfunevents:soulcollector
+provider: bruhfunevents:soulcollector
+type: chest
+size: 36
+title: <font:minecraft:soul_collector><white>0A1B2z2C</font>
+items:
+  solid:
+    slot: 0,1,2,9,10,11,18,19,20,27,28,29
+    material: PAPER
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_00ff00%[Обменять x5]'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы Обменять'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Проклятую душу на'
+    - '%bruhfunsettings_theme_text_or_ffffe6%предмет%bruhfunsettings_theme_text_or_ff6600% Солидного %bruhfunsettings_theme_text_or_ffffe6%уровня'
+    on_left_click:
+      commands:
+      - '[PLUGIN] Souls solid'
+    on_right_click:
+      commands:
+      - '[PLUGIN] Souls solid'
+  elite:
+    slot: 3,4,5,12,13,14,21,22,23,30,31,32
+    material: PAPER
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_00ff00%[Обменять x7]'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы Обменять'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Проклятую душу на'
+    - '%bruhfunsettings_theme_text_or_ffffe6%предмет%bruhfunsettings_theme_text_or_ff0000% Элитного %bruhfunsettings_theme_text_or_ffffe6%уровня'
+    on_left_click:
+      commands:
+      - '[PLUGIN] Souls elite'
+    on_right_click:
+      commands:
+      - '[PLUGIN] Souls elite'
+  legend:
+    slot: 6,7,8,15,16,17,24,25,26,33,34,35
+    material: PAPER
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    name: '%bruhfunsettings_theme_primary_or_00ff00%[Обменять x10]'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы Обменять'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Проклятую душу на предмет'
+    - '%bruhfunsettings_theme_gradient_text_ff6000_ff005b%Легендарного</gradient>%bruhfunsettings_theme_text_or_ffffe6% уровня'
+    on_left_click:
+      commands:
+      - '[PLUGIN] Souls legend'
+    on_right_click:
+      commands:
+      - '[PLUGIN] Souls legend'
+menu-events:
+  on_open:
+  - sound: minecraft:ui.button.click 1.0 1.0

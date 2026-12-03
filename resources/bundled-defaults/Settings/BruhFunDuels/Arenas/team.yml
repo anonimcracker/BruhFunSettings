@@ -1,0 +1,14 @@
+Title: Командная арена
+File: Maps/team.duelmap
+Slots: 1
+Y: 48
+Spread: 4.0
+Spawns:
+- X: 100.5
+  Y: 31.0
+  Z: 88.5
+  Yaw: 0.0
+- X: 119.5
+  Y: 27.0
+  Z: 126.5
+  Yaw: 180.0

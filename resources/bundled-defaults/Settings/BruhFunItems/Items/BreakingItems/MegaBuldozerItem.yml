@@ -1,0 +1,33 @@
+Enabled: true
+Type: Aoe
+MaxBreak: 10
+Radius: 9
+AllowedWorlds:
+- world
+
+IgnoreBlocks:
+- END_PORTAL_FRAME
+- END_PORTAL
+- NETHER_PORTAL
+- BEDROCK
+- BARRIER
+- SPAWNER
+- TRIAL_SPAWNER
+- VAULT
+- CHEST
+- ENDER_CHEST
+
+Item:
+  Glow: true
+  Material: NETHERITE_PICKAXE
+  Name: '&x&C&F&0&E&0&E[&x&C&7&0&E&1&A★&x&B&F&0&E&2&6] &x&C&F&0&E&0&E&lМ&x&C&3&0&E&2&0&lо&x&B&7&0&E&3&1&lл&x&A&B&0&F&4&3&lо&x&9&F&0&F&5&4&lт
+    &x&8&8&0&F&7&7&lТ&x&7&C&1&0&8&9&lо&x&7&0&1&0&9&A&lр&x&6&4&1&0&A&C&lа'
+  Lore:
+  - '&7Магнит'
+  - '&7Мега-бульдозер'
+  custom_model_data: 0
+  enchantments: {}
+  flags: []
+SpawnerAddLore: []
+SpawnerEmptyLore: []
+SpawnerTooltipFlag: HIDE_ADDITIONAL_TOOLTIP

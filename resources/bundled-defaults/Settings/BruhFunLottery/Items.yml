@@ -1,0 +1,254 @@
+case-key-donate:
+  Material: TRIAL_KEY
+  Glow: false
+  CustomModelData: 5
+  Name: '%bruhfunsettings_theme_accent_or_ff6600%[★]%bruhfunsettings_theme_text_or_ffffe6%
+    Ключ от кейса с<#FFC155> Привилегиями'
+  Lore:
+  - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff% %bruhfunsettings_theme_muted_or_aaaaaa%Открывает:%bruhfunsettings_theme_text_or_ffffff%
+    %bruhfunsettings_theme_highlight_or_5555ff%Кейс с Привилегиями'
+  - '%bruhfunsettings_theme_muted_or_555555%●%bruhfunsettings_theme_text_or_ffffff% %bruhfunsettings_theme_muted_or_aaaaaa%Место:%bruhfunsettings_theme_text_or_ffffff%
+    %bruhfunsettings_theme_highlight_or_5555ff%/warp case'
+  - ''
+  - <#4498DB>[★]<white> <gradient:#4498DB:#DB47BE>Оригинальны</gradient><#DB4DB1>й<gradient:#DB54A3:#DB8044>
+    предмет</gradient>
+  Count: 1
+  Price: 100000
+  SoldMax: 5000
+  Time: 1h
+  Type: permanent
+  Slot: 10
+  CommandGive: bruhfuncase givekey {player} donate 1
+  Unbreakable: false
+  HideAttributes: false
+  HideEnchants: false
+  HideUnbreakable: false
+  HidePotionEffects: false
+
+tal-nishev:
+  Material: TOTEM_OF_UNDYING
+  Glow: false
+  CustomModelData: 12
+  Name: '%bruhfunsettings_theme_primary_or_323232%[★] %bruhfunsettings_theme_gradient_accent_323232_dfdfdf_dfdfdf_323232%Нишевый
+    Талисман</gradient>'
+  Lore:
+  - '%bruhfunsettings_theme_muted_or_aaaaaa%Ты не слышал о нём.'
+  - '%bruhfunsettings_theme_muted_or_aaaaaa%И не услышишь.'
+  - '%bruhfunsettings_theme_muted_or_aaaaaa%Он не для всех.'
+  Count: 1
+  Price: 100000
+  SoldMax: 5000
+  Time: 90m
+  Type: permanent
+  Slot: 12
+  CommandGive: bruhfuntalismans give {player} nishevi
+  Unbreakable: false
+  HideAttributes: false
+  HideEnchants: false
+  HideUnbreakable: false
+  HidePotionEffects: false
+
+airdrop-activator:
+  Material: REDSTONE_TORCH
+  Glow: false
+  Name: '%bruhfunsettings_theme_primary_or_ff1515%[★] %bruhfunsettings_theme_gradient_accent_ff1515_ff9800_ffb21d_ffda48%Аирдроп</gradient>'
+  Lore:
+  - <#FF9800>➥ Установите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отправить
+  - '%bruhfunsettings_theme_text_or_ffffe6%сигнал в воздух для'
+  - '%bruhfunsettings_theme_text_or_ffffe6%призыва <#FFDA48>Аирдропа'
+  Count: 1
+  Price: 50000
+  SoldMax: 5000
+  Time: 2h
+  Type: permanent
+  Slot: 14
+  CommandGive: bruhfunevents Give MiniEvent airdrop {player} 1
+  Unbreakable: false
+  HideAttributes: false
+  HideEnchants: false
+  HideUnbreakable: false
+  HidePotionEffects: false
+
+altar-activator:
+  Material: END_PORTAL_FRAME
+  Glow: true
+  Name: '%bruhfunsettings_theme_primary_or_333333%[★] %bruhfunsettings_theme_gradient_accent_333333_3db485_2ea681_017d73%Алтарь
+    Нежити</gradient>'
+  Lore:
+  - <#23A392>➥ Установите%bruhfunsettings_theme_text_or_ffffe6%, чтобы появился
+  - '%bruhfunsettings_theme_text_or_ffffe6%портал в преисподнюю,'
+  - '%bruhfunsettings_theme_text_or_ffffe6%призывающий <#3DB485>Монстров'
+  Count: 1
+  Price: 50000
+  SoldMax: 5000
+  Time: 3h
+  Type: permanent
+  Slot: 28
+  CommandGive: bruhfunevents Give MiniEvent altar {player} 1
+  Unbreakable: false
+  HideAttributes: false
+  HideEnchants: false
+  HideUnbreakable: false
+  HidePotionEffects: false
+
+modificator-fly:
+  Material: FEATHER
+  Glow: false
+  CustomModelData: 1
+  Name: '%bruhfunsettings_theme_primary_or_77ff67%[⚡] %bruhfunsettings_theme_gradient_accent_77ff67_6debff_63d8ff_3e8cff%Модификатор
+    полёта</gradient>'
+  Lore:
+  - '%bruhfunsettings_theme_muted_or_aaaaaa%После активации:'
+  - '%bruhfunsettings_theme_muted_or_555555% ●%bruhfunsettings_theme_muted_or_aaaaaa%
+    Доступ к %bruhfunsettings_theme_highlight_or_5555ff%/fly'
+  - '%bruhfunsettings_theme_muted_or_555555% ●%bruhfunsettings_theme_muted_or_aaaaaa%
+    Длительность:%bruhfunsettings_theme_highlight_or_5555ff% 3 часа'
+  Count: 1
+  Price: 100000
+  SoldMax: 5000
+  Time: 4h
+  Type: permanent
+  Slot: 16
+  CommandGive: bruhfunmodificators give {player} Fly 1
+  Unbreakable: false
+  HideAttributes: false
+  HideEnchants: false
+  HideUnbreakable: false
+  HidePotionEffects: false
+
+modificator-anvil:
+  Material: RAW_IRON
+  Glow: false
+  CustomModelData: 1
+  Name: '%bruhfunsettings_theme_primary_or_575757%[⚡] %bruhfunsettings_theme_gradient_accent_575757_e5e5e5%Модификатор
+    наковальни</gradient>'
+  Lore:
+  - '%bruhfunsettings_theme_muted_or_aaaaaa%После активации:'
+  - '%bruhfunsettings_theme_muted_or_555555% ●%bruhfunsettings_theme_muted_or_aaaaaa%
+    Доступ к %bruhfunsettings_theme_highlight_or_5555ff%/anvil'
+  - '%bruhfunsettings_theme_muted_or_555555% ●%bruhfunsettings_theme_muted_or_aaaaaa%
+    Длительность:%bruhfunsettings_theme_highlight_or_5555ff% 3 часа'
+  Count: 1
+  Price: 10000
+  SoldMax: 5000
+  Time: 135m
+  CommandGive: bruhfunmodificators give {player} Anvil 1
+  Unbreakable: false
+  HideAttributes: false
+  HideEnchants: false
+  HideUnbreakable: false
+  HidePotionEffects: false
+
+modificator-feed:
+  Material: COOKED_BEEF
+  Glow: false
+  CustomModelData: 1
+  Name: '%bruhfunsettings_theme_primary_or_ffa500%[⚡] %bruhfunsettings_theme_gradient_accent_ffa500_ffe551%Модификатор
+    насыщения</gradient>'
+  Lore:
+  - '%bruhfunsettings_theme_muted_or_aaaaaa%После активации:'
+  - '%bruhfunsettings_theme_muted_or_555555% ●%bruhfunsettings_theme_muted_or_aaaaaa%
+    Доступ к %bruhfunsettings_theme_highlight_or_5555ff%/feed'
+  - '%bruhfunsettings_theme_muted_or_555555% ●%bruhfunsettings_theme_muted_or_aaaaaa%
+    Длительность:%bruhfunsettings_theme_highlight_or_5555ff% 6 часов'
+  Count: 1
+  Price: 10000
+  SoldMax: 5000
+  Time: 100m
+  CommandGive: bruhfunmodificators give {player} Feed 1
+  Unbreakable: false
+  HideAttributes: false
+  HideEnchants: false
+  HideUnbreakable: false
+  HidePotionEffects: false
+
+modificator-back:
+  Material: COMPASS
+  Glow: false
+  CustomModelData: 1
+  Name: '%bruhfunsettings_theme_primary_or_51a8ff%[⚡] %bruhfunsettings_theme_gradient_accent_51a8ff_c861ff%Модификатор
+    возврата</gradient>'
+  Lore:
+  - '%bruhfunsettings_theme_muted_or_aaaaaa%После активации:'
+  - '%bruhfunsettings_theme_muted_or_555555% ●%bruhfunsettings_theme_muted_or_aaaaaa%
+    Доступ к %bruhfunsettings_theme_highlight_or_5555ff%/back'
+  - '%bruhfunsettings_theme_muted_or_555555% ●%bruhfunsettings_theme_muted_or_aaaaaa%
+    Длительность:%bruhfunsettings_theme_highlight_or_5555ff% 3 часа'
+  Count: 1
+  Price: 10000
+  SoldMax: 5000
+  Time: 3h
+  CommandGive: bruhfunmodificators give {player} Back 1
+  Unbreakable: false
+  HideAttributes: false
+  HideEnchants: false
+  HideUnbreakable: false
+  HidePotionEffects: false
+
+modificator-jump:
+  Material: SLIME_BALL
+  Glow: false
+  CustomModelData: 1
+  Name: '%bruhfunsettings_theme_primary_or_ffe351%[⚡] %bruhfunsettings_theme_gradient_accent_ffe351_97ff48%Модификатор
+    прыжка</gradient>'
+  Lore:
+  - '%bruhfunsettings_theme_muted_or_aaaaaa%После активации:'
+  - '%bruhfunsettings_theme_muted_or_555555% ●%bruhfunsettings_theme_muted_or_aaaaaa%
+    Доступ к %bruhfunsettings_theme_highlight_or_5555ff%/jump'
+  - '%bruhfunsettings_theme_muted_or_555555% ●%bruhfunsettings_theme_muted_or_aaaaaa%
+    Длительность:%bruhfunsettings_theme_highlight_or_5555ff% 6 часов'
+  Count: 1
+  Price: 10000
+  SoldMax: 5000
+  Time: 3h
+  CommandGive: bruhfunmodificators give {player} Jump 1
+  Unbreakable: false
+  HideAttributes: false
+  HideEnchants: false
+  HideUnbreakable: false
+  HidePotionEffects: false
+
+extra-sword-sharp8:
+  Material: NETHERITE_SWORD
+  Glow: false
+  HideAttributes: true
+  Name: '%bruhfunsettings_theme_primary_or_ff0000%[★]<white> %bruhfunsettings_theme_primary_or_ff0000%З<#F70000>а<gradient:#EE0000:#8B0000>острённый
+    меч</gradient>'
+  Lore: []
+  Count: 1
+  Price: 50000
+  SoldMax: 5000
+  Time: 90m
+  Enchants:
+    DURABILITY: 5
+    DAMAGE_ARTHROPODS: 7
+    DAMAGE_ALL: 8
+    SWEEPING_EDGE: 3
+    DAMAGE_UNDEAD: 7
+    LOOT_BONUS_MOBS: 5
+    VANISHING_CURSE: 1
+    FIRE_ASPECT: 3
+  CommandGive: ei give {player} extra-zaostrenny-mech 1
+  Unbreakable: false
+  HideEnchants: false
+  HideUnbreakable: false
+  HidePotionEffects: false
+
+extra-pickaxe-fortune7:
+  Material: IRON_PICKAXE
+  Glow: false
+  HideAttributes: true
+  Name: <#FBFF8C>[★]<white> <#FBFF8C>С<#FAFD92>ч<gradient:#F8FC98:#E6E6E6>астливая
+    кирка</gradient>
+  Lore: []
+  Count: 1
+  Price: 50000
+  SoldMax: 5000
+  Time: 4h
+  Enchants:
+    LOOT_BONUS_BLOCKS: 7
+  CommandGive: ei give {player} extra-schastlivaya-kirka 1
+  Unbreakable: false
+  HideEnchants: false
+  HideUnbreakable: false
+  HidePotionEffects: false

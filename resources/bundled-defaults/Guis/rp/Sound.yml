@@ -1,0 +1,191 @@
+id: bruhfunsettings:sound
+provider: bruhfunsettings:settings
+type: chest
+size: 54
+title: <font:minecraft:settings>%bruhfunsettings_theme_title%0A<white>1D1{sound_main}1{sound_mini}2z2b</white></font>
+items:
+  filler:
+    slot: 18,19,20
+    name: ' '
+    lore: []
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+  nav_chat:
+    slot: 0,1,2
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Чат'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:chat'
+  nav_social:
+    slot: 9,10,11
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Соц. взаимодействия'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:social'
+  nav_loot:
+    slot: 27,28,29
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Сервер'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:loot'
+  nav_visual:
+    slot: 36,37,38
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Визуал'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:visual'
+  nav_time:
+    slot: 45,46,47,48,49,50,51,52,53
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Погода и время'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:time'
+SettingsItem:
+  sound_main:
+    default: 75
+    mode: selector
+    binding: bruhfunevents_sound_main
+    '0':
+      slot: 22
+      material: paper
+      model_data:
+        floats: 1.0
+      font: T
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Громкость:%bruhfunsettings_theme_highlight% 0%'
+      lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы установить'
+      selected-lore: '%bruhfunsettings_theme_success%[✔ Установлено]'
+    '25':
+      slot: 23
+      material: paper
+      model_data:
+        floats: 1.0
+      font: U
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Громкость:%bruhfunsettings_theme_highlight% 25%'
+      lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы установить'
+      selected-lore: '%bruhfunsettings_theme_success%[✔ Установлено]'
+    '50':
+      slot: 24
+      material: paper
+      model_data:
+        floats: 1.0
+      font: V
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Громкость:%bruhfunsettings_theme_highlight% 50%'
+      lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы установить'
+      selected-lore: '%bruhfunsettings_theme_success%[✔ Установлено]'
+    '75':
+      slot: 25
+      material: paper
+      model_data:
+        floats: 1.0
+      font: W
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Громкость:%bruhfunsettings_theme_highlight% 75%'
+      lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы установить'
+      selected-lore: '%bruhfunsettings_theme_success%[✔ Установлено]'
+    '100':
+      slot: 26
+      material: paper
+      model_data:
+        floats: 1.0
+      font: X
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Громкость:%bruhfunsettings_theme_highlight% 100%'
+      lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы установить'
+      selected-lore: '%bruhfunsettings_theme_success%[✔ Установлено]'
+  sound_mini:
+    default: 75
+    mode: selector
+    binding: bruhfunevents_sound_mini
+    '0':
+      slot: 40
+      material: paper
+      model_data:
+        floats: 1.0
+      font: Y
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Громкость:%bruhfunsettings_theme_highlight% 0%'
+      lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы установить'
+      selected-lore: '%bruhfunsettings_theme_success%[✔ Установлено]'
+    '25':
+      slot: 41
+      material: paper
+      model_data:
+        floats: 1.0
+      font: Z
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Громкость:%bruhfunsettings_theme_highlight% 25%'
+      lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы установить'
+      selected-lore: '%bruhfunsettings_theme_success%[✔ Установлено]'
+    '50':
+      slot: 42
+      material: paper
+      model_data:
+        floats: 1.0
+      font: h
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Громкость:%bruhfunsettings_theme_highlight% 50%'
+      lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы установить'
+      selected-lore: '%bruhfunsettings_theme_success%[✔ Установлено]'
+    '75':
+      slot: 43
+      material: paper
+      model_data:
+        floats: 1.0
+      font: i
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Громкость:%bruhfunsettings_theme_highlight% 75%'
+      lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы установить'
+      selected-lore: '%bruhfunsettings_theme_success%[✔ Установлено]'
+    '100':
+      slot: 44
+      material: paper
+      model_data:
+        floats: 1.0
+      font: j
+      name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Громкость:%bruhfunsettings_theme_highlight% 100%'
+      lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы установить'
+      selected-lore: '%bruhfunsettings_theme_success%[✔ Установлено]'

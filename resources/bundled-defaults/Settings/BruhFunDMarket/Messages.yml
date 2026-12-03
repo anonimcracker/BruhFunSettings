@@ -1,0 +1,45 @@
+Order:
+  Enter:
+    - '%bruhfunsettings_theme_primary_or_ff0000%[●]%bruhfunsettings_theme_text_or_ffffe6% Услуга: %bruhfunsettings_theme_accent_or_ff6600%{Товар}'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Минимальная сумма:%bruhfunsettings_theme_highlight_or_ffff00% ${МинСумма}'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Отправьте в чат %bruhfunsettings_theme_accent_or_ff6600%Сумму%bruhfunsettings_theme_text_or_ffffe6% предложения.'
+  EnterRank:
+    - '%bruhfunsettings_theme_primary_or_ff0000%[●]%bruhfunsettings_theme_text_or_ffffe6% Услуга: %bruhfunsettings_theme_highlight_or_ffff00%Привилегия: {Цвет}{Товар}%bruhfunsettings_theme_highlight_or_ffff00% [{Длительность}]'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Минимальная сумма:%bruhfunsettings_theme_highlight_or_ffff00% ${МинСумма}'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Отправьте в чат %bruhfunsettings_theme_accent_or_ff6600%Сумму%bruhfunsettings_theme_text_or_ffffe6% предложения.'
+  EnterTarget:
+    - '%bruhfunsettings_theme_primary_or_ff0000%[●]%bruhfunsettings_theme_text_or_ffffe6% Услуга: %bruhfunsettings_theme_accent_or_ff6600%{Товар}'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Минимальная сумма:%bruhfunsettings_theme_highlight_or_ffff00% ${МинСумма}'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Теперь Вам нужно ввести %bruhfunsettings_theme_accent_or_ff6600%Сумму%bruhfunsettings_theme_text_or_ffffe6% предложения,'
+    - '%bruhfunsettings_theme_text_or_ffffe6%а также %bruhfunsettings_theme_accent_or_ff6600%Никнейм%bruhfunsettings_theme_text_or_ffffe6% аккаунта.'
+    - 'Формат ввода: %bruhfunsettings_theme_highlight_or_ffff00%\<Сумма> [Никнейм]'
+  Created:
+    - '%bruhfunsettings_theme_primary_or_55ff55%Успешно создан новый лот.'
+  Sold:
+    - '%bruhfunsettings_theme_primary_or_ff0066%[★]%bruhfunsettings_theme_text_or_ffffe6% Игрок%bruhfunsettings_theme_highlight_or_ffff00% {Игрок}%bruhfunsettings_theme_text_or_ffffe6% купил Вам%bruhfunsettings_theme_accent_or_ff6600% {Товар}'
+  Bought:
+    - '%bruhfunsettings_theme_accent_or_ffaa00%Успешно куплено! %bruhfunsettings_theme_primary_or_55ff55%+%bruhfunsettings_theme_muted_or_aaaaaa%{Монеты} %bruhfunsettings_theme_primary_or_55ff55%монет.'
+  Delivered:
+    - '%bruhfunsettings_theme_primary_or_ff0066%[★]%bruhfunsettings_theme_text_or_ffffe6% Вам купили%bruhfunsettings_theme_accent_or_ff6600% {Товар}'
+
+Error:
+  SmallAmount:
+    - '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Вы указали слишком%bruhfunsettings_theme_highlight_or_ffff00% Маленькую сумму%bruhfunsettings_theme_text_or_ffffe6%!'
+  BadAmount:
+    - '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Сумма должна быть%bruhfunsettings_theme_highlight_or_ffff00% числом%bruhfunsettings_theme_text_or_ffffe6%!'
+  UnknownPlayer:
+    - '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Игрок%bruhfunsettings_theme_highlight_or_ffff00% {Игрок}%bruhfunsettings_theme_text_or_ffffe6% не найден!'
+  NoMoney:
+    - '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% У Вас не хватает%bruhfunsettings_theme_highlight_or_ffff00% Монет%bruhfunsettings_theme_text_or_ffffe6%!'
+  NoExchange:
+    - '%bruhfunsettings_theme_accent_or_ff5555%Недостаточно баланса биржи.'
+  MaxOrders:
+    - '%bruhfunsettings_theme_accent_or_ff5555%[X] Общее количество заказов максимально: %bruhfunsettings_theme_highlight_or_ffff55%{Лимит} заказа'
+  LotNotFound:
+    - '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Этот лот уже%bruhfunsettings_theme_highlight_or_ffff00% недоступен%bruhfunsettings_theme_text_or_ffffe6%!'
+
+Command:
+  AdminUsage:
+    - '%bruhfunsettings_theme_accent_or_ff6600%[⚡]%bruhfunsettings_theme_text_or_ffffe6% /dma balance %bruhfunsettings_theme_accent_or_ff6600%give|take|set%bruhfunsettings_theme_text_or_ffffe6% \<игрок> \<кол-во>'
+  Balance:
+    - '%bruhfunsettings_theme_accent_or_ff6600%[⚡]%bruhfunsettings_theme_text_or_ffffe6% Биржа игрока %bruhfunsettings_theme_highlight_or_ffff00%{Игрок}%bruhfunsettings_theme_text_or_ffffe6%: %bruhfunsettings_theme_highlight_or_ffff00%{Баланс}'

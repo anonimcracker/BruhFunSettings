@@ -1,0 +1,54 @@
+title:
+  kills: '{text|ffffe6}Топ убийств {muted|8c8c8c}• {highlight|ffff00}%period%'
+  online: '{text|ffffe6}Топ онлайна {muted|8c8c8c}• {highlight|ffff00}%period%'
+  clans: '{text|ffffe6}Топ кланов {muted|8c8c8c}• {highlight|ffff00}%period%'
+period:
+  h24: 24 часа
+  d7: 7 дней
+  wipe: Вайп
+  clans: Баланс
+row:
+  index: '{text|ffffe6}%value%'
+  name: '{text|ffffe6}%value%'
+  value: '{text|ffffe6}%value%'
+format:
+  kills: '%n%'
+  money: '%n%$'
+  time: '%h%ч, %m%м'
+  time_short: '%m%м'
+  group_separator: .
+podium:
+  colorful-theme: "1"
+  place:
+    '1': '<bold><gradient:#E4A501:#FBDF6D:#E4A501>[1<color:#F0C337> </color>мес<color:#F0C337>т</color>о]</gradient></bold>'
+    '2': '<bold><gradient:#A5A5C3:#F0F0FB:#A5A5C3>[2 место]</gradient></bold>'
+    '3': '<bold><gradient:#C5723E:#FBC6A1:#C5723E>[3<color:#E09D6F> </color><color:#EDB188>м</color>е<color:#EDB188>с</color><color:#E09D6F>т</color>о]</gradient></bold>'
+  themed-place: '<bold><gradient:%primary%:%accent%:%highlight%:%accent%:%primary%>[%place% место]</gradient></bold>'
+  empty: <#8C8C8C>—
+  separator: ' '
+  value:
+    kills: <red>%value% Убийств
+    online: <yellow>%value%
+    clans: <gold>%value%
+footer:
+  place:
+    prefix: '{text|ffffe6}Ваше место: '
+    found: '{text|ffffff}%rank% {muted|8c8c8c}• %value%'
+    none: '{muted|8c8c8c}— • —'
+  clan:
+    prefix: '{text|ffffe6}Ваш клан: '
+    found: '{text|ffffff}%rank% {muted|8c8c8c}• %value%'
+    none: '{muted|8c8c8c}— • —'
+  reward: '{text|ffffe6}Награда: <#CD00FF>Бонусный чардж'
+  keys: <white><font:minecraft:tops>ꊠ</font> </white>{text|ffffe6}период   <white><font:minecraft:tops>ꊢ</font> </white>{text|ffffe6}листать
+message:
+  reloaded: '{success|00ff00}[✔] {text|ffffe6}Доски топов перезагружены'
+  refreshed: '{success|00ff00}[✔] {text|ffffe6}Данные досок обновляются'
+  no_permission: '{danger|ff0000}[✘] Ошибка!{text|ffffe6} Недостаточно {highlight|ffff00}прав'
+  usage: '{accent|ff6600}[i] {text|ffffe6}Использование: {highlight|ffff00}/bruhfuntops reload|refresh|payout|wipepayout'
+  payout_done: '{success|00ff00}[✔] {text|ffffe6}Награды выданы: {highlight|ffff00}%count%'
+  payout_no_hook: '{danger|ff0000}[✘] Ошибка!{text|ffffe6} Плагин чарджей не подключён ({highlight|ffff00}ChargesHook{text|ffffe6})'
+  error: 'ошибка: %reason%'
+
+scrollbar:
+  thumb: '{highlight|ffff00}'

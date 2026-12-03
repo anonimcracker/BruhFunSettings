@@ -1,0 +1,42 @@
+length: 448
+loop: false
+sounds:
+  - '0 entity.blaze.shoot 0.60 0.75'
+  - '0 block.lava.pop 0.70 0.50'
+  - '300 entity.blaze.death 0.70 0.50'
+  - '300 entity.wither.hurt 0.20 0.65'
+  - '300 block.lava.extinguish 0.20 0.75'
+  - '335 block.respawn_anchor.charge 0.75 0.50'
+parts:
+  cage:
+    type: SHELL
+    particle: flame
+    at: 0
+    until: 448
+    every: 20
+    count: 1
+    speed: 0.0
+    pos: {x: 0.0, y: -1.5, z: 0.0}
+    step: 1.0
+    wide: 6
+    tall: 6
+    holes:
+      - '-1.5 3.5 -1.5'
+      - '-1.5 3.5 0.5'
+      - '0.5 3.5 -1.5'
+      - '0.5 3.5 0.5'
+  lava:
+    type: RING
+    particle: lava
+    at: 0
+    until: 448
+    every: 4
+    count: 1
+    speed: 0.0
+    pos: {x: 0.0, y: 1.0, z: 0.0}
+    radius: 2.5
+    points: 8
+    offset: 0.0
+    jitter: 0.15
+    rise: 0.2
+    spread: 0.1

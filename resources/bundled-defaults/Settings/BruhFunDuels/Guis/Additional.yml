@@ -1,0 +1,39 @@
+size: 54
+title: <b>%bruhfunsettings_theme_primary_or_cc0000%⚔%bruhfunsettings_theme_accent_or_ff6600%
+  Дополнительные ограничения
+items:
+  a:
+    slot: 0,1,2,3,5,6,7,8,45,46,48,49,50,52,53
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+    material: red_stained_glass_pane
+    color: ''
+    action: ''
+  b:
+    slot: 4
+    action: back
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600%
+      Вернуться..'
+    lore: []
+    all_flags: true
+    material: arrow
+    color: ''
+  c:
+    slot: 47
+    action: prev
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[←]%bruhfunsettings_theme_accent_or_ff6600%
+      Назад..'
+    lore: []
+    all_flags: true
+    material: arrow
+    color: ''
+  d:
+    slot: 51
+    action: next
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[→]%bruhfunsettings_theme_accent_or_ff6600%
+      Вперёд..'
+    lore: []
+    all_flags: true
+    material: arrow
+    color: ''

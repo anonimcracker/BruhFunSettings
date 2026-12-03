@@ -1,0 +1,32 @@
+name: Вампиризм
+item_types:
+- sword
+- trident
+cooldown: 5
+effects:
+  '1':
+    chance: 25
+    effects:
+    - REGENERATION:2:1
+  '2':
+    chance: 40
+    effects:
+    - REGENERATION:2:2
+
+restrictions:
+  enabled: true
+  ignore-global: false
+  disabled-regions: []
+  allowed-regions: []
+block-region-message:
+- '&cЭто зачарование отключено в этом регионе!'
+disabled-message:
+- '&cЭто зачарование отключено.'
+
+require-crit: true
+block-regions: []
+block-world: []
+block-world-message: []
+work-when-disabled: false
+drop-when-disabled: true
+cancel-break-when-disabled: false

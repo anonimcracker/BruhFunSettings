@@ -1,0 +1,25 @@
+Server:
+  id: reborn-1
+Tasks:
+  count: 3
+  daily-sets: 3
+  cooldown-seconds: 3600
+  timezone: Europe/Moscow
+  flush-ticks: 5
+Reroll:
+  price: 6490
+  bypass-cooldown: true
+  bypass-daily-limit: true
+Sync:
+  poll-ticks: 100
+Sounds:
+  quest-completed: minecraft:block.note_block.pling 1 1
+  all-completed: minecraft:entity.player.levelup 0.8 1.2
+  purchase: minecraft:ui.button.click 1 1
+  error: minecraft:entity.villager.no 1 0.7
+Database:
+  managed-by: sql-settings.yml
+Event:
+  open-on-first-start: false
+Season:
+  id: hunt-1

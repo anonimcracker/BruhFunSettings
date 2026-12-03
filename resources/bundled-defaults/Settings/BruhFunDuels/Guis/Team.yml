@@ -1,0 +1,51 @@
+size: 54
+title: <b>%bruhfunsettings_theme_primary_or_cc0000%⚔%bruhfunsettings_theme_accent_or_ff6600%
+  Выбор союзников
+items:
+  a:
+    slot: 0,1,2,3,5,6,7,8,9,10,11,15,16,17,18,19,20,21,23,24,25,26,27,35,36,44,45,46,47,48,49,50,51,52,53
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    all_flags: true
+    material: black_stained_glass_pane
+    color: ''
+    action: ''
+  b:
+    slot: 4
+    action: back_main
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600%
+      Вернуться..'
+    lore: []
+    all_flags: true
+    material: arrow
+    color: ''
+  c:
+    slot: 12
+    action: none
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Игрок%bruhfunsettings_theme_highlight_or_ffff00% {leader}%bruhfunsettings_theme_muted_or_cdcdcd%
+      (лидер)'
+    lore: []
+    all_flags: true
+    material: player_head
+    color: ''
+  d:
+    slot: 22
+    action: team_search
+    name: '%bruhfunsettings_theme_success_or_00ff00%[Начать поиск командной дуэли]'
+    lore: '%bruhfunsettings_theme_danger_or_ff0000%⚠%bruhfunsettings_theme_accent_or_ff6600%
+      Выберите ещё одного участника!'
+    all_flags: true
+    material: barrier
+    color: ''
+  e:
+    slot: 28
+    action: team_candidate
+    name: '%bruhfunsettings_theme_primary_or_cc0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600%
+      Игрок%bruhfunsettings_theme_highlight_or_ffff00% {name}'
+    lore: '%bruhfunsettings_theme_accent_or_ff6600% ➥ Нажмите%bruhfunsettings_theme_text_or_ffffff%,
+      чтобы %bruhfunsettings_theme_success_or_00ff00%Добавить%bruhfunsettings_theme_text_or_ffffff%
+      игрока'
+    all_flags: true
+    material: player_head
+    color: ''

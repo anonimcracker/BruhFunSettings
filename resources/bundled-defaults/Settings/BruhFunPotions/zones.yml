@@ -1,0 +1,12 @@
+guard:
+  world: spawn
+  regions:
+  - spawn
+  - mine
+  exempt:
+  - pvp
+  - arena
+  - yama
+  protection-regions:
+  - spawn
+  - mine

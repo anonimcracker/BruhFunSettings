@@ -1,0 +1,941 @@
+items:
+  shpana:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Шпана»</gradient>"
+    plain: Шпана
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_band_offnikov
+    button: e
+  naletchik:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Налетчик»</gradient>"
+    plain: Налетчик
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_band_offnikov
+    button: g
+  maroder:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Мародер»</gradient>"
+    plain: Мародер
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_band_offnikov
+    button: h
+  zadira:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Задира»</gradient>"
+    plain: Задира
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_band_offnikov
+    button: i
+  vinovnik:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Виновник»</gradient>"
+    plain: Виновник
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_band_offnikov
+    button: k
+  diversant:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Диверсант»</gradient>"
+    plain: Диверсант
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_band_offnikov
+    button: l
+  vandal:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Вандал»</gradient>"
+    plain: Вандал
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_band_offnikov
+    button: m
+  palach:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Палач»</gradient>"
+    plain: Палач
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_band_offnikov
+    button: n
+  voitel:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Воитель»</gradient>"
+    plain: Воитель
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_band_offnikov
+    button: o
+  merzavec:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Мерзавец»</gradient>"
+    plain: Мерзавец
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_band_offnikov
+    button: p
+  zabiyaka:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Забияка»</gradient>"
+    plain: Забияка
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_band_offnikov
+    button: q
+  voyaka:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Вояка»</gradient>"
+    plain: Вояка
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_band_offnikov
+    button: r
+  naglec:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Наглец»</gradient>"
+    plain: Наглец
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_band_offnikov
+    button: s
+  gopnik:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Гопник»</gradient>"
+    plain: Гопник
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_band_offnikov
+    button: t
+  karatel:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Каратель»</gradient>"
+    plain: Каратель
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_band_offnikov
+    button: u
+  buntar:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Бунтарь»</gradient>"
+    plain: Бунтарь
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_band_offnikov
+    button: v
+  fighter:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Драчун»</gradient>"
+    plain: Драчун
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_band_offnikov
+    button: w
+  negodyay:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Негодяй»</gradient>"
+    plain: Негодяй
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_band_offnikov
+    button: x
+  bydlo:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Быдло»</gradient>"
+    plain: Быдло
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_band_offnikov
+    button: y
+  chudak:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Чудак»</gradient>"
+    plain: Чудак
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_circus_left
+    button: ac
+  shut:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Шут»</gradient>"
+    plain: Шут
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_circus_left
+    button: e
+  smehun:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Смехун»</gradient>"
+    plain: Смехун
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_circus_left
+    button: g
+  shoumen:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Шоумен»</gradient>"
+    plain: Шоумен
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_circus_left
+    button: h
+  optimist:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Оптимист»</gradient>"
+    plain: Оптимист
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_circus_left
+    button: i
+  hohmach:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Хохмач»</gradient>"
+    plain: Хохмач
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_circus_left
+    button: k
+  glumec:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Глумец»</gradient>"
+    plain: Глумец
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_circus_left
+    button: l
+  smeshilo:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Смешило»</gradient>"
+    plain: Смешило
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_circus_left
+    button: m
+  stebok:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Стебок»</gradient>"
+    plain: Стебок
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_circus_left
+    button: n
+  buffon:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Буффон»</gradient>"
+    plain: Буффон
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_circus_left
+    button: o
+  hohotun:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Хохотун»</gradient>"
+    plain: Хохотун
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_circus_left
+    button: p
+  animator:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Аниматор»</gradient>"
+    plain: Аниматор
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_circus_left
+    button: q
+  joker:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Шутник»</gradient>"
+    plain: Шутник
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_circus_left
+    button: r
+  artist:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Артист»</gradient>"
+    plain: Артист
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_circus_left
+    button: s
+  dzanni:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Дзанни»</gradient>"
+    plain: Дзанни
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_circus_left
+    button: t
+  arlekin:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Арлекин»</gradient>"
+    plain: Арлекин
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_circus_left
+    button: u
+  cirkach:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Циркач»</gradient>"
+    plain: Циркач
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_circus_left
+    button: v
+  comedian:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Комик»</gradient>"
+    plain: Комик
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_circus_left
+    button: w
+  balabol:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Балабол»</gradient>"
+    plain: Балабол
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_circus_left
+    button: x
+  yumorist:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Юморист»</gradient>"
+    plain: Юморист
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_circus_left
+    button: y
+  bandit:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Бандит»</gradient>"
+    plain: Бандит
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_hell_estate
+    button: ac
+  bes:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Бес»</gradient>"
+    plain: Бес
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_hell_estate
+    button: e
+  chert:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Черт»</gradient>"
+    plain: Черт
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_hell_estate
+    button: g
+  gryaznyy:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Грязный»</gradient>"
+    plain: Грязный
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_hell_estate
+    button: h
+  chudische:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Чудище»</gradient>"
+    plain: Чудище
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_hell_estate
+    button: i
+  shaytan:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Шайтан»</gradient>"
+    plain: Шайтан
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_hell_estate
+    button: k
+  mutnyy:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Мутный»</gradient>"
+    plain: Мутный
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_hell_estate
+    button: l
+  upyr:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Упырь»</gradient>"
+    plain: Упырь
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_hell_estate
+    button: m
+  nechist:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Нечисть»</gradient>"
+    plain: Нечисть
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_hell_estate
+    button: n
+  lyudoed:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Людоед»</gradient>"
+    plain: Людоед
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_hell_estate
+    button: o
+  monstr:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Монстр»</gradient>"
+    plain: Монстр
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_hell_estate
+    button: p
+  tma:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Тьма»</gradient>"
+    plain: Тьма
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_hell_estate
+    button: q
+  chuchelo:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Чучело»</gradient>"
+    plain: Чучело
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_hell_estate
+    button: r
+  nezhit:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Нежить»</gradient>"
+    plain: Нежить
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_hell_estate
+    button: s
+  satan:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Сатана»</gradient>"
+    plain: Сатана
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_hell_estate
+    button: t
+  zver:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Зверь»</gradient>"
+    plain: Зверь
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_hell_estate
+    button: u
+  hitrec:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Хитрец»</gradient>"
+    plain: Хитрец
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_hell_estate
+    button: v
+  demon:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Демон»</gradient>"
+    plain: Демон
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_hell_estate
+    button: w
+  zlodey:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Злодей»</gradient>"
+    plain: Злодей
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_hell_estate
+    button: x
+  dyavol:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Дъявол»</gradient>"
+    plain: Дъявол
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_hell_estate
+    button: y
+  sponsor:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Спонсор»</gradient>"
+    plain: Спонсор
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_honest_business
+    button: ac
+  zhulik:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Жулик»</gradient>"
+    plain: Жулик
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_honest_business
+    button: e
+  baryga:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Барыга»</gradient>"
+    plain: Барыга
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_honest_business
+    button: g
+  fisher:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Фишер»</gradient>"
+    plain: Фишер
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_honest_business
+    button: h
+  kidala:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Кидала»</gradient>"
+    plain: Кидала
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_honest_business
+    button: i
+  brigadir:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Бригадир»</gradient>"
+    plain: Бригадир
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_honest_business
+    button: k
+  torgovec:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Торговец»</gradient>"
+    plain: Торговец
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_honest_business
+    button: l
+  spekulyant:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Спекулянт»</gradient>"
+    plain: Спекулянт
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_honest_business
+    button: m
+  diler:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Дилер»</gradient>"
+    plain: Дилер
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_honest_business
+    button: p
+  shuler:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Шулер»</gradient>"
+    plain: Шулер
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_honest_business
+    button: n
+  chastnik:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Частник»</gradient>"
+    plain: Частник
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_honest_business
+    button: o
+  aferyuga:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Аферюга»</gradient>"
+    plain: Аферюга
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_honest_business
+    button: q
+  poganec:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Поганец»</gradient>"
+    plain: Поганец
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_honest_business
+    button: r
+  treyder:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Трейдер»</gradient>"
+    plain: Трейдер
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_honest_business
+    button: s
+  investor:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Инвестор»</gradient>"
+    plain: Инвестор
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_honest_business
+    button: t
+  moshennik:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Мошенник»</gradient>"
+    plain: Мошенник
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_honest_business
+    button: u
+  biznesmen:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Бизнесмен»</gradient>"
+    plain: Бизнесмен
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_honest_business
+    button: v
+  swindler:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Аферист»</gradient>"
+    plain: Аферист
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_honest_business
+    button: w
+  skamer:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Скамер»</gradient>"
+    plain: Скамер
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_honest_business
+    button: x
+  kriptan:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Криптан»</gradient>"
+    plain: Криптан
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_honest_business
+    button: y
+  durak:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Дурак»</gradient>"
+    plain: Дурак
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_mother_called
+    button: ac
+  tupoy:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Тупой»</gradient>"
+    plain: Тупой
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_mother_called
+    button: e
+  grubiyan:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Грубиян»</gradient>"
+    plain: Грубиян
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_mother_called
+    button: g
+  zaraza:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Зараза»</gradient>"
+    plain: Зараза
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_mother_called
+    button: h
+  idiot:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Идиот»</gradient>"
+    plain: Идиот
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_mother_called
+    button: i
+  nahal:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Нахал»</gradient>"
+    plain: Нахал
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_mother_called
+    button: k
+  shkura:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Шкура»</gradient>"
+    plain: Шкура
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_mother_called
+    button: l
+  gnida:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Гнида»</gradient>"
+    plain: Гнида
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_mother_called
+    button: m
+  skotina:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Скотина»</gradient>"
+    plain: Скотина
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_mother_called
+    button: n
+  tryapka:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Тряпка»</gradient>"
+    plain: Тряпка
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_mother_called
+    button: o
+  dryan:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Дрянь»</gradient>"
+    plain: Дрянь
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_mother_called
+    button: p
+  sterva:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Стерва»</gradient>"
+    plain: Стерва
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_mother_called
+    button: q
+  gadina:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Гадина»</gradient>"
+    plain: Гадина
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_mother_called
+    button: r
+  debil:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Дебил»</gradient>"
+    plain: Дебил
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_mother_called
+    button: s
+  scum:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Сволочь»</gradient>"
+    plain: Сволочь
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_mother_called
+    button: t
+  svinota:
+    name: "<gradient:#FFC800:#FF9600>[❖] </gradient><#FFFFE6>Титул <gradient:#FFC800:#FF9600>«Свинота»</gradient>"
+    plain: Свинота
+    rarity: "<gradient:#FFC800:#FF9600>Обычный</gradient>"
+    color: "<gradient:#FFC800:#FF9600>"
+    material: paper
+    price: 12900
+    menu: lootbox_mother_called
+    button: u
+  tvar:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Тварь»</gradient>"
+    plain: Тварь
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_mother_called
+    button: v
+  degenerate:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Выродок»</gradient>"
+    plain: Выродок
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_mother_called
+    button: w
+  hamlo:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Хамло»</gradient>"
+    plain: Хамло
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_mother_called
+    button: x
+  paskuda:
+    name: "<gradient:#FF007B:#FF0F71>[❖] </gradient><#FFFFE6>Титул <gradient:#FF007B:#FF0F71>«Паскуда»</gradient>"
+    plain: Паскуда
+    rarity: "<gradient:#FF007B:#FF0F71>Легендарный</gradient>"
+    color: "<gradient:#FF007B:#FF0F71>"
+    material: paper
+    price: 43900
+    menu: lootbox_mother_called
+    button: y
+  clown:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient><#FFFFE6>Титул <gradient:#FF00FF:#FF408C>«Клоун»</gradient>"
+    plain: Клоун
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    color: "<gradient:#FF00FF:#FF408C>"
+    material: paper
+    menu: lootbox_circus_left
+    button: z
+  mafia:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient><#FFFFE6>Титул <gradient:#FF00FF:#FF408C>«Мафия»</gradient>"
+    plain: Мафия
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    color: "<gradient:#FF00FF:#FF408C>"
+    material: paper
+    menu: lootbox_honest_business
+    button: z
+  lucifer:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient><#FFFFE6>Титул <gradient:#FF00FF:#FF408C>«Люцифер»</gradient>"
+    plain: Люцифер
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    color: "<gradient:#FF00FF:#FF408C>"
+    material: paper
+    menu: lootbox_hell_estate
+    button: z
+  hooligan:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient><#FFFFE6>Титул <gradient:#FF00FF:#FF408C>«Хулиган»</gradient>"
+    plain: Хулиган
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    color: "<gradient:#FF00FF:#FF408C>"
+    material: paper
+    menu: lootbox_band_offnikov
+    button: z
+  bastard:
+    name: "<gradient:#FF00FF:#FF408C>[❖] </gradient><#FFFFE6>Титул <gradient:#FF00FF:#FF408C>«Ублюдок»</gradient>"
+    plain: Ублюдок
+    rarity: "<gradient:#FF00FF:#FF408C>Уникальный</gradient>"
+    color: "<gradient:#FF00FF:#FF408C>"
+    material: paper
+    menu: lootbox_mother_called
+    button: z
+  cartel:
+    name: "<gradient:#34D6FE:#00CFFF>[❖] </gradient><#FFFFE6>Титул <gradient:#34D6FE:#00CFFF>«Картель»</gradient>"
+    plain: Картель
+    rarity: "<gradient:#34D6FE:#00CFFF>Редкий</gradient>"
+    color: "<gradient:#34D6FE:#00CFFF>"
+    material: paper
+    price: 27900
+    menu: lootbox_band_offnikov
+    button: ac

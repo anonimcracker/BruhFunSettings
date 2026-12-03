@@ -1,0 +1,257 @@
+id: bruhfunitems:trap_priority
+provider: bruhfunitems:trap_priority
+type: chest
+size: 45
+args:
+  count: '1'
+title: <b>%bruhfunsettings_theme_primary_or_ff0000%● %bruhfunsettings_theme_accent_or_ff6600%Приоритет
+  скинов
+
+items:
+  b:
+    slot: 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+    material: '%bruhfunsettings_theme_outer_material%'
+    display_name: '%bruhfunsettings_theme_outer_name%'
+  c:
+    slot: 2,3,5,6,10,11,15,16,19,25,28,32,33,34,38,39,41,42
+    material: '%bruhfunsettings_theme_inner_material%'
+    display_name: '%bruhfunsettings_theme_inner_name%'
+  back:
+    slot: 4
+    material: COMPARATOR
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[⚙]%bruhfunsettings_theme_accent_or_ff6600%
+      Приоритет скинов'
+    lore:
+    - '%bruhfunsettings_theme_text_or_ffffe6%Ставится первый скин очереди,'
+    - '%bruhfunsettings_theme_text_or_ffffe6%который есть в наличии.'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%[ЛКМ] %bruhfunsettings_theme_text_or_ffffe6%Выйти
+      из настройки'
+    on_left_click:
+      commands:
+      - '[PLUGIN] OpenMenu bruhfunitems:trap_main'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  q1:
+    slot: 12
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+    display_name: '{Queue1Name}'
+    lore:
+    - '{Queue1Lore}'
+    on_left_click:
+      commands:
+      - '[PLUGIN] QueueSlot 1'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  q2:
+    slot: 13
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+    display_name: '{Queue2Name}'
+    lore:
+    - '{Queue2Lore}'
+    on_left_click:
+      commands:
+      - '[PLUGIN] QueueSlot 2'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  q3:
+    slot: 14
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+    display_name: '{Queue3Name}'
+    lore:
+    - '{Queue3Lore}'
+    on_left_click:
+      commands:
+      - '[PLUGIN] QueueSlot 3'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  
+  Insidious:
+    slot: 20
+    material: NETHER_WART_BLOCK
+    local_args:
+      skin: Insidious
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Frozen:
+    slot: 21
+    material: ICE
+    local_args:
+      skin: Frozen
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Cursed:
+    slot: 22
+    material: RESPAWN_ANCHOR
+    local_args:
+      skin: Cursed
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Painful:
+    slot: 23
+    material: NETHERITE_BLOCK
+    local_args:
+      skin: Painful
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Singular:
+    slot: 24
+    material: BLACK_CONCRETE
+    local_args:
+      skin: Singular
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Inevitable:
+    slot: 29
+    material: STRUCTURE_VOID
+    local_args:
+      skin: Inevitable
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Flame:
+    slot: 30
+    material: MAGMA_BLOCK
+    local_args:
+      skin: Flame
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  Dragon:
+    slot: 31
+    material: DRAGON_HEAD
+    local_args:
+      skin: Dragon
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  
+  Pumpkin:
+    slot: 32
+    material: DRAGON_HEAD
+    local_args:
+      skin: Pumpkin
+    display_name: '{SkinQueueTitle}'
+    lore:
+    - '{SkinMenuLore}'
+    - ''
+    - '{QueueLore}'
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] QueueOffer {skin}'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []
+  
+  exchange:
+    slot: 40
+    material: ENDER_EYE
+    display_name: '%bruhfunsettings_theme_primary_or_ff0000%[➥]%bruhfunsettings_theme_accent_or_ff6600%
+      Обменять скины'
+    lore:
+    - '%bruhfunsettings_theme_accent_or_ff6600%Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы обменять'
+    - '%bruhfunsettings_theme_text_or_ffffe6%все физические скины'
+    - '%bruhfunsettings_theme_text_or_ffffe6%на виртуальные'
+    on_click:
+      commands:
+      - '[PLUGIN] MenuExchange'
+    glow: false
+    custom_model_data: 0
+    enchantments: {}
+    flags: []

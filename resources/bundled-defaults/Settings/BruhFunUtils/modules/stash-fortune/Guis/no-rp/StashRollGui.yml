@@ -1,0 +1,284 @@
+extends:
+  - './_StashFrameGui.yml'
+
+id: 'bruhfunstashfortune:stash_roll'
+provider: 'bruhfunstashfortune:stash_roll'
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Тайник удачи"
+
+defaults:
+  roll: &roll
+    name: "%bruhfunsettings_theme_accent_or_ff6600%[⭐]%bruhfunsettings_theme_text_or_ffffe6% ?"
+    all_flags: true
+
+items:
+  r1:
+    material: mushroom_stem
+    <<+: *roll
+  r2:
+    material: dispenser
+    <<+: *roll
+  r3:
+    material: porkchop
+    <<+: *roll
+  r4:
+    material: podzol
+    <<+: *roll
+  r5:
+    material: crimson_fungus
+    <<+: *roll
+  r6:
+    material: brown_mushroom_block
+    <<+: *roll
+  r7:
+    material: grass_block
+    <<+: *roll
+  r8:
+    material: end_stone_bricks
+    <<+: *roll
+  r9:
+    material: smooth_stone
+    <<+: *roll
+  r10:
+    material: lime_wool
+    <<+: *roll
+  r11:
+    material: daylight_detector
+    <<+: *roll
+  r12:
+    material: red_nether_bricks
+    <<+: *roll
+  r13:
+    material: sugar
+    <<+: *roll
+  r14:
+    material: iron_sword
+    damage: 0
+    <<+: *roll
+
+animation:
+  - tick: 0
+    opcodes:
+      - set: rewards 0
+      - set: b 1,7,8,9,17,18,26,27,35,36,37,43,44
+  - tick: 2
+    opcodes:
+      - set: c 38,39,40,41,42
+  - tick: 4
+    opcodes:
+      - set: c 28,29,30,31,32,33,34
+      - sound: block.glass.place 1.0 1.0
+  - tick: 7
+    opcodes:
+      - set: c 19,20,21,22,23,24,25
+      - sound: block.glass.place 1.0 1.0
+      - sound: block.glass.place 1.0 1.0
+  - tick: 7
+    opcodes:
+      - set: c 10,11,12,13,14,15,16
+      - sound: block.glass.place 1.0 1.0
+      - sound: block.glass.place 1.0 1.0
+  - tick: 9
+    opcodes:
+      - set: c 2,3,4,5,6
+  - tick: 12
+    opcodes:
+      - set: r1 20,21
+      - set: r2 22
+      - set: r3 23
+      - set: r4 24
+  - tick: 15
+    opcodes:
+      - set: r2 20,21
+      - sound: block.note_block.hat 0.25 1.05
+      - sound: block.note_block.hat 0.25 1.0
+  - tick: 17
+    opcodes:
+      - set: r3 20,21
+  - tick: 18
+    opcodes:
+      - set: r3 22
+      - set: r4 20
+      - sound: block.note_block.hat 0.25 1.0
+      - sound: block.note_block.hat 0.25 1.15
+      - sound: block.note_block.hat 0.25 1.1
+  - tick: 19
+    opcodes:
+      - set: r4 21
+      - sound: block.note_block.hat 0.25 1.2
+  - tick: 20
+    opcodes:
+      - set: r5 20
+      - sound: block.note_block.hat 0.25 1.05
+      - sound: block.note_block.hat 0.25 1.15
+      - sound: block.note_block.hat 0.25 1.0
+  - tick: 21
+    opcodes:
+      - set: r4 22,23
+      - set: r5 21
+  - tick: 22
+    opcodes:
+      - set: r6 20,21
+      - sound: block.note_block.hat 0.25 1.25
+      - sound: block.note_block.hat 0.25 1.2
+      - sound: block.note_block.hat 0.25 1.1
+      - sound: block.note_block.hat 0.25 1.05
+  - tick: 22
+    opcodes:
+      - set: r5 22,23
+      - sound: block.note_block.hat 0.25 1.25
+      - sound: block.note_block.hat 0.25 1.2
+      - sound: block.note_block.hat 0.25 1.1
+      - sound: block.note_block.hat 0.25 1.05
+  - tick: 24
+    opcodes:
+      - set: r5 24
+      - set: r7 20,21
+      - sound: block.note_block.hat 0.25 1.15
+      - sound: block.note_block.hat 0.25 1.1
+  - tick: 25
+    opcodes:
+      - set: r6 22,23
+      - sound: block.note_block.hat 0.25 1.05
+      - sound: block.note_block.hat 0.25 1.0
+      - sound: block.note_block.hat 0.25 1.05
+  - tick: 26
+    opcodes:
+      - set: r6 24
+      - set: r8 20,21
+      - sound: block.note_block.hat 0.25 1.2
+      - sound: block.note_block.hat 0.25 1.15
+  - tick: 27
+    opcodes:
+      - set: r7 22,23
+      - sound: block.note_block.hat 0.25 1.1
+      - sound: block.note_block.hat 0.25 1.05
+      - sound: block.note_block.hat 0.25 1.1
+  - tick: 27
+    opcodes:
+      - set: r7 24
+      - set: r9 20,21
+      - sound: block.note_block.hat 0.25 1.1
+      - sound: block.note_block.hat 0.25 1.05
+      - sound: block.note_block.hat 0.25 1.1
+  - tick: 29
+    opcodes:
+      - set: r8 22,23
+      - sound: block.note_block.hat 0.25 1.15
+      - sound: block.note_block.hat 0.25 1.1
+      - sound: block.note_block.hat 0.25 1.15
+  - tick: 30
+    opcodes:
+      - set: r8 24
+      - set: r10 20,21
+      - sound: block.note_block.hat 0.25 1.0
+      - sound: block.note_block.hat 0.25 1.25
+  - tick: 31
+    opcodes:
+      - set: r9 22,23
+      - sound: block.note_block.hat 0.25 1.2
+      - sound: block.note_block.hat 0.25 1.15
+      - sound: block.note_block.hat 0.25 1.2
+  - tick: 31
+    opcodes:
+      - set: r9 24
+      - set: r11 20,21
+      - sound: block.note_block.hat 0.25 1.2
+      - sound: block.note_block.hat 0.25 1.15
+      - sound: block.note_block.hat 0.25 1.2
+  - tick: 33
+    opcodes:
+      - set: r10 22,23
+      - sound: block.note_block.hat 0.25 1.25
+      - sound: block.note_block.hat 0.25 1.2
+      - sound: block.note_block.hat 0.25 1.25
+  - tick: 34
+    opcodes:
+      - set: r12 20,21
+      - set: r10 24
+      - sound: block.note_block.hat 0.25 1.1
+      - sound: block.note_block.hat 0.25 1.05
+  - tick: 35
+    opcodes:
+      - set: r11 22,23
+      - sound: block.note_block.hat 0.25 1.25
+      - sound: block.note_block.hat 0.25 1.0
+      - sound: block.note_block.hat 0.25 1.0
+  - tick: 35
+    opcodes:
+      - set: r13 20,21
+      - set: r11 24
+      - sound: block.note_block.hat 0.25 1.25
+      - sound: block.note_block.hat 0.25 1.0
+      - sound: block.note_block.hat 0.25 1.0
+  - tick: 37
+    opcodes:
+      - set: r12 22,23
+      - sound: block.note_block.hat 0.25 1.05
+      - sound: block.note_block.hat 0.25 1.0
+      - sound: block.note_block.hat 0.25 1.05
+  - tick: 38
+    opcodes:
+      - set: r12 24
+      - set: r14 20,21
+      - sound: block.note_block.hat 0.25 1.2
+      - sound: block.note_block.hat 0.25 1.15
+  - tick: 39
+    opcodes:
+      - set: r13 22,23
+      - sound: block.note_block.hat 0.25 1.1
+      - sound: block.note_block.hat 0.25 1.05
+  - tick: 39
+    opcodes:
+      - set: r13 24
+      - sound: block.note_block.hat 0.25 1.1
+      - sound: block.note_block.hat 0.25 1.05
+  - tick: 41
+    opcodes:
+      - set: r14 22,23,24
+      - sound: block.note_block.hat 0.25 1.15
+  - tick: 1
+    opcodes:
+      - sound: block.glass.place 1.0 1.0
+  - tick: 8
+    opcodes:
+      - sound: block.glass.place 1.0 1.0
+  - tick: 11
+    opcodes:
+      - sound: block.note_block.hat 0.25 1.0
+  - tick: 16
+    opcodes:
+      - sound: block.note_block.hat 0.25 1.1
+      - sound: block.note_block.hat 0.25 1.05
+  - tick: 23
+    opcodes:
+      - sound: block.note_block.hat 0.25 1.0
+      - sound: block.note_block.hat 0.25 1.25
+      - sound: block.note_block.hat 0.25 1.0
+  - tick: 28
+    opcodes:
+      - sound: block.note_block.hat 0.25 1.25
+      - sound: block.note_block.hat 0.25 1.2
+  - tick: 32
+    opcodes:
+      - sound: block.note_block.hat 0.25 1.05
+      - sound: block.note_block.hat 0.25 1.0
+  - tick: 36
+    opcodes:
+      - sound: block.note_block.hat 0.25 1.15
+      - sound: block.note_block.hat 0.25 1.1
+  - tick: 40
+    opcodes:
+      - sound: block.note_block.hat 0.25 1.25
+      - sound: block.note_block.hat 0.25 1.2
+      - sound: block.note_block.bell 0.9 0.7
+  - tick: 42
+    opcodes:
+      - sound: block.note_block.hat 0.25 1.25
+      - sound: block.note_block.hat 0.25 1.1
+      - sound: block.note_block.hat 0.25 1.2
+  - tick: 43
+    opcodes:
+      - commands:
+          - '[PLUGIN] StashRollEnd'

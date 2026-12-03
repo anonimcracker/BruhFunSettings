@@ -1,0 +1,88 @@
+Name: 'Мучительный'
+Price: 290
+Radius: 5
+MenuMaterial: NETHERITE_BLOCK
+MenuActiveMaterial: LIME_DYE
+MenuGlow: false
+MenuActiveGlow: true
+MenuCustomModel: 192
+MenuActiveCustomModel: 281
+SpecialEffect: PAINFUL
+
+MenuLore:
+  - '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Эффекты:'
+  - '%bruhfunsettings_theme_text%  Призывает%bruhfunsettings_theme_highlight% 4 чешуйницы%bruhfunsettings_theme_text% и%bruhfunsettings_theme_highlight% 4 эндермита%bruhfunsettings_theme_text% с%bruhfunsettings_theme_highlight% 8 HP%bruhfunsettings_theme_text% на время трапки.'
+  - ''
+  - '%bruhfunsettings_theme_accent%  Для врагов внутри%bruhfunsettings_theme_highlight% (2.5 блока)%bruhfunsettings_theme_accent%:'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%Иссушение V%bruhfunsettings_theme_accent% (3 сек.)'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%Голод 50%bruhfunsettings_theme_accent% (4 сек.)'
+  - ''
+  - '%bruhfunsettings_theme_accent%  Для врагов вокруг%bruhfunsettings_theme_highlight% (до 5 блоков)%bruhfunsettings_theme_accent%:'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%Слепота%bruhfunsettings_theme_accent% (3 сек.)'
+  - '%bruhfunsettings_theme_accent%- %bruhfunsettings_theme_highlight%Голод 50%bruhfunsettings_theme_accent% (7 сек.)'
+
+Effects:
+  - type: WITHER
+    Add: ENEMY
+    Duration: 3s
+    Amplifier: 4
+    Radius: 2.5
+  - type: HUNGER
+    Add: ENEMY
+    Duration: 4s
+    Amplifier: 49
+    Radius: 2.5
+  - type: BLINDNESS
+    Add: ENEMY
+    Duration: 3s
+    Amplifier: 0
+    MinRadius: 2.5
+    Radius: 5
+  - type: HUNGER
+    Add: ENEMY
+    Duration: 7s
+    Amplifier: 49
+    MinRadius: 2.5
+    Radius: 5
+
+Summons:
+  - Type: SILVERFISH
+    Count: 4
+    Health: 8
+  - Type: ENDERMITE
+    Count: 4
+    Health: 8
+
+Cooldown: []
+
+ActionOnStartTrap: []
+ActionOnStopTrap:
+  - '[SOUND] BLOCK_PISTON_EXTEND 1.0 1.0'
+
+Schematic:
+  Trap: ''
+  Plast:
+    DOWN: 'painful_down'
+    UP: 'painful_up'
+    NORTH: 'painful_north'
+    SOUTH: 'painful_south'
+    EAST: 'painful_east'
+    WEST: 'painful_west'
+    NORTH_EAST: 'painful_northeast'
+    NORTH_WEST: 'painful_northwest'
+    SOUTH_EAST: 'painful_southeast'
+    SOUTH_WEST: 'painful_southwest'
+
+Timer:
+  TimeTrap: 15s
+  Schem:
+    DOWN: 1m
+    UP: 1m
+    NORTH: 30s
+    SOUTH: 30s
+    EAST: 30s
+    WEST: 30s
+    NORTH_EAST: 30s
+    NORTH_WEST: 30s
+    SOUTH_EAST: 30s
+    SOUTH_WEST: 30s

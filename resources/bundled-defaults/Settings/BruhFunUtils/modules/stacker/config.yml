@@ -1,0 +1,6 @@
+﻿enabled: true
+debug: true
+stack:
+  potion: 64
+  splash-potion: 1
+  lingering-potion: 1

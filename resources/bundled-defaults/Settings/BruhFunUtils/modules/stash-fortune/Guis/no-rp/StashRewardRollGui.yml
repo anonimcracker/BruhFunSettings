@@ -1,0 +1,312 @@
+id: 'bruhfunstashfortune:stash_reward_roll'
+provider: 'bruhfunstashfortune:stash_reward_roll'
+type: chest
+size: 54
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%★ %bruhfunsettings_theme_accent_or_ff6600%Тайник удачи"
+
+defaults:
+  spin: &spin
+    material: '{RewardMaterial}'
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% {RewardName}"
+    lore:
+      - ""
+      - " %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% {RewardName}"
+    all_flags: true
+
+menu-events:
+  on_close:
+    - '[PLUGIN] StashRewardGive'
+
+items:
+  b:
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+  c:
+    material: '%bruhfunsettings_theme_inner_material%'
+    name: '%bruhfunsettings_theme_inner_name%'
+  reward:
+    <<+: *spin
+  s1:
+    <<+: *spin
+  s2:
+    <<+: *spin
+  s3:
+    <<+: *spin
+  s4:
+    <<+: *spin
+  s5:
+    <<+: *spin
+  s6:
+    <<+: *spin
+  s7:
+    <<+: *spin
+  s8:
+    <<+: *spin
+  s9:
+    <<+: *spin
+  s10:
+    <<+: *spin
+  s11:
+    <<+: *spin
+  s12:
+    <<+: *spin
+  s13:
+    <<+: *spin
+  s14:
+    <<+: *spin
+  s15:
+    <<+: *spin
+  s16:
+    <<+: *spin
+  s17:
+    <<+: *spin
+  s18:
+    <<+: *spin
+  s19:
+    <<+: *spin
+  s20:
+    <<+: *spin
+  s21:
+    <<+: *spin
+  s22:
+    <<+: *spin
+  s23:
+    <<+: *spin
+  s24:
+    <<+: *spin
+  s25:
+    <<+: *spin
+  s26:
+    <<+: *spin
+  s27:
+    <<+: *spin
+  s28:
+    <<+: *spin
+
+animation:
+  - tick: 0
+    opcodes:
+      - set: b 0,1,7,8,9,17,18,26,27,35,36,44,45,46,52,53
+  - tick: 1
+    opcodes:
+      - set: c 2,3,4,5,6,47,48,49,50,51
+      - sound: block.note_block.hat 0.5 1.0
+  - tick: 2
+    opcodes:
+      - set: s1 10
+      - sound: block.note_block.hat 0.5 1.00
+  - tick: 4
+    opcodes:
+      - set: s2 11
+      - sound: block.note_block.hat 0.5 1.04
+  - tick: 6
+    opcodes:
+      - set: s3 12
+      - sound: block.note_block.hat 0.5 1.07
+  - tick: 8
+    opcodes:
+      - set: s4 13
+      - sound: block.note_block.hat 0.5 1.11
+  - tick: 10
+    opcodes:
+      - set: s5 14
+      - sound: block.note_block.hat 0.5 1.15
+  - tick: 12
+    opcodes:
+      - set: s6 15
+      - sound: block.note_block.hat 0.5 1.19
+  - tick: 14
+    opcodes:
+      - set: s7 16
+      - sound: block.note_block.hat 0.5 1.22
+  - tick: 16
+    opcodes:
+      - set: s8 25
+      - sound: block.note_block.hat 0.5 1.26
+  - tick: 18
+    opcodes:
+      - set: s9 24
+      - sound: block.note_block.hat 0.5 1.30
+  - tick: 20
+    opcodes:
+      - set: s10 23
+      - sound: block.note_block.hat 0.5 1.33
+  - tick: 22
+    opcodes:
+      - set: s11 22
+      - sound: block.note_block.hat 0.5 1.37
+  - tick: 24
+    opcodes:
+      - set: s12 21
+      - sound: block.note_block.hat 0.5 1.41
+  - tick: 26
+    opcodes:
+      - set: s13 20
+      - sound: block.note_block.hat 0.5 1.44
+  - tick: 28
+    opcodes:
+      - set: s14 19
+      - sound: block.note_block.hat 0.5 1.48
+  - tick: 30
+    opcodes:
+      - set: s15 28
+      - sound: block.note_block.hat 0.5 1.52
+  - tick: 32
+    opcodes:
+      - set: s16 29
+      - sound: block.note_block.hat 0.5 1.56
+  - tick: 34
+    opcodes:
+      - set: s17 30
+      - sound: block.note_block.hat 0.5 1.59
+  - tick: 36
+    opcodes:
+      - set: s18 31
+      - sound: block.note_block.hat 0.5 1.63
+  - tick: 38
+    opcodes:
+      - set: s19 32
+      - sound: block.note_block.hat 0.5 1.67
+  - tick: 40
+    opcodes:
+      - set: s20 33
+      - sound: block.note_block.hat 0.5 1.70
+  - tick: 42
+    opcodes:
+      - set: s21 34
+      - sound: block.note_block.hat 0.5 1.74
+  - tick: 44
+    opcodes:
+      - set: s22 43
+      - sound: block.note_block.hat 0.5 1.78
+  - tick: 46
+    opcodes:
+      - set: s23 42
+      - sound: block.note_block.hat 0.5 1.81
+  - tick: 48
+    opcodes:
+      - set: s24 41
+      - sound: block.note_block.hat 0.5 1.85
+  - tick: 50
+    opcodes:
+      - set: s25 40
+      - sound: block.note_block.hat 0.5 1.89
+  - tick: 52
+    opcodes:
+      - set: s26 39
+      - sound: block.note_block.hat 0.5 1.93
+  - tick: 54
+    opcodes:
+      - set: s27 38
+      - sound: block.note_block.hat 0.5 1.96
+  - tick: 56
+    opcodes:
+      - set: s28 37
+      - sound: block.note_block.hat 0.5 2.00
+  - tick: 59
+    opcodes:
+      - move: '38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11,10 37,38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11'
+      - set: s5 10
+      - sound: block.note_block.hat 0.35 1.0
+  - tick: 62
+    opcodes:
+      - move: '38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11,10 37,38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11'
+      - set: s11 10
+      - sound: block.note_block.hat 0.35 1.0
+  - tick: 65
+    opcodes:
+      - move: '38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11,10 37,38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11'
+      - set: s2 10
+      - sound: block.note_block.hat 0.35 1.0
+  - tick: 68
+    opcodes:
+      - move: '38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11,10 37,38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11'
+      - set: s16 10
+      - sound: block.note_block.hat 0.35 1.0
+  - tick: 71
+    opcodes:
+      - move: '38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11,10 37,38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11'
+      - set: s8 10
+      - sound: block.note_block.hat 0.35 1.0
+  - tick: 74
+    opcodes:
+      - move: '38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11,10 37,38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11'
+      - set: s13 10
+      - sound: block.note_block.hat 0.35 1.0
+  - tick: 77
+    opcodes:
+      - move: '38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11,10 37,38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11'
+      - set: s1 10
+      - sound: block.note_block.hat 0.35 1.0
+  - tick: 80
+    opcodes:
+      - move: '38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11,10 37,38,39,40,41,42,43,34,33,32,31,30,29,28,19,20,21,22,23,24,25,16,15,14,13,12,11'
+      - set: s7 10
+      - sound: block.note_block.hat 0.35 1.0
+  - tick: 82
+    opcodes:
+      - set: reward 10,43
+      - sound: block.note_block.hat 0.5 1.00
+  - tick: 85
+    opcodes:
+      - set: reward 11,42
+      - sound: block.note_block.hat 0.5 1.08
+  - tick: 88
+    opcodes:
+      - set: reward 12,41
+      - sound: block.note_block.hat 0.5 1.15
+  - tick: 92
+    opcodes:
+      - set: reward 13,40
+      - sound: block.note_block.hat 0.5 1.23
+  - tick: 96
+    opcodes:
+      - set: reward 14,39
+      - sound: block.note_block.hat 0.5 1.31
+  - tick: 99
+    opcodes:
+      - set: reward 15,38
+      - sound: block.note_block.hat 0.5 1.38
+  - tick: 102
+    opcodes:
+      - set: reward 16,37
+      - sound: block.note_block.hat 0.5 1.46
+  - tick: 105
+    opcodes:
+      - set: reward 19,34
+      - sound: block.note_block.hat 0.5 1.54
+  - tick: 109
+    opcodes:
+      - set: reward 20,33
+      - sound: block.note_block.hat 0.5 1.62
+  - tick: 113
+    opcodes:
+      - set: reward 21,32
+      - sound: block.note_block.hat 0.5 1.69
+  - tick: 116
+    opcodes:
+      - set: reward 22,31
+      - sound: block.note_block.hat 0.5 1.77
+  - tick: 119
+    opcodes:
+      - set: reward 23,30
+      - sound: block.note_block.hat 0.5 1.85
+  - tick: 122
+    opcodes:
+      - set: reward 24,29
+      - sound: block.note_block.hat 0.5 1.92
+  - tick: 126
+    opcodes:
+      - set: reward 25,28
+      - sound: block.note_block.hat 0.5 2.00
+  - tick: 128
+    opcodes:
+      - sound: block.note_block.bell 1.0 1.0
+  - tick: 148
+    opcodes:
+      - commands:
+          - '[PLUGIN] StashRewardGive'
+  - tick: 152
+    opcodes:
+      - commands:
+          - '[CLOSE]'

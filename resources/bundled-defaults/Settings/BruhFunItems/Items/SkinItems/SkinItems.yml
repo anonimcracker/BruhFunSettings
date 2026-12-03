@@ -1,0 +1,17 @@
+Sounds: ENTITY.CHICKEN.EGG 1.0 1.0
+
+Item:
+  Glow: true
+  Material: PAPER
+  Name: <#FF6C00>[★] {SkinName} скин
+  Lore:
+  - <#FFCF00>Используя <#ffffff>этот предмет
+  - <#ffffff>Вы его <#FBBD02>расходуете
+  - <#ffffff>и получаете <#FB3E3E>{SkinName} <#ffffff>скин взамен
+  - ''
+  - <#FF6C00>[ПКМ]<#ffffff>, чтобы использовать <#FBBD02>x1 <#ffffff>скин
+  - <#FF6C00>[SHIFT+ПКМ]<#ffffff>, чтобы использовать <#FBBD02>все <#ffffff>скины
+  - <#ffffff>Предмет нужно держать в <#FF6C00>руке
+  custom_model_data: 0
+  enchantments: {}
+  flags: []

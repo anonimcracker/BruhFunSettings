@@ -1,0 +1,4 @@
+enabled: true
+blocked-worlds:
+  - BlockedWorld1
+delay-before-respawn-ticks: 0

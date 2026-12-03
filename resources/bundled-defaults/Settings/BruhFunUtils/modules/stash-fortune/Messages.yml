@@ -1,0 +1,90 @@
+Quest:
+  KillDone:
+    - "%bruhfunsettings_theme_success_or_00ff00%[✔]%bruhfunsettings_theme_text_or_ffffe6% Задание убить %bruhfunsettings_theme_highlight_or_ffff00%{Quest}%bruhfunsettings_theme_text_or_ffffe6% выполнено! <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть тайник'><click:run_command:'/stashfortune'>%bruhfunsettings_theme_highlight_or_ffff00%[Подробнее]</click></hover>"
+  SubmitDone:
+    - "%bruhfunsettings_theme_success_or_00ff00%[✔] Успешная сдача!%bruhfunsettings_theme_text_or_ffffe6% {Quest},%bruhfunsettings_theme_highlight_or_ffff00% {Count} шт.%bruhfunsettings_theme_text_or_ffffe6% ({Progress}/{Target})"
+  SubmitAll:
+    - "%bruhfunsettings_theme_primary_or_00ff00%[✔] Успешно!%bruhfunsettings_theme_text_or_ffffe6% Все предметы сданы!"
+  AllDone:
+    - "%bruhfunsettings_theme_success_or_00ff00%[★]%bruhfunsettings_theme_text_or_ffffe6% Все задания выполнены! <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы получить'><click:run_command:'/stashfortune'>%bruhfunsettings_theme_highlight_or_ffff00%[Получить награду]</click></hover>"
+  NoResources:
+    - "%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Недостаточно ресурсов:%bruhfunsettings_theme_highlight_or_ffff00% {Quest}%bruhfunsettings_theme_text_or_ffffe6%!"
+  NoResourcesAll:
+    - "%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Недостаточно%bruhfunsettings_theme_highlight_or_ffff00% Ресурсов%bruhfunsettings_theme_text_or_ffffe6%!"
+
+Reward:
+  Title: '<b>%bruhfunsettings_theme_primary_or_ff0000%{Reward} получен'
+  Subtitle: ''
+  Opened:
+    - ""
+    - " <gradient:#FF6600:#FF0009>╔════╦═════╦═</gradient><#FF0013>═<gradient:#FF001C:#FF0066>═══╦════╗</gradient>"
+    - " <#FF5500>║"
+    - " <#FF4400>║  %bruhfunsettings_theme_primary_or_ff0000%★ Тайник удачи"
+    - " <#FF3300>║"
+    - " <#FF2200>║  %bruhfunsettings_theme_success_or_00ff00%✔%bruhfunsettings_theme_text_or_ffffe6% Тайник открыт!"
+    - " <#FF0000>║"
+    - " %bruhfunsettings_theme_primary_or_ff0000%║  %bruhfunsettings_theme_accent_or_ff6600%✦%bruhfunsettings_theme_text_or_ffffe6% Спасибо за участие!"
+    - " %bruhfunsettings_theme_primary_or_ff0000%║  %bruhfunsettings_theme_text_or_ffffe6%Следи за новыми событиями:"
+    - " <#FF2200>║"
+    - " <#FF3300>║  %bruhfunsettings_theme_text_or_ffffe6%Сайт     ⇨ <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть ссылку'><click:open_url:'%triton_site.url%'><u>%bruhfunsettings_theme_highlight_or_ffff00%%triton_site.domain%</u></click></hover>"
+    - " <#FF4400>║  %bruhfunsettings_theme_text_or_ffffe6%Группа   ⇨ <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть ссылку'><click:open_url:'https://vk.ru/pl_funtime'><u>%bruhfunsettings_theme_highlight_or_ffff00%vk.ru/pl_funtime</u></click></hover>"
+    - " <#FF5500>║  %bruhfunsettings_theme_text_or_ffffe6%Телеграм ⇨ <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть ссылку'><click:open_url:'%triton_link.telegram.url%'><u>%bruhfunsettings_theme_highlight_or_ffff00%%triton_link.telegram%</u></click></hover>"
+    - " <gradient:#FF6600:#FF0009>╚════╩═════╩═</gradient><#FF0013>═<gradient:#FF001C:#FF0066>═══╩════╝</gradient>"
+    - ""
+  Received:
+    - ""
+    - " <gradient:#FF6600:#FF0009>╔════╦═════╦═</gradient><#FF0013>═<gradient:#FF001C:#FF0066>═══╦════╗</gradient>"
+    - " <#FF5500>║"
+    - " <#FF4400>║  %bruhfunsettings_theme_primary_or_ff0000%★ Тайник удачи"
+    - " <#FF3300>║"
+    - " <#FF2200>║  %bruhfunsettings_theme_success_or_00ff00%✔%bruhfunsettings_theme_text_or_ffffe6% Ваша награда:"
+    - " <#FF0000>║  %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_highlight_or_ffff00% {Reward}"
+    - " <#FF0000>║"
+    - " %bruhfunsettings_theme_primary_or_ff0000%║  %bruhfunsettings_theme_accent_or_ff6600%✦%bruhfunsettings_theme_text_or_ffffe6% Спасибо за участие!"
+    - " %bruhfunsettings_theme_primary_or_ff0000%║  %bruhfunsettings_theme_text_or_ffffe6%Следи за новыми событиями:"
+    - " <#FF2200>║"
+    - " <#FF3300>║  %bruhfunsettings_theme_text_or_ffffe6%Сайт     ⇨ <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть ссылку'><click:open_url:'%triton_site.url%'><u>%bruhfunsettings_theme_highlight_or_ffff00%%triton_site.domain%</u></click></hover>"
+    - " <#FF4400>║  %bruhfunsettings_theme_text_or_ffffe6%Группа   ⇨ <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть ссылку'><click:open_url:'https://vk.ru/pl_funtime'><u>%bruhfunsettings_theme_highlight_or_ffff00%vk.ru/pl_funtime</u></click></hover>"
+    - " <#FF5500>║  %bruhfunsettings_theme_text_or_ffffe6%Телеграм ⇨ <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть ссылку'><click:open_url:'%triton_link.telegram.url%'><u>%bruhfunsettings_theme_highlight_or_ffff00%%triton_link.telegram%</u></click></hover>"
+    - " <gradient:#FF6600:#FF0009>╚════╩═════╩═</gradient><#FF0013>═<gradient:#FF001C:#FF0066>═══╩════╝</gradient>"
+    - ""
+
+Announce:
+  Open:
+    - ""
+    - "%bruhfunsettings_theme_primary_or_ff0000%╔"
+    - "%bruhfunsettings_theme_primary_or_ff0000%╠ %bruhfunsettings_theme_text_or_ffffe6%Тайник удачи снова открыт!"
+    - "%bruhfunsettings_theme_primary_or_ff0000%╠ %bruhfunsettings_theme_text_or_ffffe6%Испытай удачу:%bruhfunsettings_theme_highlight_or_ffff00% <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Введите пароль'><click:suggest_command:'/sf '><u>%bruhfunsettings_theme_highlight_or_ffff00%/sf [пароль]</u></click></hover>"
+    - "%bruhfunsettings_theme_primary_or_ff0000%╚"
+    - ""
+
+Access:
+  WrongPassword:
+    - "%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Введён неверный%bruhfunsettings_theme_highlight_or_ffff00% Пароль%bruhfunsettings_theme_text_or_ffffe6%!"
+    - "%bruhfunsettings_theme_primary_or_ff0000%➥%bruhfunsettings_theme_text_or_ffffe6% Узнай пароль: <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть ссылку'><click:open_url:'https://vk.ru/pl_funtime'><u>%bruhfunsettings_theme_highlight_or_ffff00%[Группа ВК]</u></click></hover>"
+  EnterPassword:
+    - "%bruhfunsettings_theme_accent_or_ff6600%[●]%bruhfunsettings_theme_text_or_ffffe6% Введите пароль:%bruhfunsettings_theme_highlight_or_ffff00% <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Введите пароль'><click:suggest_command:'/sf '><u>%bruhfunsettings_theme_highlight_or_ffff00%/sf [пароль]</u></click></hover>"
+  Granted:
+    - "%bruhfunsettings_theme_success_or_00ff00%[✔] Успешно!%bruhfunsettings_theme_text_or_ffffe6% Доступ к%bruhfunsettings_theme_highlight_or_ffff00% Тайнику удачи%bruhfunsettings_theme_text_or_ffffe6% открыт!"
+  Closed:
+    - "%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Тайник удачи сейчас%bruhfunsettings_theme_highlight_or_ffff00% закрыт%bruhfunsettings_theme_text_or_ffffe6%!"
+    - "%bruhfunsettings_theme_primary_or_ff0000%➥%bruhfunsettings_theme_text_or_ffffe6% Следи за открытием: <hover:show_text:'%bruhfunsettings_theme_accent_or_ff6600%➥ %bruhfunsettings_theme_text_or_ffffe6%Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть ссылку'><click:open_url:'https://vk.ru/pl_funtime'><u>%bruhfunsettings_theme_highlight_or_ffff00%[Группа ВК]</u></click></hover>"
+  Playtime:
+    - "%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_text_or_ffffe6% Твой аккаунт выглядит%bruhfunsettings_theme_highlight_or_ffff00% подозрительно<br>%bruhfunsettings_theme_text_or_ffffe6%из-за%bruhfunsettings_theme_highlight_or_ffff00% низкой активности%bruhfunsettings_theme_text_or_ffffe6%.<br><br>%bruhfunsettings_theme_primary_or_ff0000%❖%bruhfunsettings_theme_text_or_ffffe6% Как можно решить:<br> %bruhfunsettings_theme_accent_or_ff6600% 1.%bruhfunsettings_theme_text_or_ffffe6% Проведи больше%bruhfunsettings_theme_highlight_or_ffff00% времени%bruhfunsettings_theme_text_or_ffffe6% в игре<br> %bruhfunsettings_theme_accent_or_ff6600% 2.%bruhfunsettings_theme_text_or_ffffe6% Сражайся с%bruhfunsettings_theme_highlight_or_ffff00% мобами%bruhfunsettings_theme_text_or_ffffe6%<br> %bruhfunsettings_theme_accent_or_ff6600% 3.%bruhfunsettings_theme_text_or_ffffe6% Добывай%bruhfunsettings_theme_highlight_or_ffff00% блоки%bruhfunsettings_theme_text_or_ffffe6% и ресурсы<br> %bruhfunsettings_theme_accent_or_ff6600% 4.%bruhfunsettings_theme_text_or_ffffe6% Исследуй%bruhfunsettings_theme_highlight_or_ffff00% мир%bruhfunsettings_theme_text_or_ffffe6% и больше двигайся<br> %bruhfunsettings_theme_accent_or_ff6600% 5.%bruhfunsettings_theme_text_or_ffffe6% Крафти предметы и%bruhfunsettings_theme_highlight_or_ffff00% строй%bruhfunsettings_theme_text_or_ffffe6%<br><br>%bruhfunsettings_theme_success_or_00ff00%✔%bruhfunsettings_theme_text_or_ffffe6% Потом снова открой меню —<br>доступ появится%bruhfunsettings_theme_highlight_or_ffff00% автоматически%bruhfunsettings_theme_text_or_ffffe6%."
+
+Reroll:
+  Success:
+    - "%bruhfunsettings_theme_primary_or_00ff00%[✔] Успешная покупка!"
+  NoMoney:
+    - "%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% У Вас не хватает%bruhfunsettings_theme_highlight_or_ffff00% Токенов%bruhfunsettings_theme_text_or_ffffe6%!"
+    - "%bruhfunsettings_theme_text_or_ffffe6% Не беда, их можно купить на %bruhfunsettings_theme_highlight_or_ffff00%%triton_site.domain%"
+
+Command:
+  NoPermission: '%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Недостаточно%bruhfunsettings_theme_highlight_or_ffff00% Прав%bruhfunsettings_theme_text_or_ffffe6%!'
+  AdminUsage:
+    - '%bruhfunsettings_theme_accent_or_ff6600%[⚡]%bruhfunsettings_theme_text_or_ffffe6% /sfa open'
+    - '%bruhfunsettings_theme_accent_or_ff6600%[⚡]%bruhfunsettings_theme_text_or_ffffe6% /sfa close'
+  StashOpened: '%bruhfunsettings_theme_success_or_00ff00%[✔] %bruhfunsettings_theme_text_or_ffffe6%Тайник%bruhfunsettings_theme_highlight_or_ffff00% открыт%bruhfunsettings_theme_text_or_ffffe6%!'
+  StashClosed: '%bruhfunsettings_theme_success_or_00ff00%[✔] %bruhfunsettings_theme_text_or_ffffe6%Тайник%bruhfunsettings_theme_highlight_or_ffff00% закрыт%bruhfunsettings_theme_text_or_ffffe6%, прогресс игроков сброшен!'
+  StashAlreadyOpened: '%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Тайник уже%bruhfunsettings_theme_highlight_or_ffff00% открыт%bruhfunsettings_theme_text_or_ffffe6%!'
+  StashAlreadyClosed: '%bruhfunsettings_theme_danger_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Тайник уже%bruhfunsettings_theme_highlight_or_ffff00% закрыт%bruhfunsettings_theme_text_or_ffffe6%!'

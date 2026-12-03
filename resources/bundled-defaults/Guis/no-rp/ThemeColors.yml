@@ -1,0 +1,151 @@
+id: bruhfunsettings:theme-colors
+provider: bruhfunsettings:settings
+type: chest
+size: 45
+title: <b>%bruhfunsettings_theme_primary%❖ %bruhfunsettings_theme_accent%Цвет темы
+items:
+  outer:
+    slot: 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  inner:
+    slot: 2,3,5,6,10,16,19,22,25,28,29,31,33,34,38,39,40,41,42
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  back:
+    slot: 4
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[⟲]%bruhfunsettings_theme_accent% Вернуться...'
+    lore: []
+    material: spectral_arrow
+    all_flags: true
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:theme'
+SettingsItem:
+  theme:
+    mode: selector
+    binding: player_theme
+    '3':
+      slot: 11
+      material: red_dye
+      name: <#FF1A1A>[❖]<#FF471A> <#FF2A2A>Красная
+      lore:
+      - ' <#FF471A>➥ Нажмите<#FFD6CC>, чтобы выбрать'
+      - ''
+      - '<#FF471A>★<#FFD6CC> Статус: <#FFD633>[Не выбрана]'
+      selected-lore:
+      - ''
+      - '<#FF471A>★<#FFD6CC> Статус: <#00FF00>[Выбрана]'
+    '4':
+      slot: 12
+      material: orange_dye
+      name: <#FF6600>[❖]<#FF9933> <#FF9100>Оранжевая
+      lore:
+      - ' <#FF9933>➥ Нажмите<#FFE9CC>, чтобы выбрать'
+      - ''
+      - '<#FF9933>★<#FFE9CC> Статус: <#FFD633>[Не выбрана]'
+      selected-lore:
+      - ''
+      - '<#FF9933>★<#FFE9CC> Статус: <#00FF00>[Выбрана]'
+    '5':
+      slot: 13
+      material: yellow_dye
+      name: <#FFCC00>[❖]<#FFE066> <#FFCC00>Жёлтая
+      lore:
+      - ' <#FFE066>➥ Нажмите<#FFF5CC>, чтобы выбрать'
+      - ''
+      - '<#FFE066>★<#FFF5CC> Статус: <#FF9E1F>[Не выбрана]'
+      selected-lore:
+      - ''
+      - '<#FFE066>★<#FFF5CC> Статус: <#00FF00>[Выбрана]'
+    '6':
+      slot: 14
+      material: lime_dye
+      name: <#66FF33>[❖]<#99FF33> <#66FF33>Зелёная
+      lore:
+      - ' <#99FF33>➥ Нажмите<#E6FFCC>, чтобы выбрать'
+      - ''
+      - '<#99FF33>★<#E6FFCC> Статус: <#4DFFB0>[Не выбрана]'
+      selected-lore:
+      - ''
+      - '<#99FF33>★<#E6FFCC> Статус: <#00FF00>[Выбрана]'
+    '7':
+      slot: 15
+      material: light_blue_dye
+      name: <#00CCFF>[❖]<#66D9FF> <#00CCFF>Голубая
+      lore:
+      - ' <#66D9FF>➥ Нажмите<#CCF5FF>, чтобы выбрать'
+      - ''
+      - '<#66D9FF>★<#CCF5FF> Статус: <#99FFCC>[Не выбрана]'
+      selected-lore:
+      - ''
+      - '<#66D9FF>★<#CCF5FF> Статус: <#00FF00>[Выбрана]'
+    '8':
+      slot: 20
+      material: blue_dye
+      name: <#3366FF>[❖]<#7A99FF> <#3366FF>Синяя
+      lore:
+      - ' <#7A99FF>➥ Нажмите<#B3C6FF>, чтобы выбрать'
+      - ''
+      - '<#7A99FF>★<#B3C6FF> Статус: <#A98CFF>[Не выбрана]'
+      selected-lore:
+      - ''
+      - '<#7A99FF>★<#B3C6FF> Статус: <#00FF00>[Выбрана]'
+    '9':
+      slot: 21
+      material: pink_dye
+      name: <#FF3DB4>[❖]<#FF8AD4> <#FF3DB4>Розовая
+      lore:
+      - ' <#FF8AD4>➥ Нажмите<#FFCCEB>, чтобы выбрать'
+      - ''
+      - '<#FF8AD4>★<#FFCCEB> Статус: <#D68CFF>[Не выбрана]'
+      selected-lore:
+      - ''
+      - '<#FF8AD4>★<#FFCCEB> Статус: <#00FF00>[Выбрана]'
+    '10':
+      slot: 23
+      material: purple_dye
+      name: <#9D4DFF>[❖]<#C599FF> <#9D4DFF>Фиолетовая
+      lore:
+      - ' <#C599FF>➥ Нажмите<#E3CCFF>, чтобы выбрать'
+      - ''
+      - '<#C599FF>★<#E3CCFF> Статус: <#E673FF>[Не выбрана]'
+      selected-lore:
+      - ''
+      - '<#C599FF>★<#E3CCFF> Статус: <#00FF00>[Выбрана]'
+    '11':
+      slot: 24
+      material: brown_dye
+      name: <#995C00>[❖]<#E68A00> <#B3793D>Коричневая
+      lore:
+      - ' <#E68A00>➥ Нажмите<#FFEBCC>, чтобы выбрать'
+      - ''
+      - '<#E68A00>★<#FFEBCC> Статус: <#E65C00>[Не выбрана]'
+      selected-lore:
+      - ''
+      - '<#E68A00>★<#FFEBCC> Статус: <#00FF00>[Выбрана]'
+    '12':
+      slot: 30
+      material: white_dye
+      name: <#F5F5F5>[❖]<#F2F2F2> <#F0F0F0>Белая
+      lore:
+      - ' <#F2F2F2>➥ Нажмите<#F6F4EF>, чтобы выбрать'
+      - ''
+      - '<#F2F2F2>★<#F6F4EF> Статус: <white>[Не выбрана]'
+      selected-lore:
+      - ''
+      - '<#F2F2F2>★<#F6F4EF> Статус: <#00FF00>[Выбрана]'
+    '13':
+      slot: 32
+      material: black_dye
+      name: <#666666>[❖]<#999999> <#8C8C8C>Чёрная
+      lore:
+      - ' <#999999>➥ Нажмите<#CCCCCC>, чтобы выбрать'
+      - ''
+      - '<#999999>★<#CCCCCC> Статус: <white>[Не выбрана]'
+      selected-lore:
+      - ''
+      - '<#999999>★<#CCCCCC> Статус: <#00FF00>[Выбрана]'

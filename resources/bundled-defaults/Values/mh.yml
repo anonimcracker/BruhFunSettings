@@ -1,0 +1,38 @@
+ui:
+  loading: …
+help: '%bruhfunsettings_theme_primary_or_ff0000%════════════════════════════<br>%bruhfunsettings_theme_primary_or_ff0000%║<br>%bruhfunsettings_theme_primary_or_ff0000%║  <b>☠%bruhfunsettings_theme_accent_or_ff6600% Охота на монстров</b>%bruhfunsettings_theme_primary_or_ff0000%<br>%bruhfunsettings_theme_primary_or_ff0000%║  %bruhfunsettings_theme_text_or_ffffe6%Выполни три задания и получи<br>%bruhfunsettings_theme_primary_or_ff0000%║  %bruhfunsettings_theme_highlight_or_ffff00%Жетоны охотника%bruhfunsettings_theme_text_or_ffffe6% автоматически.<br>%bruhfunsettings_theme_primary_or_ff0000%║  %bruhfunsettings_theme_text_or_ffffe6%После завершения набора — час ожидания.<br>%bruhfunsettings_theme_primary_or_ff0000%║  %bruhfunsettings_theme_text_or_ffffe6%Бесплатно доступно три набора в сутки.<br>%bruhfunsettings_theme_primary_or_ff0000%║  %bruhfunsettings_theme_text_or_ffffe6%Обменяй жетоны в Магазине охотника.<br>%bruhfunsettings_theme_primary_or_ff0000%║<br>%bruhfunsettings_theme_primary_or_ff0000%║  %bruhfunsettings_theme_accent_or_ff6600%➥%bruhfunsettings_theme_text_or_ffffe6% Открыть: <click:run_command:/mh>%bruhfunsettings_theme_highlight_or_ffff00%/mh</click><br>%bruhfunsettings_theme_primary_or_ff0000%════════════════════════════'
+error:
+  closed: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Охота на монстров сейчас %bruhfunsettings_theme_highlight_or_ffff00%закрыта%bruhfunsettings_theme_text_or_ffffe6%!<br>%bruhfunsettings_theme_primary_or_ff0000%➥%bruhfunsettings_theme_text_or_ffffe6% Следи за открытием в <click:open_url:https://vk.ru/pl_funtime><u>%bruhfunsettings_theme_highlight_or_ffff00%сообществе игроков</u></click>%bruhfunsettings_theme_text_or_ffffe6%.'
+  permission: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Недостаточно прав!'
+  player-only: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Команда доступна только игроку.'
+  unavailable: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Охота временно недоступна. Повтори позже.'
+  no-money: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% У Вас не хватает %bruhfunsettings_theme_success_or_00ff00%Токенов%bruhfunsettings_theme_text_or_ffffe6%!<br> Не беда, их можно купить на %bruhfunsettings_theme_highlight_or_ffff00%FunTime.su'
+  no-tokens: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Не хватает %bruhfunsettings_theme_highlight_or_ffff00%Жетонов охотника%bruhfunsettings_theme_text_or_ffffe6%!'
+  inventory-full: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Освободи слот в инвентаре. Оплаченная награда сохранена до получения.'
+  wait: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Ещё не прошёл срок обновления заданий.'
+  daily: '%bruhfunsettings_theme_primary_or_ff0000%[✘] Ошибка!%bruhfunsettings_theme_text_or_ffffe6% Достигнут дневной лимит наборов.'
+quest:
+  completed: '%bruhfunsettings_theme_success_or_00ff00%[✔]%bruhfunsettings_theme_text_or_ffffe6% Задание убить %bruhfunsettings_theme_highlight_or_ffff00%{name}%bruhfunsettings_theme_text_or_ffffe6% выполнено! Начислено %bruhfunsettings_theme_highlight_or_ffff00%{tokens} жетона%bruhfunsettings_theme_text_or_ffffe6%. <click:run_command:/mh>%bruhfunsettings_theme_highlight_or_ffff00%[Подробнее]</click>'
+  all-completed: '%bruhfunsettings_theme_success_or_00ff00%[★]%bruhfunsettings_theme_text_or_ffffe6% Все задания выполнены! Новые задания станут доступны через %bruhfunsettings_theme_highlight_or_ffff00%1 час%bruhfunsettings_theme_text_or_ffffe6% с учётом дневного лимита.'
+reroll:
+  bought: '%bruhfunsettings_theme_success_or_00ff00%[✔] Успешная покупка!'
+shop:
+  bought: '%bruhfunsettings_theme_success_or_00ff00%[✔] Успешная покупка!'
+  delivery-review: '%bruhfunsettings_theme_accent_or_ff6600%[⌛]%bruhfunsettings_theme_text_or_ffffe6% Выдача покупки сохранена и требует проверки администратора.'
+  price-lore: '<st>%bruhfunsettings_theme_primary_or_ff0000%                         <br>%bruhfunsettings_theme_highlight_or_ffff00% $%bruhfunsettings_theme_text_or_ffffe6% Цена: %bruhfunsettings_theme_highlight_or_ffff00%{price} Жетонов<br>%bruhfunsettings_theme_accent_or_ff6600% ⚕%bruhfunsettings_theme_text_or_ffffe6% Кол-во: %bruhfunsettings_theme_accent_or_ff6600%{amount} шт.<br>%bruhfunsettings_theme_accent_or_ff6600% ⛁%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_accent_or_ff6600%{tokens} Жетонов<br><st>%bruhfunsettings_theme_primary_or_ff0000%                         '
+task:
+  active:
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⚔]%bruhfunsettings_theme_accent_or_ff6600% Убить: {name} %bruhfunsettings_theme_highlight_or_ffff00%x{target}'
+    lore: '<br>%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_accent_or_ff6600%[В процессе]<br>%bruhfunsettings_theme_accent_or_ff6600%⚕%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_ffff00%{progress}/{target}<br><br>%bruhfunsettings_theme_accent_or_ff6600%⭐%bruhfunsettings_theme_text_or_ffffe6% Награда:<br> %bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Жетон охотника %bruhfunsettings_theme_highlight_or_ffff00%x{reward}'
+  done:
+    name: '%bruhfunsettings_theme_success_or_00ff00%[✔]%bruhfunsettings_theme_accent_or_ff6600% Убить: {name} %bruhfunsettings_theme_highlight_or_ffff00%x{target}'
+    lore: '<br>%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_success_or_00ff00%[Выполнено]<br>%bruhfunsettings_theme_accent_or_ff6600%⚕%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_ffff00%{progress}/{target}<br><br>%bruhfunsettings_theme_success_or_00ff00%✔%bruhfunsettings_theme_text_or_ffffe6% Начислено жетонов: %bruhfunsettings_theme_highlight_or_ffff00%{reward}'
+  waiting:
+    name: '%bruhfunsettings_theme_accent_or_ff6600%[⌛]%bruhfunsettings_theme_text_or_ffffe6% Задания выполнены'
+    lore: '<br>%bruhfunsettings_theme_text_or_ffffe6%Награды начислены автоматически.<br>%bruhfunsettings_theme_text_or_ffffe6%Новый набор через: %bruhfunsettings_theme_highlight_or_ffff00%{seconds} сек.<br>%bruhfunsettings_theme_text_or_ffffe6%Бесплатных наборов сегодня: %bruhfunsettings_theme_highlight_or_ffff00%{sets}/{max}'
+  daily:
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⌛]%bruhfunsettings_theme_text_or_ffffe6% Дневной лимит'
+    lore: '<br>%bruhfunsettings_theme_text_or_ffffe6%Все награды начислены.<br>%bruhfunsettings_theme_text_or_ffffe6%Бесплатных наборов: %bruhfunsettings_theme_highlight_or_ffff00%{sets}/{max}<br>%bruhfunsettings_theme_text_or_ffffe6%Лимит обновляется в 00:00 по Москве.'
+admin:
+  usage: '%bruhfunsettings_theme_accent_or_ff6600%[⚡]%bruhfunsettings_theme_text_or_ffffe6% /mha Open | Close | Tokens <Give|Take|Set> <игрок> <количество>'
+  tokens: '%bruhfunsettings_theme_success_or_00ff00%[✔]%bruhfunsettings_theme_text_or_ffffe6% Жетоны игрока %bruhfunsettings_theme_highlight_or_ffff00%{player}%bruhfunsettings_theme_text_or_ffffe6%: %bruhfunsettings_theme_highlight_or_ffff00%{tokens}'

@@ -1,0 +1,175 @@
+id: bruhfundesign:no_rp_customization
+provider: bruhfundesign:design_menu
+type: chest
+size: 45
+title: "<b>%bruhfunsettings_theme_accent_or_ff6600%❖ Меню кастомизации"
+items:
+  outer:
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  inner:
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  medals:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Медали"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Медали%bruhfunsettings_theme_text_or_ffffe6% - это значки"
+    - "%bruhfunsettings_theme_text_or_ffffe6%достижений в %bruhfunsettings_theme_highlight_or_ffff00%/profile"
+    all_flags: true
+    material: blade_pottery_sherd
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:no_rp_medal_storage'
+  color:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Установить цвет"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Откроем%bruhfunsettings_theme_text_or_ffffe6% меню для"
+    - "%bruhfunsettings_theme_text_or_ffffe6%установки цвета:"
+    - " %bruhfunsettings_theme_primary_or_ff0000%● %bruhfunsettings_theme_text_or_ffffe6%Титула"
+    - " %bruhfunsettings_theme_primary_or_ff0000%● %bruhfunsettings_theme_text_or_ffffe6%Префикса"
+    all_flags: true
+    material: magma_cream
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:no_rp_lootboxes_page_2'
+  title:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Установить Титул"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Титул%bruhfunsettings_theme_text_or_ffffe6% - это надпись справа"
+    - "%bruhfunsettings_theme_text_or_ffffe6%от вашего никнейма. Примеры:"
+    - ""
+    - "%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_left%%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_right% %player_name% %bruhfunsettings_theme_primary_or_ff0000%Дурак"
+    - "%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_left%%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_right% %player_name% %bruhfunsettings_theme_primary_or_ff0000%Хитрец"
+    - "%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_left%%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffff%%bruhfundesign_bracket_right% %player_name% %bruhfunsettings_theme_primary_or_ff0000%Бандит"
+    all_flags: true
+    material: paper
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:no_rp_lootboxes'
+  elytra:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Элитры"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Текстуры элитр%bruhfunsettings_theme_text_or_ffffe6% изменяют"
+    - "%bruhfunsettings_theme_text_or_ffffe6%внешний вид ваших элитр."
+    all_flags: true
+    material: elytra
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:no_rp_lootboxes_elytra'
+  brackets:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Скобки префикса"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_text_or_ffffe6%Примеры:"
+    - "%bruhfunsettings_theme_text_or_ffffe6%⸦%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%⸧ %player_name%"
+    - "%bruhfunsettings_theme_text_or_ffffe6%❲%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%❳ %player_name%"
+    - "%bruhfunsettings_theme_text_or_ffffe6%⦗%bruhfundesign_colored_prefix%%bruhfunsettings_theme_text_or_ffffe6%⦘ %player_name%"
+    all_flags: true
+    material: shulker_shell
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:no_rp_lootboxes_page_1'
+  kill:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Эффекты убийства"
+    lore:
+    - "%bruhfunsettings_theme_accent_or_ff6600%➥%bruhfunsettings_theme_text_or_ffffe6% Раздел в разработке,"
+    - " %bruhfunsettings_theme_text_or_ffffe6%откроется позже."
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Анимации%bruhfunsettings_theme_text_or_ffffe6% отображаются"
+    - "%bruhfunsettings_theme_text_or_ffffe6%при убийстве игрока."
+    all_flags: true
+    material: firework_star
+    on_left_click:
+      commands:
+      - '[PLUGIN] NotOpened'
+  prefixes:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Префиксы"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Префикс%bruhfunsettings_theme_text_or_ffffe6% можно установить"
+    - "%bruhfunsettings_theme_text_or_ffffe6%из всех доступных."
+    all_flags: true
+    material: name_tag
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:no_rp_prefix_storage'
+  back:
+    slot: 4
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться..."
+    lore: []
+    all_flags: true
+    material: tipped_arrow
+    color: "#00FF0000"
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] OpenBackMenu previous'
+animation:
+- tick: 0
+  opcodes:
+  - set: inner 22
+- tick: 1
+  opcodes:
+  - set: outer 0,8,13,21,23,31,36,44
+  - sound: minecraft:entity.firework_rocket.blast 0.55 1.65
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 2
+  opcodes:
+  - set: outer 9,17,27,35
+- tick: 3
+  opcodes:
+  - set: inner 18,26
+  - sound: minecraft:block.glass.place 0.9 1.15
+  - sound: minecraft:ui.toast.in 0.55 1.35
+- tick: 4
+  opcodes:
+  - remove: 21,23,31
+  - set: outer 1,7,37,43
+  - set: medals 13
+  - sound: minecraft:block.glass.place 0.9 1.15
+  - sound: minecraft:ui.toast.in 0.55 1.35
+- tick: 5
+  opcodes:
+  - remove: 22
+  - set: inner 28,34,10,16
+  - set: kill 31
+  - sound: minecraft:block.glass.place 0.9 1.15
+  - sound: minecraft:ui.toast.in 0.55 1.35
+- tick: 6
+  opcodes:
+  - set: color 20
+  - set: title 22
+  - set: elytra 24
+  - set: brackets 29
+  - set: prefixes 33
+- tick: 7
+  opcodes:
+  - set: inner 38,42,2,6
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 9
+  opcodes:
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 11
+  opcodes:
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 13
+  opcodes:
+  - sound: minecraft:block.glass.place 0.9 1.15

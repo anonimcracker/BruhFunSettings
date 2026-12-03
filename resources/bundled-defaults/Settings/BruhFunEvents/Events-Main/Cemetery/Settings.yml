@@ -1,0 +1,226 @@
+Settings:
+  toggle: false
+  name: Проклятое кладбище
+  nameGui: <#9B5DE5>Мистический сундук
+  radius: 40
+  EventGpsWork: true
+  EventRtpWork: true
+CloseOnDestroy: true
+Bossbar:
+  toggle: true
+  stroke:
+    started: '%bruhfunsettings_theme_primary%[+]%bruhfunsettings_theme_primary% Проклятое кладбище %bruhfunsettings_theme_primary%| Пробуждение:
+      %bruhfunsettings_theme_primary%{timer} сек'
+    activated: '%bruhfunsettings_theme_primary%[+]%bruhfunsettings_theme_primary% Проклятое кладбище %bruhfunsettings_theme_primary%| Склеп открыт:
+      %bruhfunsettings_theme_primary%{timer} сек'
+    destroy: '%bruhfunsettings_theme_primary%[+]%bruhfunsettings_theme_primary% Проклятое кладбище %bruhfunsettings_theme_primary%| Исчезновение:
+      %bruhfunsettings_theme_primary%{timer} сек'
+  style: SOLID
+  color: PURPLE
+Spawn-Sound:
+  toggle: true
+  sound: ENTITY_WITHER_SPAWN 0.5 0.6
+Generation:
+  Type: Random
+  Random:
+    World: world
+    Radius: 2500
+    MinY: 30
+    MaxY: 120
+  Static:
+    World: world
+    X: 0
+    Y: 80
+    Z: 0
+  Schematic: cemetery.schem
+  Offset:
+    X: -18
+    Y: -4
+    Z: -20
+  ignore-air-blocks: true
+  clear-above: true
+  clear-above-height: 25
+  flat-check-radius: 18
+  max-height-diff: 3
+  candidates: 10
+  fill-below: 8
+  clear-interior: true
+  banned-blocks:
+  - WATER
+  - LAVA
+  - SNOW
+  - SAND
+  - OAK_LEAVES
+  - SPRUCE_LEAVES
+  - BIRCH_LEAVES
+  - JUNGLE_LEAVES
+  - ACACIA_LEAVES
+  - DARK_OAK_LEAVES
+  - CACTUS
+  - SUGAR_CANE
+  - KELP
+  - LILY_PAD
+  allowed-biomes:
+  - PLAINS
+  - ELEVATED_PLAINS
+  - SAVANNA
+  flags:
+    pvp: allow
+    bruhfunitems-use-schematics: deny
+    bruhfunitems-use-tntitems: deny
+    build: deny
+    block-break: deny
+    block-place: deny
+    tnt: deny
+    lighter: deny
+    creeper-explosion: deny
+    ghast-fireball: deny
+    other-explosion: deny
+    enderman-grief: deny
+    fire-spread: deny
+    snowman-trails: deny
+    ravager-grief: deny
+    lava-fire: deny
+    water-flow: deny
+    lava-flow: deny
+    ice-melt: deny
+    chest-access: deny
+    bruhfunweapons-use-schematics: deny
+Generator:
+  BlockMaterial:
+  - ender_chest
+Hologram:
+  toggle: false
+  offset:
+    x: 0.5
+    y: 1.5
+    z: 0.5
+  lines:
+    started:
+    - '%bruhfunsettings_theme_muted%Сундук закрыт'
+    activated:
+    - '%bruhfunsettings_theme_muted%Сундук открыт'
+    destroy:
+    - '%bruhfunsettings_theme_muted%Сундук закрыт'
+Message:
+  prestart:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_accent% ╔══╦══╦══╦═%bruhfunsettings_theme_primary%═╦%bruhfunsettings_theme_accent%══╦══╦══╦══╗'
+    - '%bruhfunsettings_theme_primary% ║'
+    - '%bruhfunsettings_theme_primary% ║%bruhfunsettings_theme_primary%     <obf>%bruhfunsettings_theme_primary%|||</obf>%bruhfunsettings_theme_primary%   [Проклятое
+      кладбище]   %bruhfunsettings_theme_primary%<obf>|||</obf>'
+    - '%bruhfunsettings_theme_primary% ║%bruhfunsettings_theme_primary%   Появится уже через%bruhfunsettings_theme_primary% 5 минуты!'
+    - '%bruhfunsettings_theme_primary% ║'
+    - '%bruhfunsettings_theme_accent% ╚══╩══╩══╩═%bruhfunsettings_theme_primary%═╩%bruhfunsettings_theme_accent%══╩══╩══╩══╝'
+  prestart-reminders:
+  - at: 120
+    lines:
+    - '%bruhfunsettings_theme_accent% ╔══╦══╦══╦═%bruhfunsettings_theme_primary%═╦%bruhfunsettings_theme_accent%══╦══╦══╦══╗'
+    - '%bruhfunsettings_theme_primary% ║'
+    - '%bruhfunsettings_theme_primary% ║%bruhfunsettings_theme_primary%     <obf>%bruhfunsettings_theme_primary%|||</obf>%bruhfunsettings_theme_primary%   [Проклятое
+      кладбище]   %bruhfunsettings_theme_primary%<obf>|||</obf>'
+    - '%bruhfunsettings_theme_primary% ║%bruhfunsettings_theme_primary%   Появится уже через%bruhfunsettings_theme_primary% 2 минуты!'
+    - '%bruhfunsettings_theme_primary% ║'
+    - '%bruhfunsettings_theme_accent% ╚══╩══╩══╩═%bruhfunsettings_theme_primary%═╩%bruhfunsettings_theme_accent%══╩══╩══╩══╝'
+  spawn:
+    toggle: true
+    lines:
+    - '%bruhfunsettings_theme_accent% ╔══╦══╦══╦═%bruhfunsettings_theme_primary%═╦%bruhfunsettings_theme_accent%══╦══╦══╦══╗'
+    - '%bruhfunsettings_theme_primary% ║'
+    - '%bruhfunsettings_theme_primary% ║%bruhfunsettings_theme_primary%     <obf>%bruhfunsettings_theme_primary%|||</obf>%bruhfunsettings_theme_primary%   [Проклятое
+      кладбище]   %bruhfunsettings_theme_primary%<obf>|||</obf>'
+    - '%bruhfunsettings_theme_primary% ║%bruhfunsettings_theme_primary%   Соберите проклятые цветы'
+    - '%bruhfunsettings_theme_primary% ║%bruhfunsettings_theme_primary%   и заберите все сокровища склепа.'
+    - '%bruhfunsettings_theme_primary% ║%bruhfunsettings_theme_primary%   Кладбище ждёт вас: <hover:show_text:''%bruhfunsettings_theme_primary%➥
+      Нажмите%bruhfunsettings_theme_text%, чтобы установить %bruhfunsettings_theme_primary%GPS<newline>%bruhfunsettings_theme_text%Стрелка компаса
+      будет<newline>%bruhfunsettings_theme_text%указывать на место ивента.''><click:run_command:''/gps {x} {y} {z}''>%bruhfunsettings_theme_primary%[{cords}]</click></hover>'
+    - '%bruhfunsettings_theme_primary% ║'
+    - '%bruhfunsettings_theme_accent% ╚══╩══╩══╩═%bruhfunsettings_theme_primary%═╩%bruhfunsettings_theme_accent%══╩══╩══╩══╝'
+Time:
+  prestart: 300
+  start: 120
+  activated: 120
+  destroy-toggle: false
+  destroy: 60
+Command:
+  enabled: true
+  start:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}: '
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Кладбище
+    пробуждается: %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>[{cords}]</click></hover>'
+  duration:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус:%bruhfunsettings_theme_highlight_or_ffff55% » Склеп
+    открыт, до окончания %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>[{cords}]</click></hover>'
+  end:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Ивент
+    закончился, удаление через %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>[{cords}]</click></hover>'
+  prestart:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}: '
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: %bruhfunsettings_theme_highlight_or_ffff55%» Еще
+    не появился, появится через %bruhfunsettings_theme_highlight_or_ffff55%{timer_pretty}'
+  remove:
+  - '%bruhfunsettings_theme_primary_or_ff5555%[{i}] %bruhfunsettings_theme_accent_or_ffaa00%{name}:'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Статус: Удаление'
+  - '%bruhfunsettings_theme_primary_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Координаты: %bruhfunsettings_theme_accent_or_ffaa00%<hover:show_text:''%bruhfunsettings_theme_accent_or_ffaa00%Нажми%bruhfunsettings_theme_text_or_ffffff%,
+    чтобы установить GPS<newline>%bruhfunsettings_theme_text_or_ffffff%Стрелка компаса будет<newline>%bruhfunsettings_theme_text_or_ffffff%указывать
+    на место ивента.''><click:run_command:''/gps {x} {y} {z}''>[{cords}]</click></hover>'
+Cemetery:
+  Mobs:
+    Period-Ticks: 40
+    Max-Alive: 24
+    Health: 60
+    Elite-Chance: 15
+    Drops:
+    - Type: REWARD
+      Chance: 20
+    - Type: MATERIAL
+      Material: BONE
+      Chance: 50
+      Min: 1
+      Max: 2
+    - Type: MATERIAL
+      Material: COAL
+      Chance: 15
+      Min: 1
+      Max: 1
+  Doors:
+    Step-Ticks: 3
+  Flowers:
+    Curse-Chance: 30
+    Drops:
+    - Type: REWARD
+      Weight: 25
+    Grow-Per-Step: 4
+    Grow-Step-Ticks: 4
+    Curses:
+    - Effect: NAUSEA
+      Seconds: 7
+      Level: 2
+    - Effect: BLINDNESS
+      Seconds: 5
+      Level: 2
+    - Effect: WITHER
+      Seconds: 5
+      Level: 2
+    Curse-Title: <#000000><bold>☠
+    Curse-Subtitle: <#000000><bold>[ <#FF6600>Проклятье! <#000000><bold>]
+  Pulse:
+    Period-Ticks: 420
+    Regrow-Chance: 45
+  Sound:
+    Grave: BLOCK_SOUL_SAND_BREAK 1 0.7
+    Mob: ENTITY_WITHER_SKELETON_AMBIENT 1 1
+    Door: BLOCK_IRON_TRAPDOOR_OPEN 1 0.6
+    Curse: ENTITY_WITHER_AMBIENT 0.4 1.4

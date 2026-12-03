@@ -1,0 +1,28 @@
+case:
+  busy: '%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%Кейс
+    уже открывается кем-то!'
+  no-space: '%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%Ошибка!
+    У Вас нет места в %bruhfunsettings_theme_accent_or_ffaa00%Инвентаре%bruhfunsettings_theme_text_or_ffffe6%!'
+
+key:
+  given: '%bruhfunsettings_theme_success_or_00ff00%[✔] %bruhfunsettings_theme_accent_or_ffaa00%{case}
+    %bruhfunsettings_theme_text_or_e3ccff%успешно пополнен!'
+  taken: '%bruhfunsettings_theme_success_or_00ff00%[✔] %bruhfunsettings_theme_accent_or_ffaa00%{case}
+    %bruhfunsettings_theme_text_or_e3ccff%успешно списан!'
+  given-as-item: '%bruhfunsettings_theme_success_or_00ff00%[✔] %bruhfunsettings_theme_text_or_ffffe6%Ключ
+    от %bruhfunsettings_theme_accent_or_ffaa00%{case} %bruhfunsettings_theme_text_or_ffffe6%успешно
+    выдан!'
+  locked: '%bruhfunsettings_theme_primary_or_ff0000%[✘] %bruhfunsettings_theme_text_or_ffffe6%Этот
+    ключ от %bruhfunsettings_theme_accent_or_ffaa00%{case} %bruhfunsettings_theme_text_or_ffffe6%нельзя
+    забрать предметом!'
+
+admin:
+  usage: |
+    %bruhfunsettings_theme_accent_or_ff6600%[⚡]%bruhfunsettings_theme_text_or_ffffe6% /bruhfuncase giveCase %bruhfunsettings_theme_accent_or_ff6600%\<игрок> \<кейс> [кол-во]
+    %bruhfunsettings_theme_accent_or_ff6600%[⚡]%bruhfunsettings_theme_text_or_ffffe6% /bruhfuncase giveKey %bruhfunsettings_theme_accent_or_ff6600%\<игрок> \<кейс> [кол-во]
+    %bruhfunsettings_theme_accent_or_ff6600%[⚡]%bruhfunsettings_theme_text_or_ffffe6% /bruhfuncase takeCase %bruhfunsettings_theme_accent_or_ff6600%\<игрок> \<кейс> [кол-во]
+    %bruhfunsettings_theme_accent_or_ff6600%[⚡]%bruhfunsettings_theme_text_or_ffffe6% /bruhfuncase play %bruhfunsettings_theme_accent_or_ff6600%\<кейс> [анимация]
+    %bruhfunsettings_theme_accent_or_ff6600%[⚡]%bruhfunsettings_theme_text_or_ffffe6% /bruhfuncase reload
+  reloaded: '%bruhfunsettings_theme_success_or_00ff00%[✔] %bruhfunsettings_theme_text_or_ffffe6%Конфиги
+    перезагружены за %bruhfunsettings_theme_highlight_or_ffff00%{time} мс%bruhfunsettings_theme_text_or_ffffe6%!'
+Pending: <#00FF00>[✔] <#FFFFE6>Награда за <gold>{case} <#FFFFE6>выдана!

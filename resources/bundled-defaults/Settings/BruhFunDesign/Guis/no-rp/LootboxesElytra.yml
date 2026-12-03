@@ -1,0 +1,122 @@
+id: bruhfundesign:no_rp_lootboxes_elytra
+provider: bruhfundesign:design_menu
+type: chest
+size: 54
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%❖ %bruhfunsettings_theme_accent_or_ff6600%Лутбоксы"
+items:
+  outer:
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_outer_material%'
+  inner:
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+    material: '%bruhfunsettings_theme_inner_material%'
+  back:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться..."
+    lore: []
+    all_flags: true
+    material: tipped_arrow
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[PLUGIN] OpenBackMenu previous'
+  oasis:
+    name: "<#FF00FF>[❖] %bruhfunsettings_theme_text_or_ffffe6%Лутбокс <#FF00FF>Оазис"
+    lore:
+    - " <#FF00FF>➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть содержимое"
+    - ""
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - "%bruhfunsettings_theme_primary_or_00ff00%$ %bruhfunsettings_theme_text_or_ffffe6%Стоимость: %bruhfunsettings_theme_primary_or_00ff00%9,700 ТК"
+    - "%bruhfunsettings_theme_accent_or_009900%⛁ %bruhfunsettings_theme_text_or_ffffe6%Баланс: %bruhfunsettings_theme_accent_or_009900%{Balance} ТК"
+    - "<st>%bruhfunsettings_theme_border_or_ff0000%                         "
+    - ""
+    - "%bruhfunsettings_theme_accent_or_ff6600%✦ %bruhfunsettings_theme_text_or_ffffe6%Награды:"
+    - " <#FF00FF>- %bruhfunsettings_theme_text_or_ffffe6%Текстура элитр: Эльфийские"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Текстура элитр: Пикми"
+    - " <#FF007B>- %bruhfunsettings_theme_text_or_ffffe6%Текстура элитр: Стрекоза"
+    - " %bruhfunsettings_theme_text_or_ffffe6%Ещё %bruhfunsettings_theme_highlight_or_ffff00%18 шт."
+    model_data:
+      floats: 1112.0
+      flags: []
+      colors: []
+      strings: []
+    material: vault
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:no_rp_lootbox_oasis'
+  storage:
+    name: "%bruhfunsettings_theme_primary_or_ff0000%[❖] %bruhfunsettings_theme_accent_or_ff6600%Хранилище Текстур элитр"
+    lore:
+    - " %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы перейти"
+    - ""
+    - "%bruhfunsettings_theme_highlight_or_ffff00%Откроем меню"
+    - "%bruhfunsettings_theme_text_or_ffffe6%с вашими Текстурами элитр"
+    material: chest
+    on_left_click:
+      commands:
+      - '[SOUND] minecraft:ui.button.click 1 1'
+      - '[OPEN] bruhfundesign:no_rp_elytra_storage'
+animation:
+- tick: 0
+  opcodes:
+  - set: inner 22
+- tick: 1
+  opcodes:
+  - sound: minecraft:entity.firework_rocket.blast 0.55 1.65
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 2
+  opcodes:
+  - sound: minecraft:entity.firework_rocket.blast 0.55 1.65
+  - set: outer 13,21,23,31,45,53
+- tick: 3
+  opcodes:
+  - set: outer 0,8,36,44
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 4
+  opcodes:
+  - sound: minecraft:ui.toast.in 0.55 1.35
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 5
+  opcodes:
+  - remove: 13,21,22,23,31
+  - set: outer 46,52
+  - sound: minecraft:block.glass.place 0.9 1.15
+  - sound: minecraft:ui.toast.in 0.55 1.35
+- tick: 6
+  opcodes:
+  - set: inner 27,35
+  - set: outer 9,17
+  - sound: minecraft:block.glass.place 0.9 1.15
+  - sound: minecraft:ui.toast.in 0.55 1.35
+- tick: 7
+  opcodes:
+  - set: inner 18,26
+  - set: back 4
+  - set: oasis 20
+  - sound: minecraft:block.glass.place 0.9 1.15
+  - sound: minecraft:ui.toast.in 0.55 1.35
+- tick: 8
+  opcodes:
+  - set: inner 37,43,47,51
+  - set: outer 1,7
+  - set: storage 49
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 9
+  opcodes:
+  - set: inner 10,16
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 11
+  opcodes:
+  - set: inner 2,6
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 12
+  opcodes:
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 13
+  opcodes:
+  - sound: minecraft:block.glass.place 0.9 1.15
+- tick: 15
+  opcodes:
+  - sound: minecraft:block.glass.place 0.9 1.15

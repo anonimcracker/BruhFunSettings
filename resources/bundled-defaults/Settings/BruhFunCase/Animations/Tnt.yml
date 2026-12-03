@@ -1,0 +1,108 @@
+
+id: tnt
+type: tnt
+name: 'Динамит'
+
+auto-open: default
+
+settings:
+  title:
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Ударь по ТНТ!'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+    delay: 2050
+
+  hide-block: false
+  hide-hologram: true
+  bar-lead: 0
+  hit-sound: NONE
+
+  positions:
+    - { x: 1, y: 0, z: 3 }
+    - { x: -1, y: 0, z: 3 }
+    - { x: -3, y: 0, z: 1 }
+    - { x: -3, y: 0, z: -1 }
+    - { x: -1, y: 0, z: -3 }
+    - { x: 1, y: 0, z: -3 }
+    - { x: 3, y: 0, z: -1 }
+    - { x: 3, y: 0, z: 1 }
+
+  block: 'minecraft:tnt[unstable=false]'
+
+  launch:
+    delay: 200
+    from: { x: 0.5, y: -0.1, z: 0.5 }
+    to: { x: 0.5, y: -1.1, z: 0.5 }
+    ticks: 30
+    height: 4.0
+    entity:
+      invisible: true
+      marker: true
+      no-base-plate: true
+      small: false
+      no-gravity: true
+      silent: true
+      head-item: TNT
+      head-item-name: 'Динамит'
+    particle: 'LAVA 10 speed=0 at=0,1,0'
+    sounds:
+      - 'BLOCK_PISTON_CONTRACT MASTER 1 0.8 at=0,1,0'
+      - 'BLOCK_LAVA_POP MASTER 1 0.8 at=0,1,0'
+
+  land:
+    delay: 5
+    sound: 'BLOCK_GRASS_PLACE MASTER 1 1'
+    particle: 'ITEM 50 item=TNT speed=0.1 grid=0.25 fill=0.4'
+
+  select:
+    timeout: 30000
+
+  detonate:
+    fuse-ticks: 38
+    fuse-particle: 'LAVA 1 speed=0 at=0.5,1.0,0.5'
+    ignite-effect:
+      effect: SMOKE
+      data: 1
+      count: 2
+      offset: { x: 0, y: 1, z: 0 }
+    primed:
+      enabled: true
+      offset: { x: 0.5, y: 0.0, z: 0.5 }
+      motion: { x: -0.02, y: 0.2, z: 0.001 }
+      fuse-ticks: 5
+      blast-delay: 3
+      show-countdown: false
+      countdown-format: '&6%.1f'
+    sound: 'ENTITY_GENERIC_EXPLODE'
+    particles:
+      - 'LARGE_SMOKE 50 offset=4,4,4 speed=0'
+      - 'LAVA 40 offset=4,4,4 speed=0'
+    reveal-delay: 1
+    reveal-particles:
+      - 'EXPLOSION 30 offset=1.5,1.5,1.5 speed=0'
+      - 'POOF 80 offset=0.1,0.1,0.1 speed=0.3'
+
+  prize:
+    offset: { x: 0.5, y: 0.0, z: 0.5 }
+    no-motion: true
+    name-visible: true
+
+  outline:
+    enabled: true
+    only-chosen: true
+    particle: FLAME
+    mode: RANDOM_EDGES
+    points-per-tick: 4
+    period: 1
+    y: 0
+    until-end: true
+    delay: 2200
+
+  finish:
+    driven-by-subclass: false
+    idle: 2950
+    reveal-particle: 'ITEM 50 item=TNT speed=0.1 grid=0.25 fill=0.4'
+    reveal-sound: NONE
+    before-end: 4950

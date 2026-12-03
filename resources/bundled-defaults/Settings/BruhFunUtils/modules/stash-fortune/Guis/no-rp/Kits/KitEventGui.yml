@@ -1,0 +1,33 @@
+extends:
+  - './_KitBaseGui.yml'
+
+id: 'bruhfunstashfortune:kit_event'
+provider: 'bruhfunstashfortune:kit'
+type: chest
+size: 54
+title: "<b>%bruhfunsettings_theme_primary_or_ff0000%❖ %bruhfunsettings_theme_accent_or_ff6600%Ивентовый набор"
+
+items:
+  i1:
+    slot: 0
+    damage: 0
+    name: "%bruhfunsettings_theme_accent_or_ffaa00%Хрупкий меч"
+    lore: []
+    enchantments:
+      sharpness: 3
+    all_flags: true
+    material: golden_sword
+  i2:
+    slot: 1
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Морковь</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x8"
+    lore: []
+    all_flags: true
+    amount: 8
+    material: carrot
+  i3:
+    slot: 2
+    name: "%bruhfunsettings_theme_accent_or_ff6600%● <gradient:#FF6D36:#FFAA17>Камень</gradient> %bruhfunsettings_theme_highlight_or_ffff00%x16"
+    lore: []
+    all_flags: true
+    amount: 16
+    material: stone

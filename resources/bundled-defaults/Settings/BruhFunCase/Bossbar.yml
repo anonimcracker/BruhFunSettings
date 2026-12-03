@@ -1,0 +1,156 @@
+
+presets:
+  default:
+    time: 30
+    type: SOLID
+    frames:
+      - text: "<#00BCD4>✧<white><gradient:#FF9448:#FFB527> Откры</gradient><#FFBE27>т<gradient:#FFC628:#FFE938>ие кей</gradient><#FFDF2C>с<#FFD51F>а<#FFCB13> <#00BCD4>✧"
+        color: WHITE
+      - text: "<#4CAF50>❖<white><gradient:#FFAF26:#FFE635> Открытие</gradient><#FFDC29> <gradient:#FFD21C:#FFA202>кейса </gradient><#4CAF50>❖"
+        color: WHITE
+      - text: "<#9C27B0>❀<white><gradient:#FFD22C:#FFE432> Откр</gradient><#FFDA26>ы<gradient:#FFD019:#FF9402>тие кей</gradient><#FF850A>с<#FF7612>а<#FF661A> <#9C27B0>❀"
+        color: WHITE
+      - text: "<#FF9800>✦<white><gradient:#FFE12F:#FFB004> Откры</gradient><#FFA602>т<gradient:#FF9D01:#F33944>ие кейса</gradient><#EE2B54> <#FF9800>✦"
+        color: WHITE
+      - text: "<#00E5FF>✧<white><gradient:#FFB906:#FF7612> Подгото</gradient><#FF6A18>в<gradient:#FF5D1F:#D72075>ка систе</gradient><#C82284>м<#B92493>ы<#AB25A1> <#00E5FF>✧"
+        color: RED
+      - text: "<#76FF03>❖<white><gradient:#FF8C06:#EB235D> Подготовк</gradient><#E21F6A>а<gradient:#D32179:#8F2CB2> систе</gradient><#852FB3>м<#7B33B4>ы<#7136B6> <#76FF03>❖"
+        color: RED
+      - text: "<#FF4081>❀<white><gradient:#FB4C2E:#DE1F6E> Подго</gradient><#CF217D>т<gradient:#C1238B:#8D2CB2>овка </gradient><#8330B3>с<gradient:#7934B5:#474DB5>истемы </gradient><#FF4081>❀"
+        color: RED
+      - text: "<#FFEB3B>✨<white><gradient:#DA2072:#942AB1> Подго</gradient><#8A2DB2>т<gradient:#8031B4:#3861C4>овка систе</gradient><#326FD0>м<#2C7CDB>ы<#2789E7> <#FFEB3B>✨"
+        color: RED
+      - text: "<#FF5722>⚡<white><gradient:#922BB1:#3C58BB> Подготовка</gradient><#3665C7> <gradient:#3172D3:#1F98F2>сист</gradient><#199FEC>е<gradient:#13A6E6:#06B5DA>мы </gradient><#FF5722>⚡"
+        color: WHITE
+      - text: "<#FF9800>☀<white><gradient:#5F3EB7:#3B5BBE> Анали</gradient><#3568CA>з<gradient:#2F75D5:#1E9AF0> сод</gradient><#18A1EA>е<gradient:#11A8E4:#00B3C2>ржимо</gradient><#00ACB3>г<#00A4A5>о<#009D96> <#FF9800>☀"
+        color: WHITE
+      - text: "<#00BCD4>❈<white><gradient:#395EC1:#1C9BEF> Анали</gradient><#16A3E9>з<gradient:#10AAE3:#00B1BE> соде</gradient><#00AAB0>р<gradient:#00A3A1:#21A170>жимог</gradient><#2FA565>о<#3EAA5B> <#00BCD4>❈"
+        color: WHITE
+      - text: "<#9C27B0>✿<white><gradient:#1B9DED:#00B7C9> Анали</gradient><#00AFBB>з<gradient:#00A8AC:#169D78> соде</gradient><#24A26D>р<gradient:#33A763:#7FBF4B>жимого </gradient><#9C27B0>✿"
+        color: WHITE
+      - text: "<#FF4081>❃<white><gradient:#00B5C6:#0B9A80> Анали</gradient><#199E75>з<gradient:#28A36B:#76BC4C> содерж</gradient><#82C04B>и<gradient:#8EC449:#C0D73C>мого </gradient><#FF4081>❃"
+        color: GREEN
+      - text: "<#2196F3>✦<white><gradient:#0E9B7D:#61B64E> Анализ</gradient><#6DB94D> <gradient:#79BD4C:#F5E83B>содержимого </gradient><#2196F3>✦"
+        color: GREEN
+      - text: "<#FF5722>✧<white><gradient:#59B34F:#FFEB3B> Генерация нагр</gradient><#FFE331>а<gradient:#FFDA26:#FFC911>ды </gradient><#FF5722>✧"
+        color: GREEN
+      - text: "<#00E5FF>❖<white><gradient:#98C847:#FFE331> Генерация </gradient><#FFDA26>н<gradient:#FFD21C:#FFA001>аграды </gradient><#00E5FF>❖"
+        color: GREEN
+      - text: "<#76FF03>❀<white><gradient:#D7DF39:#FFE331> Генер</gradient><#FFDA26>а<gradient:#FFD21C:#FFA001>ция наг</gradient><#FF9800>р<gradient:#FF8B07:#FF641B>ады </gradient><#76FF03>❀"
+        color: BLUE
+      - text: "<#FF4081>✼<white><gradient:#FFE331:#FFB104> Генера</gradient><#FFA803>ц<gradient:#FFA001:#F6403C>ия наград</gradient><#F23549>ы<#ED2956> <#FF4081>✼"
+        color: BLUE
+      - text: "<#FFEB3B>❁<white><gradient:#FFB906:#FF7E0E> Генера</gradient><#FF7114>ц<gradient:#FF641B:#DA2072>ия награ</gradient><#CA2282>д<#BB2391>ы<#AB25A1> <#FFEB3B>❁"
+        color: BLUE
+      - text: "<#FF9800>✾<white><gradient:#FF8A08:#E91E63> Загрузка</gradient><#D82074> <gradient:#C72285:#8A2DB2>данны</gradient><#7F32B4>х<#7336B5> <#FF9800>✾"
+        color: BLUE
+      - text: "<#00BCD4>⭐<white><gradient:#FA4A30:#E01F6C> Загр</gradient><#CF217D>у<gradient:#BE238E:#902BB2>зка </gradient><#842FB3>д<gradient:#7934B5:#484CB5>анных </gradient><#00BCD4>⭐"
+        color: GREEN
+      - text: "<#4CAF50>★<white><gradient:#D82074:#9629B1> Загр</gradient><#8A2DB2>у<gradient:#7F32B4:#3C59BC>зка данн</gradient><#3568CA>ы<#2E77D7>х<#2887E5> <#4CAF50>★"
+        color: GREEN
+      - text: "<#9C27B0>◐<white><gradient:#902BB2:#3860C3> Загрузка </gradient><#3270D1>д<gradient:#2B7FDE:#16A3E9>анны</gradient><#0FABE2>х<#07B4DB> <#9C27B0>◐"
+        color: GREEN
+      - text: "<#FF4081>◓<white><gradient:#5E3FB7:#3C59BC> Загр</gradient><#3568CA>у<gradient:#2E77D7:#2196F3>зка</gradient><#1A9EEC> <gradient:#12A7E5:#00B8CC>данн</gradient><#00AFBB>ы<#00A7AA>х<#009E99> <#FF4081>◓"
+        color: GREEN
+      - text: "<#FFEB3B>◑<white><gradient:#3960C2:#1F98F1> Пров</gradient><#18A0EB>е<gradient:#11A8E4:#00B0BC>рка с</gradient><#00A8AC>и<gradient:#00A09C:#3CAA5C>стемы </gradient><#FFEB3B>◑"
+        color: RED
+      - text: "<#FF5722>◒<white><gradient:#1A9EEC:#00B2C0> Прове</gradient><#00AAB0>р<gradient:#00A2A0:#28A36B>ка си</gradient><#38A85F>с<gradient:#48AE53:#7EBF4B>темы </gradient><#FF5722>◒"
+        color: RED
+      - text: "<#00E5FF>⟪<white><gradient:#00B4C4:#149D79> Прове</gradient><#24A26D>р<gradient:#34A762:#BFD73D>ка системы </gradient><#00E5FF>⟫"
+        color: RED
+      - text: "<#76FF03>⟦<white><gradient:#109B7C:#6AB84D> Провер</gradient><#77BD4C>к<gradient:#84C14B:#F4E83B>а системы </gradient><#76FF03>⟧"
+        color: RED
+      - text: "<#FF4081>⟨<white><gradient:#59B34F:#FCEA3B> Проверка сист</gradient><#FFE433>е<gradient:#FFDC28:#FFCA12>мы </gradient><#FF4081>⟩"
+        color: GREEN
+      - text: "<#9C27B0>❮<white><gradient:#A1CB44:#FFEB3B> Актив</gradient><#FFDD2A>а<gradient:#FFCF18:#FFA602>ция </gradient><#9C27B0>❯"
+        color: GREEN
+      - text: "<#2196F3>⟅<white><gradient:#DEE13A:#FFEB3B> Ак</gradient><#FFDD2A>т<gradient:#FFCF18:#FF9800>иваци</gradient><#FF820B>я<#FF6D17> <#2196F3>⟆"
+        color: GREEN
+      - text: "<#FF9800>✦ ✦<white><gradient:#FFCC14:#FF8809> Актива</gradient><#FF7811>ц<gradient:#FF671A:#FA4932>ия </gradient><#FF9800>✦ ✦"
+        color: GREEN
+      - text: "<#00BCD4>✧ ✧<white><gradient:#FFA202:#FA4932> Актива</gradient><#F43B43>ц<gradient:#EF2C53:#D62076>ия </gradient><#00BCD4>✧ ✧"
+        color: GREEN
+      - text: "<#4CAF50>❖ ❖<white><gradient:#FF671A:#E91E63> Актив</gradient><#D62076>а<gradient:#C3238A:#8F2CB2>ция </gradient><#4CAF50>❖ ❖"
+        color: GREEN
+      - text: "<#9C27B0>❀ ❀<white><gradient:#F43C41:#D32179> Подго</gradient><#C72285>т<gradient:#BB2391:#872FB3>овка н</gradient><#7E32B4>а<gradient:#7635B5:#5246B6>грады </gradient><#9C27B0>❀ ❀"
+        color: GREEN
+      - text: "<#FF4081>✼ ✼<white><gradient:#C42288:#8D2CB2> Подго</gradient><#852FB3>т<gradient:#7C32B4:#395FC1>овка наград</gradient><#346ACB>ы<#2F75D5> <#FF4081>✼ ✼"
+        color: GREEN
+      - text: "<#FFEB3B>❈ ❈<white><gradient:#8330B3:#3862C4> Подготовка </gradient><#336DCE>н<gradient:#2E78D8:#1A9EED>аград</gradient><#15A4E8>ы<#10AAE3> <#FFEB3B>❈ ❈"
+        color: WHITE
+      - text: "<#FF5722>❃ ❃<white><gradient:#5445B6:#3764C6> Подго</gradient><#326FD0>т<gradient:#2D7ADA:#199FEC>овка </gradient><#14A5E7>н<gradient:#0FABE2:#00B4C5>аград</gradient><#00AEB9>ы<#00A8AC> <#FF5722>❃ ❃"
+        color: WHITE
+      - text: "<#00E5FF>✿ ✿<white><gradient:#3172D3:#1D9BEF> Подг</gradient><#18A1EA>о<gradient:#12A7E5:#00B3C2>товка </gradient><#00ADB6>н<gradient:#00A7A9:#0F9B7D>аград</gradient><#1B9F74>ы<#28A36B> <#00E5FF>✿ ✿"
+        color: WHITE
+      - text: "<#FF9800>❁ ❁<white><gradient:#0DADE0:#00B4C5> Ини</gradient><#00ADB6>ц<gradient:#00A5A6:#0F9B7D>иали</gradient><#1EA072>з<gradient:#2EA566:#65B74E>ация </gradient><#FF9800>❁ ❁"
+        color: WHITE
+      - text: "<#00BCD4>✾ ✾<white><gradient:#00A5A6:#0F9B7D> Ини</gradient><#1EA072>ц<gradient:#2EA566:#72BB4C>иализа</gradient><#7EBF4B>ц<gradient:#8BC34A:#A5CD43>ия </gradient><#00BCD4>✾ ✾"
+        color: YELLOW
+      - text: "<#4CAF50>⭐ ⭐<white><gradient:#2EA566:#72BB4C> Иници</gradient><#7EBF4B>а<gradient:#8BC34A:#E1E23A>лизация </gradient><#4CAF50>⭐ ⭐"
+        color: YELLOW
+      - text: "<#9C27B0>★ ★<white><gradient:#72BB4C:#FFEB3B> Инициализаци</gradient><#FFE331>я<#FFDA26> <#9C27B0>★ ★"
+        color: YELLOW
+      - text: "<#FF4081>❁ ❁<white><gradient:#B3D240:#FFE331> Инициали</gradient><#FFDA26>з<gradient:#FFD21C:#FFB104>ация </gradient><#FF4081>❁ ❁"
+        color: YELLOW
+      - text: "<#FFEB3B>꙳<white><gradient:#DAE03A:#FFDD2A> Скан</gradient><#FFD21C>и<gradient:#FFC70E:#FF8B07>ровани</gradient><#FF7A10>е<#FF6819> <#FFEB3B>꙳"
+        color: GREEN
+      - text: "<#FF5722>۞<white><gradient:#FFE02D:#FFA803> Скани</gradient><#FF9D01>р<gradient:#FF8F05:#EF2D52>ование </gradient><#FF5722>۞"
+        color: GREEN
+      - text: "<#00E5FF>❅<white><gradient:#FFB605:#FF7114> Скани</gradient><#FF601D>р<gradient:#FC4F2B:#DA2072>овани</gradient><#C52287>е<#B1259B> <#00E5FF>❅"
+        color: GREEN
+      - text: "<#76FF03>❆<white><gradient:#FF8709:#EC265A> Сканир</gradient><#DF1F6D>о<gradient:#CA2282:#912BB1>вани</gradient><#8330B3>е<#7535B5> <#76FF03>❆"
+        color: GREEN
+      - text: "<#FF4081>☄<white><gradient:#F94833:#CF217D> Скан</gradient><#BB2391>и<gradient:#A626A6:#4A4BB6>рование </gradient><#FF4081>☄"
+        color: GREEN
+      - text: "<#FF9800>✨<white><gradient:#CF217D:#9C27B0> Об</gradient><#8A2DB2>р<gradient:#7934B5:#3F51B5>аботк</gradient><#3568CA>а<#2B7FDE> <#FF9800>✨"
+        color: GREEN
+      - text: "<#00BCD4>⚡<white><gradient:#8A2DB2:#3F51B5> Обраб</gradient><#3568CA>о<#2B7FDE>т<#2196F3>к<#16A3E9>а<#0BAFDE> <#00BCD4>⚡"
+        color: GREEN
+      - text: "<#4CAF50>☀<white><gradient:#5A42B6:#3F51B5> Об</gradient><#3568CA>р<#2B7FDE>а<#2196F3>б<#16A3E9>о<#0BAFDE>т<#00BCD4>к<#00AFBB>а<#00A3A1> <#4CAF50>☀"
+        color: GREEN
+      - text: "<#9C27B0>✧<white><gradient:#3568CA:#2196F3> Об</gradient><#16A3E9>р<#0BAFDE>а<#00BCD4>б<#00AFBB>о<gradient:#00A3A1:#199E75>тка</gradient><#33A763> <#9C27B0>✧"
+        color: BLUE
+      - text: "<#FF4081>✦<white><gradient:#16A3E9:#00BCD4> Об</gradient><#00AFBB>р<gradient:#00A3A1:#199E75>або</gradient><#33A763>т<gradient:#4CAF50:#76BC4C>ка </gradient><#FF4081>✦"
+        color: BLUE
+      - text: "<#00E5FF>❖<white><gradient:#00AFBB:#009688> Ге</gradient><#199E75>н<gradient:#33A763:#A1CB44>ерация</gradient><#B7D43F> <#00E5FF>❖"
+        color: BLUE
+      - text: "<#76FF03>❀<white><gradient:#199E75:#61B64E> Ген</gradient><#76BC4C>е<gradient:#8BC34A:#EEE63A>рация </gradient><#76FF03>❀"
+        color: BLUE
+      - text: "<#FF4081>✼<white><gradient:#61B64E:#FFEB3B> Генераци</gradient><#FFDD2A>я<#FFCF18> <#FF4081>✼"
+        color: BLUE
+      - text: "<#FFEB3B>❈<white><gradient:#A1CB44:#FFEB3B> Генер</gradient><#FFDD2A>а<gradient:#FFCF18:#FFA602>ция </gradient><#FFEB3B>❈"
+        color: BLUE
+      - text: "<#FF5722>❃<white><gradient:#DEE13A:#FFEB3B> Ге</gradient><#FFDD2A>н<gradient:#FFCF18:#FF9800>ераци</gradient><#FF820B>я<#FF6D17> <#FF5722>❃"
+        color: BLUE
+      - text: "<#9C27B0>✿<white><gradient:#FFE432:#FFB104> Финальн</gradient><#FFAA03>а<gradient:#FFA302:#F84636>я подготов</gradient><#F43C41>к<#F1324C>а<#ED2858> <#9C27B0>✿"
+        color: BLUE
+      - text: "<#2196F3>❁<white><gradient:#FFBA06:#FF7F0D> Финальн</gradient><#FF7313>а<gradient:#FF6819:#DF1F6D>я подгото</gradient><#D2217A>в<gradient:#C42288:#A925A3>ка </gradient><#2196F3>❁"
+        color: GREEN
+      - text: "<#FF9800>✾<white><gradient:#FF8D06:#EB235D> Финальная </gradient><#E21F6A>п<gradient:#D52077:#9529B1>одгото</gradient><#8C2DB2>в<gradient:#8330B3:#7037B6>ка </gradient><#FF9800>✾"
+        color: GREEN
+      - text: "<#00BCD4>⭐<white><gradient:#FB4D2D:#D82074> Финаль</gradient><#CB2281>н<gradient:#BD238F:#8E2CB2>ая по</gradient><#852FB3>д<gradient:#7C33B4:#464DB5>готовка </gradient><#00BCD4>⭐"
+        color: GREEN
+      - text: "<#4CAF50>★<white><gradient:#DC2070:#902BB2> Финаль</gradient><#872EB3>н<gradient:#7E32B4:#3B5ABD>ая подгото</gradient><#3666C8>в<gradient:#3172D3:#268AE8>ка </gradient><#4CAF50>★"
+        color: GREEN
+      - text: "<#FF4081>◐<white><gradient:#8E2CB2:#3B5ABD> Почти г</gradient><#336DCE>о<gradient:#2B7FDE:#1A9EED>тов</gradient><#12A8E5>о<#09B2DC> <#FF4081>◐"
+        color: GREEN
+      - text: "<#FFEB3B>◓<white><gradient:#5C40B6:#3568CA> Почт</gradient><#2D7ADA>и<gradient:#258DEB:#02B9D6> гото</gradient><#00B4C5>в<#00AAB1>о<#00A09C> <#FFEB3B>◓"
+        color: GREEN
+      - text: "<#FF5722>◑<white><gradient:#3763C6:#1F99F1> Поч</gradient><#16A3E9>т<gradient:#0DADE0:#00ADB6>и го</gradient><#00A3A1>т<gradient:#00998D:#38A85F>ово </gradient><#FF5722>◑"
+        color: GREEN
+      - text: "<#00E5FF>◒<white><gradient:#18A0EB:#00B9CF> Поч</gradient><#00AFBB>т<gradient:#00A5A6:#1EA072>и го</gradient><#33A763>т<gradient:#47AD54:#7ABE4C>ово </gradient><#00E5FF>◒"
+        color: GREEN
+      - text: "<#76FF03>⟪<white><gradient:#00B2C0:#059884> Поч</gradient><#199E75>т<gradient:#2EA566:#AACF42>и готово</gradient><#BBD53E> <#76FF03>⟫"
+        color: GREEN
+      - text: "<#FF4081>⟦<white><gradient:#179E77:#5BB44F> Сек</gradient><#6EBA4D>у<gradient:#81C04B:#F0E63A>нду... </gradient><#FF4081>⟧"
+        color: GREEN
+      - text: "<#9C27B0>⟨<white><gradient:#5FB54E:#FFE837> Секунду..</gradient><#FFDB27>.<#FFCE17> <#9C27B0>⟩"
+        color: GREEN
+      - text: "<#2196F3>❮<white><gradient:#9FCB45:#FFE533> Секунд</gradient><#FFD823>у<gradient:#FFCB13:#FFA502>... </gradient><#2196F3>❯"
+        color: GREEN
+      - text: "<#FF9800>⟅<white><gradient:#DCE13A:#FFE12F> Сек</gradient><#FFD41F>у<gradient:#FFC70F:#FF7F0D>нду...</gradient><#FF6B18> <#FF9800>⟆"
+        color: YELLOW
+      - text: "<#00BCD4>✦ ✦<white><gradient:#FFCD16:#FF9004> Секунд</gradient><#FF810C>у<gradient:#FF7214:#F94635>... </gradient><#00BCD4>✦ ✦"
+        color: YELLOW
+      - text: "<#FF4081>✦<white><gradient:#FF733C:#FF924B> Откр</gradient><#FF9840>ы<gradient:#FF9E36:#FFCC29>тие кей</gradient><#FFD42E>с<#FFDB32>а<#FFE337> <#FF4081>✦"
+        color: YELLOW

@@ -1,0 +1,131 @@
+
+id: creepers
+type: creepers
+name: 'Криперы'
+
+auto-open: default
+
+settings:
+  title:
+    text: ' '
+    subtitle: '%bruhfunsettings_theme_primary_or_ff0000%Ударь крипера!'
+    fade-in: 5
+    stay: 5
+    fade-out: 20
+    delay: 250
+
+  hide-block: false
+  hide-hologram: true
+  bar-lead: 0
+
+  hit-sound: 'ENTITY_PLAYER_ATTACK_NODAMAGE PLAYERS 1 1'
+
+  positions:
+    - { x: 1, y: 0, z: 3 }
+    - { x: -1, y: 0, z: 3 }
+    - { x: -3, y: 0, z: 1 }
+    - { x: -3, y: 0, z: -1 }
+    - { x: -1, y: 0, z: -3 }
+    - { x: 1, y: 0, z: -3 }
+    - { x: 3, y: 0, z: -1 }
+    - { x: 3, y: 0, z: 1 }
+
+  mob:
+    type: CREEPER
+    health: 20.0
+    no-ai: true
+    powered: false
+    look-at: CASE_CENTER
+    look-at-y: 1
+    look-update: ONCE_ON_SPAWN
+
+  spawn:
+    delay: 210
+    lead: 250
+    sound: 'ENTITY_CREEPER_HURT MASTER 1 1.2'
+    particles: []
+
+  guardian:
+    enabled: true
+    position: { x: 0, y: 3, z: 0 }
+    health: 30.0
+    no-gravity: true
+    invisible: false
+    no-ai: false
+    ambient: 'ENTITY_GUARDIAN_AMBIENT_LAND HOSTILE 1 1.00-1.08'
+    ambient-delay: 1250
+    ambient-period: [9000, 11550]
+    smoke:
+      particle: 'CLOUD 2 offset=0.3,0,0.3 speed=0'
+      position: { x: 0, y: 2.8, z: 0 }
+      period: 2
+      delay: 150
+    look:
+      enabled: true
+      period: 1
+      eye-height: 0.425
+      target-eye-height: 1.62
+      max-step: 10.0
+      max-pitch-step: 40.0
+      select:
+        delay: 250
+        level-delay: 3450
+        pitch: 0.0
+    beam:
+      delay: 11
+      marker:
+        fraction: 0.8
+        y: 1.35
+        invisible: true
+        small: true
+        no-gravity: true
+
+  select:
+    timeout: 30000
+    particle: 'FLAME 50 speed=0.4 offset-y=0.5'
+
+  detonate:
+    prime-delay: 30
+    prime:
+      powered: true
+      ignited: true
+      swell-dir: 1
+      sound: 'ENTITY_CREEPER_PRIMED HOSTILE 1 0.5'
+    fuse-state-delay: 1
+    delay: 30
+    sound: 'ENTITY_GENERIC_EXPLODE BLOCKS 4 0.56-0.84'
+    particles-delay: 2
+    particles:
+      - 'EXPLOSION_HUGE 30 offset=2,2,2 speed=0'
+      - 'POOF 30 speed=0.5'
+    debris:
+      item: GUNPOWDER
+      count: 15
+      motion-x: [-0.5, 0.5]
+      motion-y: [0.0, 0.5]
+      motion-z: [-0.5, 0.5]
+
+  prize:
+    delay: 2
+    offset: { x: 0, y: 0, z: 0 }
+    name-visible: true
+
+  outline:
+    enabled: true
+    only-chosen: true
+    particle: FLAME
+    mode: RANDOM_EDGES
+    points-per-tick: 4
+    period: 1
+    y: 0
+    delay: 3250
+    until-end: true
+
+  finish:
+    driven-by-subclass: false
+    idle: 5800
+    sound-lead: 100
+    sound: 'ENTITY_CREEPER_DEATH MASTER 1 1 at=0,1,0'
+    death-sound: 'ENTITY_CREEPER_DEATH HOSTILE 1 0.89-1.05'
+    corpse-ticks: 16
+    before-end: 3350
