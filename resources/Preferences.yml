@@ -1,0 +1,2 @@
+clan-disabled: '{primary|ff0000}[✘] {text|ffffe6}Клановый чат выключен. Включите его в {highlight|ffff00}/settings{text|ffffe6}.'
+clan-unavailable: '{primary|ff0000}[✘] {text|ffffe6}Клановый чат сейчас недоступен.'

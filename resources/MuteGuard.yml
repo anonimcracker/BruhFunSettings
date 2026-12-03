@@ -1,0 +1,40 @@
+enabled: true
+commands:
+- bc
+- broadcast
+- bcast
+- ebroadcast
+- ebc
+- me
+- eme
+- action
+- describe
+- ad
+- advertisement
+- buy
+- buying
+- sell
+- announce
+- dc
+- dchat
+- donchat
+- donatchat
+- donatechat
+- say
+- esay
+- shout
+- msg
+- emsg
+- tell
+- etell
+- w
+- ew
+- whisper
+- ewhisper
+- r
+- er
+- reply
+- ereply
+messages:
+  muted: '%bruhfunsettings_theme_primary_or_ff0000%[♨]%bruhfunsettings_theme_text_or_ffffe6% Вы не можете писать во время мута.'
+  unavailable: '%bruhfunsettings_theme_primary_or_ff0000%[♨]%bruhfunsettings_theme_text_or_ffffe6% Не удалось проверить мут. Повторите позже.'

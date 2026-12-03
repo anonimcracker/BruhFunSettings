@@ -1,0 +1,12 @@
+success: ['<#00FF00>', '<#009933>', '<#CCFF33>', '<#CCFF33>', '<#CCFF33>', '<#CCFF33>', '<#00FF99>', '<#00FFCC>', '<#CCFF33>', '<#CCFF33>', '<#CCFF33>', '<#B3FFB3>', '<#006600>']
+modifier_success: '{success}'
+modifier_warning: ['<#FFFF00>', '<#D51515>', '<#FFFF00>', '<#FFFF00>', '<#FFFF66>', '<#FFFF00>', '<#FFFF00>', '<#FFFF00>', '<#FFFF00>', '<#FFFF00>', '<#FFFF00>', '<#FFFF99>', '<#FFFF00>']
+modifier_title_primary: '<#009900>'
+modifier_title_text: '<#4D4D4D>'
+action_danger: ['<#FF0000>', '<#D51515>', '<#FF0066>', '<#FF471A>', '<#FF471A>', '<#FF8000>', '<#3399FF>', '<#6666FF>', '<#FF0066>', '<#FF0066>', '<#CC0000>', '<#FF9999>', '<#660000>']
+projectile_deny: '{action_danger}'
+skin_success: ['<#00FF00>', '<#009933>', '<#00FF00>', '<#00FF00>', '<#00FF00>', '<#00FF00>', '<#00FF99>', '<#00FF00>', '<#00FF00>', '<#00FF00>', '<#00FF00>', '<#B3FFB3>', '<#006600>']
+skin_item: ['<#FFFF00>', '{highlight}', '{highlight}', '{highlight}', '{highlight}', '{highlight}', '<#99FFCC>', '{highlight}', '{highlight}', '{highlight}', '{highlight}', '{highlight}', '{highlight}']
+skin_info: ['<#FF6600>', '{accent}', '{accent}', '{accent}', '{accent}', '{accent}', '<#16A6E0>', '{accent}', '{accent}', '{accent}', '{accent}', '{accent}', '{accent}']
+prefix_color: ['', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}']
+tab_default_color: ['&c', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}', '{primary}']

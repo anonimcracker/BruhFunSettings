@@ -1,0 +1,21 @@
+name: BruhFunSettings
+version: ${project.version}
+main: t.me.bruhstudio.bruhfunsettings.Main
+api-version: '1.21'
+load: STARTUP
+depend:
+- BLib
+- PlaceholderAPI
+softdepend:
+- BMenu
+- Essentials
+- LuckPerms
+- LiteBans
+- BruhFunClan
+commands:
+  settings:
+    aliases:
+    - bruhfunsettings
+authors:
+- Lapsha
+website: https://t.me/bruhstudio

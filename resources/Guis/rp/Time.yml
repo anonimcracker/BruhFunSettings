@@ -1,0 +1,245 @@
+id: bruhfunsettings:time
+provider: bruhfunsettings:settings
+type: chest
+size: 54
+title: <font:minecraft:settings>%bruhfunsettings_theme_title%0A<white>1G2z2b</white></font>
+items:
+  filler:
+    slot: 45,46,47,48,49,50,51,52,53
+    name: ' '
+    lore: []
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+  nav_chat:
+    slot: 0,1,2
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Чат'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:chat'
+  nav_social:
+    slot: 9,10,11
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Соц. взаимодействия'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:social'
+  nav_sound:
+    slot: 18,19,20
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Звуки'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:sound'
+  nav_loot:
+    slot: 27,28,29
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Сервер'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:loot'
+  nav_visual:
+    slot: 36,37,38
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Визуал'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:visual'
+  morning:
+    slot: 13
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сменить на%bruhfunsettings_theme_highlight% Утро'
+    lore:
+    - ' %bruhfunsettings_theme_primary%➥ Нажмите%bruhfunsettings_theme_text%, чтобы сменить'
+    - ''
+    - '%bruhfunsettings_theme_muted%Визуальный эффект,'
+    - '%bruhfunsettings_theme_muted%виден только Вам'
+    material: paper
+    model_data:
+      floats: 31.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[player] ptime sunrise'
+  noon:
+    slot: 14
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сменить на%bruhfunsettings_theme_highlight% Полдень'
+    lore:
+    - ' %bruhfunsettings_theme_primary%➥ Нажмите%bruhfunsettings_theme_text%, чтобы сменить'
+    - ''
+    - '%bruhfunsettings_theme_muted%Визуальный эффект,'
+    - '%bruhfunsettings_theme_muted%виден только Вам'
+    material: paper
+    model_data:
+      floats: 32.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[player] ptime noon'
+  evening:
+    slot: 15
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сменить на%bruhfunsettings_theme_highlight% Вечер'
+    lore:
+    - ' %bruhfunsettings_theme_primary%➥ Нажмите%bruhfunsettings_theme_text%, чтобы сменить'
+    - ''
+    - '%bruhfunsettings_theme_muted%Визуальный эффект,'
+    - '%bruhfunsettings_theme_muted%виден только Вам'
+    material: paper
+    model_data:
+      floats: 33.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[player] ptime sunset'
+  night:
+    slot: 16
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сменить на%bruhfunsettings_theme_highlight% Ночь'
+    lore:
+    - ' %bruhfunsettings_theme_primary%➥ Нажмите%bruhfunsettings_theme_text%, чтобы сменить'
+    - ''
+    - '%bruhfunsettings_theme_muted%Визуальный эффект,'
+    - '%bruhfunsettings_theme_muted%виден только Вам'
+    material: paper
+    model_data:
+      floats: 34.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[player] ptime night'
+  server_time:
+    slot: 17
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сменить на%bruhfunsettings_theme_highlight% Время сервера'
+    lore:
+    - ' %bruhfunsettings_theme_primary%➥ Нажмите%bruhfunsettings_theme_text%, чтобы сменить'
+    - ''
+    - '%bruhfunsettings_theme_muted%Визуальный эффект,'
+    - '%bruhfunsettings_theme_muted%виден только Вам'
+    material: paper
+    model_data:
+      floats: 38.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[player] ptime reset'
+  sunny:
+    slot: 31
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сменить на%bruhfunsettings_theme_highlight% Солнечно'
+    lore:
+    - ' %bruhfunsettings_theme_primary%➥ Нажмите%bruhfunsettings_theme_text%, чтобы сменить'
+    - ''
+    - '%bruhfunsettings_theme_muted%Визуальный эффект,'
+    - '%bruhfunsettings_theme_muted%виден только Вам'
+    material: paper
+    model_data:
+      floats: 35.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[player] pweather sun'
+  rainy:
+    slot: 32
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сменить на%bruhfunsettings_theme_highlight% Дождливо'
+    lore:
+    - ' %bruhfunsettings_theme_primary%➥ Нажмите%bruhfunsettings_theme_text%, чтобы сменить'
+    - ''
+    - '%bruhfunsettings_theme_muted%Визуальный эффект,'
+    - '%bruhfunsettings_theme_muted%виден только Вам'
+    material: paper
+    model_data:
+      floats: 36.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[player] pweather storm'
+  storm:
+    slot: 33
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сменить на%bruhfunsettings_theme_highlight% Шторм'
+    lore:
+    - ' %bruhfunsettings_theme_primary%➥ Нажмите%bruhfunsettings_theme_text%, чтобы сменить'
+    - ''
+    - '%bruhfunsettings_theme_muted%Визуальный эффект,'
+    - '%bruhfunsettings_theme_muted%виден только Вам'
+    material: paper
+    model_data:
+      floats: 37.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[player] pweather thunder'
+  server_weather:
+    slot: 34
+    name: '%bruhfunsettings_theme_primary%●%bruhfunsettings_theme_accent% Сменить на%bruhfunsettings_theme_highlight% Погода сервера'
+    lore:
+    - ' %bruhfunsettings_theme_primary%➥ Нажмите%bruhfunsettings_theme_text%, чтобы сменить'
+    - ''
+    - '%bruhfunsettings_theme_muted%Визуальный эффект,'
+    - '%bruhfunsettings_theme_muted%виден только Вам'
+    material: paper
+    model_data:
+      floats: 38.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[player] pweather reset'

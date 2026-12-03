@@ -1,0 +1,9 @@
+package t.me.bruhstudio.bruhfunsettings.libs.boostedyaml.libs.org.snakeyaml.engine.v2.env;
+
+import java.util.Optional;
+
+public interface EnvConfig {
+   default Optional<String> getValueFor(String name, String separator, String value, String environment) {
+      return Optional.empty();
+   }
+}

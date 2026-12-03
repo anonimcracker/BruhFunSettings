@@ -1,0 +1,15 @@
+package t.me.bruhstudio.bruhfunsettings.libs.boostedyaml.libs.org.snakeyaml.engine.v2.tokens;
+
+import java.util.Optional;
+import t.me.bruhstudio.bruhfunsettings.libs.boostedyaml.libs.org.snakeyaml.engine.v2.exceptions.Mark;
+
+public final class KeyToken extends Token {
+   public KeyToken(Optional<Mark> startMark, Optional<Mark> endMark) {
+      super(startMark, endMark);
+   }
+
+   @Override
+   public Token.ID getTokenId() {
+      return Token.ID.Key;
+   }
+}

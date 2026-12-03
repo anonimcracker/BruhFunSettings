@@ -1,0 +1,218 @@
+id: bruhfunsettings:loot
+provider: bruhfunsettings:settings
+type: chest
+size: 54
+title: <font:minecraft:settings>%bruhfunsettings_theme_title%0A<white>1E1{bottles}1J1{auto_respawn}1{pc_power}2z2b</white></font>
+items:
+  filler:
+    slot: 27,28,29
+    name: ' '
+    lore: []
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+  nav_chat:
+    slot: 0,1,2
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Чат'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:chat'
+  nav_social:
+    slot: 9,10,11
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Соц. взаимодействия'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:social'
+  nav_sound:
+    slot: 18,19,20
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Звуки'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:sound'
+  nav_visual:
+    slot: 36,37,38
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Визуал'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:visual'
+  nav_time:
+    slot: 45,46,47,48,49,50,51,52,53
+    priority: 5
+    name: '%bruhfunsettings_theme_primary%[❖]%bruhfunsettings_theme_accent% Погода и время'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы открыть'
+    hide_tooltip: true
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:time'
+  autopod:
+    slot: 16,17
+    name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[В разработке]'
+    lore:
+    - '%bruhfunsettings_theme_accent%➥%bruhfunsettings_theme_text% Раздел в разработке'
+    - ''
+    - '%bruhfunsettings_theme_muted%Автоматическое подключение'
+    - '%bruhfunsettings_theme_muted%на анархию, где играли ранее:'
+    - '%bruhfunsettings_theme_muted%● При входе на FunTime'
+    - '%bruhfunsettings_theme_muted%● После ночной перезагрузки'
+    hide_tooltip: false
+    material: paper
+    model_data:
+      floats: 1.0
+      flags: []
+      colors: []
+      strings: []
+  page_next:
+    slot: 43,44
+    priority: 5
+    material: paper
+    model_data:
+      floats: 1.0
+    name: '%bruhfunsettings_theme_primary%[→]%bruhfunsettings_theme_accent% Следующая страница'
+    lore: ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы перейти'
+    on_left_click:
+      commands:
+      - '[open] bruhfunsettings:loot2'
+SettingsItem:
+  bottles:
+    default: 1
+    slot: 7,8
+    binding: perm:bruhfun.loot.bottles
+    requires: bruhfun.loot.bottles.access
+    '1':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: I
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_success%[Включено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_danger%отключить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Автоматическое создание'
+      - '%bruhfunsettings_theme_muted%бутылочек по 15 уровней'
+      - '%bruhfunsettings_theme_muted%при наличии пустой бутылочки'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00% ⚠%bruhfunsettings_theme_text% Только от:%bruhfunsettings_theme_highlight% Титана+'
+    '2':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: H
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_success%включить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Автоматическое создание'
+      - '%bruhfunsettings_theme_muted%бутылочек по 15 уровней'
+      - '%bruhfunsettings_theme_muted%при наличии пустой бутылочки'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00% ⚠%bruhfunsettings_theme_text% Только от:%bruhfunsettings_theme_highlight% Титана+'
+  auto_respawn:
+    default: 1
+    slot: 25,26
+    '1':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: M
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_success%[Включено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_danger%отключить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Автоматическое возрождение'
+      - '%bruhfunsettings_theme_muted%сразу после смерти'
+    '2':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: L
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Статус: %bruhfunsettings_theme_danger%[Выключено]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы %bruhfunsettings_theme_success%включить'
+      - ''
+      - '%bruhfunsettings_theme_muted%Автоматическое возрождение'
+      - '%bruhfunsettings_theme_muted%сразу после смерти'
+  pc_power:
+    default: 2
+    slot: 32,33,34,35
+    '1':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: r
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Мощность компьютера: %bruhfunsettings_theme_danger%[Слабый]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00%Слабый: %bruhfunsettings_theme_text%минимум частиц'
+      - '%bruhfunsettings_theme_highlight_or_ffff00%Обычный: %bruhfunsettings_theme_text%средне частиц'
+      - '%bruhfunsettings_theme_highlight_or_ffff00%Мощный: %bruhfunsettings_theme_text%максимум частиц'
+    '2':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: p
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Мощность компьютера: %bruhfunsettings_theme_accent%[Обычный]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00%Слабый: %bruhfunsettings_theme_text%минимум частиц'
+      - '%bruhfunsettings_theme_highlight_or_ffff00%Обычный: %bruhfunsettings_theme_text%средне частиц'
+      - '%bruhfunsettings_theme_highlight_or_ffff00%Мощный: %bruhfunsettings_theme_text%максимум частиц'
+    '3':
+      material: paper
+      model_data:
+        floats: 1.0
+      font: q
+      name: '%bruhfunsettings_theme_accent%★%bruhfunsettings_theme_text% Мощность компьютера: %bruhfunsettings_theme_success%[Мощный]'
+      lore:
+      - ' %bruhfunsettings_theme_accent%➥ Нажмите%bruhfunsettings_theme_text%, чтобы переключить'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00%Слабый: %bruhfunsettings_theme_text%минимум частиц'
+      - '%bruhfunsettings_theme_highlight_or_ffff00%Обычный: %bruhfunsettings_theme_text%средне частиц'
+      - '%bruhfunsettings_theme_highlight_or_ffff00%Мощный: %bruhfunsettings_theme_text%максимум частиц'
